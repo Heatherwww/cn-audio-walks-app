@@ -70,7 +70,7 @@ async function connectCdp(wsUrl) {
 async function waitForRenderedPage(cdp) {
   for (let i = 0; i < 80; i += 1) {
     const result = await cdp.send("Runtime.evaluate", {
-      expression: `Boolean(document.querySelector(".workspace") && document.querySelector(".route-guide"))`,
+      expression: `Boolean(document.querySelector(".home-view, .city-view, .route-view"))`,
       returnByValue: true
     });
     if (result.result?.value) return;

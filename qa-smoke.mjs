@@ -126,6 +126,10 @@ globalThis.__api = {
   setRoute,
   setStop,
   setTab,
+  showCities,
+  showCityRoutes,
+  selectIntro,
+  playRouteIntro,
   goStop,
   startRouteTour,
   toggleRouteTour,
@@ -288,48 +292,69 @@ function checkDataCoverage(api) {
 
 function checkRenderedDeepLink() {
   const { api, appElement } = createApp("?city=beijing&route=beijing-axis&stop=3&tab=script");
+  assert(api.state.view === "route", "Deep link did not land on the route map view");
   assert(api.state.cityId === "beijing", "Deep link did not select Beijing");
   assert(api.state.routeId === "beijing-axis", "Deep link did not select Beijing Central Axis route");
   assert(api.state.stopIndex === 3, "Deep link did not select the requested stop");
   assert(api.state.tab === "script", "Deep link did not select script tab");
-  includes(appElement.innerHTML, "北京可听的景点/片区", "City-first route picker is missing");
+  includes(appElement.innerHTML, "data-view=\"routes\"", "Route view is missing back-to-city navigation");
+  includes(appElement.innerHTML, "全部城市", "Route view is missing home navigation");
   includes(appElement.innerHTML, "景山南门", "Selected stop is missing");
-  includes(appElement.innerHTML, "开始前先听", "Rendered route is missing intro card");
+  includes(appElement.innerHTML, "data-intro", "Rendered map is missing the route-intro point");
+  includes(appElement.innerHTML, "路线开场", "Rendered map is missing the route-intro label");
   includes(appElement.innerHTML, "现场锚点", "Rendered stop detail is missing anchor card");
   includes(appElement.innerHTML, "播放讲解", "Rendered stop detail is missing audio play action");
   includes(appElement.innerHTML, "到达下一站", "Rendered route guidance is missing next-stop action");
   includes(appElement.innerHTML, "data-stop=\"3\"", "Rendered map is missing clickable stop marker");
+  includes(appElement.innerHTML, "script-block", "Deep link with tab=script should open the transcript");
 }
 
 function checkInteractionFlow() {
   const { api, appElement } = createApp();
+  assert(api.state.view === "cities", "Default view should be the city picker home");
+  includes(appElement.innerHTML, "选择目的地", "Home view missing city picker label");
+  includes(appElement.innerHTML, "广州", "Home view missing Guangzhou city tile");
+
   api.setCity("guangzhou");
+  assert(api.state.view === "routes", "setCity should land on the city's route list");
   assert(api.state.cityId === "guangzhou", "setCity did not select Guangzhou");
   assert(api.state.routeId === "guangzhou-xiguan", "setCity did not reset to the city's first route");
   assert(api.state.stopIndex === 0, "setCity did not reset stop index");
   includes(appElement.innerHTML, "广州可听的景点/片区", "Guangzhou route picker did not render");
+  includes(appElement.innerHTML, "data-view=\"cities\"", "City view missing back-to-home navigation");
 
   api.setRoute("guangzhou-yuexiu");
+  assert(api.state.view === "route", "setRoute should land on the route map view");
   assert(api.state.routeId === "guangzhou-yuexiu", "setRoute did not select Yuexiu route");
   assert(api.state.stopIndex === 0, "setRoute did not reset stop index");
   includes(appElement.innerHTML, "越秀山到纪念堂线", "Selected Guangzhou route did not render");
+  includes(appElement.innerHTML, "data-intro", "Route map missing intro point after setRoute");
+
+  api.showCityRoutes();
+  assert(api.state.view === "routes", "showCityRoutes should go back to the route list");
   assert(
     appElement.innerHTML.indexOf("越秀山到纪念堂线") < appElement.innerHTML.indexOf("西关到沙面骑楼线"),
-    "Selected route should appear first in the sight picker"
+    "Selected route should appear first in the route list"
   );
 
+  api.setRoute("guangzhou-yuexiu");
   api.setStop(4);
   assert(api.state.stopIndex === 4, "setStop did not select requested stop");
   includes(appElement.innerHTML, "纪念堂侧看点", "Selected Guangzhou stop did not render");
   includes(appElement.innerHTML, "路线完成", "Final stop should show route completion");
 
-  api.setTab("chapters");
-  includes(appElement.innerHTML, "chapter-list", "Chapters tab did not render");
-  includes(appElement.innerHTML, "驻足/拍照空档", "Chapters tab missing pause rhythm");
+  api.setTab("script");
+  includes(appElement.innerHTML, "script-block", "Transcript toggle did not render transcript");
+  includes(appElement.innerHTML, "收起文字稿", "Transcript toggle did not switch to collapse label");
+  api.setTab("info");
+  includes(appElement.innerHTML, "查看文字稿", "Transcript should be hidden behind a toggle by default");
+  assert(!appElement.innerHTML.includes("script-block"), "Transcript should not render in info mode");
+  includes(appElement.innerHTML, "驻足/拍照空档", "Stop sheet missing pause summary");
 
-  api.setTab("map");
-  includes(appElement.innerHTML, "fact-grid", "Map facts tab did not render");
-  includes(appElement.innerHTML, "资料锚点", "Map facts tab missing source note");
+  api.selectIntro();
+  includes(appElement.innerHTML, "开始前先听", "Intro sheet missing pre-walk label");
+  includes(appElement.innerHTML, "播放开场", "Intro sheet missing intro play action");
+  api.setStop(0);
 }
 
 function checkReviewMode() {
@@ -357,7 +382,7 @@ function checkReviewMode() {
   includes(appElement.innerHTML, "时长覆盖", "Route audit missing duration metric");
   includes(appElement.innerHTML, "锚点覆盖", "Route audit missing anchor metric");
   includes(appElement.innerHTML, "5/5", "Route audit missing Yungang anchor coverage");
-  includes(appElement.innerHTML, "?city=guangzhou&route=guangzhou-yuexiu&stop=4&tab=map&review=1", "Review strip missing Guangzhou deep link");
+  includes(appElement.innerHTML, "?city=guangzhou&route=guangzhou-yuexiu&stop=4&tab=script&review=1", "Review strip missing Guangzhou deep link");
   const reviewSummary = api.routeQualitySummary(api.getRoute());
   assert(reviewSummary.length === 6, "Route quality summary should expose 6 audit metrics");
   assert(reviewSummary.every((item) => item.ok), "Yungang route quality summary should pass every automated metric");
