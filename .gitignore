@@ -1,0 +1,29 @@
+# dependencies / builds
+node_modules/
+dist/
+.next/
+.wrangler/
+.cache/
+
+# generated native fallback web assets (rebuilt by `npm run mobile:sync`)
+public-preview/android/app/src/main/assets/public/
+public-preview/ios/App/App/public/
+
+# generated MP3 binaries: rebuild with `node scripts/export-audio-assets.mjs`
+# or copy from the GitHub Pages mirror repo (Heatherwww/cn-audio-walks)
+audio-assets/**/*.mp3
+# web:sync copies audio-assets into the deploy shell on every build
+public-preview/public/audio-assets/
+
+# GitHub Pages mirror repo (separate git repo, see scripts/sync-github-mirror.mjs)
+.gh-pages-mirror/
+
+# throwaway Edge CDP profiles from qa-screenshot.mjs
+.edge-*/
+
+# export logs
+scripts/export-*.log
+
+# OS junk
+Thumbs.db
+desktop.ini

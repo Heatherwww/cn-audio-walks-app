@@ -1,0 +1,19 @@
+{
+  "name": "中国耳游",
+  "short_name": "中国耳游",
+  "description": "中国版城市音频导览原型，先从山西开始。",
+  "start_url": "/?city=datong&route=yungang&stop=0&tab=script",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f4ef",
+  "theme_color": "#14231f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

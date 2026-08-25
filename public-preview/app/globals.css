@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  background: #f3f4ef;
+}
+
+body {
+  overflow: hidden;
+}
