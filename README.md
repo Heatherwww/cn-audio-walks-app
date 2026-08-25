@@ -88,7 +88,7 @@ README-HANDOFF.md                  # 阶段记录、验证证据、已知缺口�
 
 ## 仓库说明
 
-- 本仓库（源码）：代码、内容、文档、脚本、音频 manifest 与逐字稿。MP3 二进制不入库（可用生产脚本重新生成，或从镜像仓库拷贝）。
+- 本仓库（[Heatherwww/cn-audio-walks-app](https://github.com/Heatherwww/cn-audio-walks-app)，源码）：代码、内容、文档、脚本、音频 manifest 与逐字稿。MP3 二进制不入库（可用生产脚本重新生成，或从镜像仓库拷贝）。
 - 镜像仓库 [Heatherwww/cn-audio-walks](https://github.com/Heatherwww/cn-audio-walks)：GitHub Pages 部署用的静态产物（含全部 MP3），由 `scripts/sync-github-mirror.mjs` 维护。
 
 ## 已知缺口
