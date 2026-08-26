@@ -60,11 +60,12 @@ The project folder now lives at `C:\Users\heather.wang\Documents\cn rivers`. The
 
 Latest checks run:
 
-- `node qa-smoke.mjs` after the map-first/natural-voice update: passed, including the updated interaction-flow contract (city picker home, route list, route map view, intro point, transcript toggle) and the regenerated manifest-driven audio assertions.
-- `node qa-screenshot.mjs` mobile route/map/transcript captures at 390px after the layout fix: passed (`qa-screenshots/qa-mobile-pui3-route.png`, `qa-mobile-pui3-transcript.png`); element-width measurement via in-browser CDP confirmed no horizontal overflow at 390px.
-- Full-library MP3 regeneration with the natural narration script: all 27 routes passed, 164 files, no file under 1 MB, transcripts spot-checked for the fixed openers.
-- Worker deploy of the full-library natural-voice bundle: first attempt hit a Cloudflare asset-upload timeout, retry resumed and succeeded; `https://cn-audio-walks.chinaaudioguide.workers.dev/` live with version `20260825-map-first-voice`.
-- GitHub Pages mirror republished: home page serves `app.js?v=20260825-map-first-voice`, MP3 range request returns 206.
+- `node qa-smoke.mjs` after the player/ambient update: passed, including seekable progress bar, click-to-seek chapter marks, rate control, and music toggle assertions.
+- In-browser CDP verification of the player (localhost, real Edge): audio asset lookup returns the correct MP3, browser-speech fallback engages under autoplay-restricted synthetic clicks (code path confirmed), speech-mode seek lands on the right segment with correct progress (300s -> 42%, segment 3), rate and music toggles work; trusted-gesture CDP clicks could not be emulated through WebBridge, noted as an automation limit.
+- `routeViewBox` computed for all 27 routes: all within canvas bounds, no degenerate boxes; 390px screenshots confirm the cropped map on Yungang and Beijing Axis.
+- Full-library neural-TTS regeneration with `--engine=edge` (`zh-CN-YunxiNeural`): all 27 routes passed, 164 files, no undersized files, durations exact against planned timelines, manifest voice field `zh-CN-YunxiNeural` everywhere.
+- Worker deploy of the neural-voice bundle: succeeded; `https://cn-audio-walks.chinaaudioguide.workers.dev/` live with version `20260826-player-ambient`.
+- GitHub Pages mirror: the legacy branch builder got stuck/errored twice on the 930 MB site, so the mirror was switched to an Actions-based deploy (`.github/workflows/pages.yml`, build_type=workflow, ~79 s per deploy). Verified from the local network: `app.js?v=20260826-player-ambient`, `ambient-loop.mp3` 206, manifest voice `zh-CN-YunxiNeural`.
 - `ffprobe` duration checks for all 164 MP3 assets: every file matches its planned timeline; no file under 1 MB; library total is 27 route intros + 137 stop segments, 1351 minutes, 972,892,297 bytes.
 - `node qa-smoke.mjs` after the full-library audio update: passed; manifest-driven audio assertions now verify 164 real audio assets across all 27 routes, per-route intro/stop coverage, MP3 existence/size floors, real-audio playback source labels for every stop, and the library production package summary.
 - Asset version bump to `20260825-full-library-audio` across `index.html`, `public-preview/app/layout.tsx`, `public-preview/app/page.tsx`, `public-preview/scripts/prepare-capacitor-assets.mjs`, and the service worker cache name; all 27 route manifests are now in the service worker core cache, MP3s remain on runtime caching.
