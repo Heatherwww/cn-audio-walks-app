@@ -60,7 +60,11 @@ The project folder now lives at `C:\Users\heather.wang\Documents\cn rivers`. The
 
 Latest checks run:
 
-- `node scripts/export-audio-assets.mjs --route=<top10-route> --stop=all`: passed for all 20 Top 10 city routes (`beijing-axis`, `beijing-hutong`, `shanghai-bund`, `shanghai-shikumen`, `xian-wall`, `xian-muslim-quarter`, `chengdu-tea`, `chengdu-wenshu-taikoo`, `hangzhou-westlake`, `hangzhou-canal`, `suzhou-garden`, `suzhou-shantang`, `nanjing-wall`, `nanjing-qinhuai`, `guilin-river`, `guilin-yangshuo`, `chongqing-hill`, `chongqing-ciqikou`, `guangzhou-xiguan`, `guangzhou-yuexiu`), completing real MP3 coverage for the whole library.
+- `node qa-smoke.mjs` after the map-first/natural-voice update: passed, including the updated interaction-flow contract (city picker home, route list, route map view, intro point, transcript toggle) and the regenerated manifest-driven audio assertions.
+- `node qa-screenshot.mjs` mobile route/map/transcript captures at 390px after the layout fix: passed (`qa-screenshots/qa-mobile-pui3-route.png`, `qa-mobile-pui3-transcript.png`); element-width measurement via in-browser CDP confirmed no horizontal overflow at 390px.
+- Full-library MP3 regeneration with the natural narration script: all 27 routes passed, 164 files, no file under 1 MB, transcripts spot-checked for the fixed openers.
+- Worker deploy of the full-library natural-voice bundle: first attempt hit a Cloudflare asset-upload timeout, retry resumed and succeeded; `https://cn-audio-walks.chinaaudioguide.workers.dev/` live with version `20260825-map-first-voice`.
+- GitHub Pages mirror republished: home page serves `app.js?v=20260825-map-first-voice`, MP3 range request returns 206.
 - `ffprobe` duration checks for all 164 MP3 assets: every file matches its planned timeline; no file under 1 MB; library total is 27 route intros + 137 stop segments, 1351 minutes, 972,892,297 bytes.
 - `node qa-smoke.mjs` after the full-library audio update: passed; manifest-driven audio assertions now verify 164 real audio assets across all 27 routes, per-route intro/stop coverage, MP3 existence/size floors, real-audio playback source labels for every stop, and the library production package summary.
 - Asset version bump to `20260825-full-library-audio` across `index.html`, `public-preview/app/layout.tsx`, `public-preview/app/page.tsx`, `public-preview/scripts/prepare-capacitor-assets.mjs`, and the service worker cache name; all 27 route manifests are now in the service worker core cache, MP3s remain on runtime caching.
