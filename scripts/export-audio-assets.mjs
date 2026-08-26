@@ -14,6 +14,7 @@ function parseArgs(argv) {
     stop: "3",
     intro: true,
     voice: defaultVoice,
+    engine: "sapi",
     out: "audio-assets"
   };
 
@@ -24,6 +25,10 @@ function parseArgs(argv) {
     if (key === "intro") options.intro = value !== "false";
     else if (key in options) options[key] = value;
   });
+
+  if (options.engine === "edge" && options.voice === defaultVoice) {
+    options.voice = "zh-CN-YunxiNeural";
+  }
 
   return options;
 }
@@ -213,11 +218,28 @@ function stopNumbersForOption(route, value) {
   return [];
 }
 
-async function synthesizeSegment({ scriptPath, tempDir, voice, text, index }) {
+async function synthesizeSegment({ scriptPath, tempDir, voice, text, index, engine }) {
   const textPath = join(tempDir, `segment-${String(index).padStart(2, "0")}.txt`);
   const wavPath = join(tempDir, `segment-${String(index).padStart(2, "0")}.wav`);
   await writeFile(textPath, text, "utf8");
-  run("powershell", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", scriptPath, textPath, wavPath, voice]);
+  if (engine === "edge") {
+    const python = resolve(".venv-tts/Scripts/python.exe");
+    const mp3Path = join(tempDir, `segment-${String(index).padStart(2, "0")}.mp3`);
+    let lastError = null;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      try {
+        run(python, ["-m", "edge_tts", "--voice", voice, "--rate=-5%", "-f", textPath, "--write-media", mp3Path]);
+        run("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", mp3Path, "-ac", "1", "-ar", "16000", "-acodec", "pcm_s16le", wavPath]);
+        lastError = null;
+        break;
+      } catch (error) {
+        lastError = error;
+      }
+    }
+    if (lastError) throw lastError;
+  } else {
+    run("powershell", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", scriptPath, textPath, wavPath, voice]);
+  }
   return { path: wavPath, durationSeconds: probeSeconds(wavPath) };
 }
 
@@ -240,7 +262,7 @@ function makeSilence(path, seconds) {
   return { path, durationSeconds: seconds };
 }
 
-async function makeAsset({ api, scriptPath, tempRoot, voice, outputPath, transcriptPath, label, plannedSeconds, segments, kind, stopIndex = null }) {
+async function makeAsset({ api, scriptPath, tempRoot, voice, engine, outputPath, transcriptPath, label, plannedSeconds, segments, kind, stopIndex = null }) {
   const workDir = await mkdtemp(join(tempRoot, "asset-"));
   const pieces = [];
   let elapsed = 0;
@@ -260,6 +282,7 @@ async function makeAsset({ api, scriptPath, tempRoot, voice, outputPath, transcr
       scriptPath,
       tempDir: workDir,
       voice,
+      engine,
       text: spokenText(segment),
       index
     });
@@ -366,6 +389,7 @@ async function main() {
         scriptPath,
         tempRoot,
         voice: options.voice,
+        engine: options.engine,
         outputPath: join(routeDir, "intro.mp3"),
         transcriptPath: join(routeDir, "intro.txt"),
         label: `${city.name} · ${route.title} · 路线开场`,
@@ -383,6 +407,7 @@ async function main() {
         scriptPath,
         tempRoot,
         voice: options.voice,
+        engine: options.engine,
         outputPath: join(routeDir, `${stem}.mp3`),
         transcriptPath: join(routeDir, `${stem}.txt`),
         label: `${city.name} · ${route.title} · 第 ${stopNumber} 站 · ${route.stops[stopIndex].title}`,

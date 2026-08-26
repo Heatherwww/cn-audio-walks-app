@@ -27,3 +27,6 @@ scripts/export-*.log
 # OS junk
 Thumbs.db
 desktop.ini
+
+# edge-tts sample venv
+.venv-tts/

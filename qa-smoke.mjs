@@ -130,6 +130,9 @@ globalThis.__api = {
   showCityRoutes,
   selectIntro,
   playRouteIntro,
+  seekPlayback,
+  setPlaybackRate,
+  toggleMusic,
   goStop,
   startRouteTour,
   toggleRouteTour,
@@ -307,6 +310,10 @@ function checkRenderedDeepLink() {
   includes(appElement.innerHTML, "到达下一站", "Rendered route guidance is missing next-stop action");
   includes(appElement.innerHTML, "data-stop=\"3\"", "Rendered map is missing clickable stop marker");
   includes(appElement.innerHTML, "script-block", "Deep link with tab=script should open the transcript");
+  includes(appElement.innerHTML, "data-seek-bar", "Player is missing a seekable progress bar");
+  includes(appElement.innerHTML, "data-seek=\"", "Rendered content is missing click-to-seek chapter marks");
+  includes(appElement.innerHTML, "倍速", "Player is missing playback rate control");
+  includes(appElement.innerHTML, "data-music", "Player is missing background music toggle");
 }
 
 function checkInteractionFlow() {

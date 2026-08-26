@@ -24,7 +24,7 @@
 - 地图优先交互：点击地图编号点播放该站讲解；「起」点播放路线开场；文字稿默认收起，点「查看文字稿」才展开；全部音频内容（开场 + 每站）都能从地图点位进入，没有孤儿片段。
 - 点位讲解：站位、朝向、驻足/拍照空档、现场锚点、文字稿、逐段时间轴。
 - 整线导览：从当前站连续播放，先路线开场（约 3 分钟），听完出现路线完成状态；支持导出全路脚本。
-- 播放器优先播真实 MP3，并显示当前段/下一段/留白提示；深链支持 `city`、`route`、`stop`、`tab` 参数。
+- 播放器优先播真实 MP3，并显示当前段/下一段/留白提示；进度条可点击跳转，章节时间码和「0:00 到站」等节奏点都可点按直接跳听；支持 0.75x-1.5x 倍速；统一背景氛围音衬底（可关），留白空档不再像「停了」；深链支持 `city`、`route`、`stop`、`tab` 参数。
 - `review=1` 验收模式：页面内人工勾选清单（按路线本地保存）、路线质检摘要、全库音频制作包导出。
 
 ## 本地预览与 QA
@@ -45,10 +45,12 @@ node qa-screenshot.mjs 390 920 qa-screenshots/qa-mobile.png "http://127.0.0.1:51
 
 ## 音频生产
 
-MP3 由 App 内同一份时间轴脚本生成（Windows SAPI + ffmpeg）：
+MP3 由 App 内同一份时间轴脚本生成，当前使用神经 TTS（edge-tts，`zh-CN-YunxiNeural`），旧管线为 Windows SAPI 备用：
 
 ```powershell
-node scripts/export-audio-assets.mjs --route=yungang --stop=all   # 单条路线
+node scripts/export-audio-assets.mjs --route=yungang --stop=all                 # SAPI 备用管线
+node scripts/export-audio-assets.mjs --route=yungang --stop=all --engine=edge   # 神经 TTS 管线
+node scripts/make-ambient-loop.mjs                                              # 重新生成统一背景氛围音
 ```
 
 产物写入 `audio-assets/<route>/`（MP3 + 逐字稿 .txt + 路线 manifest），并更新 `audio-assets/manifest.json`；App 启动时读取该 manifest 自动发现新音频，无需改 UI。

@@ -29,7 +29,7 @@ export default function RootLayout({
         <meta name="mobile-web-app-capable" content="yes" />
         <link rel="icon" href="/favicon.svg" />
         <link rel="apple-touch-icon" href="/icon.svg" />
-        <link rel="stylesheet" href="/styles.css?v=20260825-map-first-voice" />
+        <link rel="stylesheet" href="/styles.css?v=20260826-player-ambient" />
       </head>
       <body>{children}</body>
     </html>

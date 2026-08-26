@@ -1,12 +1,13 @@
-const CACHE_NAME = "cn-audio-walks-20260825-map-first-voice";
+const CACHE_NAME = "cn-audio-walks-20260826-player-ambient";
 const CORE_ASSETS = [
   "/",
-  "/app.js?v=20260825-map-first-voice",
-  "/styles.css?v=20260825-map-first-voice",
+  "/app.js?v=20260826-player-ambient",
+  "/styles.css?v=20260826-player-ambient",
   "/manifest.webmanifest",
   "/favicon.svg",
   "/icon.svg",
   "/audio-assets/manifest.json",
+  "/audio-assets/ambient-loop.mp3",
   "/audio-assets/yungang/manifest.json",
   "/audio-assets/yungang/intro.mp3",
   "/audio-assets/yungang/stop-01.mp3",
