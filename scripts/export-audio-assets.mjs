@@ -150,6 +150,10 @@ function segmentText(api, segment) {
   return `${api.formatMinuteMark(segment.minute)} ${segment.label}。${segment.text}`;
 }
 
+function spokenText(segment) {
+  return segment.text;
+}
+
 async function writeSpeechScript(tempDir) {
   const scriptPath = join(tempDir, "speak-to-wav.ps1");
   const script = `
@@ -256,7 +260,7 @@ async function makeAsset({ api, scriptPath, tempRoot, voice, outputPath, transcr
       scriptPath,
       tempDir: workDir,
       voice,
-      text: segmentText(api, segment),
+      text: spokenText(segment),
       index
     });
     pieces.push(speech);

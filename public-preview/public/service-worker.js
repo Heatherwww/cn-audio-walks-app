@@ -1,8 +1,8 @@
-const CACHE_NAME = "cn-audio-walks-20260825-progressive-ui";
+const CACHE_NAME = "cn-audio-walks-20260825-map-first-voice";
 const CORE_ASSETS = [
   "/",
-  "/app.js?v=20260825-progressive-ui",
-  "/styles.css?v=20260825-progressive-ui",
+  "/app.js?v=20260825-map-first-voice",
+  "/styles.css?v=20260825-map-first-voice",
   "/manifest.webmanifest",
   "/favicon.svg",
   "/icon.svg",
