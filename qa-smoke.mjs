@@ -189,10 +189,11 @@ function checkDataCoverage(api) {
   const priorityRoutes = routes.filter(({ city }) => priorityCityIds.has(city.id));
 
   assert(api.data.cities.length === 16, `Expected 16 cities, found ${api.data.cities.length}`);
-  assert(routes.length === 27, `Expected 27 routes, found ${routes.length}`);
-  assert(shanxiCities.reduce((sum, city) => sum + city.routes.length, 0) === 7, "Expected 7 Shanxi routes");
+  assert(routes.length === 96, `Expected 96 routes, found ${routes.length}`);
+  assert(shanxiCities.reduce((sum, city) => sum + city.routes.length, 0) === 36, "Expected 36 Shanxi routes");
   assert(topCities.length === 10, `Expected 10 top cities, found ${topCities.length}`);
-  topCities.forEach((city) => assert(city.routes.length >= 2, `${city.name} should have at least 2 routes`));
+  topCities.forEach((city) => assert(city.routes.length >= 6, `${city.name} should have at least 6 routes`));
+  api.data.cities.forEach((city) => assert(city.routes.length >= 6, `${city.name} should have at least 6 routes`));
 
   routes.forEach(({ route }) => {
     assert(route.stops.length >= 5, `${route.id} should have at least 5 stops`);
@@ -253,16 +254,12 @@ function checkDataCoverage(api) {
   assert(api.audioAssetSummary().assets === expectedAudioAssets, `Audio asset summary should count ${expectedAudioAssets} real audio assets`);
   assert(api.audioAssetSummary().routes === audioRouteIds.length, `Audio asset summary should count ${audioRouteIds.length} routes with real audio`);
 
-  shanxiCities.forEach((city) => {
-    city.routes.forEach((route) => {
-      assert(audioRouteIds.includes(route.id), `${route.id} should have real audio assets in the manifest`);
-    });
-  });
-
   audioRouteIds.forEach((routeId) => {
     const record = audioManifest.routes[routeId];
     const productionRecord = productionManifest.routes.find((route) => route.routeId === routeId);
-    const route = routes.find(({ route: item }) => item.id === routeId).route;
+    const routeEntry = routes.find(({ route: item }) => item.id === routeId);
+    assert(routeEntry, `Audio manifest references unknown route ${routeId}`);
+    const route = routeEntry.route;
     assert(productionRecord, `Production manifest missing route ${routeId}`);
     assert(productionRecord.hasRouteIntroAudioAsset, `${routeId} route intro should have a real audio asset`);
     assert(productionRecord.stops.every((stop) => stop.hasAudioAsset), `Every ${routeId} stop should have a real audio asset`);

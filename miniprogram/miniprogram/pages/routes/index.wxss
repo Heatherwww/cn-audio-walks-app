@@ -1,0 +1,62 @@
+.city-hero {
+  padding: 20rpx 30rpx 0;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #1f6f64;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.city-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  margin: 6rpx 0;
+}
+
+.city-overview {
+  color: #33413d;
+  font-size: 24rpx;
+}
+
+.route-list {
+  display: grid;
+  gap: 20rpx;
+  padding: 0 30rpx 60rpx;
+}
+
+.route-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.route-title {
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.route-audio {
+  color: #8f3127;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.route-theme {
+  color: #33413d;
+  font-size: 24rpx;
+  margin-top: 4rpx;
+}
+
+.route-path {
+  font-size: 24rpx;
+  margin-top: 6rpx;
+}
+
+.route-metrics {
+  color: #1f6f64;
+  font-size: 22rpx;
+  margin-top: 6rpx;
+}

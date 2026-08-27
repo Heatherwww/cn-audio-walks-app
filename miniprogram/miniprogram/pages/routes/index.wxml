@@ -1,0 +1,17 @@
+<view class="city-hero">
+  <view class="eyebrow">目的地 · {{routes.length}} 个景点/片区</view>
+  <view class="city-title">{{city.name}}</view>
+  <view class="city-overview">{{city.overview}}</view>
+</view>
+<view class="section-label">选择一条路线，进入地图</view>
+<view class="route-list">
+  <view wx:for="{{routes}}" wx:key="id" class="card route-card" data-id="{{item.id}}" bindtap="openRoute">
+    <view class="route-top">
+      <view class="route-title">{{item.title}}</view>
+      <view class="route-audio">{{item.audioMinutes}} 分钟语音</view>
+    </view>
+    <view class="route-theme">{{item.theme}}</view>
+    <view class="route-path">{{item.start}} → {{item.end}}</view>
+    <view class="route-metrics">{{item.stops.length}} 点 · {{item.distance}} · {{item.bestTime}}</view>
+  </view>
+</view>

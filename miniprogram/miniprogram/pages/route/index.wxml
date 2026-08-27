@@ -1,0 +1,74 @@
+<view class="route-hero" wx:if="{{route}}">
+  <view class="eyebrow">{{route.theme}}</view>
+  <view class="route-title">{{route.title}}</view>
+  <view class="route-path">{{route.start}} → {{route.end}} · {{route.distance}}</view>
+  <view class="route-metrics">建议游览 {{route.duration}} · 语音覆盖 {{route.audioMinutes}} 分钟 · {{route.stops.length}} 个点位</view>
+</view>
+
+<view class="map-hint">点击地图上的编号点直接播放该站讲解，点击「起」点听路线开场。{{route.mapNote}}</view>
+
+<canvas type="2d" id="routeMap" class="route-map" bindtap="onMapTap"></canvas>
+
+<view class="guide card" wx:if="{{route}}">
+  <view class="guide-status">
+    <text wx:if="{{introSelected}}">路线开场 · 约 3 分钟</text>
+    <text wx:else>第 {{stopIndex + 1}} 站 · {{route.stops[stopIndex].title}}</text>
+    <text class="guide-sub" wx:if="{{tourMode}}">整线播放中</text>
+  </view>
+  <view class="guide-actions">
+    <view class="btn-ghost tour-btn" bindtap="toggleTour">{{tourMode ? "停止整线" : tourCompleted ? "重听整线" : "开始整线"}}</view>
+  </view>
+</view>
+
+<view class="tour-done card" wx:if="{{tourCompleted}}">
+  <view class="tour-done-title">路线听完</view>
+  <view class="tour-done-text">已覆盖 {{route.stops.length}} 个点位，语音约 {{route.audioMinutes}} 分钟。</view>
+</view>
+
+<view class="card sheet" wx:if="{{route}}">
+  <block wx:if="{{introSelected}}">
+    <view class="sheet-kicker">开始前先听 · 约 3 分钟</view>
+    <view class="sheet-title">{{route.title}} · 路线开场</view>
+    <view class="sheet-copy">{{route.intro[0].text}} {{route.intro[1].text}}</view>
+  </block>
+  <block wx:else>
+    <view class="sheet-kicker">第 {{stopIndex + 1}} 站 / {{route.stops.length}} · 本点语音 {{route.stops[stopIndex].duration}}</view>
+    <view class="sheet-title">{{route.stops[stopIndex].title}}</view>
+    <view class="fact-grid">
+      <view class="fact"><view class="fact-label">现在站位</view><view class="fact-value">{{route.stops[stopIndex].location}}</view></view>
+      <view class="fact"><view class="fact-label">朝向提示</view><view class="fact-value">{{route.stops[stopIndex].cue}}</view></view>
+    </view>
+    <view class="anchor" wx:if="{{route.stops[stopIndex].anchor}}">
+      <view class="anchor-label">现场锚点</view>
+      <view class="anchor-text">{{route.stops[stopIndex].anchor}}</view>
+    </view>
+    <view class="sheet-copy">{{route.stops[stopIndex].script}}</view>
+  </block>
+
+  <view class="player">
+    <view class="player-controls">
+      <view class="btn-primary play-btn" bindtap="togglePlay">{{playing ? "暂停" : introSelected ? "播放开场" : "播放讲解"}}</view>
+    </view>
+    <slider class="seek-bar" min="0" max="{{durationSec || 1}}" value="{{progressSec}}" block-size="20" activeColor="#b94434" bindchanging="onSeek" bindchange="onSeek" disabled="{{!playing}}" />
+    <view class="progress-row">
+      <text>{{progressLabel}}</text>
+      <text>{{durationLabel}}</text>
+    </view>
+    <view class="rate-row">
+      <text class="rate-label">倍速</text>
+      <view wx:for="{{rates}}" wx:key="*this" class="rate-chip {{rate === item ? 'active' : ''}}" data-rate="{{item}}" bindtap="setRate">{{item}}x</view>
+      <view class="music-toggle {{musicOn ? 'on' : ''}}" bindtap="toggleMusic">背景音 {{musicOn ? "开" : "关"}}</view>
+    </view>
+  </view>
+
+  <view class="btn-ghost transcript-toggle" bindtap="toggleTranscript" wx:if="{{!introSelected}}">{{transcriptOpen ? "收起文字稿" : "查看文字稿"}}</view>
+
+  <scroll-view scroll-y class="transcript" wx:if="{{transcriptOpen && !introSelected}}">
+    <view wx:for="{{route.stops[stopIndex].segments}}" wx:key="index" class="transcript-line {{item.isPause ? 'pause' : ''}}" data-minute="{{item.minute}}" bindtap="seekToSegment">
+      <text class="transcript-mark">{{item.minute}}:00 {{item.label}}。</text>{{item.text}}
+    </view>
+    <view class="next-step">下一步：{{route.stops[stopIndex].next}}</view>
+  </scroll-view>
+
+  <view class="btn-primary next-btn" bindtap="nextStop" wx:if="{{!introSelected}}">{{stopIndex < route.stops.length - 1 ? "到达下一站：" + route.stops[stopIndex + 1].title : "路线完成"}}</view>
+</view>

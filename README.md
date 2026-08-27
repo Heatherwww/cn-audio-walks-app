@@ -12,11 +12,11 @@
 
 ## 内容覆盖
 
-- 16 个城市、27 条导览路线、137 个讲解点位。
-- 山西优先：大同（云冈、辽金古城）、晋中（平遥）、太原（晋祠）、忻州（五台山）、朔州（应县木塔）、运城（永乐宫），共 7 线。
-- 全国 Starter：北京、上海、西安、成都、杭州、苏州、南京、桂林、重庆、广州，每城至少 2 线，共 20 线。
-- **全部 27 条路线均有真实 MP3**：164 个音频资产（27 段路线开场 + 137 段点位讲解），共 1351 分钟、约 928 MB，时间轴与页面脚本逐段对齐，含计划静音留白。
-- 所有 137 个点位都有来源校对的现场锚点（UNESCO、China Daily 等，见 `README-HANDOFF.md` 来源清单）。
+- 16 个城市、96 条导览路线、482 个讲解点位；每个城市至少 6 条路线，全部为人文景点（古迹、寺院、城墙、老街、博物馆、故居、书院、石窟、园林、近代建筑群）。
+- 山西优先：大同、晋中、太原、忻州、朔州、运城，各 6 线，共 36 线（云冈、辽金古城、平遥、晋祠、五台山、应县木塔、永乐宫 + 悬空寺、佛光寺、南禅寺、雁门关、双林寺、镇国寺、乔家大院、王家大院、张壁古堡、崇福寺、净土寺、广武长城、杀虎口、关帝庙、普救寺、鹳雀楼、蒲津渡、飞云楼等）。
+- 全国 Starter：北京、上海、西安、成都、杭州、苏州、南京、桂林、重庆、广州，各 6 线，共 60 线。
+- 全部 96 条路线均有真实 MP3：每站讲解含开场、看点、细节、故事、驻足/拍照留白和下一站指令，时间轴与页面逐字稿逐段对齐；语音为 edge-tts 神经人声（Yunxi），并经响度归一化。
+- 所有 482 个点位都有来源校对的现场锚点 + 每站 2 条以上补充 notes（UNESCO、文物局、人民日报/新华社、景区官方等，见 `README-HANDOFF.md` 与 `data-expansion/`）。
 
 ## 主要功能
 
@@ -79,9 +79,15 @@ npm run mobile:sync       # 同步 Web 源、音频资产与双端配置
 
 ```text
 index.html / app.js / styles.css   # 主 App（数据、地图、播放、导出全在 app.js）
+data-expansion/<city>.js           # 每城内容扩展包（merge 进 app.js 标记区间）
 audio-assets/                      # 全库 MP3 + 逐字稿 + manifest（Git 仓库不含 MP3 二进制）
-scripts/export-audio-assets.mjs    # 时间轴 -> MP3 生产脚本
+scripts/export-audio-assets.mjs    # 时间轴 -> MP3 生产脚本（SAPI 备用 / edge-tts 主力）
+scripts/merge-expansion.mjs        # 把 data-expansion 内联进 app.js
+scripts/validate-expansion.mjs     # 内容扩展结构校验
+scripts/make-ambient-loop.mjs      # 生成统一背景氛围音
 scripts/sync-github-mirror.mjs     # 国内镜像一键同步
+scripts/build-miniprogram-data.mjs # 小程序数据从 app.js 生成
+miniprogram/                       # 微信小程序（城市/路线/路线导览三页,见 miniprogram/README.md）
 qa-smoke.mjs / qa-screenshot.mjs   # 自动化 QA
 qa-screenshots/                    # 历史 QA 截图
 public-preview/                    # Cloudflare Workers 部署壳 + Capacitor 双端工程

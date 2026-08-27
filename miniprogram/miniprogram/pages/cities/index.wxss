@@ -1,0 +1,27 @@
+.city-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+  padding: 0 30rpx 60rpx;
+}
+
+.city-tile {
+  display: grid;
+  gap: 8rpx;
+}
+
+.city-name {
+  font-size: 38rpx;
+  font-weight: 700;
+}
+
+.city-meta {
+  color: #33413d;
+  font-size: 24rpx;
+}
+
+.city-stats {
+  color: #1f6f64;
+  font-size: 22rpx;
+  font-weight: 700;
+}

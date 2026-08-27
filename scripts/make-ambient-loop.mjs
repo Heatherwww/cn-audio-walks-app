@@ -40,44 +40,23 @@ function addTone(start, dur, freq, amp, options = {}) {
   }
 }
 
-// Pad chords: D - Bm - G - A, one every 8 seconds, crossfaded sustains.
-const CHORDS = [
-  [NOTE.D3, NOTE.Fs3, NOTE.A3, NOTE.D4],
-  [NOTE.B3, NOTE.D4, NOTE.Fs4, NOTE.B4],
-  [NOTE.G3, NOTE.B3, NOTE.D4, NOTE.G4],
-  [NOTE.A3, NOTE.D4, NOTE.Fs4, NOTE.A4]
-];
-for (let t = 0; t < SECONDS; t += 8) {
-  const chord = CHORDS[(t / 8) % CHORDS.length];
+// Pad: warm D-major triad swells over a low D/A drone, one swell every 12 seconds.
+// No plucks, no vibrato, no high shimmer — calm and unobtrusive under speech.
+const TRIAD = [NOTE.D3, NOTE.Fs3, NOTE.A3];
+const FOURTH = [NOTE.G3, NOTE.B3, NOTE.D4];
+for (let t = 0; t < SECONDS; t += 12) {
+  const chord = (t / 12) % 2 === 0 ? TRIAD : FOURTH;
   chord.forEach((freq, i) => {
-    addTone(t, 10, freq, 0.05 - i * 0.006, { harmonics: [1, 0.18, 0.06], attack: 2.4, vibrato: 0.0015 });
+    addTone(t, 14, freq, 0.055 - i * 0.008, { harmonics: [1, 0.22], attack: 4.5 });
   });
-  // soft root one octave down
-  addTone(t, 10, chord[0] / 2, 0.045, { harmonics: [1, 0.1], attack: 3, vibrato: 0.001 });
+}
+// Low drone: D2/A2 alternating, very quiet.
+for (let t = 0; t < SECONDS; t += 24) {
+  addTone(t, 26, (t / 24) % 2 === 0 ? NOTE.D3 / 2 : NOTE.A3 / 2, 0.05, { harmonics: [1, 0.12], attack: 6 });
 }
 
-// Sparse plucks on a seeded walk through the pentatonic scale.
-const SCALE = [NOTE.D4, NOTE.E4, NOTE.Fs4, NOTE.A4, NOTE.B4, NOTE.D5];
-let seed = 20260825;
-function rand() {
-  seed = (seed * 1103515245 + 12345) % 2147483648;
-  return seed / 2147483648;
-}
-let step = 2;
-for (let t = 1.5; t < SECONDS - 2; t += 2 + Math.floor(rand() * 3)) {
-  step = Math.max(0, Math.min(SCALE.length - 1, step + Math.round(rand() * 4) - 2));
-  const freq = SCALE[step];
-  addTone(t, 1.6, freq, 0.075, { harmonics: [1, 0.4, 0.15, 0.05], attack: 0.008, decay: 0.5 });
-  addTone(t, 1.6, freq * 2, 0.02, { harmonics: [1, 0.2], attack: 0.008, decay: 0.3 });
-}
-
-// Gentle high shimmer every 16 seconds for air.
-for (let t = 4; t < SECONDS; t += 16) {
-  addTone(t, 6, NOTE.D5, 0.016, { harmonics: [1, 0.3], attack: 2.5, vibrato: 0.002 });
-}
-
-// Seamless loop: crossfade the last 4 seconds with the first 4 seconds.
-const FADE = 4 * SR;
+// Seamless loop: crossfade the last 6 seconds with the first 6 seconds.
+const FADE = 6 * SR;
 for (let i = 0; i < FADE; i += 1) {
   const g = i / FADE;
   const tail = total - FADE + i;

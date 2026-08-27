@@ -1,0 +1,226 @@
+.route-hero {
+  padding: 20rpx 30rpx 0;
+  text-align: center;
+}
+
+.route-title {
+  font-size: 44rpx;
+  font-weight: 700;
+  margin: 4rpx 0;
+}
+
+.route-path,
+.route-metrics {
+  color: #33413d;
+  font-size: 24rpx;
+}
+
+.map-hint {
+  color: #33413d;
+  font-size: 24rpx;
+  text-align: center;
+  padding: 16rpx 30rpx;
+}
+
+.route-map {
+  width: 100%;
+  min-height: 420rpx;
+  display: block;
+}
+
+.guide {
+  margin: 16rpx 20rpx 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+
+.guide-status {
+  font-weight: 700;
+  display: grid;
+  gap: 4rpx;
+}
+
+.guide-sub {
+  color: #8f3127;
+  font-size: 22rpx;
+}
+
+.tour-btn {
+  min-height: 64rpx;
+  padding: 0 30rpx;
+}
+
+.tour-done {
+  margin: 16rpx 20rpx 0;
+  border-color: #1f6f64;
+}
+
+.tour-done-title {
+  color: #1f6f64;
+  font-weight: 700;
+}
+
+.tour-done-text {
+  color: #33413d;
+  font-size: 24rpx;
+}
+
+.sheet {
+  margin: 16rpx 20rpx 60rpx;
+  display: grid;
+  gap: 20rpx;
+}
+
+.sheet-kicker {
+  color: #1f6f64;
+  font-size: 22rpx;
+  font-weight: 700;
+  text-align: center;
+}
+
+.sheet-title {
+  font-size: 42rpx;
+  font-weight: 700;
+  text-align: center;
+}
+
+.fact-grid {
+  display: grid;
+  gap: 14rpx;
+}
+
+.fact {
+  background: #dfe8e4;
+  border-radius: 12rpx;
+  padding: 16rpx 20rpx;
+  text-align: center;
+}
+
+.fact-label {
+  color: #33413d;
+  font-size: 22rpx;
+}
+
+.fact-value {
+  font-weight: 600;
+  font-size: 26rpx;
+}
+
+.anchor {
+  background: rgba(200, 150, 62, 0.14);
+  border-radius: 12rpx;
+  padding: 16rpx 20rpx;
+}
+
+.anchor-label {
+  color: #8f3127;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.anchor-text {
+  font-size: 24rpx;
+}
+
+.sheet-copy {
+  color: #33413d;
+  font-size: 26rpx;
+}
+
+.player {
+  display: grid;
+  gap: 12rpx;
+}
+
+.play-btn {
+  font-size: 30rpx;
+}
+
+.seek-bar {
+  width: 100%;
+}
+
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  color: #33413d;
+  font-size: 22rpx;
+}
+
+.rate-row {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.rate-label {
+  color: #33413d;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.rate-chip {
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid rgba(22, 33, 31, 0.16);
+  background: #f9faf7;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.rate-chip.active {
+  background: #1f6f64;
+  color: #fff;
+  border-color: #1f6f64;
+}
+
+.music-toggle {
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid rgba(22, 33, 31, 0.16);
+  color: #33413d;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.music-toggle.on {
+  border-color: #c8963e;
+  color: #8f3127;
+  background: rgba(200, 150, 62, 0.16);
+}
+
+.transcript-toggle {
+  min-height: 72rpx;
+}
+
+.transcript {
+  max-height: 600rpx;
+}
+
+.transcript-line {
+  padding: 10rpx 0;
+  font-size: 26rpx;
+}
+
+.transcript-line.pause {
+  color: #1f6f64;
+}
+
+.transcript-mark {
+  color: #1f6f64;
+  font-weight: 700;
+}
+
+.next-step {
+  padding-top: 12rpx;
+  font-size: 24rpx;
+  color: #33413d;
+}
+
+.next-btn {
+  font-size: 30rpx;
+}

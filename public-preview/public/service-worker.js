@@ -1,8 +1,8 @@
-const CACHE_NAME = "cn-audio-walks-20260826-player-ambient";
+const CACHE_NAME = "cn-audio-walks-20260826-library96";
 const CORE_ASSETS = [
   "/",
-  "/app.js?v=20260826-player-ambient",
-  "/styles.css?v=20260826-player-ambient",
+  "/app.js?v=20260826-library96",
+  "/styles.css?v=20260826-library96",
   "/manifest.webmanifest",
   "/favicon.svg",
   "/icon.svg",

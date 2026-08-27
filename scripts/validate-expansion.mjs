@@ -1,0 +1,99 @@
+import { readFileSync } from "node:fs";
+import vm from "node:vm";
+import { resolve } from "node:path";
+
+// Validates expansion data files against the live app data model.
+// Usage:
+//   node scripts/validate-expansion.mjs                      # validate current app.js (post-merge)
+//   node scripts/validate-expansion.mjs data-expansion/beijing.js   # validate one city's file standalone
+
+const root = resolve(import.meta.dirname, "..");
+const appCode = readFileSync(resolve(root, "app.js"), "utf8");
+const onlyFile = process.argv[2];
+
+let code = appCode;
+if (onlyFile) {
+  const begin = appCode.indexOf("// === EXPANSION DATA BEGIN");
+  const end = appCode.indexOf("// === EXPANSION DATA END ===");
+  const head = begin >= 0 ? appCode.slice(0, begin) : appCode;
+  const tail = end >= 0 ? appCode.slice(end) : "";
+  code = `${head}\n${readFileSync(resolve(root, onlyFile), "utf8")}\n${tail}`;
+}
+
+const appElement = { innerHTML: "", addEventListener() {}, contains() { return true; }, querySelectorAll() { return []; } };
+const context = {
+  console, Date, URLSearchParams, setInterval, clearInterval, setTimeout, clearTimeout,
+  Blob: class Blob {}, URL: { createObjectURL() { return "blob:x"; }, revokeObjectURL() {} },
+  SpeechSynthesisUtterance: class { constructor(t) { this.text = t; } },
+  document: {
+    querySelector: (s) => (s === "#app" ? appElement : null),
+    addEventListener() {},
+    createElement: () => ({ href: "", download: "", click() {}, remove() {} }),
+    body: { appendChild() {} }
+  },
+  window: {
+    location: { search: "" }, addEventListener() {}, setInterval, clearInterval, setTimeout, clearTimeout,
+    localStorage: { getItem() { return null; }, setItem() {} },
+    speechSynthesis: { cancel() {}, speak() {} },
+    SpeechSynthesisUtterance: class { constructor(t) { this.text = t; } }
+  }
+};
+vm.createContext(context);
+vm.runInContext(`${code}
+globalThis.__api = { data, sightAudioMinutes, contentAnchors, routeSourceNotes, audioMinutes, visitMinutes, mobileMapContext, mapBackdrop, buildStopAudioSegments, buildRouteIntroSegments, routeIntroDurationMinutes, contentAnchorForStop, sourceNoteForRoute };`, context);
+const api = context.__api;
+
+const TERRAINS = new Set(["hill", "water", "street", "courtyard", "temple", "wall"]);
+const problems = [];
+const routeIds = new Set();
+const targetCity = onlyFile ? onlyFile.replace(/\\/g, "/").split("/").pop().replace(/\.js$/, "") : null;
+
+for (const city of api.data.cities) {
+  if (targetCity && city.id !== targetCity) continue;
+  if (city.routes.length < 6) problems.push(`${city.id}: only ${city.routes.length} routes (need >= 6)`);
+  for (const route of city.routes) {
+    if (routeIds.has(route.id)) problems.push(`${route.id}: duplicate route id`);
+    routeIds.add(route.id);
+    for (const field of ["id", "title", "theme", "duration", "distance", "bestTime", "start", "end", "mapNote", "terrain"]) {
+      if (!route[field]) problems.push(`${route.id}: missing field ${field}`);
+    }
+    if (route.terrain && !TERRAINS.has(route.terrain)) problems.push(`${route.id}: bad terrain ${route.terrain}`);
+    if (!Array.isArray(route.stops) || route.stops.length < 5) problems.push(`${route.id}: needs >= 5 stops`);
+    (route.stops || []).forEach((stop, i) => {
+      for (const field of ["title", "cue", "location", "duration", "next", "script"]) {
+        if (!stop[field]) problems.push(`${route.id} stop ${i + 1}: missing ${field}`);
+      }
+      if (!Array.isArray(stop.xy) || stop.xy[0] < 60 || stop.xy[0] > 900 || stop.xy[1] < 200 || stop.xy[1] > 620) {
+        problems.push(`${route.id} stop ${i + 1}: xy ${JSON.stringify(stop.xy)} out of bounds`);
+      }
+      if (stop.script && stop.script.length < 90) problems.push(`${route.id} stop ${i + 1}: script too thin (${stop.script.length} chars)`);
+      const notes = (stop.notes || []).filter(Boolean);
+      if (notes.length < 2) problems.push(`${route.id} stop ${i + 1}: needs >= 2 notes entries`);
+    });
+    const anchors = api.contentAnchors[route.id] || [];
+    if (anchors.length !== route.stops.length) problems.push(`${route.id}: anchors ${anchors.length} != stops ${route.stops.length}`);
+    anchors.forEach((anchor, i) => {
+      if (String(anchor).length < 24) problems.push(`${route.id} anchor ${i + 1} too short`);
+    });
+    if (!api.routeSourceNotes[route.id]) problems.push(`${route.id}: missing source note`);
+    if (api.audioMinutes(route) < api.visitMinutes(route)) problems.push(`${route.id}: audio minutes shorter than visit minutes`);
+    if (api.mobileMapContext(route) === `${route.start} · ${route.end}`) problems.push(`${route.id}: generic mobile map context`);
+    if (api.mapBackdrop(route.id).includes("map-terrace")) problems.push(`${route.id}: generic desktop map backdrop`);
+    route.stops.forEach((stop, i) => {
+      const segments = api.buildStopAudioSegments(route, stop, i);
+      if (segments.length < 7) problems.push(`${route.id} stop ${i + 1}: too few audio segments`);
+      if (segments.filter((s) => s.isPause).length < 2) problems.push(`${route.id} stop ${i + 1}: lacks pauses`);
+      const audioText = segments.map((s) => s.text).join(" ");
+      const anchor = api.contentAnchorForStop(route, i);
+      if (anchor && !audioText.includes(anchor)) problems.push(`${route.id} stop ${i + 1}: anchor missing from audio`);
+    });
+    if (api.buildRouteIntroSegments(route).length !== 3) problems.push(`${route.id}: route intro not 3 segments`);
+  }
+}
+
+if (problems.length) {
+  console.error(`FAILED with ${problems.length} problem(s):`);
+  problems.forEach((p) => console.error(`- ${p}`));
+  process.exit(1);
+}
+console.log(`OK: ${api.data.cities.length} cities, ${routeIds.size} routes, all expansion checks passed.`);

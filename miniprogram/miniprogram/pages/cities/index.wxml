@@ -1,0 +1,14 @@
+<view class="brand">
+  <view>
+    <view class="brand-title">中国耳游</view>
+    <view class="brand-sub">先选城市，再选一条路线，跟着地图一站一站听</view>
+  </view>
+</view>
+<view class="section-label">选择目的地 · {{cities.length}} 个城市</view>
+<view class="city-grid">
+  <view wx:for="{{cities}}" wx:key="id" class="card city-tile" data-id="{{item.id}}" bindtap="openCity">
+    <view class="city-name">{{item.name}}</view>
+    <view class="city-meta">{{item.subtitle}}</view>
+    <view class="city-stats">{{item.routeCount}} 条路线 · {{item.stopCount}} 个点位</view>
+  </view>
+</view>

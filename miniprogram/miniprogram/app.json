@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/cities/index",
+    "pages/routes/index",
+    "pages/route/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#f4f1e9",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "中国耳游",
+    "backgroundColor": "#f4f1e9"
+  },
+  "sitemapLocation": "sitemap.json"
+}
