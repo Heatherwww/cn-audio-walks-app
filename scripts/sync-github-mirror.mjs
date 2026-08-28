@@ -34,6 +34,11 @@ for (const file of files) {
 
 await rm(join(mirrorDir, "audio-assets"), { recursive: true, force: true });
 await cp(join(projectRoot, "audio-assets"), join(mirrorDir, "audio-assets"), { recursive: true });
+const miniData = join(projectRoot, "miniprogram-data");
+if (existsSync(miniData)) {
+  await rm(join(mirrorDir, "miniprogram-data"), { recursive: true, force: true });
+  await cp(miniData, join(mirrorDir, "miniprogram-data"), { recursive: true });
+}
 await writeFile(join(mirrorDir, ".nojekyll"), "", "utf8");
 
 run("git", ["add", "-A"]);

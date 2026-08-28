@@ -36,6 +36,9 @@ const api = context.__api;
 
 const audioManifest = JSON.parse(readFileSync(join(root, "audio-assets", "manifest.json"), "utf8"));
 
+// Slim in-package data: navigation + map + sheet chrome only. Rich content
+// (script/notes/anchor/segments/intro) ships as per-route JSON over jsDelivr,
+// keeping the mini program main package under the 2 MB upload limit.
 const routes = api.data.cities.flatMap((city) =>
   city.routes.map((route) => ({
     cityId: city.id,
@@ -51,27 +54,41 @@ const routes = api.data.cities.flatMap((city) =>
     end: route.end,
     mapNote: route.mapNote,
     audioMinutes: api.sightAudioMinutes[route.id] || Math.max(30, route.stops.length * 8),
-    sourceNote: api.routeSourceNotes[route.id] || "",
-    intro: api.buildRouteIntroSegments(route, 0).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) })),
-    stops: route.stops.map((stop, index) => ({
+    audio: audioManifest.routes[route.id] || null,
+    stops: route.stops.map((stop) => ({
       title: stop.title,
       cue: stop.cue,
       location: stop.location,
       duration: stop.duration,
       xy: stop.xy,
-      next: stop.next,
-      script: stop.script,
-      notes: stop.notes || [],
-      anchor: (api.contentAnchors[route.id] || [])[index] || "",
-      segments: api.buildStopAudioSegments(route, stop, index).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) }))
-    })),
-    audio: audioManifest.routes[route.id] || null
+      next: stop.next
+    }))
   }))
 );
+
+const detailDir = join(root, "miniprogram-data");
+await mkdir(detailDir, { recursive: true });
+for (const city of api.data.cities) {
+  for (const route of city.routes) {
+    const detail = {
+      routeId: route.id,
+      sourceNote: api.routeSourceNotes[route.id] || "",
+      intro: api.buildRouteIntroSegments(route, 0).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) })),
+      stops: route.stops.map((stop, index) => ({
+        script: stop.script,
+        notes: stop.notes || [],
+        anchor: (api.contentAnchors[route.id] || [])[index] || "",
+        segments: api.buildStopAudioSegments(route, stop, index).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) }))
+      }))
+    };
+    await writeFile(join(detailDir, `${route.id}.json`), `${JSON.stringify(detail)}\n`, "utf8");
+  }
+}
 
 const out = {
   generatedAt: new Date().toISOString(),
   ambientLoop: "audio-assets/ambient-loop.mp3",
+  detailBaseUrl: "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/miniprogram-data/",
   cities: api.data.cities.map((city) => ({ id: city.id, name: city.name, subtitle: city.subtitle, overview: city.overview })),
   routes
 };

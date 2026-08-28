@@ -129,6 +129,10 @@
   font-size: 26rpx;
 }
 
+.sheet-loading {
+  color: #8a9793;
+}
+
 .player {
   display: grid;
   gap: 12rpx;

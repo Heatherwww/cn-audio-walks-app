@@ -1,6 +1,11 @@
 # 中国耳游微信小程序
 
-与 Web 版共享同一套内容数据（由 `scripts/build-miniprogram-data.mjs` 从主项目 `app.js` 生成 `miniprogram/data/routes.js`）。
+与 Web 版共享同一套内容数据（由 `scripts/build-miniprogram-data.mjs` 从主项目 `app.js` 生成）。为把主包压到 2MB 上传限制以内，数据分两层：
+
+- 包内 `miniprogram/data/routes.js`（约 300KB）：城市、路线导航/地图/卡片字段（每个 stop 只留 title/cue/location/duration/xy/next）+ 音频清单 + `detailBaseUrl`
+- 包外详情 `miniprogram-data/<routeId>.json`（项目根目录，96 个文件）：每站的 script/notes/anchor/segments 和路线 intro/sourceNote，由 route 页 `onLoad` 时通过 `wx.request` 从 jsDelivr 拉取（`https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/miniprogram-data/`），加载完成前显示「内容加载中」占位
+
+**注意**：详情 JSON 走 GitHub 仓库 + jsDelivr 分发，`miniprogram-data/` 的改动需要 push 到 `Heatherwww/cn-audio-walks` 的 `main` 分支后小程序端才能拿到（jsDelivr 有缓存，急用时可在 jsDelivr 上刷新）。
 
 ## 结构
 
@@ -15,8 +20,8 @@
 1. 在 [mp.weixin.qq.com](https://mp.weixin.qq.com) 注册一个小程序（个人主体即可，不需要 web-view 权限）。
 2. 安装微信开发者工具，导入本目录（`miniprogram/` 为项目根）。
 3. 把 `project.config.json` 里的 `appid` 换成你的小程序 AppID（测试可先用测试号）。
-4. 真机播放音频前，在 mp 管理后台「开发管理 → 开发设置 → 服务器域名」把 `https://cdn.jsdelivr.net` 加进 **downloadFile 合法域名**（开发者工具里勾选「不校验合法域名」可先跳过这一步调试）。
-5. 内容更新后，在项目根目录运行 `node scripts/build-miniprogram-data.mjs` 重新生成数据，再回开发者工具编译。
+4. 在 mp 管理后台「开发管理 → 开发设置 → 服务器域名」把 `https://cdn.jsdelivr.net` 同时加进 **request 合法域名**（拉取每路线详情 JSON）和 **downloadFile 合法域名**（在线播放音频）两个白名单（开发者工具里勾选「不校验合法域名」可先跳过这一步调试）。
+5. 内容更新后，在项目根目录运行 `node scripts/build-miniprogram-data.mjs` 重新生成数据；包内数据直接生效，详情 JSON 需把 `miniprogram-data/` push 到镜像仓库 `main` 分支。
 
 ## 已知限制
 

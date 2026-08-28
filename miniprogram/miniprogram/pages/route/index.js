@@ -21,13 +21,15 @@ Page({
     progressPct: 0,
     progressLabel: "0:00",
     durationLabel: "",
-    rates: [0.75, 1, 1.25, 1.5]
+    rates: [0.75, 1, 1.25, 1.5],
+    detailReady: false,
+    detail: null
   },
 
   onLoad(options) {
     const route = store.routes.find((item) => item.id === options.route) || store.routes[0];
     wx.setNavigationBarTitle({ title: route.title });
-    this.setData({ route });
+    this.setData({ route, detailReady: false });
     this.narration = wx.createInnerAudioContext();
     this.narration.onTimeUpdate(() => this.onTick());
     this.narration.onEnded(() => this.onEnded());
@@ -37,6 +39,23 @@ Page({
     this.music.loop = true;
     this.music.volume = 0.12;
     this.drawMap();
+    this.loadDetail(route.id);
+  },
+
+  loadDetail(routeId, retried) {
+    wx.request({
+      url: `${store.detailBaseUrl}${routeId}.json`,
+      success: (res) => {
+        if (res.statusCode === 200 && res.data && res.data.stops) {
+          this.setData({ detail: res.data, detailReady: true });
+        } else if (!retried) {
+          setTimeout(() => this.loadDetail(routeId, true), 2000);
+        }
+      },
+      fail: () => {
+        if (!retried) setTimeout(() => this.loadDetail(routeId, true), 2000);
+      }
+    });
   },
 
   onUnload() {

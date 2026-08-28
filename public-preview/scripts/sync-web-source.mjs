@@ -6,7 +6,7 @@ const sourceRoot = join(projectRoot, "..");
 const publicDir = join(projectRoot, "public");
 
 const files = ["app.js", "styles.css"];
-const directories = ["audio-assets"];
+const directories = ["audio-assets", "miniprogram-data"];
 
 async function exists(path) {
   try {
