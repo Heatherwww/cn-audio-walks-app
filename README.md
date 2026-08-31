@@ -101,7 +101,8 @@ README-HANDOFF.md                  # 阶段记录、验证证据、已知缺口�
 
 ## 已知缺口
 
-- 音频目前是 SAPI 合成音（Huihui），正式上线前建议换真人录音或专业 TTS；脚本制作包可在 `review=1` 导出。
+- 音频为 edge-tts 神经合成音（Yunxi）并经响度归一化；正式上线前建议换真人录音或专业配音；脚本制作包可在 `review=1` 导出。
+- 背景氛围音：Kevin MacLeod《Healing》剪辑版（CC-BY 4.0，incompetech.com，署名：Kevin MacLeod）；如需更换用 `scripts/make-ambient-loop.mjs` 的程序合成版或直接替换 `audio-assets/ambient-loop.mp3`。
 - 地图是手绘近似，不是 GIS 精确平面图；无真实 GPS 触发，靠手动点站/「到达下一站」。
 - workers.dev 主站在国内被 DNS 污染，国内分享请用 GitHub Pages 镜像；长期方案是绑自有域名。
 - 内容仍是原型级文案，公开发布前需要人工编辑与试听验收（清单见 QA 文档）。

@@ -1,8 +1,8 @@
-const CACHE_NAME = "cn-audio-walks-20260826-library96";
+const CACHE_NAME = "cn-audio-walks-20260831-map-story";
 const CORE_ASSETS = [
   "/",
-  "/app.js?v=20260826-library96",
-  "/styles.css?v=20260826-library96",
+  "/app.js?v=20260831-map-story",
+  "/styles.css?v=20260831-map-story",
   "/manifest.webmanifest",
   "/favicon.svg",
   "/icon.svg",

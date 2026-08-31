@@ -77,6 +77,10 @@ for (const city of api.data.cities) {
     });
     if (!api.routeSourceNotes[route.id]) problems.push(`${route.id}: missing source note`);
     if (api.audioMinutes(route) < api.visitMinutes(route)) problems.push(`${route.id}: audio minutes shorter than visit minutes`);
+    route.stops.forEach((stop, i) => {
+      const stopMin = Math.floor(api.audioMinutes(route) / route.stops.length);
+      if (stopMin < 8) problems.push(`${route.id}: per-stop audio ${stopMin} min too short for the 10-part timeline (raise sightAudioMinutes)`);
+    });
     if (api.mobileMapContext(route) === `${route.start} · ${route.end}`) problems.push(`${route.id}: generic mobile map context`);
     if (api.mapBackdrop(route.id).includes("map-terrace")) problems.push(`${route.id}: generic desktop map backdrop`);
     route.stops.forEach((stop, i) => {
