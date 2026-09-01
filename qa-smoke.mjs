@@ -202,8 +202,8 @@ function checkDataCoverage(api) {
     assert(!api.mapBackdrop(route.id).includes("map-terrace"), `${route.id} uses generic desktop map backdrop`);
     const introSegments = api.buildRouteIntroSegments(route);
     assert(introSegments.length === 3, `${route.id} should have 3 route intro segments`);
-    assert(api.routeIntroDurationMinutes(route) === 3, `${route.id} route intro should last 3 minutes`);
-    assert(api.routeIntroDurationLabel(route) === "约 3 分钟", `${route.id} route intro duration label is wrong`);
+    assert(api.routeIntroDurationMinutes(route) === 2, `${route.id} route intro should last 2 minutes`);
+    assert(api.routeIntroDurationLabel(route) === "约 2 分钟", `${route.id} route intro duration label is wrong`);
     assert(introSegments[0].text.includes(route.start), `${route.id} route intro missing start location`);
     assert(introSegments[1].text.includes(route.end), `${route.id} route intro missing end location`);
     assert(introSegments[2].text.includes(route.stops[0].title), `${route.id} route intro missing first stop`);
@@ -247,7 +247,7 @@ function checkDataCoverage(api) {
   assert(productionManifest.routeCount === routes.length, "Audio production manifest route count mismatch");
   assert(productionManifest.stopCount === priorityRoutes.reduce((sum, { route }) => sum + route.stops.length, 0), "Audio production manifest stop count mismatch");
   assert(productionManifest.routes.every((route) => route.readyForAudioDraft), "Every route should be ready for audio draft production");
-  assert(productionManifest.routes.every((route) => route.routeIntroMinutes === 3), "Every route should include a 3-minute route intro");
+  assert(productionManifest.routes.every((route) => route.routeIntroMinutes === 2), "Every route should include a 2-minute route intro");
   assert(productionManifest.routes.every((route) => route.stops.every((stop) => stop.dwellPauseCount >= 2)), "Every production stop should include at least 2 dwell pauses");
   assert(productionManifest.realAudioAssetCount === expectedAudioAssets, `Audio production manifest should expose ${expectedAudioAssets} real audio assets`);
   assert(productionManifest.realAudioRouteCount === audioRouteIds.length, `Audio production manifest should expose ${audioRouteIds.length} routes with real audio`);
@@ -417,7 +417,7 @@ function checkRouteTourMode() {
   includes(appElement.innerHTML, "路线开场中", "Route tour did not render route intro playback status");
   includes(appElement.innerHTML, "整线开场中", "Route guide did not render route intro status");
   includes(appElement.innerHTML, "开场结束后进入第 3 站", "Route intro did not point to the current stop");
-  includes(appElement.innerHTML, "约 3 分钟", "Route intro did not use the intro duration in the player");
+  includes(appElement.innerHTML, "约 2 分钟", "Route intro did not use the intro duration in the player");
 
   api.goStop(1);
   assert(api.state.routeTourMode === true, "Route tour mode should remain active after advancing");

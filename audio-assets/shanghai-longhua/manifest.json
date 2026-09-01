@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-08-31T17:39:38.237Z",
+  "generatedAt": "2026-09-01T04:45:36.987Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shanghai",
   "cityName": "上海",
@@ -14,64 +14,9 @@
       "file": "shanghai-longhua/intro.mp3",
       "src": "audio-assets/shanghai-longhua/intro.mp3",
       "transcript": "shanghai-longhua/intro.txt",
-      "plannedSeconds": 180,
-      "durationSeconds": 180,
-      "sizeBytes": 2161102
-    },
-    {
-      "kind": "stop",
-      "stopIndex": 0,
-      "label": "上海 · 龙华寺塔千年线 · 第 1 站 · 龙华塔前",
-      "file": "shanghai-longhua/stop-01.mp3",
-      "src": "audio-assets/shanghai-longhua/stop-01.mp3",
-      "transcript": "shanghai-longhua/stop-01.txt",
-      "plannedSeconds": 540,
-      "durationSeconds": 540,
-      "sizeBytes": 6481023
-    },
-    {
-      "kind": "stop",
-      "stopIndex": 1,
-      "label": "上海 · 龙华寺塔千年线 · 第 2 站 · 山门与弥勒殿",
-      "file": "shanghai-longhua/stop-02.mp3",
-      "src": "audio-assets/shanghai-longhua/stop-02.mp3",
-      "transcript": "shanghai-longhua/stop-02.txt",
-      "plannedSeconds": 540,
-      "durationSeconds": 540,
-      "sizeBytes": 6481023
-    },
-    {
-      "kind": "stop",
-      "stopIndex": 2,
-      "label": "上海 · 龙华寺塔千年线 · 第 3 站 · 天王殿",
-      "file": "shanghai-longhua/stop-03.mp3",
-      "src": "audio-assets/shanghai-longhua/stop-03.mp3",
-      "transcript": "shanghai-longhua/stop-03.txt",
-      "plannedSeconds": 540,
-      "durationSeconds": 540,
-      "sizeBytes": 6481023
-    },
-    {
-      "kind": "stop",
-      "stopIndex": 3,
-      "label": "上海 · 龙华寺塔千年线 · 第 4 站 · 大雄宝殿",
-      "file": "shanghai-longhua/stop-04.mp3",
-      "src": "audio-assets/shanghai-longhua/stop-04.mp3",
-      "transcript": "shanghai-longhua/stop-04.txt",
-      "plannedSeconds": 540,
-      "durationSeconds": 540,
-      "sizeBytes": 6481023
-    },
-    {
-      "kind": "stop",
-      "stopIndex": 4,
-      "label": "上海 · 龙华寺塔千年线 · 第 5 站 · 三圣殿与藏经楼",
-      "file": "shanghai-longhua/stop-05.mp3",
-      "src": "audio-assets/shanghai-longhua/stop-05.mp3",
-      "transcript": "shanghai-longhua/stop-05.txt",
-      "plannedSeconds": 540,
-      "durationSeconds": 540,
-      "sizeBytes": 6481023
+      "plannedSeconds": 120,
+      "durationSeconds": 120,
+      "sizeBytes": 1441062
     }
   ]
 }
