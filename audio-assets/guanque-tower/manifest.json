@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:40:42.054Z",
+  "generatedAt": "2026-09-01T11:09:24.324Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "运城 · 鹳雀楼登高远望线 · 第 1 站 · 入口广场远望",
+      "file": "guanque-tower/stop-01.mp3",
+      "src": "audio-assets/guanque-tower/stop-01.mp3",
+      "transcript": "guanque-tower/stop-01.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "运城 · 鹳雀楼登高远望线 · 第 2 站 · 楼前仰视高台",
+      "file": "guanque-tower/stop-02.mp3",
+      "src": "audio-assets/guanque-tower/stop-02.mp3",
+      "transcript": "guanque-tower/stop-02.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "运城 · 鹳雀楼登高远望线 · 第 3 站 · 台基与一层",
+      "file": "guanque-tower/stop-03.mp3",
+      "src": "audio-assets/guanque-tower/stop-03.mp3",
+      "transcript": "guanque-tower/stop-03.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "运城 · 鹳雀楼登高远望线 · 第 4 站 · 中层看仿唐构件",
+      "file": "guanque-tower/stop-04.mp3",
+      "src": "audio-assets/guanque-tower/stop-04.mp3",
+      "transcript": "guanque-tower/stop-04.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "运城 · 鹳雀楼登高远望线 · 第 5 站 · 顶层西望黄河",
+      "file": "guanque-tower/stop-05.mp3",
+      "src": "audio-assets/guanque-tower/stop-05.mp3",
+      "transcript": "guanque-tower/stop-05.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
     }
   ]
 }

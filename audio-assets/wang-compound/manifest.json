@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:30:33.807Z",
+  "generatedAt": "2026-09-01T07:59:35.454Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "晋中 · 王家大院依山堡院线 · 第 1 站 · 高家崖东堡门",
+      "file": "wang-compound/stop-01.mp3",
+      "src": "audio-assets/wang-compound/stop-01.mp3",
+      "transcript": "wang-compound/stop-01.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "晋中 · 王家大院依山堡院线 · 第 2 站 · 敦厚宅",
+      "file": "wang-compound/stop-02.mp3",
+      "src": "audio-assets/wang-compound/stop-02.mp3",
+      "transcript": "wang-compound/stop-02.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "晋中 · 王家大院依山堡院线 · 第 3 站 · 凝瑞居",
+      "file": "wang-compound/stop-03.mp3",
+      "src": "audio-assets/wang-compound/stop-03.mp3",
+      "transcript": "wang-compound/stop-03.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "晋中 · 王家大院依山堡院线 · 第 4 站 · 过街石桥",
+      "file": "wang-compound/stop-04.mp3",
+      "src": "audio-assets/wang-compound/stop-04.mp3",
+      "transcript": "wang-compound/stop-04.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "晋中 · 王家大院依山堡院线 · 第 5 站 · 红门堡堡墙",
+      "file": "wang-compound/stop-05.mp3",
+      "src": "audio-assets/wang-compound/stop-05.mp3",
+      "transcript": "wang-compound/stop-05.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
     }
   ]
 }

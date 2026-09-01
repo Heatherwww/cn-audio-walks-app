@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:51:51.195Z",
+  "generatedAt": "2026-09-01T14:39:19.433Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "杭州 · 拱宸桥运河街区线 · 第 1 站 · 拱宸桥桥头",
+      "file": "hangzhou-canal/stop-01.mp3",
+      "src": "audio-assets/hangzhou-canal/stop-01.mp3",
+      "transcript": "hangzhou-canal/stop-01.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "杭州 · 拱宸桥运河街区线 · 第 2 站 · 桥中央回望",
+      "file": "hangzhou-canal/stop-02.mp3",
+      "src": "audio-assets/hangzhou-canal/stop-02.mp3",
+      "transcript": "hangzhou-canal/stop-02.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "杭州 · 拱宸桥运河街区线 · 第 3 站 · 桥西历史街区",
+      "file": "hangzhou-canal/stop-03.mp3",
+      "src": "audio-assets/hangzhou-canal/stop-03.mp3",
+      "transcript": "hangzhou-canal/stop-03.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "杭州 · 拱宸桥运河街区线 · 第 4 站 · 手工艺博物馆群外",
+      "file": "hangzhou-canal/stop-04.mp3",
+      "src": "audio-assets/hangzhou-canal/stop-04.mp3",
+      "transcript": "hangzhou-canal/stop-04.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "杭州 · 拱宸桥运河街区线 · 第 5 站 · 小河直街",
+      "file": "hangzhou-canal/stop-05.mp3",
+      "src": "audio-assets/hangzhou-canal/stop-05.mp3",
+      "transcript": "hangzhou-canal/stop-05.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
     }
   ]
 }

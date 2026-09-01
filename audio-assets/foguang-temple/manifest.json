@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:34:07.450Z",
+  "generatedAt": "2026-09-01T09:07:52.054Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "忻州 · 佛光寺东大殿线 · 第 1 站 · 山门外坡道",
+      "file": "foguang-temple/stop-01.mp3",
+      "src": "audio-assets/foguang-temple/stop-01.mp3",
+      "transcript": "foguang-temple/stop-01.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "忻州 · 佛光寺东大殿线 · 第 2 站 · 下院经幢与文殊殿",
+      "file": "foguang-temple/stop-02.mp3",
+      "src": "audio-assets/foguang-temple/stop-02.mp3",
+      "transcript": "foguang-temple/stop-02.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "忻州 · 佛光寺东大殿线 · 第 3 站 · 高台与东大殿外观",
+      "file": "foguang-temple/stop-03.mp3",
+      "src": "audio-assets/foguang-temple/stop-03.mp3",
+      "transcript": "foguang-temple/stop-03.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "忻州 · 佛光寺东大殿线 · 第 4 站 · 殿内唐塑与题记",
+      "file": "foguang-temple/stop-04.mp3",
+      "src": "audio-assets/foguang-temple/stop-04.mp3",
+      "transcript": "foguang-temple/stop-04.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "忻州 · 佛光寺东大殿线 · 第 5 站 · 祖师塔回望",
+      "file": "foguang-temple/stop-05.mp3",
+      "src": "audio-assets/foguang-temple/stop-05.mp3",
+      "transcript": "foguang-temple/stop-05.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
     }
   ]
 }

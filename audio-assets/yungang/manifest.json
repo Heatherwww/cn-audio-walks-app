@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:26:19.402Z",
+  "generatedAt": "2026-09-01T06:44:49.438Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "大同 · 云冈石窟半日线 · 第 1 站 · 入口广场",
+      "file": "yungang/stop-01.mp3",
+      "src": "audio-assets/yungang/stop-01.mp3",
+      "transcript": "yungang/stop-01.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "大同 · 云冈石窟半日线 · 第 2 站 · 第 5-6 窟",
+      "file": "yungang/stop-02.mp3",
+      "src": "audio-assets/yungang/stop-02.mp3",
+      "transcript": "yungang/stop-02.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "大同 · 云冈石窟半日线 · 第 3 站 · 第 9-13 窟",
+      "file": "yungang/stop-03-009-013-caves.mp3",
+      "src": "audio-assets/yungang/stop-03-009-013-caves.mp3",
+      "transcript": "yungang/stop-03-009-013-caves.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "大同 · 云冈石窟半日线 · 第 4 站 · 第 20 窟",
+      "file": "yungang/stop-04.mp3",
+      "src": "audio-assets/yungang/stop-04.mp3",
+      "transcript": "yungang/stop-04.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "大同 · 云冈石窟半日线 · 第 5 站 · 云冈博物馆",
+      "file": "yungang/stop-05.mp3",
+      "src": "audio-assets/yungang/stop-05.mp3",
+      "transcript": "yungang/stop-05.txt",
+      "plannedSeconds": 720,
+      "durationSeconds": 720,
+      "sizeBytes": 8641141
     }
   ]
 }

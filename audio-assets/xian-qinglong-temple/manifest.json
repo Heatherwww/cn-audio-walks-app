@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:48:43.348Z",
+  "generatedAt": "2026-09-01T13:49:37.779Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "西安 · 乐游原青龙寺线 · 第 1 站 · 乐游原高地入口",
+      "file": "xian-qinglong-temple/stop-01.mp3",
+      "src": "audio-assets/xian-qinglong-temple/stop-01.mp3",
+      "transcript": "xian-qinglong-temple/stop-01.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "西安 · 乐游原青龙寺线 · 第 2 站 · 空海纪念碑",
+      "file": "xian-qinglong-temple/stop-02.mp3",
+      "src": "audio-assets/xian-qinglong-temple/stop-02.mp3",
+      "transcript": "xian-qinglong-temple/stop-02.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "西安 · 乐游原青龙寺线 · 第 3 站 · 青龙寺殿堂基址区",
+      "file": "xian-qinglong-temple/stop-03.mp3",
+      "src": "audio-assets/xian-qinglong-temple/stop-03.mp3",
+      "transcript": "xian-qinglong-temple/stop-03.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "西安 · 乐游原青龙寺线 · 第 4 站 · 惠果空海纪念堂",
+      "file": "xian-qinglong-temple/stop-04.mp3",
+      "src": "audio-assets/xian-qinglong-temple/stop-04.mp3",
+      "transcript": "xian-qinglong-temple/stop-04.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "西安 · 乐游原青龙寺线 · 第 5 站 · 原上回望点",
+      "file": "xian-qinglong-temple/stop-05.mp3",
+      "src": "audio-assets/xian-qinglong-temple/stop-05.mp3",
+      "transcript": "xian-qinglong-temple/stop-05.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
     }
   ]
 }

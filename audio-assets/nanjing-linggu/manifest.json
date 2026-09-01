@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:58:02.314Z",
+  "generatedAt": "2026-09-01T16:17:10.763Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "南京 · 灵谷寺无梁殿线 · 第 1 站 · 红山门",
+      "file": "nanjing-linggu/stop-01.mp3",
+      "src": "audio-assets/nanjing-linggu/stop-01.mp3",
+      "transcript": "nanjing-linggu/stop-01.txt",
+      "plannedSeconds": 660,
+      "durationSeconds": 660,
+      "sizeBytes": 7921102
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "南京 · 灵谷寺无梁殿线 · 第 2 站 · 无梁殿",
+      "file": "nanjing-linggu/stop-02.mp3",
+      "src": "audio-assets/nanjing-linggu/stop-02.mp3",
+      "transcript": "nanjing-linggu/stop-02.txt",
+      "plannedSeconds": 660,
+      "durationSeconds": 660,
+      "sizeBytes": 7921102
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "南京 · 灵谷寺无梁殿线 · 第 3 站 · 松风阁前草坪",
+      "file": "nanjing-linggu/stop-03.mp3",
+      "src": "audio-assets/nanjing-linggu/stop-03.mp3",
+      "transcript": "nanjing-linggu/stop-03.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "南京 · 灵谷寺无梁殿线 · 第 4 站 · 灵谷塔下",
+      "file": "nanjing-linggu/stop-04.mp3",
+      "src": "audio-assets/nanjing-linggu/stop-04.mp3",
+      "transcript": "nanjing-linggu/stop-04.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "南京 · 灵谷寺无梁殿线 · 第 5 站 · 灵谷寺院",
+      "file": "nanjing-linggu/stop-05.mp3",
+      "src": "audio-assets/nanjing-linggu/stop-05.mp3",
+      "transcript": "nanjing-linggu/stop-05.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
     }
   ]
 }

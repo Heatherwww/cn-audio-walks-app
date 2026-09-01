@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:47:11.921Z",
+  "generatedAt": "2026-09-01T13:20:41.313Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "西安 · 钟鼓楼到回民街线 · 第 1 站 · 钟楼环岛外侧",
+      "file": "xian-muslim-quarter/stop-01.mp3",
+      "src": "audio-assets/xian-muslim-quarter/stop-01.mp3",
+      "transcript": "xian-muslim-quarter/stop-01.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "西安 · 钟鼓楼到回民街线 · 第 2 站 · 鼓楼前广场",
+      "file": "xian-muslim-quarter/stop-02.mp3",
+      "src": "audio-assets/xian-muslim-quarter/stop-02.mp3",
+      "transcript": "xian-muslim-quarter/stop-02.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "西安 · 钟鼓楼到回民街线 · 第 3 站 · 北院门街口",
+      "file": "xian-muslim-quarter/stop-03.mp3",
+      "src": "audio-assets/xian-muslim-quarter/stop-03.mp3",
+      "transcript": "xian-muslim-quarter/stop-03.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "西安 · 钟鼓楼到回民街线 · 第 4 站 · 高家大院外",
+      "file": "xian-muslim-quarter/stop-04.mp3",
+      "src": "audio-assets/xian-muslim-quarter/stop-04.mp3",
+      "transcript": "xian-muslim-quarter/stop-04.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "西安 · 钟鼓楼到回民街线 · 第 5 站 · 化觉巷清真大寺外",
+      "file": "xian-muslim-quarter/stop-05.mp3",
+      "src": "audio-assets/xian-muslim-quarter/stop-05.mp3",
+      "transcript": "xian-muslim-quarter/stop-05.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
     }
   ]
 }

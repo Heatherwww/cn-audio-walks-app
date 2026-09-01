@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:52:34.459Z",
+  "generatedAt": "2026-09-01T14:54:05.475Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "杭州 · 南宋御街清河坊线 · 第 1 站 · 鼓楼下",
+      "file": "hangzhou-hefang/stop-01.mp3",
+      "src": "audio-assets/hangzhou-hefang/stop-01.mp3",
+      "transcript": "hangzhou-hefang/stop-01.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "杭州 · 南宋御街清河坊线 · 第 2 站 · 南宋御街",
+      "file": "hangzhou-hefang/stop-02.mp3",
+      "src": "audio-assets/hangzhou-hefang/stop-02.mp3",
+      "transcript": "hangzhou-hefang/stop-02.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "杭州 · 南宋御街清河坊线 · 第 3 站 · 河坊街四拐角",
+      "file": "hangzhou-hefang/stop-03.mp3",
+      "src": "audio-assets/hangzhou-hefang/stop-03.mp3",
+      "transcript": "hangzhou-hefang/stop-03.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "杭州 · 南宋御街清河坊线 · 第 4 站 · 胡庆余堂外墙",
+      "file": "hangzhou-hefang/stop-04.mp3",
+      "src": "audio-assets/hangzhou-hefang/stop-04.mp3",
+      "transcript": "hangzhou-hefang/stop-04.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "杭州 · 南宋御街清河坊线 · 第 5 站 · 胡雪岩故居门前",
+      "file": "hangzhou-hefang/stop-05.mp3",
+      "src": "audio-assets/hangzhou-hefang/stop-05.mp3",
+      "transcript": "hangzhou-hefang/stop-05.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
     }
   ]
 }

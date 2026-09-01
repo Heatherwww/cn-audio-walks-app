@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:44:28.310Z",
+  "generatedAt": "2026-09-01T12:24:44.538Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shanghai",
   "cityName": "上海",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "上海 · 外滩建筑听走线 · 第 1 站 · 外白渡桥",
+      "file": "shanghai-bund/stop-01.mp3",
+      "src": "audio-assets/shanghai-bund/stop-01.mp3",
+      "transcript": "shanghai-bund/stop-01.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "上海 · 外滩建筑听走线 · 第 2 站 · 外滩源街角",
+      "file": "shanghai-bund/stop-02.mp3",
+      "src": "audio-assets/shanghai-bund/stop-02.mp3",
+      "transcript": "shanghai-bund/stop-02.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "上海 · 外滩建筑听走线 · 第 3 站 · 海关大楼",
+      "file": "shanghai-bund/stop-03.mp3",
+      "src": "audio-assets/shanghai-bund/stop-03.mp3",
+      "transcript": "shanghai-bund/stop-03.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "上海 · 外滩建筑听走线 · 第 4 站 · 汇丰银行大楼外",
+      "file": "shanghai-bund/stop-04.mp3",
+      "src": "audio-assets/shanghai-bund/stop-04.mp3",
+      "transcript": "shanghai-bund/stop-04.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "上海 · 外滩建筑听走线 · 第 5 站 · 和平饭店",
+      "file": "shanghai-bund/stop-05.mp3",
+      "src": "audio-assets/shanghai-bund/stop-05.mp3",
+      "transcript": "shanghai-bund/stop-05.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:41:42.564Z",
+  "generatedAt": "2026-09-01T11:25:29.208Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "运城 · 万荣东岳庙飞云楼线 · 第 1 站 · 街对面远望飞云楼",
+      "file": "feiyun-tower/stop-01.mp3",
+      "src": "audio-assets/feiyun-tower/stop-01.mp3",
+      "transcript": "feiyun-tower/stop-01.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "运城 · 万荣东岳庙飞云楼线 · 第 2 站 · 楼底看通天柱",
+      "file": "feiyun-tower/stop-02.mp3",
+      "src": "audio-assets/feiyun-tower/stop-02.mp3",
+      "transcript": "feiyun-tower/stop-02.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "运城 · 万荣东岳庙飞云楼线 · 第 3 站 · 绕楼看斗栱与十字歇山顶",
+      "file": "feiyun-tower/stop-03.mp3",
+      "src": "audio-assets/feiyun-tower/stop-03.mp3",
+      "transcript": "feiyun-tower/stop-03.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "运城 · 万荣东岳庙飞云楼线 · 第 4 站 · 午门与献殿",
+      "file": "feiyun-tower/stop-04.mp3",
+      "src": "audio-assets/feiyun-tower/stop-04.mp3",
+      "transcript": "feiyun-tower/stop-04.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "运城 · 万荣东岳庙飞云楼线 · 第 5 站 · 献殿前回望",
+      "file": "feiyun-tower/stop-05.mp3",
+      "src": "audio-assets/feiyun-tower/stop-05.mp3",
+      "transcript": "feiyun-tower/stop-05.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:50:10.583Z",
+  "generatedAt": "2026-09-01T14:14:47.972Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chengdu",
   "cityName": "成都",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "成都 · 金沙遗址古蜀线 · 第 1 站 · 遗迹馆",
+      "file": "chengdu-jinsha/stop-01.mp3",
+      "src": "audio-assets/chengdu-jinsha/stop-01.mp3",
+      "transcript": "chengdu-jinsha/stop-01.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "成都 · 金沙遗址古蜀线 · 第 2 站 · 陈列馆前广场",
+      "file": "chengdu-jinsha/stop-02.mp3",
+      "src": "audio-assets/chengdu-jinsha/stop-02.mp3",
+      "transcript": "chengdu-jinsha/stop-02.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "成都 · 金沙遗址古蜀线 · 第 3 站 · 太阳神鸟金饰",
+      "file": "chengdu-jinsha/stop-03.mp3",
+      "src": "audio-assets/chengdu-jinsha/stop-03.mp3",
+      "transcript": "chengdu-jinsha/stop-03.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "成都 · 金沙遗址古蜀线 · 第 4 站 · 大金面具与青铜立人",
+      "file": "chengdu-jinsha/stop-04.mp3",
+      "src": "audio-assets/chengdu-jinsha/stop-04.mp3",
+      "transcript": "chengdu-jinsha/stop-04.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "成都 · 金沙遗址古蜀线 · 第 5 站 · 乌木林",
+      "file": "chengdu-jinsha/stop-05.mp3",
+      "src": "audio-assets/chengdu-jinsha/stop-05.mp3",
+      "transcript": "chengdu-jinsha/stop-05.txt",
+      "plannedSeconds": 600,
+      "durationSeconds": 600,
+      "sizeBytes": 7201062
     }
   ]
 }

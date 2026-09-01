@@ -12,11 +12,11 @@ const html = `<!doctype html>
     <title>中国耳游</title>
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=20260831-map-story" />
+    <link rel="stylesheet" href="./styles.css?v=20260901-continuous-story" />
   </head>
   <body>
     <div id="app" class="app-shell"></div>
-    <script src="./app.js?v=20260831-map-story"></script>
+    <script src="./app.js?v=20260901-continuous-story"></script>
   </body>
 </html>
 `;

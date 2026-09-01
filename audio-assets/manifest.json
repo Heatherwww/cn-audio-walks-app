@@ -969,7 +969,7 @@
       },
       "intro": {
         "src": "audio-assets/chongqing-hill/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "重庆 · 山城步道到洪崖洞线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1009,7 +1009,7 @@
       },
       "intro": {
         "src": "audio-assets/chongqing-ciqikou/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "重庆 · 磁器口古镇码头线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1049,7 +1049,7 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-xiguan/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "广州 · 西关到沙面骑楼线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1089,7 +1089,7 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-yuexiu/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "广州 · 越秀山到纪念堂线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3529,7 +3529,7 @@
       },
       "intro": {
         "src": "audio-assets/guilin-gongcheng/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "桂林 · 恭城文武庙古建筑线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3569,7 +3569,7 @@
       },
       "intro": {
         "src": "audio-assets/chongqing-dazu/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "重庆 · 大足宝顶山石刻线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3609,7 +3609,7 @@
       },
       "intro": {
         "src": "audio-assets/chongqing-diaoyucheng/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "重庆 · 合川钓鱼城遗址线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3649,7 +3649,7 @@
       },
       "intro": {
         "src": "audio-assets/chongqing-huguang/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "重庆 · 湖广会馆到东水门线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3689,7 +3689,7 @@
       },
       "intro": {
         "src": "audio-assets/chongqing-baidicheng/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "重庆 · 白帝城夔门线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3729,7 +3729,7 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-chen-clan/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "广州 · 陈家祠民间工艺线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3769,7 +3769,7 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-twin-temples/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "广州 · 光孝六榕双寺线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3809,7 +3809,7 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-nanyue-beijinglu/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "广州 · 南越王墓到北京路线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3849,11 +3849,11 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-shishi-yanjiang/intro.mp3",
-        "durationSeconds": 180,
+        "durationSeconds": 120,
         "label": "广州 · 石室到沿江西路线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
     }
   },
-  "updatedAt": "2026-09-01T05:01:03.057Z"
+  "updatedAt": "2026-09-01T18:34:44.514Z"
 }

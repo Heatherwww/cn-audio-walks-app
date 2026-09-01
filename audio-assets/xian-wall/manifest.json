@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-01T04:46:44.233Z",
+  "generatedAt": "2026-09-01T13:14:50.021Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -17,6 +17,61 @@
       "plannedSeconds": 120,
       "durationSeconds": 120,
       "sizeBytes": 1441062
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "西安 · 南门到碑林古城线 · 第 1 站 · 永宁门瓮城",
+      "file": "xian-wall/stop-01.mp3",
+      "src": "audio-assets/xian-wall/stop-01.mp3",
+      "transcript": "xian-wall/stop-01.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "西安 · 南门到碑林古城线 · 第 2 站 · 城墙步道",
+      "file": "xian-wall/stop-02.mp3",
+      "src": "audio-assets/xian-wall/stop-02.mp3",
+      "transcript": "xian-wall/stop-02.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "西安 · 南门到碑林古城线 · 第 3 站 · 书院门街口",
+      "file": "xian-wall/stop-03.mp3",
+      "src": "audio-assets/xian-wall/stop-03.mp3",
+      "transcript": "xian-wall/stop-03.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "西安 · 南门到碑林古城线 · 第 4 站 · 关中书院外",
+      "file": "xian-wall/stop-04.mp3",
+      "src": "audio-assets/xian-wall/stop-04.mp3",
+      "transcript": "xian-wall/stop-04.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "西安 · 南门到碑林古城线 · 第 5 站 · 碑林博物馆入口",
+      "file": "xian-wall/stop-05.mp3",
+      "src": "audio-assets/xian-wall/stop-05.mp3",
+      "transcript": "xian-wall/stop-05.txt",
+      "plannedSeconds": 540,
+      "durationSeconds": 540,
+      "sizeBytes": 6481023
     }
   ]
 }
