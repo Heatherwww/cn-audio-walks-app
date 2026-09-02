@@ -35,7 +35,9 @@ Page({
     this.narration.onEnded(() => this.onEnded());
     this.narration.onError(() => this.setData({ playing: false }));
     this.music = wx.createInnerAudioContext();
-    this.music.src = app.globalData.audioBaseUrl + store.ambientLoop;
+    const city = store.cities.find((c) => c.id === route.cityId);
+    const track = (city && city.ambientTrack) || 1;
+    this.music.src = `${app.globalData.audioBaseUrl}audio-assets/ambient/${track}.mp3`;
     this.music.loop = true;
     this.music.volume = 0.12;
     this.drawMap();

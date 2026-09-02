@@ -60,3 +60,33 @@
   font-size: 22rpx;
   margin-top: 6rpx;
 }
+
+.city-intro-card {
+  margin: 16rpx 30rpx 0;
+  border-color: #1f6f64;
+  text-align: center;
+}
+
+.intro-kicker {
+  color: #1f6f64;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.intro-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  margin: 6rpx 0 12rpx;
+}
+
+.intro-copy {
+  color: #33413d;
+  font-size: 26rpx;
+  line-height: 1.8;
+  text-align: left;
+  margin-bottom: 16rpx;
+}
+
+.intro-play {
+  font-size: 28rpx;
+}

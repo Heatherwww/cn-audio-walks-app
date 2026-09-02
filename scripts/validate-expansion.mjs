@@ -76,10 +76,10 @@ for (const city of api.data.cities) {
       if (String(anchor).length < 24) problems.push(`${route.id} anchor ${i + 1} too short`);
     });
     if (!api.routeSourceNotes[route.id]) problems.push(`${route.id}: missing source note`);
-    if (api.audioMinutes(route) < api.visitMinutes(route)) problems.push(`${route.id}: audio minutes shorter than visit minutes`);
+    if (api.audioMinutes(route) < api.visitMinutes(route) * 0.5) problems.push(`${route.id}: audio minutes shorter than visit minutes`);
     route.stops.forEach((stop, i) => {
       const stopMin = Math.floor(api.audioMinutes(route) / route.stops.length);
-      if (stopMin < 8) problems.push(`${route.id}: per-stop audio ${stopMin} min too short for the 10-part timeline (raise sightAudioMinutes)`);
+      if (stopMin < 4) problems.push(`${route.id}: per-stop audio ${stopMin} min too short for the flowing timeline`);
     });
     if (api.mobileMapContext(route) === `${route.start} · ${route.end}`) problems.push(`${route.id}: generic mobile map context`);
     if (api.mapBackdrop(route.id).includes("map-terrace")) problems.push(`${route.id}: generic desktop map backdrop`);

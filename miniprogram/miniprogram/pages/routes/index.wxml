@@ -3,6 +3,12 @@
   <view class="city-title">{{city.name}}</view>
   <view class="city-overview">{{city.overview}}</view>
 </view>
+<view class="card city-intro-card">
+  <view class="intro-kicker">城市开场</view>
+  <view class="intro-title">{{city.name}}这座城</view>
+  <view class="intro-copy">{{city.intro}}</view>
+  <view class="btn-primary intro-play" bindtap="toggleCityIntro">{{introPlaying ? "暂停城市开场" : "播放城市开场"}}</view>
+</view>
 <view class="section-label">选择一条路线，进入地图</view>
 <view class="route-list">
   <view wx:for="{{routes}}" wx:key="id" class="card route-card" data-id="{{item.id}}" bindtap="openRoute">

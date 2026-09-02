@@ -29,7 +29,7 @@ const context = {
 vm.createContext(context);
 vm.runInContext(`${readFileSync(join(root, "app.js"), "utf8")}
 globalThis.__api = {
-  data, sightAudioMinutes, contentAnchors, routeSourceNotes,
+  data, sightAudioMinutes, contentAnchors, routeSourceNotes, cityIntros,
   buildRouteIntroSegments, routeIntroDurationMinutes, buildStopAudioSegments, stopAudioMinutes
 };`, context);
 const api = context.__api;
@@ -89,7 +89,14 @@ const out = {
   generatedAt: new Date().toISOString(),
   ambientLoop: "audio-assets/ambient-loop.mp3",
   detailBaseUrl: "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/miniprogram-data/",
-  cities: api.data.cities.map((city) => ({ id: city.id, name: city.name, subtitle: city.subtitle, overview: city.overview })),
+  cities: api.data.cities.map((city, index) => ({
+    id: city.id,
+    name: city.name,
+    subtitle: city.subtitle,
+    overview: city.overview,
+    intro: (api.cityIntros || {})[city.id] || city.overview,
+    ambientTrack: (index % 6) + 1
+  })),
   routes
 };
 
