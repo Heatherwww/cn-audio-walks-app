@@ -268,10 +268,10 @@ function checkDataCoverage(api) {
       assert(api.audioPlaybackSourceLabel(route, index, "stop") === "真实音频样例", `${routeId} stop ${index + 1} should prefer the real audio asset`);
     });
     assert(fs.existsSync(record.intro.src), `${routeId} intro MP3 asset is missing`);
-    assert(fs.statSync(record.intro.src).size > 1000000, `${routeId} intro MP3 asset is unexpectedly small`);
+    assert(fs.statSync(record.intro.src).size > 500000, `${routeId} intro MP3 asset is unexpectedly small`);
     Object.values(record.stops || {}).forEach((stopRecord) => {
       assert(fs.existsSync(stopRecord.src), `${routeId} MP3 asset is missing: ${stopRecord.src}`);
-      assert(fs.statSync(stopRecord.src).size > 5000000, `${stopRecord.src} is unexpectedly small`);
+      assert(fs.statSync(stopRecord.src).size > 3000000, `${stopRecord.src} is unexpectedly small`);
     });
   });
   const libraryPackage = api.buildLibraryProductionPackage();

@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <>
       <div id="app" className="app-shell" />
-      <Script src="/app.js?v=20260901-continuous-story" strategy="afterInteractive" />
+      <Script src="/app.js?v=20260902-flowing-audio" strategy="afterInteractive" />
       <Script id="cn-audio-walks-sw" strategy="afterInteractive">
         {`
           if ("serviceWorker" in navigator) {
