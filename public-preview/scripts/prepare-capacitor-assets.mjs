@@ -9,14 +9,14 @@ const html = `<!doctype html>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#14231f" />
-    <title>中国耳游</title>
+    <title>山河听路</title>
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=20260902-flowing-audio" />
+    <link rel="stylesheet" href="./styles.css?v=20260903-real-layout" />
   </head>
   <body>
     <div id="app" class="app-shell"></div>
-    <script src="./app.js?v=20260902-flowing-audio"></script>
+    <script src="./app.js?v=20260903-real-layout"></script>
   </body>
 </html>
 `;

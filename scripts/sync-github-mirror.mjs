@@ -1,4 +1,4 @@
-import { copyFile, cp, rm, writeFile } from "node:fs/promises";
+import { copyFile, cp, mkdir, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { join, resolve } from "node:path";
@@ -34,6 +34,20 @@ for (const file of files) {
 
 await rm(join(mirrorDir, "audio-assets"), { recursive: true, force: true });
 await cp(join(projectRoot, "audio-assets"), join(mirrorDir, "audio-assets"), { recursive: true });
+const imagesDir = join(projectRoot, "images");
+if (existsSync(imagesDir)) {
+  await rm(join(mirrorDir, "images"), { recursive: true, force: true });
+  await cp(imagesDir, join(mirrorDir, "images"), { recursive: true });
+}
+const dataDir = join(projectRoot, "data");
+if (existsSync(dataDir)) {
+  await rm(join(mirrorDir, "data"), { recursive: true, force: true });
+  await mkdir(join(mirrorDir, "data"), { recursive: true });
+  for (const file of ["stop-images.json", "route-layout.json"]) {
+    const source = join(dataDir, file);
+    if (existsSync(source)) await copyFile(source, join(mirrorDir, "data", file));
+  }
+}
 const miniData = join(projectRoot, "miniprogram-data");
 if (existsSync(miniData)) {
   await rm(join(mirrorDir, "miniprogram-data"), { recursive: true, force: true });

@@ -23,7 +23,8 @@ Page({
     durationLabel: "",
     rates: [0.75, 1, 1.25, 1.5],
     detailReady: false,
-    detail: null
+    detail: null,
+    mapHeight: 260
   },
 
   onLoad(options) {
@@ -33,11 +34,11 @@ Page({
     this.narration = wx.createInnerAudioContext();
     this.narration.onTimeUpdate(() => this.onTick());
     this.narration.onEnded(() => this.onEnded());
-    this.narration.onError(() => this.setData({ playing: false }));
+    this.narration.onError((res) => this.onNarrationError(res));
     this.music = wx.createInnerAudioContext();
     const city = store.cities.find((c) => c.id === route.cityId);
     const track = (city && city.ambientTrack) || 1;
-    this.music.src = `${app.globalData.audioBaseUrl}audio-assets/ambient/${track}.mp3`;
+    this.music.src = app.cdnUrl(`audio-assets/ambient/${track}.mp3`);
     this.music.loop = true;
     this.music.volume = 0.12;
     this.drawMap();
@@ -46,16 +47,26 @@ Page({
 
   loadDetail(routeId, retried) {
     wx.request({
-      url: `${store.detailBaseUrl}${routeId}.json`,
+      url: app.cdnUrl(`miniprogram-data/${routeId}.json`),
       success: (res) => {
         if (res.statusCode === 200 && res.data && res.data.stops) {
+          res.data.stops.forEach((s) => {
+            s.imageUrl = s.image ? app.cdnUrl(s.image) : "";
+          });
           this.setData({ detail: res.data, detailReady: true });
+          // Layout data (real geography) changes point coordinates, so the
+          // canvas must be re-measured and redrawn once detail arrives.
+          if (res.data.layout) this.drawMap();
         } else if (!retried) {
           setTimeout(() => this.loadDetail(routeId, true), 2000);
         }
       },
       fail: () => {
-        if (!retried) setTimeout(() => this.loadDetail(routeId, true), 2000);
+        if (app.rotateCdn()) {
+          this.loadDetail(routeId);
+        } else if (!retried) {
+          setTimeout(() => this.loadDetail(routeId, true), 2000);
+        }
       }
     });
   },
@@ -65,10 +76,16 @@ Page({
     this.music && this.music.destroy();
   },
 
+  pointAt(index) {
+    const layout = this.data.detail && this.data.detail.layout;
+    if (layout && layout.stopsXy && layout.stopsXy[index]) return layout.stopsXy[index];
+    return this.data.route.stops[index].xy;
+  },
+
   mapTransform() {
     const stops = this.data.route.stops;
-    const xs = stops.map((s) => s.xy[0]);
-    const ys = stops.map((s) => s.xy[1] - 170);
+    const xs = stops.map((s, i) => this.pointAt(i)[0]);
+    const ys = stops.map((s, i) => this.pointAt(i)[1] - 170);
     const minX = Math.max(10, Math.min(...xs) - 170);
     const maxX = Math.min(950, Math.max(...xs) + 170);
     const minY = Math.max(0, Math.min(...ys) - 170);
@@ -94,6 +111,11 @@ Page({
       canvas.width = res[0].width * dpr;
       canvas.height = heightCss * dpr;
       this.canvasCssHeight = heightCss;
+      // Bind the element's CSS height to the bitmap's logical height so circles
+      // stay round (wxss min-height alone stretches the canvas bitmap).
+      if (Math.abs((this.data.mapHeight || 0) - heightCss) > 1) {
+        this.setData({ mapHeight: Math.round(heightCss) });
+      }
       this.canvasCtx = ctx;
       this.canvasDpr = dpr;
       this.renderMapCanvas();
@@ -365,6 +387,73 @@ Page({
     ctx.fillText("N", w - 34, 52);
   },
 
+  drawLayoutScene(ctx, layout) {
+    // Real-geography backdrop from OSM features (already in canvas xy space).
+    const w = this.canvasCssWidth;
+    const h = this.canvasCssHeight;
+    const grad = ctx.createLinearGradient(0, 0, 0, h);
+    grad.addColorStop(0, "#f2eee0");
+    grad.addColorStop(1, "#eef3ed");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+
+    const isClosed = (points) => {
+      if (!points || points.length < 4) return false;
+      const a = points[0];
+      const b = points[points.length - 1];
+      return Math.hypot(b[0] - a[0], b[1] - a[1]) < 4;
+    };
+    const trace = (points) => {
+      ctx.beginPath();
+      points.forEach((p, i) => {
+        const [x, y] = this.toCanvas(p[0], p[1]);
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      });
+    };
+    const drawGroup = (list, fill, stroke, width, dash) => {
+      (list || []).forEach((points) => {
+        if (!points || points.length < 2) return;
+        trace(points);
+        if (isClosed(points) && fill) {
+          ctx.closePath();
+          ctx.fillStyle = fill;
+          ctx.fill();
+          if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 1.5; ctx.stroke(); }
+        } else {
+          ctx.strokeStyle = stroke || fill;
+          ctx.lineWidth = width;
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.setLineDash(dash || []);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        }
+      });
+    };
+    const f = layout.features || {};
+    drawGroup(f.green, "rgba(119,151,87,0.22)", "rgba(119,151,87,0.4)", 12);
+    drawGroup(f.water, "rgba(78,140,155,0.25)", "rgba(78,140,155,0.5)", 9);
+    drawGroup(f.roads, null, "rgba(116,78,54,0.28)", 3.5);
+    drawGroup(f.rail, null, "rgba(22,33,31,0.3)", 2.5, [7, 6]);
+
+    // compass
+    ctx.beginPath();
+    ctx.arc(w - 34, 34, 20, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(255,250,238,0.6)";
+    ctx.fill();
+    ctx.strokeStyle = "rgba(22,33,31,0.3)";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(w - 34, 20); ctx.lineTo(w - 27, 40); ctx.lineTo(w - 34, 36); ctx.lineTo(w - 41, 40);
+    ctx.closePath();
+    ctx.fillStyle = "#16211f";
+    ctx.fill();
+    ctx.font = "bold 11px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("N", w - 34, 52);
+  },
+
   renderMapCanvas() {
     const ctx = this.canvasCtx;
     if (!ctx) return;
@@ -373,7 +462,9 @@ Page({
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, this.canvasCssWidth, this.canvasCssHeight);
 
-    this.drawTerrainScene(ctx);
+    const layout = this.data.detail && this.data.detail.layout;
+    if (layout && layout.features) this.drawLayoutScene(ctx, layout);
+    else this.drawTerrainScene(ctx);
 
     // route line with a light hand-drawn jitter
     const seed = { s: this.motifSeed() };
@@ -383,21 +474,27 @@ Page({
     ctx.lineJoin = "round";
     ctx.beginPath();
     route.stops.forEach((stop, i) => {
-      const [x, y] = this.toCanvas(stop.xy[0], stop.xy[1]);
+      const pt = this.pointAt(i);
+      const [x, y] = this.toCanvas(pt[0], pt[1]);
       const jx = i === 0 || i === route.stops.length - 1 ? 0 : (this.motifRand(seed) - 0.5) * 5;
       const jy = i === 0 || i === route.stops.length - 1 ? 0 : (this.motifRand(seed) - 0.5) * 5;
       if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x + jx, y + jy);
     });
     ctx.stroke();
 
-    // intro point before stop 1
-    const first = route.stops[0].xy;
-    const second = route.stops[1] ? route.stops[1].xy : [first[0], first[1] + 1];
+    // intro point beside stop 1 (perpendicular to the first leg, like the web
+    // map) so it never sits on top of point 1
+    const first = this.pointAt(0);
+    const second = route.stops[1] ? this.pointAt(1) : [first[0], first[1] + 1];
     const dx = first[0] - second[0];
     const dy = first[1] - second[1];
     const len = Math.hypot(dx, dy) || 1;
-    const intro = [first[0] + (dx / len) * 58, first[1] + (dy / len) * 58];
-    const [ix, iy] = this.toCanvas(intro[0], intro[1]);
+    let intro = [first[0] + (-dy / len) * 70, first[1] + (dx / len) * 70];
+    let [ix, iy] = this.toCanvas(intro[0], intro[1]);
+    if (ix < 30 || ix > this.canvasCssWidth - 30 || iy < 30 || iy > this.canvasCssHeight - 30) {
+      intro = [first[0] - (-dy / len) * 70, first[1] - (dx / len) * 70];
+      [ix, iy] = this.toCanvas(intro[0], intro[1]);
+    }
     this.introPoint = { x: ix, y: iy };
     ctx.beginPath();
     ctx.arc(ix, iy, 18, 0, Math.PI * 2);
@@ -411,7 +508,8 @@ Page({
 
     // stop points
     this.stopPoints = route.stops.map((stop, i) => {
-      const [x, y] = this.toCanvas(stop.xy[0], stop.xy[1]);
+      const pt = this.pointAt(i);
+      const [x, y] = this.toCanvas(pt[0], pt[1]);
       const active = i === stopIndex && !introSelected;
       ctx.beginPath();
       ctx.arc(x, y, 20, 0, Math.PI * 2);
@@ -461,7 +559,21 @@ Page({
   },
 
   audioUrl(asset) {
-    return app.globalData.audioBaseUrl + asset.src;
+    return app.cdnUrl(asset.src);
+  },
+
+  onNarrationError(res) {
+    // CDN host unreachable on this network: rotate to the next jsDelivr mirror
+    // host and retry the same file once per host.
+    if (this.currentPath && app.rotateCdn()) {
+      this.narration.src = app.cdnUrl(this.currentPath);
+      if (this.data.playing) this.narration.play();
+      return;
+    }
+    const code = res && (res.errCode || res.errMsg) ? ` (${res.errCode || res.errMsg})` : "";
+    wx.showToast({ title: `音频加载失败，请切换网络重试${code}`, icon: "none" });
+    this.setData({ playing: false });
+    this.syncMusic();
   },
 
   currentAsset() {
@@ -474,6 +586,7 @@ Page({
   playAsset(asset, mode) {
     if (!asset) return;
     this.narration.stop();
+    this.currentPath = asset.src;
     this.narration.src = this.audioUrl(asset);
     this.narration.playbackRate = this.data.rate;
     this.narration.play();
@@ -518,6 +631,10 @@ Page({
     const audio = this.data.route.audio;
     const asset = audio && audio.stops ? audio.stops[String(index)] : null;
     if (asset) this.playAsset(asset, "stop");
+  },
+
+  skipToFirstStop() {
+    this.selectStopAndPlay(0);
   },
 
   playIntro() {

@@ -68,16 +68,36 @@ const routes = api.data.cities.flatMap((city) =>
 
 const detailDir = join(root, "miniprogram-data");
 await mkdir(detailDir, { recursive: true });
+
+// Optional per-stop photos (Wikimedia, produced by scripts/fetch-stop-images.mjs).
+let stopImages = {};
+try {
+  stopImages = JSON.parse(readFileSync(join(root, "data", "stop-images.json"), "utf8"));
+} catch {}
+
+// Optional real-geography layouts (OSM, produced by scripts/fetch-geo-layout.mjs).
+let routeLayouts = {};
+try {
+  routeLayouts = JSON.parse(readFileSync(join(root, "data", "route-layout.json"), "utf8"));
+} catch {}
+
 for (const city of api.data.cities) {
   for (const route of city.routes) {
+    const layout = routeLayouts[route.id];
+    const fullLayout = layout && layout.stopsXy?.length === route.stops.length && (layout.confident ?? 0) >= 0.6 ? layout : null;
+    const anchorLayout = !fullLayout && layout?.anchorOnly && layout.features ? { stopsXy: null, features: layout.features } : null;
+    const usableLayout = fullLayout || anchorLayout;
     const detail = {
       routeId: route.id,
       sourceNote: api.routeSourceNotes[route.id] || "",
+      layout: usableLayout ? { stopsXy: usableLayout.stopsXy || null, features: usableLayout.features } : null,
       intro: api.buildRouteIntroSegments(route, 0).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) })),
       stops: route.stops.map((stop, index) => ({
         script: stop.script,
         notes: stop.notes || [],
         anchor: (api.contentAnchors[route.id] || [])[index] || "",
+        image: stopImages[`${route.id}/${index}`]?.file || "",
+        imageCredit: stopImages[`${route.id}/${index}`]?.name || "",
         segments: api.buildStopAudioSegments(route, stop, index).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) }))
       }))
     };

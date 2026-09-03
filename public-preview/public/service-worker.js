@@ -1,8 +1,8 @@
-const CACHE_NAME = "cn-audio-walks-20260902-flowing-audio";
+const CACHE_NAME = "cn-audio-walks-20260903-real-layout";
 const CORE_ASSETS = [
   "/",
-  "/app.js?v=20260902-flowing-audio",
-  "/styles.css?v=20260902-flowing-audio",
+  "/app.js?v=20260903-real-layout",
+  "/styles.css?v=20260903-real-layout",
   "/manifest.webmanifest",
   "/favicon.svg",
   "/icon.svg",

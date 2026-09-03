@@ -6,7 +6,9 @@ const sourceRoot = join(projectRoot, "..");
 const publicDir = join(projectRoot, "public");
 
 const files = ["app.js", "styles.css"];
-const directories = ["audio-assets", "miniprogram-data"];
+const directories = ["audio-assets", "miniprogram-data", "images"];
+// Only these data files are web assets; caches stay out of the deploy.
+const dataFiles = ["stop-images.json", "route-layout.json"];
 
 async function exists(path) {
   try {
@@ -39,5 +41,17 @@ for (const directory of directories) {
     console.log(`synced ${directory}`);
   } else {
     console.log(`kept existing ${directory}`);
+  }
+}
+
+const dataSource = join(sourceRoot, "data");
+if (await exists(dataSource)) {
+  await mkdir(join(publicDir, "data"), { recursive: true });
+  for (const file of dataFiles) {
+    const source = join(dataSource, file);
+    if (await exists(source)) {
+      await copyFile(source, join(publicDir, "data", file));
+      console.log(`synced data/${file}`);
+    }
   }
 }

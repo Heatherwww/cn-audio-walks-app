@@ -7,7 +7,7 @@
 
 <view class="map-hint">点击地图上的编号点直接播放该站讲解，点击「起」点听路线开场。{{route.mapNote}}</view>
 
-<canvas type="2d" id="routeMap" class="route-map" bindtap="onMapTap"></canvas>
+<canvas type="2d" id="routeMap" class="route-map" style="height: {{mapHeight}}px" bindtap="onMapTap"></canvas>
 
 <view class="guide card" wx:if="{{route}}">
   <view class="guide-status">
@@ -31,10 +31,12 @@
     <view class="sheet-title">{{route.title}} · 路线开场</view>
     <view class="sheet-copy" wx:if="{{detailReady}}">{{detail.intro[0].text}} {{detail.intro[1].text}}</view>
     <view class="sheet-copy sheet-loading" wx:else>内容加载中…</view>
+    <view class="btn-primary intro-skip" bindtap="skipToFirstStop">跳过开场，直接去第 1 站：{{route.stops[0].title}}</view>
   </block>
   <block wx:else>
     <view class="sheet-kicker">第 {{stopIndex + 1}} 站 / {{route.stops.length}} · 本点语音 {{route.stops[stopIndex].duration}}</view>
     <view class="sheet-title">{{route.stops[stopIndex].title}}</view>
+    <image wx:if="{{detailReady && detail.stops[stopIndex].imageUrl}}" class="stop-photo" src="{{detail.stops[stopIndex].imageUrl}}" mode="widthFix" lazy-load />
     <view class="fact-grid">
       <view class="fact"><view class="fact-label">现在站位</view><view class="fact-value">{{route.stops[stopIndex].location}}</view></view>
       <view class="fact"><view class="fact-label">朝向提示</view><view class="fact-value">{{route.stops[stopIndex].cue}}</view></view>

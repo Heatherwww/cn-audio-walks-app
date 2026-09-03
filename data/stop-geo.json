@@ -1,0 +1,2894 @@
+{
+ "yungang/0": {
+  "lat": 40.108489,
+  "lon": 113.120474,
+  "source": "parent",
+  "confident": false
+ },
+ "yungang/1": {
+  "lat": 40.108489,
+  "lon": 113.120474,
+  "source": "parent",
+  "confident": false
+ },
+ "yungang/2": {
+  "lat": 40.108489,
+  "lon": 113.120474,
+  "source": "parent",
+  "confident": false
+ },
+ "yungang/3": {
+  "lat": 40.108489,
+  "lon": 113.120474,
+  "source": "parent",
+  "confident": false
+ },
+ "yungang/4": {
+  "lat": 40.108489,
+  "lon": 113.120474,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-city/0": {
+  "lat": 40.091517,
+  "lon": 113.293249,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-city/1": {
+  "lat": 40.091517,
+  "lon": 113.287261,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-city/2": {
+  "lat": 40.090627,
+  "lon": 113.288433,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-city/3": {
+  "lat": 40.091829,
+  "lon": 113.296816,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-city/4": {
+  "lat": 40.08588,
+  "lon": 113.293249,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-wall/0": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-wall/1": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-wall/2": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-wall/3": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-wall/4": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-axis/0": {
+  "lat": 40.092373,
+  "lon": 113.294017,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-axis/1": {
+  "lat": 40.090296,
+  "lon": 113.295246,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-axis/2": {
+  "lat": 40.090853,
+  "lon": 113.293543,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-axis/3": {
+  "lat": 40.091829,
+  "lon": 113.295246,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-axis/4": {
+  "lat": 40.091829,
+  "lon": 113.296816,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xuankong-temple/0": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "xuankong-temple/1": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "xuankong-temple/2": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "xuankong-temple/3": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "xuankong-temple/4": {
+  "lat": 40.09,
+  "lon": 113.3,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-museum/0": {
+  "lat": 40.055598,
+  "lon": 113.275756,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-museum/1": {
+  "lat": 40.055598,
+  "lon": 113.275756,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-museum/2": {
+  "lat": 40.055598,
+  "lon": 113.275756,
+  "source": "nominatim",
+  "confident": true
+ },
+ "datong-museum/3": {
+  "lat": 40.055598,
+  "lon": 113.275756,
+  "source": "parent",
+  "confident": false
+ },
+ "datong-museum/4": {
+  "lat": 40.055598,
+  "lon": 113.275756,
+  "source": "parent",
+  "confident": false
+ },
+ "pingyao/0": {
+  "lat": 37.201349,
+  "lon": 112.181201,
+  "source": "parent",
+  "confident": false
+ },
+ "pingyao/1": {
+  "lat": 37.201349,
+  "lon": 112.181201,
+  "source": "parent",
+  "confident": false
+ },
+ "pingyao/2": {
+  "lat": 37.201349,
+  "lon": 112.181201,
+  "source": "parent",
+  "confident": false
+ },
+ "pingyao/3": {
+  "lat": 37.201349,
+  "lon": 112.181201,
+  "source": "parent",
+  "confident": false
+ },
+ "pingyao/4": {
+  "lat": 37.201303,
+  "lon": 112.176389,
+  "source": "nominatim",
+  "confident": true
+ },
+ "pingyao/5": {
+  "lat": 37.201349,
+  "lon": 112.181201,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shuanglin-temple/0": {
+  "lat": 37.170887,
+  "lon": 112.125057,
+  "source": "parent",
+  "confident": false
+ },
+ "shuanglin-temple/1": {
+  "lat": 37.170887,
+  "lon": 112.125057,
+  "source": "parent",
+  "confident": false
+ },
+ "shuanglin-temple/2": {
+  "lat": 37.170887,
+  "lon": 112.125057,
+  "source": "parent",
+  "confident": false
+ },
+ "shuanglin-temple/3": {
+  "lat": 37.170887,
+  "lon": 112.125057,
+  "source": "parent",
+  "confident": false
+ },
+ "shuanglin-temple/4": {
+  "lat": 37.170887,
+  "lon": 112.125057,
+  "source": "parent",
+  "confident": false
+ },
+ "zhenguo-temple/0": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhenguo-temple/1": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhenguo-temple/2": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhenguo-temple/3": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhenguo-temple/4": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "qiao-compound/0": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "qiao-compound/1": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "qiao-compound/2": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "qiao-compound/3": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "qiao-compound/4": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "wang-compound/0": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "wang-compound/1": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "wang-compound/2": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "wang-compound/3": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "wang-compound/4": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhangbi-fortress/0": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhangbi-fortress/1": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhangbi-fortress/2": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhangbi-fortress/3": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "zhangbi-fortress/4": {
+  "lat": 37.687,
+  "lon": 112.736,
+  "source": "parent",
+  "confident": false
+ },
+ "jinci/0": {
+  "lat": 37.713299,
+  "lon": 112.455982,
+  "source": "nominatim",
+  "confident": true
+ },
+ "jinci/1": {
+  "lat": 37.708103,
+  "lon": 112.435674,
+  "source": "nominatim",
+  "confident": true
+ },
+ "jinci/2": {
+  "lat": 37.708519,
+  "lon": 112.434981,
+  "source": "nominatim",
+  "confident": true
+ },
+ "jinci/3": {
+  "lat": 37.70866,
+  "lon": 112.434763,
+  "source": "nominatim",
+  "confident": true
+ },
+ "jinci/4": {
+  "lat": 37.708812,
+  "lon": 112.434567,
+  "source": "nominatim",
+  "confident": true
+ },
+ "jinci/5": {
+  "lat": 37.70836,
+  "lon": 112.434307,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanxi-museum/0": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "shanxi-museum/1": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "shanxi-museum/2": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "shanxi-museum/3": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "shanxi-museum/4": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "yongzuo-shuangta/0": {
+  "lat": 37.845797,
+  "lon": 112.591161,
+  "source": "parent",
+  "confident": false
+ },
+ "yongzuo-shuangta/1": {
+  "lat": 37.845797,
+  "lon": 112.591161,
+  "source": "parent",
+  "confident": false
+ },
+ "yongzuo-shuangta/2": {
+  "lat": 37.750857,
+  "lon": 112.438475,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yongzuo-shuangta/3": {
+  "lat": 37.845589,
+  "lon": 112.59073,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yongzuo-shuangta/4": {
+  "lat": 37.845797,
+  "lon": 112.591161,
+  "source": "parent",
+  "confident": false
+ },
+ "tianlongshan/0": {
+  "lat": 37.735385,
+  "lon": 112.37779,
+  "source": "parent",
+  "confident": false
+ },
+ "tianlongshan/1": {
+  "lat": 37.735385,
+  "lon": 112.37779,
+  "source": "parent",
+  "confident": false
+ },
+ "tianlongshan/2": {
+  "lat": 37.735385,
+  "lon": 112.37779,
+  "source": "parent",
+  "confident": false
+ },
+ "tianlongshan/3": {
+  "lat": 37.735385,
+  "lon": 112.37779,
+  "source": "parent",
+  "confident": false
+ },
+ "tianlongshan/4": {
+  "lat": 37.735928,
+  "lon": 112.377345,
+  "source": "nominatim",
+  "confident": true
+ },
+ "fucheng-walk/0": {
+  "lat": 37.864707,
+  "lon": 112.570122,
+  "source": "parent",
+  "confident": false
+ },
+ "fucheng-walk/1": {
+  "lat": 37.864707,
+  "lon": 112.570122,
+  "source": "parent",
+  "confident": false
+ },
+ "fucheng-walk/2": {
+  "lat": 37.864707,
+  "lon": 112.570122,
+  "source": "nominatim",
+  "confident": true
+ },
+ "fucheng-walk/3": {
+  "lat": 37.864707,
+  "lon": 112.570122,
+  "source": "parent",
+  "confident": false
+ },
+ "fucheng-walk/4": {
+  "lat": 37.864707,
+  "lon": 112.570122,
+  "source": "parent",
+  "confident": false
+ },
+ "guxiancheng/0": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "guxiancheng/1": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "guxiancheng/2": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "guxiancheng/3": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "guxiancheng/4": {
+  "lat": 37.87,
+  "lon": 112.549,
+  "source": "parent",
+  "confident": false
+ },
+ "wutai/0": {
+  "lat": 39.00934,
+  "lon": 113.589118,
+  "source": "nominatim",
+  "confident": true
+ },
+ "wutai/1": {
+  "lat": 39.00934,
+  "lon": 113.589633,
+  "source": "parent",
+  "confident": false
+ },
+ "wutai/2": {
+  "lat": 39.00934,
+  "lon": 113.589633,
+  "source": "parent",
+  "confident": false
+ },
+ "wutai/3": {
+  "lat": 39.00934,
+  "lon": 113.589633,
+  "source": "parent",
+  "confident": false
+ },
+ "wutai/4": {
+  "lat": 39.00769,
+  "lon": 113.589633,
+  "source": "nominatim",
+  "confident": true
+ },
+ "foguang-temple/0": {
+  "lat": 38.869222,
+  "lon": 113.387765,
+  "source": "parent",
+  "confident": false
+ },
+ "foguang-temple/1": {
+  "lat": 38.869222,
+  "lon": 113.387086,
+  "source": "nominatim",
+  "confident": true
+ },
+ "foguang-temple/2": {
+  "lat": 38.869222,
+  "lon": 113.387765,
+  "source": "parent",
+  "confident": false
+ },
+ "foguang-temple/3": {
+  "lat": 38.869222,
+  "lon": 113.387765,
+  "source": "parent",
+  "confident": false
+ },
+ "foguang-temple/4": {
+  "lat": 38.869044,
+  "lon": 113.387765,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanchan-temple/0": {
+  "lat": 38.417,
+  "lon": 112.734,
+  "source": "parent",
+  "confident": false
+ },
+ "nanchan-temple/1": {
+  "lat": 38.417,
+  "lon": 112.734,
+  "source": "parent",
+  "confident": false
+ },
+ "nanchan-temple/2": {
+  "lat": 38.417,
+  "lon": 112.734,
+  "source": "parent",
+  "confident": false
+ },
+ "nanchan-temple/3": {
+  "lat": 38.417,
+  "lon": 112.734,
+  "source": "parent",
+  "confident": false
+ },
+ "nanchan-temple/4": {
+  "lat": 38.417,
+  "lon": 112.734,
+  "source": "parent",
+  "confident": false
+ },
+ "xinzhou-ancient-city/0": {
+  "lat": 38.398639,
+  "lon": 112.737563,
+  "source": "parent",
+  "confident": false
+ },
+ "xinzhou-ancient-city/1": {
+  "lat": 38.398639,
+  "lon": 112.737563,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xinzhou-ancient-city/2": {
+  "lat": 38.398639,
+  "lon": 112.737563,
+  "source": "parent",
+  "confident": false
+ },
+ "xinzhou-ancient-city/3": {
+  "lat": 38.398639,
+  "lon": 112.737563,
+  "source": "parent",
+  "confident": false
+ },
+ "xinzhou-ancient-city/4": {
+  "lat": 38.398639,
+  "lon": 112.737563,
+  "source": "parent",
+  "confident": false
+ },
+ "yanmenguan-pass/0": {
+  "lat": 39.163113,
+  "lon": 112.882132,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yanmenguan-pass/1": {
+  "lat": 39.187126,
+  "lon": 112.86375,
+  "source": "parent",
+  "confident": false
+ },
+ "yanmenguan-pass/2": {
+  "lat": 39.187126,
+  "lon": 112.863401,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yanmenguan-pass/3": {
+  "lat": 39.187226,
+  "lon": 112.86375,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yanmenguan-pass/4": {
+  "lat": 39.187126,
+  "lon": 112.86375,
+  "source": "parent",
+  "confident": false
+ },
+ "daixian-ancient-city/0": {
+  "lat": 39.06793,
+  "lon": 112.952685,
+  "source": "parent",
+  "confident": false
+ },
+ "daixian-ancient-city/1": {
+  "lat": 39.06793,
+  "lon": 112.952685,
+  "source": "parent",
+  "confident": false
+ },
+ "daixian-ancient-city/2": {
+  "lat": 39.063484,
+  "lon": 112.948028,
+  "source": "nominatim",
+  "confident": true
+ },
+ "daixian-ancient-city/3": {
+  "lat": 39.06793,
+  "lon": 112.952685,
+  "source": "parent",
+  "confident": false
+ },
+ "daixian-ancient-city/4": {
+  "lat": 39.06793,
+  "lon": 112.952685,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yingxian-pagoda/0": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "yingxian-pagoda/1": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "yingxian-pagoda/2": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "yingxian-pagoda/3": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "yingxian-pagoda/4": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "chongfu-temple/0": {
+  "lat": 39.31207,
+  "lon": 112.426158,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chongfu-temple/1": {
+  "lat": 39.31207,
+  "lon": 112.426158,
+  "source": "parent",
+  "confident": false
+ },
+ "chongfu-temple/2": {
+  "lat": 39.31207,
+  "lon": 112.426158,
+  "source": "parent",
+  "confident": false
+ },
+ "chongfu-temple/3": {
+  "lat": 39.31207,
+  "lon": 112.426158,
+  "source": "parent",
+  "confident": false
+ },
+ "chongfu-temple/4": {
+  "lat": 39.31207,
+  "lon": 112.426158,
+  "source": "parent",
+  "confident": false
+ },
+ "shuozhou-old-city/0": {
+  "lat": 39.313052,
+  "lon": 112.42801,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shuozhou-old-city/1": {
+  "lat": 39.314039,
+  "lon": 112.42801,
+  "source": "parent",
+  "confident": false
+ },
+ "shuozhou-old-city/2": {
+  "lat": 39.314039,
+  "lon": 112.42801,
+  "source": "parent",
+  "confident": false
+ },
+ "shuozhou-old-city/3": {
+  "lat": 39.314039,
+  "lon": 112.42801,
+  "source": "parent",
+  "confident": false
+ },
+ "shuozhou-old-city/4": {
+  "lat": 39.314039,
+  "lon": 112.425589,
+  "source": "nominatim",
+  "confident": true
+ },
+ "jingtu-temple/0": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "jingtu-temple/1": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "jingtu-temple/2": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "jingtu-temple/3": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "jingtu-temple/4": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "guangwu-great-wall/0": {
+  "lat": 39.228477,
+  "lon": 112.769294,
+  "source": "parent",
+  "confident": false
+ },
+ "guangwu-great-wall/1": {
+  "lat": 39.228477,
+  "lon": 112.769294,
+  "source": "parent",
+  "confident": false
+ },
+ "guangwu-great-wall/2": {
+  "lat": 39.228477,
+  "lon": 112.769294,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangwu-great-wall/3": {
+  "lat": 39.228477,
+  "lon": 112.769294,
+  "source": "parent",
+  "confident": false
+ },
+ "guangwu-great-wall/4": {
+  "lat": 39.228477,
+  "lon": 112.769294,
+  "source": "parent",
+  "confident": false
+ },
+ "shahukou-west/0": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "shahukou-west/1": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "shahukou-west/2": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "shahukou-west/3": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "shahukou-west/4": {
+  "lat": 39.331,
+  "lon": 112.433,
+  "source": "parent",
+  "confident": false
+ },
+ "yongle-murals/0": {
+  "lat": 34.723845,
+  "lon": 110.687539,
+  "source": "parent",
+  "confident": false
+ },
+ "yongle-murals/1": {
+  "lat": 34.722847,
+  "lon": 110.68759,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yongle-murals/2": {
+  "lat": 34.723845,
+  "lon": 110.687539,
+  "source": "nominatim",
+  "confident": true
+ },
+ "yongle-murals/3": {
+  "lat": 34.723845,
+  "lon": 110.687539,
+  "source": "parent",
+  "confident": false
+ },
+ "yongle-murals/4": {
+  "lat": 34.724335,
+  "lon": 110.687511,
+  "source": "nominatim",
+  "confident": true
+ },
+ "haizhou-guandi/0": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "haizhou-guandi/1": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "haizhou-guandi/2": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "haizhou-guandi/3": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "haizhou-guandi/4": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "pujiu-temple/0": {
+  "lat": 35.136462,
+  "lon": 111.214421,
+  "source": "parent",
+  "confident": false
+ },
+ "pujiu-temple/1": {
+  "lat": 35.136462,
+  "lon": 111.214421,
+  "source": "nominatim",
+  "confident": true
+ },
+ "pujiu-temple/2": {
+  "lat": 35.136462,
+  "lon": 111.214421,
+  "source": "parent",
+  "confident": false
+ },
+ "pujiu-temple/3": {
+  "lat": 35.136462,
+  "lon": 111.214421,
+  "source": "parent",
+  "confident": false
+ },
+ "pujiu-temple/4": {
+  "lat": 35.136462,
+  "lon": 111.214421,
+  "source": "parent",
+  "confident": false
+ },
+ "guanque-tower/0": {
+  "lat": 34.838355,
+  "lon": 110.265171,
+  "source": "parent",
+  "confident": false
+ },
+ "guanque-tower/1": {
+  "lat": 34.838355,
+  "lon": 110.265171,
+  "source": "parent",
+  "confident": false
+ },
+ "guanque-tower/2": {
+  "lat": 34.838355,
+  "lon": 110.265171,
+  "source": "parent",
+  "confident": false
+ },
+ "guanque-tower/3": {
+  "lat": 34.838355,
+  "lon": 110.265171,
+  "source": "parent",
+  "confident": false
+ },
+ "guanque-tower/4": {
+  "lat": 34.838355,
+  "lon": 110.265171,
+  "source": "parent",
+  "confident": false
+ },
+ "pujin-ferry/0": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "pujin-ferry/1": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "pujin-ferry/2": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "pujin-ferry/3": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "pujin-ferry/4": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "feiyun-tower/0": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "feiyun-tower/1": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "feiyun-tower/2": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "feiyun-tower/3": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "feiyun-tower/4": {
+  "lat": 35.026,
+  "lon": 111.008,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-axis/0": {
+  "lat": 39.936116,
+  "lon": 116.664734,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-axis/1": {
+  "lat": 39.936116,
+  "lon": 116.664734,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-axis/2": {
+  "lat": 39.936116,
+  "lon": 116.664734,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-axis/3": {
+  "lat": 39.936116,
+  "lon": 116.664734,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-axis/4": {
+  "lat": 39.936116,
+  "lon": 116.664734,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-hutong/0": {
+  "lat": 39.937614,
+  "lon": 116.387179,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-hutong/1": {
+  "lat": 39.935953,
+  "lon": 116.390065,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-hutong/2": {
+  "lat": 39.93765,
+  "lon": 116.388606,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-hutong/3": {
+  "lat": 39.937614,
+  "lon": 116.390065,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-hutong/4": {
+  "lat": 39.932309,
+  "lon": 116.397689,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-forbidden-city/0": {
+  "lat": 39.912117,
+  "lon": 116.391591,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-forbidden-city/1": {
+  "lat": 39.915938,
+  "lon": 116.390812,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-forbidden-city/2": {
+  "lat": 39.917848,
+  "lon": 116.390705,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-forbidden-city/3": {
+  "lat": 39.920185,
+  "lon": 116.390611,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-forbidden-city/4": {
+  "lat": 39.920937,
+  "lon": 116.390573,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-temple-of-heaven/0": {
+  "lat": 39.873215,
+  "lon": 116.407116,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-temple-of-heaven/1": {
+  "lat": 39.875602,
+  "lon": 116.406954,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-temple-of-heaven/2": {
+  "lat": 39.87714,
+  "lon": 116.406921,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-temple-of-heaven/3": {
+  "lat": 39.8789,
+  "lon": 116.406814,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-temple-of-heaven/4": {
+  "lat": 39.882247,
+  "lon": 116.406623,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-summer-palace/0": {
+  "lat": 39.997021,
+  "lon": 116.270055,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-summer-palace/1": {
+  "lat": 39.996511,
+  "lon": 116.273995,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-summer-palace/2": {
+  "lat": 39.997021,
+  "lon": 116.270055,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-summer-palace/3": {
+  "lat": 39.997185,
+  "lon": 116.268045,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-summer-palace/4": {
+  "lat": 39.997021,
+  "lon": 116.270055,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-lama-confucius/0": {
+  "lat": 39.947025,
+  "lon": 116.41096,
+  "source": "parent",
+  "confident": false
+ },
+ "beijing-lama-confucius/1": {
+  "lat": 39.947025,
+  "lon": 116.41096,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-lama-confucius/2": {
+  "lat": 39.94733,
+  "lon": 116.410963,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-lama-confucius/3": {
+  "lat": 39.944052,
+  "lon": 116.406295,
+  "source": "nominatim",
+  "confident": true
+ },
+ "beijing-lama-confucius/4": {
+  "lat": 39.947025,
+  "lon": 116.41096,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-bund/0": {
+  "lat": 31.245307,
+  "lon": 121.485744,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-bund/1": {
+  "lat": 31.235336,
+  "lon": 121.487632,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-bund/2": {
+  "lat": 31.239836,
+  "lon": 121.494117,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-bund/3": {
+  "lat": 31.238004,
+  "lon": 121.485757,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-bund/4": {
+  "lat": 31.241133,
+  "lon": 121.484608,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-shikumen/0": {
+  "lat": 31.222063,
+  "lon": 121.470693,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-shikumen/1": {
+  "lat": 31.222063,
+  "lon": 121.470693,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-shikumen/2": {
+  "lat": 31.222063,
+  "lon": 121.470693,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-shikumen/3": {
+  "lat": 31.218662,
+  "lon": 121.464648,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-shikumen/4": {
+  "lat": 31.222063,
+  "lon": 121.470693,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-yuyuan/0": {
+  "lat": 31.229125,
+  "lon": 121.487293,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-yuyuan/1": {
+  "lat": 31.22956,
+  "lon": 121.487249,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-yuyuan/2": {
+  "lat": 31.229511,
+  "lon": 121.488061,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-yuyuan/3": {
+  "lat": 31.228679,
+  "lon": 121.488084,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-yuyuan/4": {
+  "lat": 31.228714,
+  "lon": 121.4874,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-longhua/0": {
+  "lat": 31.174976,
+  "lon": 121.444596,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-longhua/1": {
+  "lat": 31.224918,
+  "lon": 121.441001,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-longhua/2": {
+  "lat": 31.122052,
+  "lon": 121.445133,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-longhua/3": {
+  "lat": 31.17691,
+  "lon": 121.446906,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-longhua/4": {
+  "lat": 31.242899,
+  "lon": 121.440305,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-wukang/0": {
+  "lat": 31.206256,
+  "lon": 121.433729,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-wukang/1": {
+  "lat": 31.207963,
+  "lon": 121.434582,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-wukang/2": {
+  "lat": 31.207963,
+  "lon": 121.434582,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-wukang/3": {
+  "lat": 31.207963,
+  "lon": 121.434582,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-wukang/4": {
+  "lat": 31.207963,
+  "lon": 121.434582,
+  "source": "parent",
+  "confident": false
+ },
+ "shanghai-suzhou-creek/0": {
+  "lat": 31.242177,
+  "lon": 121.466485,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-suzhou-creek/1": {
+  "lat": 31.243346,
+  "lon": 121.472022,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-suzhou-creek/2": {
+  "lat": 31.244988,
+  "lon": 121.477579,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-suzhou-creek/3": {
+  "lat": 31.24558,
+  "lon": 121.479467,
+  "source": "nominatim",
+  "confident": true
+ },
+ "shanghai-suzhou-creek/4": {
+  "lat": 31.246407,
+  "lon": 121.480755,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-wall/0": {
+  "lat": 34.265123,
+  "lon": 108.948131,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-wall/1": {
+  "lat": 34.265123,
+  "lon": 108.920758,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-wall/2": {
+  "lat": 34.265123,
+  "lon": 108.948131,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-wall/3": {
+  "lat": 34.265123,
+  "lon": 108.948131,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-wall/4": {
+  "lat": 34.25505,
+  "lon": 108.948131,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-muslim-quarter/0": {
+  "lat": 34.261766,
+  "lon": 108.938842,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-muslim-quarter/1": {
+  "lat": 34.261766,
+  "lon": 108.938842,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-muslim-quarter/2": {
+  "lat": 34.261766,
+  "lon": 108.938842,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-muslim-quarter/3": {
+  "lat": 34.261766,
+  "lon": 108.938842,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-muslim-quarter/4": {
+  "lat": 34.261766,
+  "lon": 108.938842,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-dayan-pagoda/0": {
+  "lat": 34.222562,
+  "lon": 108.959564,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-dayan-pagoda/1": {
+  "lat": 34.222562,
+  "lon": 108.959564,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-dayan-pagoda/2": {
+  "lat": 34.227601,
+  "lon": 108.961073,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-dayan-pagoda/3": {
+  "lat": 34.220424,
+  "lon": 108.959426,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-dayan-pagoda/4": {
+  "lat": 34.217467,
+  "lon": 108.959454,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-xiaoyan-temple/0": {
+  "lat": 34.240096,
+  "lon": 108.937899,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-xiaoyan-temple/1": {
+  "lat": 34.240801,
+  "lon": 108.937899,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-xiaoyan-temple/2": {
+  "lat": 34.240801,
+  "lon": 108.937899,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-xiaoyan-temple/3": {
+  "lat": 34.240801,
+  "lon": 108.937348,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-xiaoyan-temple/4": {
+  "lat": 34.240801,
+  "lon": 108.937899,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-daming-palace/0": {
+  "lat": 34.296887,
+  "lon": 108.959485,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-daming-palace/1": {
+  "lat": 34.28518,
+  "lon": 108.959485,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-daming-palace/2": {
+  "lat": 34.289077,
+  "lon": 108.959464,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-daming-palace/3": {
+  "lat": 34.298238,
+  "lon": 108.960064,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-daming-palace/4": {
+  "lat": 34.296887,
+  "lon": 108.953407,
+  "source": "nominatim",
+  "confident": true
+ },
+ "xian-qinglong-temple/0": {
+  "lat": 34.341,
+  "lon": 108.94,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-qinglong-temple/1": {
+  "lat": 34.341,
+  "lon": 108.94,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-qinglong-temple/2": {
+  "lat": 34.341,
+  "lon": 108.94,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-qinglong-temple/3": {
+  "lat": 34.341,
+  "lon": 108.94,
+  "source": "parent",
+  "confident": false
+ },
+ "xian-qinglong-temple/4": {
+  "lat": 34.341,
+  "lon": 108.94,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-tea/0": {
+  "lat": 30.659719,
+  "lon": 104.054821,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-tea/1": {
+  "lat": 30.659358,
+  "lon": 104.055848,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-tea/2": {
+  "lat": 30.659358,
+  "lon": 104.054821,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-tea/3": {
+  "lat": 30.647841,
+  "lon": 104.045655,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-tea/4": {
+  "lat": 30.659358,
+  "lon": 104.054821,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-wenshu-taikoo/0": {
+  "lat": 30.656483,
+  "lon": 104.081154,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-wenshu-taikoo/1": {
+  "lat": 30.656483,
+  "lon": 104.081154,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-wenshu-taikoo/2": {
+  "lat": 30.656483,
+  "lon": 104.081154,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-wenshu-taikoo/3": {
+  "lat": 30.656483,
+  "lon": 104.081154,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-wenshu-taikoo/4": {
+  "lat": 30.656483,
+  "lon": 104.081154,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-dufu/0": {
+  "lat": 30.664778,
+  "lon": 104.024036,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-dufu/1": {
+  "lat": 30.664778,
+  "lon": 104.024036,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-dufu/2": {
+  "lat": 30.662602,
+  "lon": 104.024582,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-dufu/3": {
+  "lat": 30.662819,
+  "lon": 104.024746,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-dufu/4": {
+  "lat": 30.663249,
+  "lon": 104.025293,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-jinsha/0": {
+  "lat": 30.683657,
+  "lon": 104.01126,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-jinsha/1": {
+  "lat": 30.685602,
+  "lon": 104.011994,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-jinsha/2": {
+  "lat": 30.683657,
+  "lon": 104.01126,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-jinsha/3": {
+  "lat": 30.683657,
+  "lon": 104.01126,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-jinsha/4": {
+  "lat": 30.682127,
+  "lon": 104.010588,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-qingyang/0": {
+  "lat": 30.662481,
+  "lon": 104.038645,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-qingyang/1": {
+  "lat": 30.663121,
+  "lon": 104.039173,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-qingyang/2": {
+  "lat": 30.66346,
+  "lon": 104.03946,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-qingyang/3": {
+  "lat": 30.663121,
+  "lon": 104.039173,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-qingyang/4": {
+  "lat": 30.663121,
+  "lon": 104.039173,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-dujiangyan/0": {
+  "lat": 31.001132,
+  "lon": 103.610494,
+  "source": "parent",
+  "confident": false
+ },
+ "chengdu-dujiangyan/1": {
+  "lat": 31.000817,
+  "lon": 103.610494,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-dujiangyan/2": {
+  "lat": 31.001132,
+  "lon": 103.610565,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-dujiangyan/3": {
+  "lat": 31.001059,
+  "lon": 103.608166,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chengdu-dujiangyan/4": {
+  "lat": 31.009223,
+  "lon": 103.604285,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-westlake/0": {
+  "lat": 30.260901,
+  "lon": 120.14703,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-westlake/1": {
+  "lat": 30.254202,
+  "lon": 120.141613,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-westlake/2": {
+  "lat": 30.254202,
+  "lon": 120.141613,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-westlake/3": {
+  "lat": 30.252792,
+  "lon": 120.135498,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-westlake/4": {
+  "lat": 30.231893,
+  "lon": 120.13923,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-canal/0": {
+  "lat": 30.310137,
+  "lon": 120.130386,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-canal/1": {
+  "lat": 30.310137,
+  "lon": 120.130386,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-canal/2": {
+  "lat": 30.310137,
+  "lon": 120.130386,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-canal/3": {
+  "lat": 30.310137,
+  "lon": 120.130386,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-canal/4": {
+  "lat": 30.310137,
+  "lon": 120.130386,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-lingyin/0": {
+  "lat": 30.24308,
+  "lon": 120.096672,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-lingyin/1": {
+  "lat": 30.24308,
+  "lon": 120.096672,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-lingyin/2": {
+  "lat": 30.24308,
+  "lon": 120.096672,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-lingyin/3": {
+  "lat": 30.24308,
+  "lon": 120.096672,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-lingyin/4": {
+  "lat": 30.241966,
+  "lon": 120.092765,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-hefang/0": {
+  "lat": 30.239538,
+  "lon": 120.167055,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-hefang/1": {
+  "lat": 30.244665,
+  "lon": 120.166162,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-hefang/2": {
+  "lat": 30.244665,
+  "lon": 120.166162,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-hefang/3": {
+  "lat": 30.244665,
+  "lon": 120.166162,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-hefang/4": {
+  "lat": 30.239626,
+  "lon": 120.168281,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-liangzhu/0": {
+  "lat": 30.396263,
+  "lon": 119.990115,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-liangzhu/1": {
+  "lat": 30.385224,
+  "lon": 119.986827,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-liangzhu/2": {
+  "lat": 30.395301,
+  "lon": 119.986108,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-liangzhu/3": {
+  "lat": 30.396263,
+  "lon": 119.990115,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-liangzhu/4": {
+  "lat": 30.396263,
+  "lon": 119.990115,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-qiantang/0": {
+  "lat": 30.1983,
+  "lon": 120.12661,
+  "source": "nominatim",
+  "confident": true
+ },
+ "hangzhou-qiantang/1": {
+  "lat": 30.202796,
+  "lon": 120.140383,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-qiantang/2": {
+  "lat": 30.202796,
+  "lon": 120.140383,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-qiantang/3": {
+  "lat": 30.202796,
+  "lon": 120.140383,
+  "source": "parent",
+  "confident": false
+ },
+ "hangzhou-qiantang/4": {
+  "lat": 30.202796,
+  "lon": 120.140383,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-garden/0": {
+  "lat": 31.326353,
+  "lon": 120.624712,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-garden/1": {
+  "lat": 31.325541,
+  "lon": 120.624699,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-garden/2": {
+  "lat": 31.32525,
+  "lon": 120.623569,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-garden/3": {
+  "lat": 31.325541,
+  "lon": 120.624699,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-garden/4": {
+  "lat": 31.325541,
+  "lon": 120.624699,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-shantang/0": {
+  "lat": 31.337995,
+  "lon": 120.576355,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-shantang/1": {
+  "lat": 31.337619,
+  "lon": 120.576518,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-shantang/2": {
+  "lat": 31.337995,
+  "lon": 120.576355,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-shantang/3": {
+  "lat": 31.337995,
+  "lon": 120.576355,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-shantang/4": {
+  "lat": 31.337995,
+  "lon": 120.576355,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-liuyuan/0": {
+  "lat": 31.318051,
+  "lon": 120.588509,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-liuyuan/1": {
+  "lat": 31.318051,
+  "lon": 120.588509,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-liuyuan/2": {
+  "lat": 31.317883,
+  "lon": 120.588509,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-liuyuan/3": {
+  "lat": 31.318051,
+  "lon": 120.588509,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-liuyuan/4": {
+  "lat": 31.318051,
+  "lon": 120.588218,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-hanshan/0": {
+  "lat": 31.304402,
+  "lon": 120.619223,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-hanshan/1": {
+  "lat": 31.304402,
+  "lon": 120.619223,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-hanshan/2": {
+  "lat": 31.297998,
+  "lon": 120.619223,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-hanshan/3": {
+  "lat": 31.304402,
+  "lon": 120.637048,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-hanshan/4": {
+  "lat": 31.313156,
+  "lon": 120.562728,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-panmen/0": {
+  "lat": 31.291322,
+  "lon": 120.614433,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-panmen/1": {
+  "lat": 31.291322,
+  "lon": 120.614433,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-panmen/2": {
+  "lat": 31.291322,
+  "lon": 120.614433,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-panmen/3": {
+  "lat": 31.291322,
+  "lon": 120.614433,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-panmen/4": {
+  "lat": 31.288831,
+  "lon": 120.612477,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-canglang/0": {
+  "lat": 31.296731,
+  "lon": 120.621447,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-canglang/1": {
+  "lat": 31.296731,
+  "lon": 120.621447,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-canglang/2": {
+  "lat": 31.296731,
+  "lon": 120.621447,
+  "source": "nominatim",
+  "confident": true
+ },
+ "suzhou-canglang/3": {
+  "lat": 31.296731,
+  "lon": 120.621447,
+  "source": "parent",
+  "confident": false
+ },
+ "suzhou-canglang/4": {
+  "lat": 31.296731,
+  "lon": 120.621447,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-wall/0": {
+  "lat": 32.047342,
+  "lon": 118.792206,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-wall/1": {
+  "lat": 32.050677,
+  "lon": 118.792705,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-wall/2": {
+  "lat": 32.047342,
+  "lon": 118.792206,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-wall/3": {
+  "lat": 32.047342,
+  "lon": 118.781077,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-wall/4": {
+  "lat": 32.04609,
+  "lon": 118.792206,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-qinhuai/0": {
+  "lat": 32.0371,
+  "lon": 118.770463,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-qinhuai/1": {
+  "lat": 32.0371,
+  "lon": 118.770463,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-qinhuai/2": {
+  "lat": 32.0371,
+  "lon": 118.770463,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-qinhuai/3": {
+  "lat": 32.0371,
+  "lon": 118.770463,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-qinhuai/4": {
+  "lat": 32.0371,
+  "lon": 118.770463,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-mingxiaoling/0": {
+  "lat": 32.048062,
+  "lon": 118.837975,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-mingxiaoling/1": {
+  "lat": 32.048829,
+  "lon": 118.838219,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-mingxiaoling/2": {
+  "lat": 32.050563,
+  "lon": 118.834576,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-mingxiaoling/3": {
+  "lat": 32.054681,
+  "lon": 118.83342,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-mingxiaoling/4": {
+  "lat": 32.050563,
+  "lon": 118.837975,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-linggu/0": {
+  "lat": 32.057678,
+  "lon": 118.862911,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-linggu/1": {
+  "lat": 32.057678,
+  "lon": 118.862911,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-linggu/2": {
+  "lat": 32.057678,
+  "lon": 118.862911,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-linggu/3": {
+  "lat": 32.057678,
+  "lon": 118.862911,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-linggu/4": {
+  "lat": 32.057678,
+  "lon": 118.862911,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-yihe/0": {
+  "lat": 32.067352,
+  "lon": 118.763948,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-yihe/1": {
+  "lat": 32.067352,
+  "lon": 118.763948,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-yihe/2": {
+  "lat": 32.067352,
+  "lon": 118.763948,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-yihe/3": {
+  "lat": 32.067352,
+  "lon": 118.763948,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-yihe/4": {
+  "lat": 32.067352,
+  "lon": 118.763948,
+  "source": "parent",
+  "confident": false
+ },
+ "nanjing-chaotiangong/0": {
+  "lat": 32.035231,
+  "lon": 118.769113,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-chaotiangong/1": {
+  "lat": 32.035689,
+  "lon": 118.769397,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-chaotiangong/2": {
+  "lat": 32.036136,
+  "lon": 118.769755,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-chaotiangong/3": {
+  "lat": 32.0371,
+  "lon": 118.770463,
+  "source": "nominatim",
+  "confident": true
+ },
+ "nanjing-chaotiangong/4": {
+  "lat": 32.037467,
+  "lon": 118.770733,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guilin-river/0": {
+  "lat": 25.270073,
+  "lon": 110.29151,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guilin-river/1": {
+  "lat": 25.281637,
+  "lon": 110.29446,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-river/2": {
+  "lat": 25.277821,
+  "lon": 110.283974,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guilin-river/3": {
+  "lat": 25.281637,
+  "lon": 110.29446,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guilin-river/4": {
+  "lat": 25.285052,
+  "lon": 110.294645,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guilin-yangshuo/0": {
+  "lat": 24.778173,
+  "lon": 110.490461,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-yangshuo/1": {
+  "lat": 24.7782,
+  "lon": 110.49056,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guilin-yangshuo/2": {
+  "lat": 24.778173,
+  "lon": 110.490461,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-yangshuo/3": {
+  "lat": 24.778173,
+  "lon": 110.490461,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-yangshuo/4": {
+  "lat": 24.778173,
+  "lon": 110.490461,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-wangcheng/0": {
+  "lat": 25.282782,
+  "lon": 110.294241,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guilin-wangcheng/1": {
+  "lat": 25.282782,
+  "lon": 110.294241,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-wangcheng/2": {
+  "lat": 25.282782,
+  "lon": 110.294241,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-wangcheng/3": {
+  "lat": 25.282782,
+  "lon": 110.294241,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-wangcheng/4": {
+  "lat": 25.282782,
+  "lon": 110.294241,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-lingqu/0": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-lingqu/1": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-lingqu/2": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-lingqu/3": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-lingqu/4": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-daxu/0": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-daxu/1": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-daxu/2": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-daxu/3": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-daxu/4": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-gongcheng/0": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-gongcheng/1": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-gongcheng/2": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-gongcheng/3": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "guilin-gongcheng/4": {
+  "lat": 25.274,
+  "lon": 110.29,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-hill/0": {
+  "lat": 29.560108,
+  "lon": 106.573367,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-hill/1": {
+  "lat": 29.560108,
+  "lon": 106.573367,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-hill/2": {
+  "lat": 29.554126,
+  "lon": 106.568959,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chongqing-hill/3": {
+  "lat": 29.560108,
+  "lon": 106.573367,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chongqing-hill/4": {
+  "lat": 29.565074,
+  "lon": 106.575343,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chongqing-ciqikou/0": {
+  "lat": 29.584297,
+  "lon": 106.447791,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-ciqikou/1": {
+  "lat": 29.584297,
+  "lon": 106.447791,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-ciqikou/2": {
+  "lat": 29.584297,
+  "lon": 106.447791,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chongqing-ciqikou/3": {
+  "lat": 29.584297,
+  "lon": 106.447791,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-ciqikou/4": {
+  "lat": 29.584297,
+  "lon": 106.447791,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-dazu/0": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-dazu/1": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-dazu/2": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-dazu/3": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-dazu/4": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-diaoyucheng/0": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-diaoyucheng/1": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-diaoyucheng/2": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-diaoyucheng/3": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-diaoyucheng/4": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-huguang/0": {
+  "lat": 29.53232,
+  "lon": 106.930203,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-huguang/1": {
+  "lat": 29.53232,
+  "lon": 106.930203,
+  "source": "nominatim",
+  "confident": true
+ },
+ "chongqing-huguang/2": {
+  "lat": 29.53232,
+  "lon": 106.930203,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-huguang/3": {
+  "lat": 29.53232,
+  "lon": 106.930203,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-huguang/4": {
+  "lat": 29.53232,
+  "lon": 106.930203,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-baidicheng/0": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-baidicheng/1": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-baidicheng/2": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-baidicheng/3": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "chongqing-baidicheng/4": {
+  "lat": 29.563,
+  "lon": 106.551,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-xiguan/0": {
+  "lat": 23.117503,
+  "lon": 113.239322,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-xiguan/1": {
+  "lat": 23.117503,
+  "lon": 113.239322,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-xiguan/2": {
+  "lat": 23.117503,
+  "lon": 113.232901,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-xiguan/3": {
+  "lat": 23.117503,
+  "lon": 113.239322,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-xiguan/4": {
+  "lat": 23.10947,
+  "lon": 113.239322,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-yuexiu/0": {
+  "lat": 23.140603,
+  "lon": 113.260276,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-yuexiu/1": {
+  "lat": 23.14069,
+  "lon": 113.257504,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-yuexiu/2": {
+  "lat": 23.140603,
+  "lon": 113.259326,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-yuexiu/3": {
+  "lat": 23.135592,
+  "lon": 113.259326,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-yuexiu/4": {
+  "lat": 23.140603,
+  "lon": 113.259326,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-chen-clan/0": {
+  "lat": 23.129,
+  "lon": 113.264,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-chen-clan/1": {
+  "lat": 23.129,
+  "lon": 113.264,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-chen-clan/2": {
+  "lat": 23.129,
+  "lon": 113.264,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-chen-clan/3": {
+  "lat": 23.129,
+  "lon": 113.264,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-chen-clan/4": {
+  "lat": 23.129,
+  "lon": 113.264,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-twin-temples/0": {
+  "lat": 23.132351,
+  "lon": 113.251113,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-twin-temples/1": {
+  "lat": 23.132351,
+  "lon": 113.251113,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-twin-temples/2": {
+  "lat": 23.132351,
+  "lon": 113.251113,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-twin-temples/3": {
+  "lat": 23.132351,
+  "lon": 113.251113,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-twin-temples/4": {
+  "lat": 23.132351,
+  "lon": 113.251113,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-nanyue-beijinglu/0": {
+  "lat": 23.140693,
+  "lon": 113.255626,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-nanyue-beijinglu/1": {
+  "lat": 23.140693,
+  "lon": 113.255626,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-nanyue-beijinglu/2": {
+  "lat": 23.140693,
+  "lon": 113.255626,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-nanyue-beijinglu/3": {
+  "lat": 23.140693,
+  "lon": 113.255626,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-nanyue-beijinglu/4": {
+  "lat": 23.140693,
+  "lon": 113.255626,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-shishi-yanjiang/0": {
+  "lat": 23.117397,
+  "lon": 113.254726,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-shishi-yanjiang/1": {
+  "lat": 23.117397,
+  "lon": 113.254726,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-shishi-yanjiang/2": {
+  "lat": 23.117397,
+  "lon": 113.254726,
+  "source": "parent",
+  "confident": false
+ },
+ "guangzhou-shishi-yanjiang/3": {
+  "lat": 23.112143,
+  "lon": 113.251552,
+  "source": "nominatim",
+  "confident": true
+ },
+ "guangzhou-shishi-yanjiang/4": {
+  "lat": 23.117397,
+  "lon": 113.254726,
+  "source": "parent",
+  "confident": false
+ }
+}

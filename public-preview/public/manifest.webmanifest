@@ -1,6 +1,6 @@
 {
-  "name": "中国耳游",
-  "short_name": "中国耳游",
+  "name": "山河听路",
+  "short_name": "山河听路",
   "description": "中国版城市音频导览原型，先从山西开始。",
   "start_url": "/?city=datong&route=yungang&stop=0&tab=script",
   "scope": "/",

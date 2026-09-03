@@ -30,3 +30,8 @@ desktop.ini
 
 # edge-tts sample venv
 .venv-tts/
+
+# geo/image fetch caches (rebuilt by scripts/fetch-geo-layout.mjs / fetch-stop-images.mjs)
+data/.geo-cache.json
+data/.img-cache.json
+.venv-img/

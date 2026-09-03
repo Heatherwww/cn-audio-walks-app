@@ -275,7 +275,7 @@ function checkDataCoverage(api) {
     });
   });
   const libraryPackage = api.buildLibraryProductionPackage();
-  assert(libraryPackage.includes("中国耳游音频制作清单"), "Library production package missing title");
+  assert(libraryPackage.includes("山河听路音频制作清单"), "Library production package missing title");
   assert(libraryPackage.includes("完整路线脚本"), "Library production package missing full scripts section");
   assert(libraryPackage.includes(`真实音频样例：${expectedAudioAssets} 个资产 / ${audioRouteIds.length} 条路线`), "Library production package missing real-audio asset summary");
   assert(libraryPackage.includes("云冈石窟半日线"), "Library production package missing Yungang route");
@@ -392,7 +392,7 @@ function checkReviewMode() {
   assert(reviewSummary.every((item) => item.ok), "Yungang route quality summary should pass every automated metric");
 
   api.downloadLibraryProductionPackage();
-  assert(createdLinks.some((link) => link.download === "中国耳游-全库音频制作包-20260824-v01.txt"), "Full-library production package download was not triggered");
+  assert(createdLinks.some((link) => link.download === "山河听路-全库音频制作包-20260824-v01.txt"), "Full-library production package download was not triggered");
 
   api.toggleReviewCheck("audio");
   assert(api.state.reviewChecks.has("audio"), "Review checklist toggle did not update state");
