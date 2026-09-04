@@ -316,7 +316,8 @@ function checkRenderedDeepLink() {
 function checkInteractionFlow() {
   const { api, appElement } = createApp();
   assert(api.state.view === "cities", "Default view should be the city picker home");
-  includes(appElement.innerHTML, "选择目的地", "Home view missing city picker label");
+  includes(appElement.innerHTML, "山西", "Home view missing province group label");
+  includes(appElement.innerHTML, "home-search", "Home view missing search box");
   includes(appElement.innerHTML, "广州", "Home view missing Guangzhou city tile");
 
   api.setCity("guangzhou");

@@ -4,11 +4,41 @@
     <view class="brand-sub">先选城市，再选一条路线，跟着地图一站一站听</view>
   </view>
 </view>
-<view class="section-label">选择目的地 · {{cities.length}} 个城市</view>
-<view class="city-grid">
-  <view wx:for="{{cities}}" wx:key="id" class="card city-tile" data-id="{{item.id}}" bindtap="openCity">
-    <view class="city-name">{{item.name}}</view>
-    <view class="city-meta">{{item.subtitle}}</view>
-    <view class="city-stats">{{item.routeCount}} 条路线 · {{item.stopCount}} 个点位</view>
-  </view>
+
+<view class="search-wrap">
+  <input class="search-input" type="text" placeholder="搜索城市或景点，比如「云冈」「西湖」" value="{{query}}" bindinput="onSearch" confirm-type="search" />
+  <view wx:if="{{query}}" class="search-clear" bindtap="clearSearch">×</view>
 </view>
+
+<block wx:if="{{searching}}">
+  <view class="section-label">搜索「{{query}}」 · {{resultCities.length}} 个城市 · {{resultRoutes.length}} 条路线</view>
+  <view class="city-grid" wx:if="{{resultCities.length}}">
+    <view wx:for="{{resultCities}}" wx:key="id" class="card city-tile" data-id="{{item.id}}" bindtap="openCity">
+      <view class="city-name">{{item.name}}</view>
+      <view class="city-meta">{{item.province}} · {{item.subtitle}}</view>
+      <view class="city-stats">{{item.routeCount}} 条路线 · {{item.stopCount}} 个点位</view>
+    </view>
+  </view>
+  <view class="search-route card" wx:for="{{resultRoutes}}" wx:key="id" data-id="{{item.id}}" bindtap="openRoute">
+    <view class="search-route-top">
+      <text class="search-route-title">{{item.title}}</text>
+      <text class="search-route-city">{{item.cityName}}</text>
+    </view>
+    <view class="search-route-theme">{{item.theme}}</view>
+    <view class="search-route-path">{{item.path}}</view>
+  </view>
+  <view class="search-empty" wx:if="{{!resultCities.length && !resultRoutes.length}}">没有找到「{{query}}」相关的城市或景点，换个词试试。</view>
+</block>
+
+<block wx:else>
+  <block wx:for="{{provinces}}" wx:key="name">
+    <view class="section-label">{{item.name}} · {{item.cities.length}} 个城市</view>
+    <view class="city-grid">
+      <view wx:for="{{item.cities}}" wx:for-item="city" wx:key="id" class="card city-tile" data-id="{{city.id}}" bindtap="openCity">
+        <view class="city-name">{{city.name}}</view>
+        <view class="city-meta">{{city.subtitle}}</view>
+        <view class="city-stats">{{city.routeCount}} 条路线 · {{city.stopCount}} 个点位</view>
+      </view>
+    </view>
+  </block>
+</block>

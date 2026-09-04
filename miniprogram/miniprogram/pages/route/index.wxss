@@ -242,3 +242,13 @@
 .next-btn {
   font-size: 30rpx;
 }
+
+.map-reset-btn {
+  display: inline-block;
+  margin: 12rpx 30rpx 0;
+  padding: 10rpx 28rpx;
+  border-radius: 999rpx;
+  background: #16211f;
+  color: #f4f1e9;
+  font-size: 24rpx;
+}

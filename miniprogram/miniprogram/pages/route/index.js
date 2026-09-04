@@ -31,6 +31,7 @@ Page({
     const route = store.routes.find((item) => item.id === options.route) || store.routes[0];
     wx.setNavigationBarTitle({ title: route.title });
     this.setData({ route, detailReady: false });
+    this.mapView = { scale: 1, ox: 0, oy: 0 };
     this.narration = wx.createInnerAudioContext();
     this.narration.onTimeUpdate(() => this.onTick());
     this.narration.onEnded(() => this.onEnded());
@@ -461,6 +462,9 @@ Page({
     const dpr = this.canvasDpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, this.canvasCssWidth, this.canvasCssHeight);
+    const mv = this.mapView || { scale: 1, ox: 0, oy: 0 };
+    ctx.translate(mv.ox, mv.oy);
+    ctx.scale(mv.scale, mv.scale);
 
     const layout = this.data.detail && this.data.detail.layout;
     if (layout && layout.features) this.drawLayoutScene(ctx, layout);
@@ -481,6 +485,10 @@ Page({
       if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x + jx, y + jy);
     });
     ctx.stroke();
+
+    // collision registries for label placement (intro point + stop markers)
+    const labelRects = [];
+    const markers = [];
 
     // intro point beside stop 1 (perpendicular to the first leg, like the web
     // map) so it never sits on top of point 1
@@ -505,8 +513,37 @@ Page({
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.fillText("起", ix, iy);
+    markers.push({ x: ix, y: iy, r: 22 });
 
-    // stop points
+    // stop points (labels placed with collision avoidance: right/left/top/bottom)
+    const hitsAny = (rect) =>
+      labelRects.some((p) => !(rect.x1 < p.x0 || rect.x0 > p.x1 || rect.y1 < p.y0 || rect.y0 > p.y1)) ||
+      markers.some((m) => !(rect.x1 < m.x - m.r || rect.x0 > m.x + m.r || rect.y1 < m.y - m.r || rect.y0 > m.y + m.r));
+    const placeLabel = (x, y, title) => {
+      ctx.font = "11px sans-serif";
+      const w = ctx.measureText(title).width;
+      const h = 14;
+      const candidates = [
+        { x: x + 26, y: y + 4, align: "left", rect: { x0: x + 24, y0: y - 6, x1: x + 24 + w, y1: y + 8 } },
+        { x: x - 26, y: y + 4, align: "right", rect: { x0: x - 24 - w, y0: y - 6, x1: x - 24, y1: y + 8 } },
+        { x, y: y - 28, align: "center", rect: { x0: x - w / 2, y0: y - 40, x1: x + w / 2, y1: y - 26 } },
+        { x, y: y + 36, align: "center", rect: { x0: x - w / 2, y0: y + 26, x1: x + w / 2, y1: y + 40 } }
+      ];
+      for (const c of candidates) {
+        if (!hitsAny(c.rect)) {
+          labelRects.push(c.rect);
+          ctx.textAlign = c.align;
+          ctx.textBaseline = "alphabetic";
+          ctx.lineWidth = 3;
+          ctx.strokeStyle = "rgba(255,250,238,0.92)";
+          ctx.lineJoin = "round";
+          ctx.strokeText(title, c.x, c.y);
+          ctx.fillStyle = "#33413d";
+          ctx.fillText(title, c.x, c.y);
+          return;
+        }
+      }
+    };
     this.stopPoints = route.stops.map((stop, i) => {
       const pt = this.pointAt(i);
       const [x, y] = this.toCanvas(pt[0], pt[1]);
@@ -520,10 +557,11 @@ Page({
       ctx.stroke();
       ctx.fillStyle = "#16211f";
       ctx.font = "bold 16px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
       ctx.fillText(String(i + 1), x, y);
-      ctx.font = "11px sans-serif";
-      ctx.fillStyle = "#33413d";
-      ctx.fillText(stop.title, x, y + 34);
+      placeLabel(x, y, stop.title);
+      markers.push({ x, y, r: 24 });
       return { x, y };
     });
 
@@ -546,9 +584,12 @@ Page({
 
   onMapTap(event) {
     const touch = event.touches ? event.touches[0] : event.detail;
-    const x = touch.x != null ? touch.x : touch.clientX;
-    const y = touch.y != null ? touch.y : touch.clientY;
+    let x = touch.x != null ? touch.x : touch.clientX;
+    let y = touch.y != null ? touch.y : touch.clientY;
     if (x == null) return;
+    const mv = this.mapView || { scale: 1, ox: 0, oy: 0 };
+    x = (x - mv.ox) / mv.scale;
+    y = (y - mv.oy) / mv.scale;
     const hit = (p, r) => Math.hypot(p.x - x, p.y - y) <= r;
     if (this.introPoint && hit(this.introPoint, 30)) {
       this.playIntro();
@@ -556,6 +597,59 @@ Page({
     }
     const index = (this.stopPoints || []).findIndex((p) => hit(p, 32));
     if (index >= 0) this.selectStopAndPlay(index);
+  },
+
+  clampMapView() {
+    const mv = this.mapView;
+    const w = this.canvasCssWidth || 1;
+    const h = this.canvasCssHeight || 1;
+    mv.scale = Math.max(1, Math.min(5, mv.scale));
+    mv.ox = Math.min(0, Math.max(w * (1 - mv.scale), mv.ox));
+    mv.oy = Math.min(0, Math.max(h * (1 - mv.scale), mv.oy));
+    if (mv.scale === 1) { mv.ox = 0; mv.oy = 0; }
+    const zoomed = mv.scale > 1.02;
+    if (zoomed !== this.data.mapZoomed) this.setData({ mapZoomed: zoomed });
+  },
+
+  resetMapView() {
+    this.mapView = { scale: 1, ox: 0, oy: 0 };
+    this.setData({ mapZoomed: false });
+    this.renderMapCanvas();
+  },
+
+  onMapTouchStart(event) {
+    const ts = event.touches.map((t) => ({ x: t.x, y: t.y }));
+    this._mapTouches = ts;
+    if (ts.length === 2) {
+      this._pinchDist = Math.hypot(ts[0].x - ts[1].x, ts[0].y - ts[1].y);
+      this._pinchScale = this.mapView.scale;
+    }
+  },
+
+  onMapTouchMove(event) {
+    const mv = this.mapView;
+    const ts = event.touches;
+    if (ts.length === 2 && this._pinchDist) {
+      const d = Math.hypot(ts[0].x - ts[1].x, ts[0].y - ts[1].y);
+      if (d > 0) {
+        mv.scale = this._pinchScale * (d / this._pinchDist);
+        this.clampMapView();
+        this.renderMapCanvas();
+      }
+      return;
+    }
+    if (ts.length === 1 && mv.scale > 1 && this._mapTouches && this._mapTouches.length === 1) {
+      mv.ox += ts[0].x - this._mapTouches[0].x;
+      mv.oy += ts[0].y - this._mapTouches[0].y;
+      this.clampMapView();
+      this.renderMapCanvas();
+      this._mapTouches = [{ x: ts[0].x, y: ts[0].y }];
+    }
+  },
+
+  onMapTouchEnd() {
+    this._mapTouches = null;
+    this._pinchDist = null;
   },
 
   audioUrl(asset) {

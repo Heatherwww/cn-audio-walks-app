@@ -25,3 +25,66 @@
   font-size: 22rpx;
   font-weight: 700;
 }
+
+.search-wrap {
+  position: relative;
+  margin: 8rpx 30rpx 24rpx;
+}
+
+.search-input {
+  background: #fff;
+  border: 1rpx solid rgba(22, 33, 31, 0.16);
+  border-radius: 999rpx;
+  padding: 16rpx 70rpx 16rpx 32rpx;
+  font-size: 28rpx;
+}
+
+.search-clear {
+  position: absolute;
+  right: 24rpx;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40rpx;
+  color: rgba(22, 33, 31, 0.4);
+  padding: 0 12rpx;
+}
+
+.search-route {
+  margin: 0 30rpx 20rpx;
+  display: grid;
+  gap: 6rpx;
+}
+
+.search-route-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-route-title {
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.search-route-city {
+  font-size: 22rpx;
+  color: #1f6f64;
+  font-weight: 700;
+}
+
+.search-route-theme {
+  font-size: 24rpx;
+  color: #33413d;
+}
+
+.search-route-path {
+  font-size: 22rpx;
+  color: rgba(22, 33, 31, 0.55);
+}
+
+.search-empty {
+  padding: 60rpx 30rpx;
+  text-align: center;
+  color: rgba(22, 33, 31, 0.55);
+  font-size: 26rpx;
+}

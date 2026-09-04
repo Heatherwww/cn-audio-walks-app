@@ -7,7 +7,8 @@
 
 <view class="map-hint">点击地图上的编号点直接播放该站讲解，点击「起」点听路线开场。{{route.mapNote}}</view>
 
-<canvas type="2d" id="routeMap" class="route-map" style="height: {{mapHeight}}px" bindtap="onMapTap"></canvas>
+<canvas type="2d" id="routeMap" class="route-map" style="height: {{mapHeight}}px" bindtap="onMapTap" bindtouchstart="onMapTouchStart" bindtouchmove="onMapTouchMove" bindtouchend="onMapTouchEnd" bindtouchcancel="onMapTouchEnd"></canvas>
+<view wx:if="{{mapZoomed}}" class="map-reset-btn" bindtap="resetMapView">复位地图</view>
 
 <view class="guide card" wx:if="{{route}}">
   <view class="guide-status">
