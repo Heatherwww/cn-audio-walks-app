@@ -691,9 +691,16 @@ async function buildLayout(geo) {
 // start/end 里的泛名不用作锚点候选 (名称校验难过且命中也无意义)
 const SE_BLACKLIST = /(入口|出口|序厅|展厅|大厅|花园|回望|高台|岸边|水岸|牌坊|照壁|瓮城|村口|对面|广场|平台|顶层|佛坛|城根|院内)/;
 
+// nominatim/wiki 都拿不到可信命中时的手工锚点 (逐一人工核实过)
+const MANUAL_ANCHORS = {
+  "datong-wall": { lat: 40.0865, lon: 113.2965, label: "大同古城墙中心（手工锚点）" },
+  "guxiancheng": { lat: 37.7268545, lon: 112.4726231, label: "太原古县城（nominatim tourism=attraction）" }
+};
+
 // 路线主景点锚点: 候选 = title 去修饰(含「X到Y」拆分) + start/end + 城市名+核心词
 // nominatim 为主; wiki 熔断期间自动跳过。命中需过名称匹配 + 距离校验
 async function geocodeAnchor(route) {
+  if (MANUAL_ANCHORS[route.id]) return { ...MANUAL_ANCHORS[route.id], core: route.title, source: 'manual' };
   const cityName = route.cityName;
   const titleCores = [];
   for (const part of route.title.split(/到|至|与/)) {

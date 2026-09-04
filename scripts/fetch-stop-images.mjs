@@ -176,6 +176,30 @@ const ROUTE_CORE_OVERRIDES = {
 
 // 手工定点修正表：键 "<routeId>/<stopIndex>" → 可信 Commons 文件（自动解析确定性错配时使用）
 const STOP_OVERRIDES = {
+  'beijing-temple-of-heaven/1': 'File:圜丘坛北望皇穹宇和祈年殿.jpg',      // zh「圜丘坛」词条配图是首尔圜丘坛
+  'suzhou-canglang/2': 'File:沧浪亭·苏州·全景.jpg',                      // 自动解析命中五百名贤像人物拓片
+  'haizhou-guandi/0': 'File:20260504 Haizhou Emperor Guan Temple 01.jpg', // 自动解析命中曲阜寿丘南门
+  'fucheng-walk/4': 'File:太原文庙.jpg',                                 // zh「太原文庙」词条配图误用曲阜孔庙
+  'guilin-gongcheng/1': 'File:Gongcheng Wenmiao 2012.09.29 16-04-57.jpg', // 同上误用曲阜孔庙大成殿
+  'guilin-gongcheng/3': 'File:Gongcheng Wumiao 2012.09.29 16-59-38.jpg',  // 武庙误用恭城文庙照片
+  'hangzhou-qiantang/0': 'File:Liuhe Pagoda in Hangzhou.jpg',             // zh「六和塔」词条配图是1936集体婚礼照
+  'nanjing-wall/0': 'File:南京明城墙-台城段 - panoramio.jpg',              // zh「南京城墙」词条配图是明代地图
+  'nanjing-wall/2': 'File:南京鸡鸣寺.jpg',                                // 同上，路线兜底命中地图
+  'nanjing-wall/3': 'File:南京长江路江苏省美术馆 - panoramio.jpg',          // 同上
+  'guangwu-great-wall/4': 'File:广武长城月亮门2.jpg',                      // 月亮门实景
+  'beijing-forbidden-city/1': 'File:北京故宫太和殿.jpg',                    // 太和殿广场自动兜底成神武门照片，建筑不符
+  'chongqing-dazu/2': 'File:宝顶山千手观音.JPG',                            // 千手观音本尊（2006 摄），原为 route 级大佛湾其他龛像
+};
+
+// 手工路线级修正表：routeId → 可信 Commons 文件（该路线自动解析只能到 city 级且确有实景图时）
+const ROUTE_FILE_OVERRIDES = {
+  'shahukou-west': 'File:Greatwall Shahukou Datong Shanxi.jpg',
+  'guangwu-great-wall': 'File:Guangwu Great Wall 2014-03-26.jpg',
+};
+
+// 城市代表图修正表：cityId → 备用词条（城市词条 pageimage 被站点图过滤规则拦掉时，改用代表景观词条）
+const CITY_IMAGE_OVERRIDES = {
+  jinzhong: ['平遥古城', '榆次老城'], // 晋中市词条配图为晋中站站台，被 STATION_IMG_RE 拦截
 };
 
 // 纯通用词：这些名称单独做精确词条查询容易命中泛概念/他地条目，禁止走精确词条通道
@@ -200,7 +224,7 @@ const ROUTE_MODS = [
 ];
 
 // 点位名尾部位置/部分词（剥离后得到母景点候选）
-const STRIP_SUFFIX = /(观景平台|观景台|观景处|远望点|回望点|遗址博物馆|博物馆入口|公园望塔|望塔|展厅|展柜|陈列区|展区|前广场|广场远望|入口广场|入口|出口|外侧|内侧|下城|城外|中轴|立面|门面|屋脊|塔基|台基|基址区|基址|视点|桥头|桥边|桥上|岸边|湖边|街口|巷口|路口|坡道|环岛|高台|月台|楼底|塔下|塔前|门前|殿前|寺前|村口|北口|南口|东口|西口|北缘|南缘|远望|回望|俯瞰|仰视|远眺|望江|平台|步道|山门|牌坊|大悲殿|大雄宝殿|大成殿|天王殿|胜境|文物|造像群|金饰|远眺|岸|边|旁|侧|段|区|前|后|下|上|内|外)$/;
+const STRIP_SUFFIX = /(观景平台|观景台|观景处|远望点|回望点|遗址博物馆|博物馆入口|公园望塔|望塔|展厅|展柜|陈列区|展区|前广场|广场远望|入口广场|入口|出口|外侧|内侧|下城|城外|中轴|立面|门面|屋脊|塔基|台基|基址区|基址|视点|桥头|桥边|桥上|岸边|湖边|街口|巷口|路口|坡道|环岛|高台|月台|楼底|塔下|塔前|门前|殿前|寺前|村口|北口|南口|东口|西口|北缘|南缘|远望|回望|俯瞰|仰视|远眺|望江|平台|步道|山门|牌坊|大悲殿|大雄宝殿|大成殿|天王殿|胜境|文物|造像群|金饰|黄墙|远眺|岸|边|旁|侧|段|区|前|后|下|上|内|外)$/;
 
 // ---------------------------------------------------------------------------
 // 基础工具
@@ -323,7 +347,7 @@ function titleRelevant(pageTitle, coreNorm) {
 }
 
 const IMG_FILE_RE = /\.(jpe?g|png)$/i;
-const BAD_FILE_RE = /(locator|location[ _-]?map|map[ _-]?of|logo|seal|flag[ _-]?of|coat[ _-]?of[ _-]?arms|plan[ _-]?of|icon|satellite|model[ _-]of|wedding|婚礼)/i;
+const BAD_FILE_RE = /(locator|location[ _-]?map|map[ _-]?of|logo|seal|flag[ _-]?of|coat[ _-]?of[ _-]?arms|plan[ _-]?of|icon|satellite|model[ _-]of|wedding|婚礼|婚禮)/i;
 // 景点导览配图永远不该是地铁/火车站台：此类文件名一律判为不可用配图
 const STATION_IMG_RE = /(platform|subway|metro|[ _-]station([ _(-]|$)|站台|站厅|地铁|火车站|高铁站|城铁站|站前广场)/i;
 
@@ -484,14 +508,14 @@ async function resolveArticleImage(page, source) {
   };
 }
 
-/** 精确词条：重定向命中直接接受；非重定向要求核心名 ≥4 字且非通用词 */
+/** 精确词条（仅路线级使用，路线核心名是人工/启发式的专名）：重定向命中直接接受；非重定向要求核心名 ≥3 字且非通用词 */
 async function tryExact(core, source) {
   const coreNorm = normalize(core);
   if (GENERIC.has(coreNorm)) return null;
   const page = await zhQueryPage(core);
   if (!page || page.disambig || !page.pageimage) return null;
   if (page.redirected) return resolveArticleImage(page, source);
-  if (coreNorm.length >= 4) return resolveArticleImage(page, source);
+  if (coreNorm.length >= 3) return resolveArticleImage(page, source);
   return null;
 }
 
@@ -554,9 +578,6 @@ async function tryCommons(core, routeCore, route, source, spend = () => {}) {
   if (GENERIC.has(coreNorm)) return { result: null }; // 通用词搜 Commons 只会得到无关图，直接跳过
   const queries = [];
   if (routeNorm && routeNorm !== coreNorm) queries.push(`${core} ${routeCore}`);
-  // 组合查询要求页面同时含两个词，中文命名的文件往往没有城市名 → 独特名（≥5字）裸名兜底优先于城市组合
-  // （「北门瓮城」这类 4 字通名裸搜会命中他地同名结构，如白城台古城，故须 ≥5）
-  if (coreNorm.length >= 5) queries.push(core);
   queries.push(`${core} ${route.cityName}`);
   for (const q of queries.slice(0, 2)) {
     spend(1);
@@ -610,6 +631,17 @@ async function resolveByCores(cores, route, routeCore, source, budget = { common
 
 async function resolveRoute(route, cache) {
   if (cache.has(route.id)) return cache.get(route.id);
+  // 手工路线级修正优先（自动解析在该路线上已验证只能得到弱结果）
+  const ovFile = ROUTE_FILE_OVERRIDES[route.id];
+  if (ovFile) {
+    const info = await fileInfo(ovFile);
+    if (info?.thumb) {
+      const r = { name: ovFile.replace(/^File:/i, ''), thumbUrl: info.thumb, artist: info.artist, license: info.license, match: 'route' };
+      cache.set(route.id, r);
+      return r;
+    }
+    console.log(`[warn] ${route.id} 路线覆盖文件不可用: ${ovFile}，回退自动解析`);
+  }
   const failMark = netStats.failed;
   const cores = routeCandidates(route);
   const r = await resolveByCores(cores, route, cores[0] || route.title, 'route');
@@ -621,9 +653,11 @@ async function resolveCity(route, cache) {
   if (cache.has(route.cityId)) return cache.get(route.cityId);
   const failMark = netStats.failed;
   let result = null;
-  for (const title of [route.cityName + '市', route.cityName]) {
+  const titles = [...(CITY_IMAGE_OVERRIDES[route.cityId] || []), route.cityName + '市', route.cityName];
+  for (const title of titles) {
     const page = await zhQueryPage(title);
-    if (page && !page.disambig && page.pageimage && normalize(page.title).includes(normalize(route.cityName))) {
+    const isOverride = (CITY_IMAGE_OVERRIDES[route.cityId] || []).includes(title);
+    if (page && !page.disambig && page.pageimage && (isOverride || normalize(page.title).includes(normalize(route.cityName)))) {
       result = await resolveArticleImage(page, 'city');
       break;
     }
@@ -824,4 +858,10 @@ async function main() {
   console.log(`JSON 累计条目: ${Object.keys(entries).length}`);
   if (missing.length) {
     console.log(`缺失 ${missing.length} 个:`);
-    missing.forEach(m => console.log('  - 
+    missing.forEach(m => console.log('  - ' + m));
+  } else {
+    console.log('缺失: 0');
+  }
+}
+
+main().catch(e => { console.error(e); process.exit(1); });
