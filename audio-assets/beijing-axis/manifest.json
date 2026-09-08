@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T17:05:39.685Z",
+  "generatedAt": "2026-09-04T11:31:23.717Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "beijing",
   "cityName": "北京",
@@ -25,9 +25,9 @@
       "file": "beijing-axis/stop-01.mp3",
       "src": "audio-assets/beijing-axis/stop-01.mp3",
       "transcript": "beijing-axis/stop-01.txt",
-      "plannedSeconds": 390.8,
-      "durationSeconds": 391,
-      "sizeBytes": 4690799
+      "plannedSeconds": 389.29999999999995,
+      "durationSeconds": 389,
+      "sizeBytes": 4672618
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "beijing-axis/stop-02.mp3",
       "src": "audio-assets/beijing-axis/stop-02.mp3",
       "transcript": "beijing-axis/stop-02.txt",
-      "plannedSeconds": 400.79999999999995,
-      "durationSeconds": 401,
-      "sizeBytes": 4810858
+      "plannedSeconds": 402.7999999999999,
+      "durationSeconds": 403,
+      "sizeBytes": 4834682
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "beijing-axis/stop-03.mp3",
       "src": "audio-assets/beijing-axis/stop-03.mp3",
       "transcript": "beijing-axis/stop-03.txt",
-      "plannedSeconds": 387.55,
-      "durationSeconds": 388,
-      "sizeBytes": 4651616
+      "plannedSeconds": 384.3,
+      "durationSeconds": 384,
+      "sizeBytes": 4612746
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "beijing-axis/stop-04.mp3",
       "src": "audio-assets/beijing-axis/stop-04.mp3",
       "transcript": "beijing-axis/stop-04.txt",
-      "plannedSeconds": 392.54999999999995,
-      "durationSeconds": 393,
-      "sizeBytes": 4711802
+      "plannedSeconds": 392.04999999999995,
+      "durationSeconds": 392,
+      "sizeBytes": 4705846
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "beijing-axis/stop-05.mp3",
       "src": "audio-assets/beijing-axis/stop-05.mp3",
       "transcript": "beijing-axis/stop-05.txt",
-      "plannedSeconds": 403.7999999999999,
-      "durationSeconds": 404,
-      "sizeBytes": 4846594
+      "plannedSeconds": 402.7999999999999,
+      "durationSeconds": 403,
+      "sizeBytes": 4834682
     }
   ]
 }

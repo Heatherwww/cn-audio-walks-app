@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T20:23:29.322Z",
+  "generatedAt": "2026-09-04T12:39:08.176Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -25,9 +25,9 @@
       "file": "suzhou-canglang/stop-01.mp3",
       "src": "audio-assets/suzhou-canglang/stop-01.mp3",
       "transcript": "suzhou-canglang/stop-01.txt",
-      "plannedSeconds": 368.04999999999995,
-      "durationSeconds": 368,
-      "sizeBytes": 4417768
+      "plannedSeconds": 365.8,
+      "durationSeconds": 366,
+      "sizeBytes": 4390809
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "suzhou-canglang/stop-02.mp3",
       "src": "audio-assets/suzhou-canglang/stop-02.mp3",
       "transcript": "suzhou-canglang/stop-02.txt",
-      "plannedSeconds": 364.8,
-      "durationSeconds": 365,
-      "sizeBytes": 4378584
+      "plannedSeconds": 370.29999999999995,
+      "durationSeconds": 370,
+      "sizeBytes": 4444726
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "suzhou-canglang/stop-03.mp3",
       "src": "audio-assets/suzhou-canglang/stop-03.mp3",
       "transcript": "suzhou-canglang/stop-03.txt",
-      "plannedSeconds": 364.55,
-      "durationSeconds": 365,
-      "sizeBytes": 4375763
+      "plannedSeconds": 366.29999999999995,
+      "durationSeconds": 366,
+      "sizeBytes": 4396765
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "suzhou-canglang/stop-04.mp3",
       "src": "audio-assets/suzhou-canglang/stop-04.mp3",
       "transcript": "suzhou-canglang/stop-04.txt",
-      "plannedSeconds": 368.04999999999995,
-      "durationSeconds": 368,
-      "sizeBytes": 4417768
+      "plannedSeconds": 371.3,
+      "durationSeconds": 371,
+      "sizeBytes": 4456638
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "suzhou-canglang/stop-05.mp3",
       "src": "audio-assets/suzhou-canglang/stop-05.mp3",
       "transcript": "suzhou-canglang/stop-05.txt",
-      "plannedSeconds": 374.8,
-      "durationSeconds": 375,
-      "sizeBytes": 4498643
+      "plannedSeconds": 368.7999999999999,
+      "durationSeconds": 369,
+      "sizeBytes": 4426858
     }
   ]
 }

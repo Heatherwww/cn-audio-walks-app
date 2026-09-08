@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T22:41:54.361Z",
+  "generatedAt": "2026-09-07T07:01:08.648Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -25,9 +25,9 @@
       "file": "guangzhou-shishi-yanjiang/stop-01.mp3",
       "src": "audio-assets/guangzhou-shishi-yanjiang/stop-01.mp3",
       "transcript": "guangzhou-shishi-yanjiang/stop-01.txt",
-      "plannedSeconds": 408.29999999999995,
-      "durationSeconds": 408,
-      "sizeBytes": 4900824
+      "plannedSeconds": 411.80000000000007,
+      "durationSeconds": 412,
+      "sizeBytes": 4942829
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guangzhou-shishi-yanjiang/stop-02.mp3",
       "src": "audio-assets/guangzhou-shishi-yanjiang/stop-02.mp3",
       "transcript": "guangzhou-shishi-yanjiang/stop-02.txt",
-      "plannedSeconds": 386.79999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4642839
+      "plannedSeconds": 382.55,
+      "durationSeconds": 383,
+      "sizeBytes": 4591743
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guangzhou-shishi-yanjiang/stop-03.mp3",
       "src": "audio-assets/guangzhou-shishi-yanjiang/stop-03.mp3",
       "transcript": "guangzhou-shishi-yanjiang/stop-03.txt",
-      "plannedSeconds": 386.05,
+      "plannedSeconds": 385.55,
       "durationSeconds": 386,
-      "sizeBytes": 4633748
+      "sizeBytes": 4627792
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guangzhou-shishi-yanjiang/stop-04.mp3",
       "src": "audio-assets/guangzhou-shishi-yanjiang/stop-04.mp3",
       "transcript": "guangzhou-shishi-yanjiang/stop-04.txt",
-      "plannedSeconds": 411.05,
-      "durationSeconds": 411,
-      "sizeBytes": 4933738
+      "plannedSeconds": 407.79999999999995,
+      "durationSeconds": 408,
+      "sizeBytes": 4894868
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guangzhou-shishi-yanjiang/stop-05.mp3",
       "src": "audio-assets/guangzhou-shishi-yanjiang/stop-05.mp3",
       "transcript": "guangzhou-shishi-yanjiang/stop-05.txt",
-      "plannedSeconds": 388.79999999999995,
-      "durationSeconds": 389,
-      "sizeBytes": 4666662
+      "plannedSeconds": 392.79999999999995,
+      "durationSeconds": 393,
+      "sizeBytes": 4714623
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T21:38:26.025Z",
+  "generatedAt": "2026-09-04T12:53:14.904Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chongqing",
   "cityName": "重庆",
@@ -25,9 +25,9 @@
       "file": "chongqing-hill/stop-01.mp3",
       "src": "audio-assets/chongqing-hill/stop-01.mp3",
       "transcript": "chongqing-hill/stop-01.txt",
-      "plannedSeconds": 396.8,
-      "durationSeconds": 397,
-      "sizeBytes": 4762584
+      "plannedSeconds": 387.54999999999995,
+      "durationSeconds": 388,
+      "sizeBytes": 4651616
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chongqing-hill/stop-02.mp3",
       "src": "audio-assets/chongqing-hill/stop-02.mp3",
       "transcript": "chongqing-hill/stop-02.txt",
-      "plannedSeconds": 376.5499999999999,
-      "durationSeconds": 377,
-      "sizeBytes": 4519645
+      "plannedSeconds": 380.05000000000007,
+      "durationSeconds": 380,
+      "sizeBytes": 4561650
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "chongqing-hill/stop-03.mp3",
       "src": "audio-assets/chongqing-hill/stop-03.mp3",
       "transcript": "chongqing-hill/stop-03.txt",
-      "plannedSeconds": 379.79999999999995,
-      "durationSeconds": 380,
-      "sizeBytes": 4558829
+      "plannedSeconds": 378.79999999999995,
+      "durationSeconds": 379,
+      "sizeBytes": 4546604
     },
     {
       "kind": "stop",
@@ -58,7 +58,7 @@
       "file": "chongqing-hill/stop-04.mp3",
       "src": "audio-assets/chongqing-hill/stop-04.mp3",
       "transcript": "chongqing-hill/stop-04.txt",
-      "plannedSeconds": 373.8,
+      "plannedSeconds": 373.79999999999995,
       "durationSeconds": 374,
       "sizeBytes": 4486731
     },
@@ -69,9 +69,9 @@
       "file": "chongqing-hill/stop-05.mp3",
       "src": "audio-assets/chongqing-hill/stop-05.mp3",
       "transcript": "chongqing-hill/stop-05.txt",
-      "plannedSeconds": 380.8,
-      "durationSeconds": 381,
-      "sizeBytes": 4570741
+      "plannedSeconds": 388.05,
+      "durationSeconds": 388,
+      "sizeBytes": 4657885
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T16:26:14.566Z",
+  "generatedAt": "2026-09-04T11:18:36.890Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -25,9 +25,9 @@
       "file": "guangwu-great-wall/stop-01.mp3",
       "src": "audio-assets/guangwu-great-wall/stop-01.mp3",
       "transcript": "guangwu-great-wall/stop-01.txt",
-      "plannedSeconds": 381.79999999999995,
-      "durationSeconds": 382,
-      "sizeBytes": 4582653
+      "plannedSeconds": 385.55,
+      "durationSeconds": 386,
+      "sizeBytes": 4627792
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guangwu-great-wall/stop-02.mp3",
       "src": "audio-assets/guangwu-great-wall/stop-02.mp3",
       "transcript": "guangwu-great-wall/stop-02.txt",
-      "plannedSeconds": 400.29999999999995,
-      "durationSeconds": 400,
-      "sizeBytes": 4804589
+      "plannedSeconds": 405.54999999999995,
+      "durationSeconds": 406,
+      "sizeBytes": 4867596
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guangwu-great-wall/stop-03.mp3",
       "src": "audio-assets/guangwu-great-wall/stop-03.mp3",
       "transcript": "guangwu-great-wall/stop-03.txt",
-      "plannedSeconds": 383.04999999999995,
-      "durationSeconds": 383,
-      "sizeBytes": 4597699
+      "plannedSeconds": 378.55,
+      "durationSeconds": 379,
+      "sizeBytes": 4543782
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guangwu-great-wall/stop-04.mp3",
       "src": "audio-assets/guangwu-great-wall/stop-04.mp3",
       "transcript": "guangwu-great-wall/stop-04.txt",
-      "plannedSeconds": 383.29999999999995,
-      "durationSeconds": 383,
-      "sizeBytes": 4600834
+      "plannedSeconds": 381.79999999999995,
+      "durationSeconds": 382,
+      "sizeBytes": 4582653
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guangwu-great-wall/stop-05.mp3",
       "src": "audio-assets/guangwu-great-wall/stop-05.mp3",
       "transcript": "guangwu-great-wall/stop-05.txt",
-      "plannedSeconds": 413.04999999999995,
-      "durationSeconds": 413,
-      "sizeBytes": 4957875
+      "plannedSeconds": 414.2999999999999,
+      "durationSeconds": 414,
+      "sizeBytes": 4972608
     }
   ]
 }

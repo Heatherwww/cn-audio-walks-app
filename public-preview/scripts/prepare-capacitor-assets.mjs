@@ -12,11 +12,11 @@ const html = `<!doctype html>
     <title>山河听路</title>
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=20260904-map-directory" />
+    <link rel="stylesheet" href="./styles.css?v=20260907-wording-refresh" />
   </head>
   <body>
     <div id="app" class="app-shell"></div>
-    <script src="./app.js?v=20260904-map-directory"></script>
+    <script src="./app.js?v=20260907-wording-refresh"></script>
   </body>
 </html>
 `;

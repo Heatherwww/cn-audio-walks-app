@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T18:57:24.463Z",
+  "generatedAt": "2026-09-04T12:08:54.916Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chengdu",
   "cityName": "成都",
@@ -25,9 +25,9 @@
       "file": "chengdu-dufu/stop-01.mp3",
       "src": "audio-assets/chengdu-dufu/stop-01.mp3",
       "transcript": "chengdu-dufu/stop-01.txt",
-      "plannedSeconds": 381.55000000000007,
-      "durationSeconds": 382,
-      "sizeBytes": 4579831
+      "plannedSeconds": 385.05,
+      "durationSeconds": 385,
+      "sizeBytes": 4621836
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chengdu-dufu/stop-02.mp3",
       "src": "audio-assets/chengdu-dufu/stop-02.mp3",
       "transcript": "chengdu-dufu/stop-02.txt",
-      "plannedSeconds": 375.8,
-      "durationSeconds": 376,
-      "sizeBytes": 4510868
+      "plannedSeconds": 376.54999999999995,
+      "durationSeconds": 377,
+      "sizeBytes": 4519645
     },
     {
       "kind": "stop",
@@ -47,7 +47,7 @@
       "file": "chengdu-dufu/stop-03.mp3",
       "src": "audio-assets/chengdu-dufu/stop-03.mp3",
       "transcript": "chengdu-dufu/stop-03.txt",
-      "plannedSeconds": 365.80000000000007,
+      "plannedSeconds": 365.79999999999995,
       "durationSeconds": 366,
       "sizeBytes": 4390809
     },
@@ -58,9 +58,9 @@
       "file": "chengdu-dufu/stop-04.mp3",
       "src": "audio-assets/chengdu-dufu/stop-04.mp3",
       "transcript": "chengdu-dufu/stop-04.txt",
-      "plannedSeconds": 375.29999999999995,
-      "durationSeconds": 375,
-      "sizeBytes": 4504599
+      "plannedSeconds": 384.79999999999995,
+      "durationSeconds": 385,
+      "sizeBytes": 4618702
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "chengdu-dufu/stop-05.mp3",
       "src": "audio-assets/chengdu-dufu/stop-05.mp3",
       "transcript": "chengdu-dufu/stop-05.txt",
-      "plannedSeconds": 384.55000000000007,
-      "durationSeconds": 385,
-      "sizeBytes": 4615880
+      "plannedSeconds": 375.54999999999995,
+      "durationSeconds": 376,
+      "sizeBytes": 4507733
     }
   ]
 }

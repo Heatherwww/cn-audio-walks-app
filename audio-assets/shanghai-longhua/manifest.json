@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T17:54:08.725Z",
+  "generatedAt": "2026-09-04T11:50:41.124Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shanghai",
   "cityName": "上海",
@@ -25,9 +25,9 @@
       "file": "shanghai-longhua/stop-01.mp3",
       "src": "audio-assets/shanghai-longhua/stop-01.mp3",
       "transcript": "shanghai-longhua/stop-01.txt",
-      "plannedSeconds": 382.55,
-      "durationSeconds": 383,
-      "sizeBytes": 4591743
+      "plannedSeconds": 372.04999999999995,
+      "durationSeconds": 372,
+      "sizeBytes": 4465728
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "shanghai-longhua/stop-02.mp3",
       "src": "audio-assets/shanghai-longhua/stop-02.mp3",
       "transcript": "shanghai-longhua/stop-02.txt",
-      "plannedSeconds": 376.5499999999999,
-      "durationSeconds": 377,
-      "sizeBytes": 4519645
+      "plannedSeconds": 379.55,
+      "durationSeconds": 380,
+      "sizeBytes": 4555694
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "shanghai-longhua/stop-03.mp3",
       "src": "audio-assets/shanghai-longhua/stop-03.mp3",
       "transcript": "shanghai-longhua/stop-03.txt",
-      "plannedSeconds": 389.79999999999995,
-      "durationSeconds": 390,
-      "sizeBytes": 4678888
+      "plannedSeconds": 390.54999999999995,
+      "durationSeconds": 391,
+      "sizeBytes": 4687665
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "shanghai-longhua/stop-04.mp3",
       "src": "audio-assets/shanghai-longhua/stop-04.mp3",
       "transcript": "shanghai-longhua/stop-04.txt",
-      "plannedSeconds": 375.04999999999995,
-      "durationSeconds": 375,
-      "sizeBytes": 4501777
+      "plannedSeconds": 377.79999999999995,
+      "durationSeconds": 378,
+      "sizeBytes": 4534692
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "shanghai-longhua/stop-05.mp3",
       "src": "audio-assets/shanghai-longhua/stop-05.mp3",
       "transcript": "shanghai-longhua/stop-05.txt",
-      "plannedSeconds": 385.3,
-      "durationSeconds": 385,
-      "sizeBytes": 4624657
+      "plannedSeconds": 384.2999999999999,
+      "durationSeconds": 384,
+      "sizeBytes": 4612746
     }
   ]
 }

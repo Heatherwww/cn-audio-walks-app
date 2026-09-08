@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T13:48:28.892Z",
+  "generatedAt": "2026-09-04T10:45:07.063Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -36,9 +36,9 @@
       "file": "yungang/stop-02.mp3",
       "src": "audio-assets/yungang/stop-02.mp3",
       "transcript": "yungang/stop-02.txt",
-      "plannedSeconds": 366.04999999999995,
-      "durationSeconds": 366,
-      "sizeBytes": 4393630
+      "plannedSeconds": 369.79999999999995,
+      "durationSeconds": 370,
+      "sizeBytes": 4438770
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "yungang/stop-03-009-013-caves.mp3",
       "src": "audio-assets/yungang/stop-03-009-013-caves.mp3",
       "transcript": "yungang/stop-03-009-013-caves.txt",
-      "plannedSeconds": 380.29999999999995,
-      "durationSeconds": 380,
-      "sizeBytes": 4564785
+      "plannedSeconds": 379.3,
+      "durationSeconds": 379,
+      "sizeBytes": 4552873
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "yungang/stop-04.mp3",
       "src": "audio-assets/yungang/stop-04.mp3",
       "transcript": "yungang/stop-04.txt",
-      "plannedSeconds": 386.79999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4642839
+      "plannedSeconds": 380.05,
+      "durationSeconds": 380,
+      "sizeBytes": 4561650
     },
     {
       "kind": "stop",

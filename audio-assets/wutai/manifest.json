@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T15:30:39.140Z",
+  "generatedAt": "2026-09-04T12:43:51.500Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -25,9 +25,9 @@
       "file": "wutai/stop-01.mp3",
       "src": "audio-assets/wutai/stop-01.mp3",
       "transcript": "wutai/stop-01.txt",
-      "plannedSeconds": 378.05,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 377.30000000000007,
+      "durationSeconds": 377,
+      "sizeBytes": 4528736
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "wutai/stop-02.mp3",
       "src": "audio-assets/wutai/stop-02.mp3",
       "transcript": "wutai/stop-02.txt",
-      "plannedSeconds": 383.29999999999995,
-      "durationSeconds": 383,
-      "sizeBytes": 4600834
+      "plannedSeconds": 386.29999999999995,
+      "durationSeconds": 386,
+      "sizeBytes": 4636883
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "wutai/stop-03.mp3",
       "src": "audio-assets/wutai/stop-03.mp3",
       "transcript": "wutai/stop-03.txt",
-      "plannedSeconds": 365.79999999999995,
-      "durationSeconds": 366,
-      "sizeBytes": 4390809
+      "plannedSeconds": 358.0499999999999,
+      "durationSeconds": 358,
+      "sizeBytes": 4297709
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "wutai/stop-04.mp3",
       "src": "audio-assets/wutai/stop-04.mp3",
       "transcript": "wutai/stop-04.txt",
-      "plannedSeconds": 364.29999999999995,
-      "durationSeconds": 364,
-      "sizeBytes": 4372628
+      "plannedSeconds": 364.54999999999995,
+      "durationSeconds": 365,
+      "sizeBytes": 4375763
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "wutai/stop-05.mp3",
       "src": "audio-assets/wutai/stop-05.mp3",
       "transcript": "wutai/stop-05.txt",
-      "plannedSeconds": 379.80000000000007,
-      "durationSeconds": 380,
-      "sizeBytes": 4558829
+      "plannedSeconds": 369.55,
+      "durationSeconds": 370,
+      "sizeBytes": 4435635
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T16:04:00.760Z",
+  "generatedAt": "2026-09-04T11:12:14.338Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -25,9 +25,9 @@
       "file": "yingxian-pagoda/stop-01.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-01.mp3",
       "transcript": "yingxian-pagoda/stop-01.txt",
-      "plannedSeconds": 373.79999999999995,
-      "durationSeconds": 374,
-      "sizeBytes": 4486731
+      "plannedSeconds": 371.54999999999995,
+      "durationSeconds": 372,
+      "sizeBytes": 4459773
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "yingxian-pagoda/stop-02.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-02.mp3",
       "transcript": "yingxian-pagoda/stop-02.txt",
-      "plannedSeconds": 370.04999999999995,
-      "durationSeconds": 370,
-      "sizeBytes": 4441591
+      "plannedSeconds": 371.0499999999999,
+      "durationSeconds": 371,
+      "sizeBytes": 4453817
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "yingxian-pagoda/stop-03.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-03.mp3",
       "transcript": "yingxian-pagoda/stop-03.txt",
-      "plannedSeconds": 385.79999999999995,
-      "durationSeconds": 386,
-      "sizeBytes": 4630613
+      "plannedSeconds": 389.7999999999999,
+      "durationSeconds": 390,
+      "sizeBytes": 4678888
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "yingxian-pagoda/stop-04.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-04.mp3",
       "transcript": "yingxian-pagoda/stop-04.txt",
-      "plannedSeconds": 379.54999999999995,
-      "durationSeconds": 380,
-      "sizeBytes": 4555694
+      "plannedSeconds": 376.30000000000007,
+      "durationSeconds": 376,
+      "sizeBytes": 4516824
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "yingxian-pagoda/stop-05.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-05.mp3",
       "transcript": "yingxian-pagoda/stop-05.txt",
-      "plannedSeconds": 385.04999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4621836
+      "plannedSeconds": 383.2999999999999,
+      "durationSeconds": 383,
+      "sizeBytes": 4600834
     }
   ]
 }

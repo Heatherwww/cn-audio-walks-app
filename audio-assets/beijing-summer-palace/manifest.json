@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T17:27:16.958Z",
+  "generatedAt": "2026-09-04T11:38:29.568Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "beijing",
   "cityName": "北京",
@@ -25,9 +25,9 @@
       "file": "beijing-summer-palace/stop-01.mp3",
       "src": "audio-assets/beijing-summer-palace/stop-01.mp3",
       "transcript": "beijing-summer-palace/stop-01.txt",
-      "plannedSeconds": 398.55,
-      "durationSeconds": 399,
-      "sizeBytes": 4783586
+      "plannedSeconds": 391.05,
+      "durationSeconds": 391,
+      "sizeBytes": 4693621
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "beijing-summer-palace/stop-02.mp3",
       "src": "audio-assets/beijing-summer-palace/stop-02.mp3",
       "transcript": "beijing-summer-palace/stop-02.txt",
-      "plannedSeconds": 394.54999999999995,
-      "durationSeconds": 395,
-      "sizeBytes": 4735626
+      "plannedSeconds": 396.55,
+      "durationSeconds": 397,
+      "sizeBytes": 4759763
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "beijing-summer-palace/stop-03.mp3",
       "src": "audio-assets/beijing-summer-palace/stop-03.mp3",
       "transcript": "beijing-summer-palace/stop-03.txt",
-      "plannedSeconds": 403.79999999999995,
-      "durationSeconds": 404,
-      "sizeBytes": 4846594
+      "plannedSeconds": 405.29999999999995,
+      "durationSeconds": 405,
+      "sizeBytes": 4864775
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "beijing-summer-palace/stop-04.mp3",
       "src": "audio-assets/beijing-summer-palace/stop-04.mp3",
       "transcript": "beijing-summer-palace/stop-04.txt",
-      "plannedSeconds": 406.05000000000007,
-      "durationSeconds": 406,
-      "sizeBytes": 4873866
+      "plannedSeconds": 397.04999999999995,
+      "durationSeconds": 397,
+      "sizeBytes": 4765719
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "beijing-summer-palace/stop-05.mp3",
       "src": "audio-assets/beijing-summer-palace/stop-05.mp3",
       "transcript": "beijing-summer-palace/stop-05.txt",
-      "plannedSeconds": 390.05,
-      "durationSeconds": 390,
-      "sizeBytes": 4681709
+      "plannedSeconds": 394.05,
+      "durationSeconds": 394,
+      "sizeBytes": 4729670
     }
   ]
 }

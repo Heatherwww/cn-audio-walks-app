@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T21:32:44.687Z",
+  "generatedAt": "2026-09-04T12:52:28.342Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guilin",
   "cityName": "桂林",
@@ -25,9 +25,9 @@
       "file": "guilin-gongcheng/stop-01.mp3",
       "src": "audio-assets/guilin-gongcheng/stop-01.mp3",
       "transcript": "guilin-gongcheng/stop-01.txt",
-      "plannedSeconds": 378.04999999999995,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 380.55,
+      "durationSeconds": 381,
+      "sizeBytes": 4567606
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guilin-gongcheng/stop-02.mp3",
       "src": "audio-assets/guilin-gongcheng/stop-02.mp3",
       "transcript": "guilin-gongcheng/stop-02.txt",
-      "plannedSeconds": 384.8,
-      "durationSeconds": 385,
-      "sizeBytes": 4618702
+      "plannedSeconds": 377.29999999999995,
+      "durationSeconds": 377,
+      "sizeBytes": 4528736
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guilin-gongcheng/stop-03.mp3",
       "src": "audio-assets/guilin-gongcheng/stop-03.mp3",
       "transcript": "guilin-gongcheng/stop-03.txt",
-      "plannedSeconds": 363.04999999999995,
-      "durationSeconds": 363,
-      "sizeBytes": 4357895
+      "plannedSeconds": 366.05,
+      "durationSeconds": 366,
+      "sizeBytes": 4393630
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guilin-gongcheng/stop-04.mp3",
       "src": "audio-assets/guilin-gongcheng/stop-04.mp3",
       "transcript": "guilin-gongcheng/stop-04.txt",
-      "plannedSeconds": 371.04999999999995,
-      "durationSeconds": 371,
-      "sizeBytes": 4453817
+      "plannedSeconds": 377.54999999999995,
+      "durationSeconds": 378,
+      "sizeBytes": 4531870
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guilin-gongcheng/stop-05.mp3",
       "src": "audio-assets/guilin-gongcheng/stop-05.mp3",
       "transcript": "guilin-gongcheng/stop-05.txt",
-      "plannedSeconds": 380.05,
-      "durationSeconds": 380,
-      "sizeBytes": 4561650
+      "plannedSeconds": 382.54999999999995,
+      "durationSeconds": 383,
+      "sizeBytes": 4591743
     }
   ]
 }

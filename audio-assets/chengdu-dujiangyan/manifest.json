@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T19:14:45.416Z",
+  "generatedAt": "2026-09-04T12:07:46.805Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chengdu",
   "cityName": "成都",
@@ -25,9 +25,9 @@
       "file": "chengdu-dujiangyan/stop-01.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-01.mp3",
       "transcript": "chengdu-dujiangyan/stop-01.txt",
-      "plannedSeconds": 379.55,
-      "durationSeconds": 380,
-      "sizeBytes": 4555694
+      "plannedSeconds": 376.5499999999999,
+      "durationSeconds": 377,
+      "sizeBytes": 4519645
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chengdu-dujiangyan/stop-02.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-02.mp3",
       "transcript": "chengdu-dujiangyan/stop-02.txt",
-      "plannedSeconds": 373.04999999999995,
+      "plannedSeconds": 373.29999999999995,
       "durationSeconds": 373,
-      "sizeBytes": 4477640
+      "sizeBytes": 4480775
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "chengdu-dujiangyan/stop-03.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-03.mp3",
       "transcript": "chengdu-dujiangyan/stop-03.txt",
-      "plannedSeconds": 366.5499999999999,
-      "durationSeconds": 367,
-      "sizeBytes": 4399586
+      "plannedSeconds": 370.7999999999999,
+      "durationSeconds": 371,
+      "sizeBytes": 4450682
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "chengdu-dujiangyan/stop-04.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-04.mp3",
       "transcript": "chengdu-dujiangyan/stop-04.txt",
-      "plannedSeconds": 383.05,
-      "durationSeconds": 383,
-      "sizeBytes": 4597699
+      "plannedSeconds": 371.29999999999995,
+      "durationSeconds": 371,
+      "sizeBytes": 4456638
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "chengdu-dujiangyan/stop-05.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-05.mp3",
       "transcript": "chengdu-dujiangyan/stop-05.txt",
-      "plannedSeconds": 376.54999999999995,
-      "durationSeconds": 377,
-      "sizeBytes": 4519645
+      "plannedSeconds": 381.79999999999995,
+      "durationSeconds": 382,
+      "sizeBytes": 4582653
     }
   ]
 }

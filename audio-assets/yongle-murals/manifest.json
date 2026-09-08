@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T16:37:59.676Z",
+  "generatedAt": "2026-09-04T11:24:21.790Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -25,9 +25,9 @@
       "file": "yongle-murals/stop-01.mp3",
       "src": "audio-assets/yongle-murals/stop-01.mp3",
       "transcript": "yongle-murals/stop-01.txt",
-      "plannedSeconds": 384.8,
-      "durationSeconds": 385,
-      "sizeBytes": 4618702
+      "plannedSeconds": 387.3,
+      "durationSeconds": 387,
+      "sizeBytes": 4648795
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "yongle-murals/stop-02.mp3",
       "src": "audio-assets/yongle-murals/stop-02.mp3",
       "transcript": "yongle-murals/stop-02.txt",
-      "plannedSeconds": 397.05,
-      "durationSeconds": 397,
-      "sizeBytes": 4765719
+      "plannedSeconds": 398.05,
+      "durationSeconds": 398,
+      "sizeBytes": 4777630
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "yongle-murals/stop-03.mp3",
       "src": "audio-assets/yongle-murals/stop-03.mp3",
       "transcript": "yongle-murals/stop-03.txt",
-      "plannedSeconds": 380.79999999999995,
-      "durationSeconds": 381,
-      "sizeBytes": 4570741
+      "plannedSeconds": 385.29999999999995,
+      "durationSeconds": 385,
+      "sizeBytes": 4624657
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "yongle-murals/stop-04.mp3",
       "src": "audio-assets/yongle-murals/stop-04.mp3",
       "transcript": "yongle-murals/stop-04.txt",
-      "plannedSeconds": 389.8,
-      "durationSeconds": 390,
-      "sizeBytes": 4678888
+      "plannedSeconds": 385.04999999999995,
+      "durationSeconds": 385,
+      "sizeBytes": 4621836
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "yongle-murals/stop-05.mp3",
       "src": "audio-assets/yongle-murals/stop-05.mp3",
       "transcript": "yongle-murals/stop-05.txt",
-      "plannedSeconds": 407.8,
-      "durationSeconds": 408,
-      "sizeBytes": 4894868
+      "plannedSeconds": 409.05000000000007,
+      "durationSeconds": 409,
+      "sizeBytes": 4909601
     }
   ]
 }

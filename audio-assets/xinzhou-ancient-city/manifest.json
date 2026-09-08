@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T15:47:49.340Z",
+  "generatedAt": "2026-09-04T13:01:31.851Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -25,9 +25,9 @@
       "file": "xinzhou-ancient-city/stop-01.mp3",
       "src": "audio-assets/xinzhou-ancient-city/stop-01.mp3",
       "transcript": "xinzhou-ancient-city/stop-01.txt",
-      "plannedSeconds": 365.8,
-      "durationSeconds": 366,
-      "sizeBytes": 4390809
+      "plannedSeconds": 363.54999999999995,
+      "durationSeconds": 364,
+      "sizeBytes": 4363851
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "xinzhou-ancient-city/stop-02.mp3",
       "src": "audio-assets/xinzhou-ancient-city/stop-02.mp3",
       "transcript": "xinzhou-ancient-city/stop-02.txt",
-      "plannedSeconds": 374.55,
-      "durationSeconds": 375,
-      "sizeBytes": 4495822
+      "plannedSeconds": 376.04999999999995,
+      "durationSeconds": 376,
+      "sizeBytes": 4513689
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "xinzhou-ancient-city/stop-03.mp3",
       "src": "audio-assets/xinzhou-ancient-city/stop-03.mp3",
       "transcript": "xinzhou-ancient-city/stop-03.txt",
-      "plannedSeconds": 362.05,
-      "durationSeconds": 362,
-      "sizeBytes": 4345670
+      "plannedSeconds": 367.29999999999995,
+      "durationSeconds": 367,
+      "sizeBytes": 4408677
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "xinzhou-ancient-city/stop-04.mp3",
       "src": "audio-assets/xinzhou-ancient-city/stop-04.mp3",
       "transcript": "xinzhou-ancient-city/stop-04.txt",
-      "plannedSeconds": 376.29999999999995,
-      "durationSeconds": 376,
-      "sizeBytes": 4516824
+      "plannedSeconds": 372.55,
+      "durationSeconds": 373,
+      "sizeBytes": 4471684
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "xinzhou-ancient-city/stop-05.mp3",
       "src": "audio-assets/xinzhou-ancient-city/stop-05.mp3",
       "transcript": "xinzhou-ancient-city/stop-05.txt",
-      "plannedSeconds": 364.54999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4375763
+      "plannedSeconds": 360.29999999999995,
+      "durationSeconds": 360,
+      "sizeBytes": 4324667
     }
   ]
 }

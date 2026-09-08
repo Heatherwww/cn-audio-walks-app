@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T20:58:18.016Z",
+  "generatedAt": "2026-09-04T12:46:25.680Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -25,9 +25,9 @@
       "file": "nanjing-chaotiangong/stop-01.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-01.mp3",
       "transcript": "nanjing-chaotiangong/stop-01.txt",
-      "plannedSeconds": 373.04999999999995,
+      "plannedSeconds": 373.3,
       "durationSeconds": 373,
-      "sizeBytes": 4477640
+      "sizeBytes": 4480775
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "nanjing-chaotiangong/stop-02.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-02.mp3",
       "transcript": "nanjing-chaotiangong/stop-02.txt",
-      "plannedSeconds": 390.29999999999995,
-      "durationSeconds": 390,
-      "sizeBytes": 4684844
+      "plannedSeconds": 393.79999999999995,
+      "durationSeconds": 394,
+      "sizeBytes": 4726848
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "nanjing-chaotiangong/stop-03.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-03.mp3",
       "transcript": "nanjing-chaotiangong/stop-03.txt",
-      "plannedSeconds": 380.05,
-      "durationSeconds": 380,
-      "sizeBytes": 4561650
+      "plannedSeconds": 370.79999999999995,
+      "durationSeconds": 371,
+      "sizeBytes": 4450682
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "nanjing-chaotiangong/stop-04.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-04.mp3",
       "transcript": "nanjing-chaotiangong/stop-04.txt",
-      "plannedSeconds": 380.05,
-      "durationSeconds": 380,
-      "sizeBytes": 4561650
+      "plannedSeconds": 384.05,
+      "durationSeconds": 384,
+      "sizeBytes": 4609611
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "nanjing-chaotiangong/stop-05.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-05.mp3",
       "transcript": "nanjing-chaotiangong/stop-05.txt",
-      "plannedSeconds": 377.55,
-      "durationSeconds": 378,
-      "sizeBytes": 4531870
+      "plannedSeconds": 377.05,
+      "durationSeconds": 377,
+      "sizeBytes": 4525601
     }
   ]
 }

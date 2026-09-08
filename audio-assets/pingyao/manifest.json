@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T14:18:50.897Z",
+  "generatedAt": "2026-09-04T11:04:06.098Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -25,9 +25,9 @@
       "file": "pingyao/stop-01.mp3",
       "src": "audio-assets/pingyao/stop-01.mp3",
       "transcript": "pingyao/stop-01.txt",
-      "plannedSeconds": 381.54999999999995,
-      "durationSeconds": 382,
-      "sizeBytes": 4579831
+      "plannedSeconds": 379.29999999999995,
+      "durationSeconds": 379,
+      "sizeBytes": 4552873
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "pingyao/stop-02.mp3",
       "src": "audio-assets/pingyao/stop-02.mp3",
       "transcript": "pingyao/stop-02.txt",
-      "plannedSeconds": 358.04999999999995,
-      "durationSeconds": 358,
-      "sizeBytes": 4297709
+      "plannedSeconds": 350.05,
+      "durationSeconds": 350,
+      "sizeBytes": 4201787
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "pingyao/stop-03.mp3",
       "src": "audio-assets/pingyao/stop-03.mp3",
       "transcript": "pingyao/stop-03.txt",
-      "plannedSeconds": 377.30000000000007,
+      "plannedSeconds": 376.54999999999995,
       "durationSeconds": 377,
-      "sizeBytes": 4528736
+      "sizeBytes": 4519645
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "pingyao/stop-04.mp3",
       "src": "audio-assets/pingyao/stop-04.mp3",
       "transcript": "pingyao/stop-04.txt",
-      "plannedSeconds": 383.8,
-      "durationSeconds": 384,
-      "sizeBytes": 4606790
+      "plannedSeconds": 386.55,
+      "durationSeconds": 387,
+      "sizeBytes": 4639704
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "pingyao/stop-05.mp3",
       "src": "audio-assets/pingyao/stop-05.mp3",
       "transcript": "pingyao/stop-05.txt",
-      "plannedSeconds": 375.3,
-      "durationSeconds": 375,
-      "sizeBytes": 4504599
+      "plannedSeconds": 377.55,
+      "durationSeconds": 378,
+      "sizeBytes": 4531870
     },
     {
       "kind": "stop",
@@ -80,9 +80,9 @@
       "file": "pingyao/stop-06.mp3",
       "src": "audio-assets/pingyao/stop-06.mp3",
       "transcript": "pingyao/stop-06.txt",
-      "plannedSeconds": 385.55,
-      "durationSeconds": 386,
-      "sizeBytes": 4627792
+      "plannedSeconds": 375.29999999999995,
+      "durationSeconds": 375,
+      "sizeBytes": 4504599
     }
   ]
 }

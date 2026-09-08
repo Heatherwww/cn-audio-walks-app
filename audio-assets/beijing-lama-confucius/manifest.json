@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T17:32:40.630Z",
+  "generatedAt": "2026-09-04T11:40:18.665Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "beijing",
   "cityName": "北京",
@@ -25,9 +25,9 @@
       "file": "beijing-lama-confucius/stop-01.mp3",
       "src": "audio-assets/beijing-lama-confucius/stop-01.mp3",
       "transcript": "beijing-lama-confucius/stop-01.txt",
-      "plannedSeconds": 402.79999999999995,
-      "durationSeconds": 403,
-      "sizeBytes": 4834682
+      "plannedSeconds": 395.04999999999995,
+      "durationSeconds": 395,
+      "sizeBytes": 4741895
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "beijing-lama-confucius/stop-02.mp3",
       "src": "audio-assets/beijing-lama-confucius/stop-02.mp3",
       "transcript": "beijing-lama-confucius/stop-02.txt",
-      "plannedSeconds": 393.79999999999995,
-      "durationSeconds": 394,
-      "sizeBytes": 4726848
+      "plannedSeconds": 397.80000000000007,
+      "durationSeconds": 398,
+      "sizeBytes": 4774809
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "beijing-lama-confucius/stop-03.mp3",
       "src": "audio-assets/beijing-lama-confucius/stop-03.mp3",
       "transcript": "beijing-lama-confucius/stop-03.txt",
-      "plannedSeconds": 415.55,
-      "durationSeconds": 416,
-      "sizeBytes": 4987655
+      "plannedSeconds": 410.0499999999999,
+      "durationSeconds": 410,
+      "sizeBytes": 4921826
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "beijing-lama-confucius/stop-04.mp3",
       "src": "audio-assets/beijing-lama-confucius/stop-04.mp3",
       "transcript": "beijing-lama-confucius/stop-04.txt",
-      "plannedSeconds": 387.8,
-      "durationSeconds": 388,
-      "sizeBytes": 4654750
+      "plannedSeconds": 389.3,
+      "durationSeconds": 389,
+      "sizeBytes": 4672618
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "beijing-lama-confucius/stop-05.mp3",
       "src": "audio-assets/beijing-lama-confucius/stop-05.mp3",
       "transcript": "beijing-lama-confucius/stop-05.txt",
-      "plannedSeconds": 397.54999999999995,
-      "durationSeconds": 398,
-      "sizeBytes": 4771675
+      "plannedSeconds": 402.29999999999995,
+      "durationSeconds": 402,
+      "sizeBytes": 4828726
     }
   ]
 }

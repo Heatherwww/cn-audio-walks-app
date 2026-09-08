@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T15:36:20.726Z",
+  "generatedAt": "2026-09-04T12:50:32.779Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -25,9 +25,9 @@
       "file": "foguang-temple/stop-01.mp3",
       "src": "audio-assets/foguang-temple/stop-01.mp3",
       "transcript": "foguang-temple/stop-01.txt",
-      "plannedSeconds": 382.55,
-      "durationSeconds": 383,
-      "sizeBytes": 4591743
+      "plannedSeconds": 378.05,
+      "durationSeconds": 378,
+      "sizeBytes": 4537826
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "foguang-temple/stop-02.mp3",
       "src": "audio-assets/foguang-temple/stop-02.mp3",
       "transcript": "foguang-temple/stop-02.txt",
-      "plannedSeconds": 389.79999999999995,
-      "durationSeconds": 390,
-      "sizeBytes": 4678888
+      "plannedSeconds": 386.54999999999995,
+      "durationSeconds": 387,
+      "sizeBytes": 4639704
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "foguang-temple/stop-03.mp3",
       "src": "audio-assets/foguang-temple/stop-03.mp3",
       "transcript": "foguang-temple/stop-03.txt",
-      "plannedSeconds": 393.3,
-      "durationSeconds": 393,
-      "sizeBytes": 4720893
+      "plannedSeconds": 394.29999999999995,
+      "durationSeconds": 394,
+      "sizeBytes": 4732804
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "foguang-temple/stop-04.mp3",
       "src": "audio-assets/foguang-temple/stop-04.mp3",
       "transcript": "foguang-temple/stop-04.txt",
-      "plannedSeconds": 386.30000000000007,
-      "durationSeconds": 386,
-      "sizeBytes": 4636883
+      "plannedSeconds": 375.54999999999995,
+      "durationSeconds": 376,
+      "sizeBytes": 4507733
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "foguang-temple/stop-05.mp3",
       "src": "audio-assets/foguang-temple/stop-05.mp3",
       "transcript": "foguang-temple/stop-05.txt",
-      "plannedSeconds": 365.29999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4384853
+      "plannedSeconds": 369.3,
+      "durationSeconds": 369,
+      "sizeBytes": 4432814
     }
   ]
 }

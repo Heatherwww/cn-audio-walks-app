@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T15:06:56.944Z",
+  "generatedAt": "2026-09-04T12:04:35.861Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -25,9 +25,9 @@
       "file": "yongzuo-shuangta/stop-01.mp3",
       "src": "audio-assets/yongzuo-shuangta/stop-01.mp3",
       "transcript": "yongzuo-shuangta/stop-01.txt",
-      "plannedSeconds": 383.79999999999995,
-      "durationSeconds": 384,
-      "sizeBytes": 4606790
+      "plannedSeconds": 382.3,
+      "durationSeconds": 382,
+      "sizeBytes": 4588608
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "yongzuo-shuangta/stop-02.mp3",
       "src": "audio-assets/yongzuo-shuangta/stop-02.mp3",
       "transcript": "yongzuo-shuangta/stop-02.txt",
-      "plannedSeconds": 390.04999999999995,
-      "durationSeconds": 390,
-      "sizeBytes": 4681709
+      "plannedSeconds": 393.54999999999995,
+      "durationSeconds": 394,
+      "sizeBytes": 4723714
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "yongzuo-shuangta/stop-03.mp3",
       "src": "audio-assets/yongzuo-shuangta/stop-03.mp3",
       "transcript": "yongzuo-shuangta/stop-03.txt",
-      "plannedSeconds": 378.5499999999999,
-      "durationSeconds": 379,
-      "sizeBytes": 4543782
+      "plannedSeconds": 375.54999999999995,
+      "durationSeconds": 376,
+      "sizeBytes": 4507733
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "yongzuo-shuangta/stop-04.mp3",
       "src": "audio-assets/yongzuo-shuangta/stop-04.mp3",
       "transcript": "yongzuo-shuangta/stop-04.txt",
-      "plannedSeconds": 387.05,
-      "durationSeconds": 387,
-      "sizeBytes": 4645660
+      "plannedSeconds": 380.05000000000007,
+      "durationSeconds": 380,
+      "sizeBytes": 4561650
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "yongzuo-shuangta/stop-05.mp3",
       "src": "audio-assets/yongzuo-shuangta/stop-05.mp3",
       "transcript": "yongzuo-shuangta/stop-05.txt",
-      "plannedSeconds": 373.04999999999995,
-      "durationSeconds": 373,
-      "sizeBytes": 4477640
+      "plannedSeconds": 377.55000000000007,
+      "durationSeconds": 378,
+      "sizeBytes": 4531870
     }
   ]
 }

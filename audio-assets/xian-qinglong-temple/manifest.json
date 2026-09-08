@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T18:40:10.062Z",
+  "generatedAt": "2026-09-04T11:57:32.887Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -25,9 +25,9 @@
       "file": "xian-qinglong-temple/stop-01.mp3",
       "src": "audio-assets/xian-qinglong-temple/stop-01.mp3",
       "transcript": "xian-qinglong-temple/stop-01.txt",
-      "plannedSeconds": 373.7999999999999,
-      "durationSeconds": 374,
-      "sizeBytes": 4486731
+      "plannedSeconds": 364.29999999999995,
+      "durationSeconds": 364,
+      "sizeBytes": 4372628
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "xian-qinglong-temple/stop-02.mp3",
       "src": "audio-assets/xian-qinglong-temple/stop-02.mp3",
       "transcript": "xian-qinglong-temple/stop-02.txt",
-      "plannedSeconds": 368.55000000000007,
-      "durationSeconds": 369,
-      "sizeBytes": 4423724
+      "plannedSeconds": 368.29999999999995,
+      "durationSeconds": 368,
+      "sizeBytes": 4420589
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "xian-qinglong-temple/stop-03.mp3",
       "src": "audio-assets/xian-qinglong-temple/stop-03.mp3",
       "transcript": "xian-qinglong-temple/stop-03.txt",
-      "plannedSeconds": 380.05,
+      "plannedSeconds": 380.29999999999995,
       "durationSeconds": 380,
-      "sizeBytes": 4561650
+      "sizeBytes": 4564785
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "xian-qinglong-temple/stop-04.mp3",
       "src": "audio-assets/xian-qinglong-temple/stop-04.mp3",
       "transcript": "xian-qinglong-temple/stop-04.txt",
-      "plannedSeconds": 386.79999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4642839
+      "plannedSeconds": 391.3,
+      "durationSeconds": 391,
+      "sizeBytes": 4696755
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "xian-qinglong-temple/stop-05.mp3",
       "src": "audio-assets/xian-qinglong-temple/stop-05.mp3",
       "transcript": "xian-qinglong-temple/stop-05.txt",
-      "plannedSeconds": 371.55,
-      "durationSeconds": 372,
-      "sizeBytes": 4459773
+      "plannedSeconds": 362.3,
+      "durationSeconds": 362,
+      "sizeBytes": 4348804
     }
   ]
 }
