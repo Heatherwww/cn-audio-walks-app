@@ -1,0 +1,63 @@
+{
+  "lane": "visual",
+  "updated": "2026-09-17",
+  "completed_units": [
+    {
+      "unit": "datong-city P022/P023 整改提案预览（方向箭头+断口刻度+zoom缺段标签+三行图例条）",
+      "route": "datong-city",
+      "inputs": {
+        "miniprogram/miniprogram/pages/route/index.js": "6e011e99efb5338e",
+        "miniprogram/miniprogram/data/routes.js": "4447377c239ef9b2",
+        "data-expansion/longrun-20260915/datong-city/map-source/route-layout-proposal-20260916.json": "1cc59532bc10791e",
+        "data-expansion/longrun-20260915/datong-city/map-source/datong-city-geo-20260916.json": "fea94a7db1cb83f7",
+        "data-expansion/longrun-20260915/datong-city/map-source/map-validation-20260916-v03.md": "39996dcfbdec85e7",
+        "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v08.md": "1cbf2b28440d18d1",
+        "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v10.md": "5e5ed0fecc85a11a"
+      },
+      "outputs": {
+        "data-expansion/parallel-20260917/visual/datong-city/map-p022-p023-proposal-20260917-v01.md": "192e45c07db3d41cf4b37b0eb597939a116fe45bce0d1362525c0f2c15d6435e",
+        "data-expansion/parallel-20260917/visual/datong-city/map-overlay-harness-20260917.mjs": "50dc7abaef194005118e386f0f425ba0510187e27ffc79a59e199b386b067c16",
+        "data-expansion/parallel-20260917/visual/datong-city/map-overlay-shot-20260917.mjs": "59300d09c2017f40f48dbb50d875b1881ab1efa0e7d2d4bc9b41894c06f64092",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/harness.html": "e523e72922c051b2f012ae0ca002613725f705854f5dcfaaa6b7e366da1d81ba",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-390-default.png": "c13897ccda402a4c985b71b4c5c149a72d5439872779da0bdd8e68dab48f1068",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-375-default.png": "47fdf241d4624f0229c8379dd305ec81aee0b3f4d298fd4a99dd0297202fb81d",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-390-zoom2-sel2.png": "74d66af57c961d611c3383f15e384c278bcd2b93a6cd4e9ef3448ea3d09d5ac3",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-375-zoom2-sel2.png": "2e09100cf5be30cc19f912c54674d3e5d9f9c9af3374b5d732d99bc0cce08760",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-390-default.json": "34aa4bfcc047d9e0d255a56dcd59ffd12fa3b9ece2d6790d50b8ec5fe9df36c9",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-375-default.json": "3009bb96ea9b2ccf3118d5fb7703b5ad4bf751cbf677bceee6794cffe8af1903",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-390-zoom2-sel2.json": "04096812bdaf3f09abba62413d9ee89a1415449800d7a9f2399fa11d93333503",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-375-zoom2-sel2.json": "4025082b87c10083525ca99fd4b5681b88a82e5c96116023b93cebdce03273c7",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/overlay-capture-20260917.json": "e695f2f8e6d6ec15b865e6ed67bd702fa2f7de5199f0071053fe820de8e2f8da",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/sha256-20260917.txt": "见文件（脚本生成）",
+        "debug_crops": {
+          "overlay-preview-20260917/_crop-temple-default.png": "6513a5f59d1d8738cd6b376bd5ffb7a66cc9b21944639ad933823799e3868eac",
+          "overlay-preview-20260917/_crop-gaplabel-zoom.png": "70c63e8791c58bec91f901cbd2c960b1146e7676fd41d1f234ef10756f70bc5a"
+        }
+      },
+      "status": "awaiting_parent_review",
+      "note": "提案层≠当前页面行为；L4微信层未验证；输入hash未变，未重复既有评估"
+    }
+  ],
+  "rules_read": {
+    "data-expansion/editorial/narration-guidance-20260916-v07.md": "ad8066b62fac7ba0",
+    "data-expansion/editorial/narration-evaluator-20260916-v07.md": "2e0a5170acfe90b4",
+    "parent_reviews_read": [
+      "datong-city v01(20260915) v02 v03 v04 v05 v06 v07 v08 v09 v10 全部版本",
+      "datong-wall v01 v02 v03 v04 全部版本"
+    ],
+    "wall_v04_sha256_16": "b98b5cfa41ccf772"
+  },
+  "open_findings": [
+    "datong-city P022/P023：本提案待父代理审定；接入需共享页面改动（renderGeoLayoutMap 箭头/断口刻度、wxml 图例条、可选 zoom 缺段标签），K3不动共享文件",
+    "datong-city P021 残留：开场/山门引线拥挤（页面既有放置器）；入口-路线对应关系需实地/官方来源，地图提案不替代",
+    "datong-city L4：微信模拟器/真机未验证（外部阻塞，禁开GUI）",
+    "datong-wall 地图待父代理决策（其 validation v01 §8）：雁塔位置来源、墙顶步行几何来源、未定点站不画盘的页面支持、东南角楼 area_estimate 是否接受；墙顶段缺段用户说明与图例可复用本次 datong-city 提案模式（geo接入后）",
+    "zoom2 态指北针/比例尺随 mapView 移出可视区（页面既有行为），是否常驻需父代理决策"
+  ],
+  "waiting_inputs": [
+    {"item": "datong-wall 雁塔权威位置（官方导览图/现场实测）与墙顶段步行几何", "blocker": "两份OSM快照零命中；不补假点"},
+    {"item": "微信开发者工具/真机验证窗口", "blocker": "本任务禁止新开可见GUI"},
+    {"item": "datong-city 华严寺/九龙壁入口与出口当前通行证据（P021残留）", "blocker": "需实地或官方导览来源"}
+  ],
+  "next_action": "待父代理审定 datong-city P022/P023 提案；若批准接入方向，则按同一模式为 datong-wall 准备缺段说明/图例提案（anchorOnly 现状下图例条同样适用）；datong-axis 写作进行中，其 OSM 快照已在 longrun，可在写作通道需要站点锚点时做 geo 提取（当前无该输入请求，不预做）"
+}

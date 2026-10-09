@@ -1,0 +1,24 @@
+osm_base 2026-09-22T05:48:21Z
+way 587459638 hw=footway name= access= tv= pts=10 minDistToTemple=12m center=39.659804,113.708208
+way 587459641 hw=footway name= access= tv= pts=3 minDistToTemple=29m center=39.659619,113.708312
+way 587459636 hw=footway name= access= tv= pts=2 minDistToTemple=30m center=39.659933,113.708254
+way 587459629 hw=footway name= access= tv= pts=6 minDistToTemple=50m center=39.659471,113.709422
+way 587459644 hw=footway name= access= tv= pts=4 minDistToTemple=50m center=39.660286,113.708695
+way 600912348 hw=footway name= access= tv= pts=7 minDistToTemple=73m center=39.660525,113.709076
+way 587459640 hw=footway name= access= tv= pts=2 minDistToTemple=140m center=39.660877,113.708697
+way 587459645 hw=footway name= access= tv= pts=6 minDistToTemple=151m center=39.661086,113.709117
+way 603914363 hw=service name= access= tv= pts=7 minDistToTemple=188m center=39.662284,113.706917
+way 454348995 hw=service name= access= tv= pts=2 minDistToTemple=191m center=39.661368,113.709009
+way 454348998 hw=service name= access= tv= pts=2 minDistToTemple=221m center=39.661443,113.709348
+way 587459634 hw=footway name= access= tv= pts=9 minDistToTemple=221m center=39.662454,113.707448
+way 587459627 hw=service name= access=no tv= pts=8 minDistToTemple=232m center=39.662232,113.708595
+way 51781666 hw=trunk name=天神线 access= tv= pts=70 minDistToTemple=289m center=39.672970,113.695100
+way 51781667 hw=trunk name=天神线 access= tv= pts=4 minDistToTemple=301m center=39.659137,113.712202
+way 1301090039 hw=service name= access= tv= pts=9 minDistToTemple=422m center=39.664227,113.706921
+way 1301090041 hw=service name= access= tv= pts=3 minDistToTemple=422m center=39.663359,113.706253
+way 603914364 hw=service name= access= tv= pts=2 minDistToTemple=438m center=39.663250,113.705789
+way 80217615 hw=service name= access= tv= pts=27 minDistToTemple=438m center=39.665878,113.705391
+way 1301090040 hw=service name= access= tv= pts=2 minDistToTemple=514m center=39.664274,113.707042
+way 51782264 hw=trunk name=天神线 access= tv= pts=41 minDistToTemple=561m center=39.646703,113.718931
+way 518803683 hw=path name= access= tv= pts=64 minDistToTemple=600m center=39.656756,113.718555
+way 585987287 hw=path name= access= tv= pts=9 minDistToTemple=625m center=39.656962,113.714711

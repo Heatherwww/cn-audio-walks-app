@@ -1,40 +1,42 @@
 .city-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20rpx;
-  padding: 0 30rpx 60rpx;
+  gap: 16rpx;
+  padding: 0 40rpx 60rpx;
 }
 
 .city-tile {
   display: grid;
   gap: 8rpx;
+  min-width: 0;
 }
 
 .city-name {
+  font-family: "Songti SC", "Noto Serif SC", serif;
   font-size: 38rpx;
-  font-weight: 700;
+  font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 .city-meta {
-  color: #33413d;
+  color: #5f6760;
   font-size: 24rpx;
 }
 
 .city-stats {
-  color: #1f6f64;
+  color: #6b726d;
   font-size: 22rpx;
-  font-weight: 700;
 }
 
 .search-wrap {
   position: relative;
-  margin: 8rpx 30rpx 24rpx;
+  margin: 8rpx 40rpx 24rpx;
 }
 
 .search-input {
-  background: #fff;
-  border: 1rpx solid rgba(22, 33, 31, 0.16);
-  border-radius: 999rpx;
+  background: #ffffff;
+  border: 1rpx solid rgba(24, 32, 29, 0.14);
+  border-radius: 8rpx;
   padding: 16rpx 70rpx 16rpx 32rpx;
   font-size: 28rpx;
 }
@@ -45,12 +47,12 @@
   top: 50%;
   transform: translateY(-50%);
   font-size: 40rpx;
-  color: rgba(22, 33, 31, 0.4);
+  color: rgba(24, 32, 29, 0.4);
   padding: 0 12rpx;
 }
 
 .search-route {
-  margin: 0 30rpx 20rpx;
+  margin: 0 40rpx 20rpx;
   display: grid;
   gap: 6rpx;
 }
@@ -63,28 +65,27 @@
 
 .search-route-title {
   font-size: 30rpx;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .search-route-city {
   font-size: 22rpx;
-  color: #1f6f64;
-  font-weight: 700;
+  color: #6b726d;
 }
 
 .search-route-theme {
   font-size: 24rpx;
-  color: #33413d;
+  color: #3f4743;
 }
 
 .search-route-path {
   font-size: 22rpx;
-  color: rgba(22, 33, 31, 0.55);
+  color: rgba(24, 32, 29, 0.55);
 }
 
 .search-empty {
-  padding: 60rpx 30rpx;
+  padding: 60rpx 40rpx;
   text-align: center;
-  color: rgba(22, 33, 31, 0.55);
+  color: rgba(24, 32, 29, 0.55);
   font-size: 26rpx;
 }

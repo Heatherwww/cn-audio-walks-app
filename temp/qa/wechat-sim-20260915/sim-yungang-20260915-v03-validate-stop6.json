@@ -1,0 +1,74 @@
+{
+ "stopIndex": 5,
+ "introSelected": false,
+ "playing": true,
+ "playingMode": "stop",
+ "progressSec": 4,
+ "progressLabel": "0:04",
+ "durationSec": 329.544,
+ "durationLabel": "5:29",
+ "activeChapterSec": 0,
+ "title": "云冈博物馆",
+ "nowBarDuration": "5:29",
+ "expectedSrc": "audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3",
+ "expectedDurationSec": 329.544,
+ "narrationSrc": "http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3",
+ "currentPath": "audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3",
+ "sourceReady": true,
+ "mapView": {
+  "scale": 1,
+  "ox": 0,
+  "oy": 0
+ },
+ "mapZoomed": false,
+ "mapGeoFit": true,
+ "canvasCss": {
+  "w": 390.3999938964844,
+  "h": 230
+ },
+ "chapterSeconds": [
+  0,
+  132.864,
+  228.552,
+  288.864
+ ],
+ "stopPoints": [
+  {
+   "x": 275.15,
+   "y": 117.02
+  },
+  {
+   "x": 164.26,
+   "y": 80.09
+  },
+  {
+   "x": 183.67,
+   "y": 102.98
+  },
+  {
+   "x": 194.75,
+   "y": 74.91
+  },
+  {
+   "x": 115.18,
+   "y": 86.02
+  },
+  {
+   "x": 61.79,
+   "y": 136.44
+  }
+ ],
+ "scrollTop": 0,
+ "dom": {
+  "dockTitle": "云冈博物馆",
+  "nowKicker": "第 6 站 / 6 · 本点语音 5:29",
+  "nowTitle": "云冈博物馆",
+  "dockPlayLabel": "暂停",
+  "progressTexts": [
+   "0:04",
+   "5:29"
+  ]
+ },
+ "note": "站6 真实 onMapTap 选中校验（tapPos={\"x\":61.791787113417065,\"y\":136.43752725866455}）",
+ "when": "2026-09-15T07:25:39.402Z"
+}

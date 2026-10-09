@@ -7,11 +7,13 @@
   <view class="intro-kicker">城市开场</view>
   <view class="intro-title">{{city.name}}这座城</view>
   <view class="intro-copy">{{city.intro}}</view>
-  <view class="btn-primary intro-play" bindtap="toggleCityIntro">{{introPlaying ? "暂停城市开场" : "播放城市开场"}}</view>
+  <view class="btn-primary intro-play" bindtap="toggleCityIntro">{{introPlaying ? "暂停城市开场" : introError ? "重试播放城市开场" : "播放城市开场"}}</view>
+  <view class="intro-error" wx:if="{{introError}}">{{introError}}，点上方按钮重试（自动轮换镜像源）。</view>
 </view>
 <view class="section-label">选择一条路线，进入地图</view>
 <view class="route-list">
   <view wx:for="{{routes}}" wx:key="id" class="card route-card" data-id="{{item.id}}" bindtap="openRoute">
+    <image wx:if="{{item.coverImage}}" class="route-cover" src="{{item.coverImage}}" mode="aspectFill" />
     <view class="route-top">
       <view class="route-title">{{item.title}}</view>
       <view class="route-audio">{{item.audioMinutes}} 分钟语音</view>

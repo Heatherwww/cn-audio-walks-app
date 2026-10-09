@@ -1,0 +1,184 @@
+{
+ "when": "2026-09-15T07:25:39.992Z",
+ "route": "yungang",
+ "method": "selection via production onMapTap / element taps only; mapView internal write used ONLY for zoom positioning after selection (documented); pageScrollTo(0) before every capture; .dock-play tap pause before capture; no setData(stopIndex) anywhere",
+ "results": [
+  {
+   "name": "gate: our project + yungang page",
+   "pass": true,
+   "detail": "{\"appid\":\"wx5fc91a46bdb35b52\",\"path\":\"pages/route/index\",\"route\":\"yungang\"}"
+  },
+  {
+   "name": "01 initial: scroll top",
+   "pass": true,
+   "detail": "scrollTop=0"
+  },
+  {
+   "name": "01 initial: zoom1 not zoomed",
+   "pass": true,
+   "detail": "{\"scale\":1,\"ox\":0,\"oy\":0}"
+  },
+  {
+   "name": "01 initial: untouched playback",
+   "pass": true,
+   "detail": "playing=false progress=0:00 duration=\"\" active=null"
+  },
+  {
+   "name": "01 initial: geo map complete (6 discs + intro)",
+   "pass": true,
+   "detail": "mapGeoFit=true discs=6"
+  },
+  {
+   "name": "screenshot 01-initial-zoom1",
+   "pass": true,
+   "detail": "try0 9596ms"
+  },
+  {
+   "name": "02 zoom3-sel3 selected via production path",
+   "pass": true,
+   "detail": "stopIndex=2 intro=false mode=stop"
+  },
+  {
+   "name": "02 zoom3-sel3 title agrees (data+DOM)",
+   "pass": true,
+   "detail": "data=\"第 6 窟\" now=\"第 6 窟\" dock=\"第 6 窟\""
+  },
+  {
+   "name": "02 zoom3-sel3 duration agrees (asset→dock)",
+   "pass": true,
+   "detail": "durationSec=653.856 expected=653.856 label=10:53 nowBar=10:53 dom=\"0:03/10:53\""
+  },
+  {
+   "name": "02 zoom3-sel3 narration src agrees",
+   "pass": true,
+   "detail": "src=stop-03.mp3 expected=stop-03.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-03.mp3"
+  },
+  {
+   "name": "02 zoom3-sel3 active chapter agrees",
+   "pass": true,
+   "detail": "active=0 chapters=[0,70.704,148.416,307.56,386.376,491.616] progress=3s"
+  },
+  {
+   "name": "02 zoom3-sel3: paused, selection kept",
+   "pass": true,
+   "detail": "playing=false stopIndex=2 btn=播放"
+  },
+  {
+   "name": "02 zoom3-sel3: scale=3, scroll top",
+   "pass": true,
+   "detail": "scale=3 scrollTop=0"
+  },
+  {
+   "name": "02 zoom3-sel3: selected disc inside canvas viewport",
+   "pass": true,
+   "detail": "disc3 screen=(184.52,90.11) canvas=390.3999938964844x230"
+  },
+  {
+   "name": "screenshot 02-zoom3-sel3",
+   "pass": true,
+   "detail": "try1 9688ms"
+  },
+  {
+   "name": "validate stop1 selected via production path",
+   "pass": true,
+   "detail": "stopIndex=0 intro=false mode=stop"
+  },
+  {
+   "name": "validate stop1 title agrees (data+DOM)",
+   "pass": true,
+   "detail": "data=\"入口山崖\" now=\"入口山崖\" dock=\"入口山崖\""
+  },
+  {
+   "name": "validate stop1 duration agrees (asset→dock)",
+   "pass": true,
+   "detail": "durationSec=320.4 expected=320.4 label=5:20 nowBar=5:20 dom=\"0:03/5:20\""
+  },
+  {
+   "name": "validate stop1 narration src agrees",
+   "pass": true,
+   "detail": "src=stop-01.mp3 expected=stop-01.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-01.mp3"
+  },
+  {
+   "name": "validate stop1 active chapter agrees",
+   "pass": true,
+   "detail": "active=0 chapters=[0,87,165.888] progress=3s"
+  },
+  {
+   "name": "validate stop1: playing + progress ticking",
+   "pass": true,
+   "detail": "playing=true progress=0:03 sourceReady=true"
+  },
+  {
+   "name": "validate stop3 selected via production path",
+   "pass": true,
+   "detail": "stopIndex=2 intro=false mode=stop"
+  },
+  {
+   "name": "validate stop3 title agrees (data+DOM)",
+   "pass": true,
+   "detail": "data=\"第 6 窟\" now=\"第 6 窟\" dock=\"第 6 窟\""
+  },
+  {
+   "name": "validate stop3 duration agrees (asset→dock)",
+   "pass": true,
+   "detail": "durationSec=653.856 expected=653.856 label=10:53 nowBar=10:53 dom=\"0:03/10:53\""
+  },
+  {
+   "name": "validate stop3 narration src agrees",
+   "pass": true,
+   "detail": "src=stop-03.mp3 expected=stop-03.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-03.mp3"
+  },
+  {
+   "name": "validate stop3 active chapter agrees",
+   "pass": true,
+   "detail": "active=0 chapters=[0,70.704,148.416,307.56,386.376,491.616] progress=3s"
+  },
+  {
+   "name": "validate stop3: playing + progress ticking",
+   "pass": true,
+   "detail": "playing=true progress=0:03 sourceReady=true"
+  },
+  {
+   "name": "validate stop6 selected via production path",
+   "pass": true,
+   "detail": "stopIndex=5 intro=false mode=stop"
+  },
+  {
+   "name": "validate stop6 title agrees (data+DOM)",
+   "pass": true,
+   "detail": "data=\"云冈博物馆\" now=\"云冈博物馆\" dock=\"云冈博物馆\""
+  },
+  {
+   "name": "validate stop6 duration agrees (asset→dock)",
+   "pass": true,
+   "detail": "durationSec=329.544 expected=329.544 label=5:29 nowBar=5:29 dom=\"0:04/5:29\""
+  },
+  {
+   "name": "validate stop6 narration src agrees",
+   "pass": true,
+   "detail": "src=stop-06-museum.mp3 expected=stop-06-museum.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3"
+  },
+  {
+   "name": "validate stop6 active chapter agrees",
+   "pass": true,
+   "detail": "active=0 chapters=[0,132.864,228.552,288.864] progress=4s"
+  },
+  {
+   "name": "validate stop6: playing + progress ticking",
+   "pass": true,
+   "detail": "playing=true progress=0:04 sourceReady=true"
+  },
+  {
+   "name": "no playback left running",
+   "pass": true,
+   "detail": "{\"playing\":false,\"narrPaused\":true}"
+  },
+  {
+   "name": "no console errors / exceptions",
+   "pass": true,
+   "detail": "console=0 errLike=0 exceptions=0"
+  }
+ ],
+ "consoleEntries": [],
+ "exceptions": []
+}

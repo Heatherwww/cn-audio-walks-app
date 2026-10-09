@@ -1,0 +1,36 @@
+{
+  "geoFit": {
+    "minX": 98.7,
+    "minY": 15,
+    "maxX": 861.3,
+    "maxY": 665
+  },
+  "contentWidthUnits": 762.6,
+  "contentHeightUnits": 650,
+  "viewports": {
+    "375": {
+      "scalePxPerUnit": 0.492,
+      "fittedHeightPx": 319.6,
+      "stopDiscSpacingPx": {
+        "intro_s1": 25.9,
+        "s1_s2": 63.4,
+        "s2_s3": 43.1,
+        "s3_s4": 223.2,
+        "s4_s5": 225.9
+      },
+      "minStopSpacingPx": 25.9
+    },
+    "390": {
+      "scalePxPerUnit": 0.511,
+      "fittedHeightPx": 332.4,
+      "stopDiscSpacingPx": {
+        "intro_s1": 26.9,
+        "s1_s2": 65.9,
+        "s2_s3": 44.8,
+        "s3_s4": 232.1,
+        "s4_s5": 235
+      },
+      "minStopSpacingPx": 26.9
+    }
+  }
+}

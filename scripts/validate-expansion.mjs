@@ -54,13 +54,14 @@ for (const city of api.data.cities) {
   for (const route of city.routes) {
     if (routeIds.has(route.id)) problems.push(`${route.id}: duplicate route id`);
     routeIds.add(route.id);
-    for (const field of ["id", "title", "theme", "duration", "distance", "bestTime", "start", "end", "mapNote", "terrain"]) {
+  for (const field of ["id", "title", "theme", "duration", "distance", "bestTime", "start", "end", "mapNote", "terrain"]) {
       if (!route[field]) problems.push(`${route.id}: missing field ${field}`);
     }
     if (route.terrain && !TERRAINS.has(route.terrain)) problems.push(`${route.id}: bad terrain ${route.terrain}`);
     if (!Array.isArray(route.stops) || route.stops.length < 5) problems.push(`${route.id}: needs >= 5 stops`);
+    const isFullGuide = Boolean(route.fullGuide?.version);
     (route.stops || []).forEach((stop, i) => {
-      for (const field of ["title", "cue", "location", "duration", "next", "script"]) {
+      for (const field of ["title", "cue", "duration", "next", "script", ...(isFullGuide ? [] : ["location"])]) {
         if (!stop[field]) problems.push(`${route.id} stop ${i + 1}: missing ${field}`);
       }
       if (!Array.isArray(stop.xy) || stop.xy[0] < 60 || stop.xy[0] > 900 || stop.xy[1] < 200 || stop.xy[1] > 620) {
@@ -68,30 +69,39 @@ for (const city of api.data.cities) {
       }
       if (stop.script && stop.script.length < 90) problems.push(`${route.id} stop ${i + 1}: script too thin (${stop.script.length} chars)`);
       const notes = (stop.notes || []).filter(Boolean);
-      if (notes.length < 2) problems.push(`${route.id} stop ${i + 1}: needs >= 2 notes entries`);
+      if (!isFullGuide && notes.length < 2) problems.push(`${route.id} stop ${i + 1}: needs >= 2 notes entries`);
     });
     const anchors = api.contentAnchors[route.id] || [];
-    if (anchors.length !== route.stops.length) problems.push(`${route.id}: anchors ${anchors.length} != stops ${route.stops.length}`);
+    if (!isFullGuide && anchors.length !== route.stops.length) problems.push(`${route.id}: anchors ${anchors.length} != stops ${route.stops.length}`);
     anchors.forEach((anchor, i) => {
       if (String(anchor).length < 24) problems.push(`${route.id} anchor ${i + 1} too short`);
     });
     if (!api.routeSourceNotes[route.id]) problems.push(`${route.id}: missing source note`);
     if (api.audioMinutes(route) < api.visitMinutes(route) * 0.5) problems.push(`${route.id}: audio minutes shorter than visit minutes`);
     route.stops.forEach((stop, i) => {
+      if (isFullGuide) return;
       const stopMin = Math.floor(api.audioMinutes(route) / route.stops.length);
       if (stopMin < 4) problems.push(`${route.id}: per-stop audio ${stopMin} min too short for the flowing timeline`);
     });
     if (api.mobileMapContext(route) === `${route.start} · ${route.end}`) problems.push(`${route.id}: generic mobile map context`);
     if (api.mapBackdrop(route.id).includes("map-terrace")) problems.push(`${route.id}: generic desktop map backdrop`);
-    route.stops.forEach((stop, i) => {
-      const segments = api.buildStopAudioSegments(route, stop, i);
-      if (segments.length < 7) problems.push(`${route.id} stop ${i + 1}: too few audio segments`);
-      if (segments.filter((s) => s.isPause).length < 2) problems.push(`${route.id} stop ${i + 1}: lacks pauses`);
-      const audioText = segments.map((s) => s.text).join(" ");
-      const anchor = api.contentAnchorForStop(route, i);
-      if (anchor && !audioText.includes(anchor)) problems.push(`${route.id} stop ${i + 1}: anchor missing from audio`);
-    });
-    if (api.buildRouteIntroSegments(route).length !== 3) problems.push(`${route.id}: route intro not 3 segments`);
+    if (!isFullGuide) {
+      route.stops.forEach((stop, i) => {
+        const segments = api.buildStopAudioSegments(route, stop, i);
+        if (segments.length < 7) problems.push(`${route.id} stop ${i + 1}: too few audio segments`);
+        if (segments.filter((s) => s.isPause).length < 2) problems.push(`${route.id} stop ${i + 1}: lacks pauses`);
+        const audioText = segments.map((s) => s.text).join(" ");
+        const anchor = api.contentAnchorForStop(route, i);
+        if (anchor && !audioText.includes(anchor)) problems.push(`${route.id} stop ${i + 1}: anchor missing from audio`);
+      });
+    }
+    if (isFullGuide) {
+      const chapters = route.fullGuide.intro?.chapters || [];
+      if (chapters.length !== 1) problems.push(`${route.id}: full-guide intro chapter count mismatch`);
+      const total = route.fullGuide.stops.reduce((n, stop) => n + stop.chapters.length, 0);
+      if (total !== 29) problems.push(`${route.id}: full-guide stop chapter count ${total} != 29`);
+      if (api.buildRouteIntroSegments(route).length !== chapters.length) problems.push(`${route.id}: full-guide intro binding mismatch`);
+    } else if (api.buildRouteIntroSegments(route).length !== 3) problems.push(`${route.id}: route intro not 3 segments`);
   }
 }
 

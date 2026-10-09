@@ -1,0 +1,63 @@
+{
+ "capturedAt": "2026-09-16T03:45:02.871Z",
+ "renderer": "miniprogram/miniprogram/pages/route/index.js verbatim (renderGeoLayoutMap/geoStationLabel/drawGeoScene/renderMapCanvas), Chromium Canvas2D, system CJK fonts, real ctx.measureText",
+ "evidenceLevel": "real page code + real fonts + real container size in desktop Chromium; NOT the WeChat IDE simulator (IDE not running; launching GUI forbidden) — simulator layer remains pending",
+ "states": [
+  {
+   "name": "real-390-default",
+   "png": "real-390-default.png",
+   "discs": 6,
+   "labels": 9,
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "dpr": 3
+  },
+  {
+   "name": "real-375-default",
+   "png": "real-375-default.png",
+   "discs": 6,
+   "labels": 9,
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "dpr": 3
+  },
+  {
+   "name": "real-390-zoom2-sel2",
+   "png": "real-390-zoom2-sel2.png",
+   "discs": 6,
+   "labels": 6,
+   "mapView": {
+    "scale": 2,
+    "ox": -45.87179487179492,
+    "oy": 18.6153846153846
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "dpr": 3
+  },
+  {
+   "name": "real-375-zoom2-sel2",
+   "png": "real-375-zoom2-sel2.png",
+   "discs": 6,
+   "labels": 6,
+   "mapView": {
+    "scale": 2,
+    "ox": -38.37179487179492,
+    "oy": 18.6153846153846
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "dpr": 3
+  }
+ ]
+}

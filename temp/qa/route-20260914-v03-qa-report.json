@@ -1,0 +1,268 @@
+{
+  "asserts": [
+    {
+      "name": "20260914-v03-375x812 routes list renders datong cards",
+      "pass": true,
+      "detail": "cards=6"
+    },
+    {
+      "name": "20260914-v03-375x812 routes list shows 46 分钟 / 6 点 for yungang",
+      "pass": true,
+      "detail": " 云冈石窟半日线46 分钟语音 从洞窟到露天大佛 景区入口 → 博物馆出口 6 点 · 约 2.4 公里 · 上午光线 "
+    },
+    {
+      "name": "20260914-v03-375x812 routes list has no 51 分钟 / 5 点 for yungang",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 harness clean (collapsed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 harness clean (open)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 transcript visible",
+      "pass": true,
+      "detail": "height=1963px, lines=2"
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 transcript extends below fold",
+      "pass": true,
+      "detail": "bottom=2746 vs viewport=812"
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 chapter rows >=44px",
+      "pass": true,
+      "detail": "min=44px over 2 rows"
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 no editorial ids in titles",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 active chapter set",
+      "pass": true,
+      "detail": "跨过洞口以后"
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 header meta is 46 分钟讲解 / 6 站",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 header meta has no 51/5 leftover",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 settings panel open",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-375x812-stop2 error state shown",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 harness clean (collapsed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 harness clean (open)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 transcript visible",
+      "pass": true,
+      "detail": "height=4927px, lines=6"
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 transcript extends below fold",
+      "pass": true,
+      "detail": "bottom=5886 vs viewport=812"
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 chapter rows >=44px",
+      "pass": true,
+      "detail": "min=44px over 6 rows"
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 no editorial ids in titles",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 active chapter set",
+      "pass": true,
+      "detail": "先找到中间的塔柱"
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 header meta is 46 分钟讲解 / 6 站",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 header meta has no 51/5 leftover",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 settings panel open",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-375x812-stop3 error state shown",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-390x844 routes list renders datong cards",
+      "pass": true,
+      "detail": "cards=6"
+    },
+    {
+      "name": "20260914-v03-390x844 routes list shows 46 分钟 / 6 点 for yungang",
+      "pass": true,
+      "detail": " 云冈石窟半日线46 分钟语音 从洞窟到露天大佛 景区入口 → 博物馆出口 6 点 · 约 2.4 公里 · 上午光线 "
+    },
+    {
+      "name": "20260914-v03-390x844 routes list has no 51 分钟 / 5 点 for yungang",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 harness clean (collapsed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 harness clean (open)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 transcript visible",
+      "pass": true,
+      "detail": "height=1892px, lines=2"
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 transcript extends below fold",
+      "pass": true,
+      "detail": "bottom=2675 vs viewport=844"
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 chapter rows >=44px",
+      "pass": true,
+      "detail": "min=44px over 2 rows"
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 no editorial ids in titles",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 active chapter set",
+      "pass": true,
+      "detail": "跨过洞口以后"
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 header meta is 46 分钟讲解 / 6 站",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 header meta has no 51/5 leftover",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 settings panel open",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-390x844-stop2 error state shown",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 harness clean (collapsed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 harness clean (open)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 transcript visible",
+      "pass": true,
+      "detail": "height=4748px, lines=6"
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 transcript extends below fold",
+      "pass": true,
+      "detail": "bottom=5707 vs viewport=844"
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 chapter rows >=44px",
+      "pass": true,
+      "detail": "min=44px over 6 rows"
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 no editorial ids in titles",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 active chapter set",
+      "pass": true,
+      "detail": "先找到中间的塔柱"
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 header meta is 46 分钟讲解 / 6 站",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 header meta has no 51/5 leftover",
+      "pass": true,
+      "detail": "[\"46 分钟讲解\",\"6 站\"]"
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 settings panel open",
+      "pass": true
+    },
+    {
+      "name": "20260914-v03-390x844-stop3 error state shown",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "routes-list-20260914-v03-375x812.png",
+    "route-20260914-v03-375x812-stop2-collapsed.png",
+    "route-20260914-v03-375x812-stop2-open-full.png",
+    "route-20260914-v03-375x812-stop2-open-scrolled.png",
+    "route-20260914-v03-375x812-stop2-settings.png",
+    "route-20260914-v03-375x812-stop2-error.png",
+    "route-20260914-v03-375x812-stop2-active-chapter.png",
+    "route-20260914-v03-375x812-stop3-collapsed.png",
+    "route-20260914-v03-375x812-stop3-open-full.png",
+    "route-20260914-v03-375x812-stop3-open-scrolled.png",
+    "route-20260914-v03-375x812-stop3-settings.png",
+    "route-20260914-v03-375x812-stop3-error.png",
+    "route-20260914-v03-375x812-stop3-active-chapter.png",
+    "routes-list-20260914-v03-390x844.png",
+    "route-20260914-v03-390x844-stop2-collapsed.png",
+    "route-20260914-v03-390x844-stop2-open-full.png",
+    "route-20260914-v03-390x844-stop2-open-scrolled.png",
+    "route-20260914-v03-390x844-stop2-settings.png",
+    "route-20260914-v03-390x844-stop2-error.png",
+    "route-20260914-v03-390x844-stop2-active-chapter.png",
+    "route-20260914-v03-390x844-stop3-collapsed.png",
+    "route-20260914-v03-390x844-stop3-open-full.png",
+    "route-20260914-v03-390x844-stop3-open-scrolled.png",
+    "route-20260914-v03-390x844-stop3-settings.png",
+    "route-20260914-v03-390x844-stop3-error.png",
+    "route-20260914-v03-390x844-stop3-active-chapter.png"
+  ]
+}

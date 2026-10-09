@@ -1,0 +1,532 @@
+{
+  "lane": "site-jinci",
+  "route": "jinci",
+  "updatedAt": "2026-10-09",
+  "stage": "checkpoint",
+  "latest_complete": "B8开核单元落盘：research-b8-suyue-20261009-v01.md + 台账v08（A37/JC59/JC60，B8→resolved）。苏悦2025-05-02'文化中国行'表态出处链闭环：央视新闻客户端2025-05-02 19:16原文（item_id=17891720378865809577，JS壳经荆楚网署名直链确认存在）+《新闻直播间》18:21同日报道央视网视频页+荆楚网/腾讯/搜狐/网易四转载页主线程实开全文逐字一致（网易文尾标'（央视）'）；引语逐字'根据圣母座背后墨书题记的记载，可以考证完成于北宋元祐二年1087年之前'，主语为殿内彩塑，与学术层A34/A36题记互洽——D-20261008-02（5.2升级）现获学术著录+馆方人员媒体表态双端支撑。本轮不改稿；入稿与否交父代理",
+  "in_progress": null,
+  "next_action": "等待复审与审定（与上轮相同，不因B8单元改变）：①text-eval按整稿v05新hash（c866636d）复审F006/F007/F008处置；②父代理审定——D-20261008-02（5.2题记升级，现增A37馆方表态端支撑，建议句不变）与原有三项（整稿v05/地图v03/大纲v03、围挡公告是否入5.3、P04三尊纪年是否入3.1）一并定夺；若批准并版，随下一修订单元出station新版+整稿v06并重送hash。下轮可选：围挡公告site:taiyuan.gov.cn/tylyhy.cn补查；P03水镜台分期/P06水温/P08明补定位续查；祁英涛1992/陈凤2005/牛慧彪2005开放渠道再试；央视2025-05-25《新闻联播》晋祠篇核对（另一篇，见research-b8第5节，如需）",
+  "completed_units": [
+    {
+      "unit": "research-inventory",
+      "output": "jinci/research-inventory-20260917-v01.md",
+      "sha256": "0c71ddf218a1c7ca198929774331460de21a90253b20d32b8fa1a400c1c18363",
+      "note": "现有实现盘点（routes.js:1503-1630、miniprogram-data/jinci.json、taiyuan.js:475-521、audio-assets/jinci）+ 保留/改写/缺失 + 15条核查热点 + 地图缺口"
+    },
+    {
+      "unit": "sources-skeleton",
+      "output": "jinci/sources-20260917-v01.json",
+      "sha256": "5bd711c737e8f890e59480ebdbfcbc121d3972f64807f6f48e6b3e67ab5bb15e",
+      "note": "线索源登记骨架"
+    },
+    {
+      "unit": "official-source-packet",
+      "output": "jinci/sources-20260917-v02.json",
+      "sha256": "27c765c4fa3198c57d0c620177667878160b019327cba8d54f84c461c9a3e5b5",
+      "note": "官方资料小包：实际打开23个来源页；claims JC01-JC28；冲突C1-C5；pendingFacts P01-P08。2026-09-21重开A18开放时间页与A19票务页，内容与记录一致"
+    },
+    {
+      "unit": "outline-v01",
+      "output": "jinci/jinci-outline-20260917-v01.md",
+      "sha256": "3af7776751b5f26f01e254684b8a01bf3eb21c7551ea9b94daf75b16ff3b457e",
+      "note": "16章大纲v01；父代理review v01/v02已读，提出JC-P001至P008；本单元补登（原checkpoint遗漏）"
+    },
+    {
+      "unit": "outline-revision-v02",
+      "output": "jinci/jinci-outline-20260921-v02.md",
+      "sha256": "b451d302f920bedf5e323cd68ac474554a369eccbc3b6124932e92fcbb427d91",
+      "note": "按JC-P001至P008定点修订：内容顺序≠实地通行承诺、6.2删今日水况保证+数字移资料卡、5.3改标题并去全称宋代、形制/原材分离、视线承诺全部降级待核；修订记录见文末第4节；待父代理复核，不自称验收"
+    },
+    {
+      "unit": "station1-manuscript-v01",
+      "output": "jinci/jinci-station1-20260921-v01.md",
+      "sha256": "806e77d862b2cc7940612aeb0f823a602898b19108dabb00769791f4e1013785",
+      "note": "第一站正文首版（0.1开场+1.1朝向+1.2唐叔虞与水经注）；claims S1-C01至C15（仅S1-C06为编辑判断已标）；《水经注》三处引文2026-09-21重开维基文库四库本卷六逐句核对；新增S1-C09/S1-C11已并入台账v03；待父代理阶段审核，不自称验收"
+    },
+    {
+      "unit": "sources-v03",
+      "output": "jinci/sources-20260921-v03.json",
+      "sha256": "2415eea696fa79edce0e8a95b8aa84509b7ecd7cf133ad323c97dbd9e457bebe",
+      "note": "并入JC29（桐叶封弟叙事）、JC30（县有晋水后改名为晋），均A22、2026-09-21原文核对；A18/A19 accessDate更新为2026-09-21复核一致；claims共30条"
+    },
+    {
+      "unit": "station2-manuscript-v01",
+      "output": "jinci/jinci-station2-20260921-v01.md",
+      "sha256": "c869d904271370a1013a9251d3ac7640d30443f9a27e5cbb54a1983882a2f715",
+      "note": "第二站正文首版（2.1戏台两面+2.2水镜匾）；claims S2-C01至C11（S2-C05/C09编辑判断、S2-C11通行说法定性均已标）；落实JC-P008无绕行指令；P03分期如实留空；待父代理阶段审核，不自称验收"
+    },
+    {
+      "unit": "station3-manuscript-v01",
+      "output": "jinci/jinci-station3-20260921-v01.md",
+      "sha256": "f85abbeba9c2bb648cc435d5dba6d766f3c908fdfe1c71987161d202256740eb",
+      "note": "第三站正文首版（3.1行进章铁人牌坊+3.2献殿无墙+3.3梁架）；claims S3-C01至C18（S3-C10功能配合、S3-C18形制/原物为编辑判断已标）；落实JC-P005/P007/P008；C4传说与款识分开、C5转述不逐字引；P04铁人纪年留空；待父代理阶段审核，不自称验收"
+    },
+    {
+      "unit": "station4-manuscript-v01",
+      "output": "jinci/jinci-station4-20260921-v01.md",
+      "sha256": "8cb2cab11633a6f2df09167d7cc8e26650a7f283215f7b4da0e6bbc97a17eed6",
+      "note": "第四站正文首版（4.1十字桥+4.2水经注飞梁）；claims S4-C01至C09（S4-C09编辑判断已标）；水经注两引2026-09-21已核原文；北魏飞梁与今桥不断代等同；P02柱数尺寸留空；待父代理阶段审核，不自称验收"
+    },
+    {
+      "unit": "station5-manuscript-v01",
+      "output": "jinci/jinci-station5-20260921-v01.md",
+      "sha256": "4c62a345bc28c2a51267c6710978202e952f8552bac6973e724ad3c4c7e73d2e",
+      "note": "第五站正文首版（5.1大殿+5.2盘龙+5.3彩塑+5.4周柏）；claims S5-C01至C18（S5-C12/C18编辑判断、S5-C17通行名目定性已标）；落实C1并陈、JC-P004/P006/P008；P01盘龙纪年与P08明补说留空；待父代理阶段审核，不自称验收"
+    },
+    {
+      "unit": "station6-manuscript-v01",
+      "output": "jinci/jinci-station6-20260921-v01.md",
+      "sha256": "bfa15da0d6f3a97cc7d2076c0fa7ae01f5fc23589765fdc6fb1fe72ad058bb16",
+      "note": "第六站正文首版（6.1难老匾+6.2断流复涌+6.3水母楼）；claims S6-C01至C14+资料卡（S6-C14编辑判断已标）；落实JC-P002/P003/P004/P008；水母传说定性不编内容；官网'长流不息'与断流史实冲突未采用；待父代理阶段审核，不自称验收"
+    },
+    {
+      "unit": "full-guide-v01",
+      "output": "jinci/jinci-full-guide-20260921-v01.md",
+      "sha256": "6b868e56984d805af505fbaaf690b0bf075fbbad50ef0b900af693263b2a4b08",
+      "note": "17章整稿合订：正文逐字汇编自六站v01（无claims表混入已验证）；总章节表17行+各站发音备注汇编+提取规则；章数更正为17（必听12延伸5）；待父代理阶段审核与独立eval按hash评审，不自称验收"
+    },
+    {
+      "unit": "geo-snapshot-20260922",
+      "output": "jinci/geo-20260922/（nominatim-jinci.json f4a1819d; overpass-named.json c55337f9; overpass-gates-transport.json 90e1bdac; overpass-footways.json 660b6491; overpass-core-geom.json 67c18884; overpass-relations.json 99ac787e; overpass-bus.json/overpass-entrance-named.json b253d0d4 零结果）",
+      "sha256": "见各文件（上列前8位）",
+      "note": "OSM快照：数据时点2026-09-22T02:47-02:57Z；命名要素88项（水镜台/会仙桥/金人台/对越坊/献殿/鱼沼飞梁+鱼沼/圣母殿/周柏/难老泉+难老泉亭/水母楼等全部命中）；东入口entrance=main、南exit、惠远门locked=yes、东北停车场3处；1500m内公交站OSM零结果（未测绘≠没有）；晋祠胜境牌坊OSM无要素；核心框143条步道way建图446节点、最大连通分量376、全部锚点snap 0-33m同分量（图论连通≠通行证明，P017）"
+    },
+    {
+      "unit": "map-data-v01",
+      "output": "jinci/map-data-jinci-20260922-v01.md + jinci/jinci-geo-20260922-v01.json",
+      "sha256": "md=538293a8a5aea1535aa8c95a0d865199c79d97e1f20ac5f5bc1034c9c6a3f307; json=5bd000186c3525459454ae53c2b33816932f6e37b4573ce6703cd19f71b30a05",
+      "note": "站点锚点表（osm_named/osm_feature，visitor_access全标unverified）；中轴西向单调链方向级印证官网方位链并延伸到对越坊以西（1.1项direction_level_supported，不改稿）；known_segments=无、route_unverified维持；直线距离仅参考不report全程（P019-P020）；pendingGeo逐项核：绕台/题记辨认/水母楼二层维持待核（二层检索未获官方明示，如实记录）；与整稿v01双向校验6条一致；成图已交付见map-render-v01"
+    },
+    {
+      "unit": "map-render-v01",
+      "output": "jinci/map-20260922/map-proposal-jinci-20260922-v01.md + jinci/map-20260922/overlay-preview-20260922/（proposal-v02-390/375-default、proposal-v02-390/375-zoom2-cluster 各png+json、harness.html、overlay-capture-20260922.json、sha256-20260922.txt）+ route-layout-proposal-jinci-20260922-v02.json + build-layout-20260922-v01.py + map-harness-jinci-20260922-v01.mjs + map-shot-jinci-20260922-v02.mjs",
+      "sha256": "md=34d8260f21ceba06(前16); layout v02=e3e745894ccf53ed; harness.html=a2b7906a16cfeab7; capture=d156f8347e86571c; 四态png=7332733eb6d8fa62/8a5aa2f3d5a5dfb2/0e3ebef3db86e171/e1d40810f5a857e7(前16)；全值见sha256-20260922.txt",
+      "note": "续跑11:36中断单元：确认当时截图为v02布局但文件名误标v01（PNG字节与本轮相同），删除误标8文件后以map-shot v02重截。页面renderGeoLayoutMap/renderMapCanvas逐字注入+真实CJK字体+真实measureText，无头Edge CDP截图dsf=2。layout v02窗口修正v01簇内散开交叉（间距27.2→30.3-31.5px≥页面30px阈值，标记回真实位置）。四态：标记1-6+起+终、选中环、zoomOnly标签、屏定指北针+比例尺(默认100m/放大50m)、图例三行全部绘出；all-pairs检查：标签叠放1处（K1 开场x晋祠胜境，约26×9.5px，可读，提交父代理）、disc4x5为AABB误报（圆心距30.3>24）、无裁切无溢出skipped=0。四张PNG均已实际目检。routeLegs=[]、route_unverified维持；证据层级=提案预览（桌面Chromium真实页面代码），微信IDE模拟器层pending。layout v01（47b4d6df17655eb3）保留备查"
+    },
+    {
+      "unit": "research-c1-shengmudian-v01",
+      "output": "jinci/research-c1-shengmudian-20260922-v01.md + jinci/sources-20260922-v04.json",
+      "sha256": "md=2b2429be141574b81f412a629208080146c4fe2cabb30eceeece73e3f93345c5; json=a4707b664a838ad540abf811822ce0acc71af9fe436f862777bb3bcc40c1cb65",
+      "note": "C1补证：新打开官方页A24-A28并摘录原文；A24/A25/A26三处官方来源断现存圣母殿为天圣年间（1023-1032/天圣元年1023）、1102重修；A26将984系于供奉唐叔虞的正殿前身层位，与官网A2之984创建说形成可归属分层；学术层B1原文未获得（搜索摘要不采用）。附带：新增冲突C6（2尊非宋塑定位互斥）/C7（盘龙6+2 vs 8×1087互斥）；P02/P04/P08部分官方进展；A28坐实C5异文在同页并存。台账升v04：28源/41 claims/7冲突。整稿v01两纪年并陈与证据兼容，本轮不改稿；C1最终口径交父代理。"
+    },
+    {
+      "unit": "research-p07-jinfen-v01",
+      "output": "jinci/research-p07-jinfen-20260922-v01.md + jinci/sources-20260922-v05.json + jinci/research-assets/jinfin-houji-jah-2024.pdf",
+      "sha256": "md=bce7ba5645b304541f2e6ee1e1fc385f274616d3a9c32a67dc17cf6eab2f4c55; json=8296600210fd809d03d6d526705febfcda30ba8ac45aa476be45fb97e8f6dd77; pdf=d55f82d21245faa88f085c65deaa9849d608b46c4cd5072fdc72a0bdbfc26753",
+      "note": "P07核对：新增A29《建筑史学刊》2024开放获取论文（实际下载PDF并全文提取存档）；B1书目落实为汇刊1935年5卷3期12-67页；获学术转引两句（林徽因评晋祠等）与飞梁'孤例'句媒体转录一致（JC42/JC43）；献殿'干梁/平梁'异文仍未决（A28同页两写并存），C5维持open；结语'宋天圣间遗构'仅搜索摘要不采用。archive.org借阅墙、维基文库404、书格429、微信读书登录墙、中华典藏网不可达——失败路径全部记录。"
+    },
+    {
+      "unit": "map-data-errata-v02",
+      "output": "jinci/map-data-jinci-20260922-v02.md + jinci/jinci-geo-20260922-v02.json",
+      "sha256": "md=ddc137093c392a20c1ac96d0138fdd30ecae605aa9914fe32e33436aa02f4000; json=142ac8e7266ab2f9d6fcc63b32777a49eda5ba67b56d08c96c9841eee2338301",
+      "note": "吸收visual-eval-20260922-v01（hash 3cdb7577…99a2，决策revise/minor级、数据层可作图输入、route_unverified维持）：VE-JC-01命名要素88→87（独立重数确认v01误计表头行）；VE-JC-02两处'中心'标注为bbox中心并补nominatim对照；VE-JC-03区域尺寸改为约537×435m（haversine复算537.0×434.8）；VE-JC-04查询圆心未留痕如实登记、下轮重拉记录参数；VE-JC-05评估环境overpass 406维持外部未核。全部修订为文字口径/计数类，坐标几何不变，成图提案v01无需重出图。状态fixed_pending_review，待visual-eval按新hash复核+父代理审定"
+    },
+    {
+      "unit": "map-render-doc-v02",
+      "output": "jinci/map-20260922/map-proposal-jinci-20260922-v02.md",
+      "sha256": "10a7cf5a26491250f1f02d0aec19b1630450eecdb8d649c256a750b42bb521bb",
+      "note": "吸收visual-eval-20260922-v02（成图提案独立视觉评估，决策revise/minor级：四态渲染经独立复算与目检全部成立、K1自报值精确）：VE-JC-06 §6补记开场/第1站共点分离位移（drawn 192.48/223.98 vs 真位208.23，本轮已对QA/capture/harness源码逐项核实）；VE-JC-07 §3表默认态改为'页面自绘指北针+100m比例尺，叠层屏定件仅zoom态'；VE-JC-08终标记位移改两态值（默认28/zoom14px）；VE-JC-09 §4注dpr字段口径（qa.dpr=3为页面探测值，截图实际dsf=2由PNG尺寸证实）；VE-JC-10 §3表zoom态注明'模型7盘/可见4盘'。纯文档口径修订，渲染产物零变化未重出图，v01保留备查。状态fixed_pending_review，待visual-eval按新hash复核+父代理审定"
+    },
+    {
+      "unit": "research-p02-yuzhao-v01",
+      "output": "jinci/research-p02-yuzhao-20260922-v01.md + jinci/sources-20260922-v06.json",
+      "sha256": "md=78e59a4846830baab602dc47c79c421527dd5c2351ef7e0acb54181b51a7ce64; json=591334d16bf587058dfe78747585c6be42b1c618ecdc5921a4e91f055f4aadf8",
+      "note": "P02→resolved_official：DuckDuckGo命中并实际打开A30文物专栏鱼沼飞梁页（2021-06-21，全文：桥面19.6×5/18.55×4.91m、高1.3m、沼18.22×15.01=273.48㎡算式自洽、34柱径40cm柱高276.5/250/189cm覆盆莲瓣础24cm、1953翻修发现圣母殿水洞与沼西岸唇齿密接据此断代北宋、梁思成孤例评语官方归属）、A31太原地方志页（2025-11-11，OCR乱码仅首段，沼15.5×18.8与A30冲突→新冲突C8）、A32晋祠公园页（'立交桥雏形'定性为宣传口径）。更正P02登记笔误1955→1953（1955为献殿年，station3未混用）。台账v06：32源/50 claims(JC44-JC50)/8冲突。本轮不改稿；4.1章定点增补列next_action"
+    },
+    {
+      "unit": "station4-revision-v02 + full-guide-v02",
+      "output": "jinci/jinci-station4-20260922-v02.md + jinci/jinci-full-guide-20260922-v02.md",
+      "sha256": "station4=7634aea76299e6e5f0b6b8a44c7d9063bd84498abe8616722d4485da2c8232ad; full-guide=eb06fa786659bb102278db2b4472784c1173d43fced92fffc62617bd27e10f71",
+      "note": "4.1定点修订（P02已落实）：正文补三十四根小八角石柱（A30/A26互证）、桥面东西19.6×5m南北18.55×4.91m高1.3m形如鸟翼、'架虚为桥若飞也'得名、柱高276.5/250/189cm三档+覆盆莲瓣柱础、1953翻修发现及文物专栏断代判断（归属转述不自行断代）；S4-C03改写替代原留空声明、S4-C10新增；沼尺寸C8冲突不写、梁思成孤例评语不进正文（JC49）。4.2未改，与4.1一致性核对通过（官网检索边界vs专栏归属转述并存不冲突）；相邻章无重复免责（4.1改用'介绍里同样没有写'）。diff核对整稿v01→v02仅4.1及配套元数据变动，其余16章逐字相同；station4 v02与整稿v02的4.1/4.2逐字一致（脚本验证）。4.1约715字、估计时长2.5→3分钟，全线估计45→45.5分钟。待text-eval按新hash eb06fa78评审+父代理阶段审核，不自称验收"
+    },
+    {
+      "unit": "eval-absorption-v01：五站v02 + 整稿v03",
+      "output": "jinci/jinci-station1-20260922-v02.md + station2 v02 + station3 v02 + station5 v02 + station6 v02 + jinci/jinci-full-guide-20260922-v03.md",
+      "sha256": "s1=143960505bc8baf55034de262b876d6fb3508e98a3cd53f2676fea77fa0f03bc; s2=35877436af604705a3dbf1c8128c1005c7a4e1a0d77b50919fc787a461ebdcfd; s3=d01159febb5dc73fa4760708c706da394faeff05e5f399bc158f50449f87e301; s5=e3583ad34669245e73949082c2797a9c7ed8ee381c8b061f9741faee6e1ace1b; s6=7d1323aed55eacb78f36be869bbaeedeb1ace8d53ea7ecf76e527394902d3c09; full=b1e9879919081df16c9d5d330f82cb68dc2cada1f9554fca8e30b8dd63ca1322",
+      "note": "吸收text-eval jinci-evaluation-20260922-v01（整稿v01首轮，pass 93.75指示性）全部5条minor：F001 5.1'前廊进深'补证A24（重开原文'前廊深两间廊下异常宽阔'确认，正文不动仅claims重挂）；F002 2.1/3.1/5.2×2/5.3研究日志句式改对象侧归属（'官网没有写明/官方介绍没有说明'；5.2'正文不报'残留一并改为'通行年份供参考不作定论'；4.1原句在v02重写时已消除）——正文区'这次查阅/没有落实/不写进来/正文不报/再细说/表态'脚本扫描清零；F003 1.2'再细说'→'还会提到'；F004 6.3删拟人表态采评估建议句；F005 5.1'也有资料'→'太原地方志等官方资料'【A24】（C1最终口径仍交父代理）。另采附注2检索进展：3.1补西南隅铁人'北宋绍圣四年'1097铭文（A26/JC35，S3-C04改写）——本轮唯一新增断言。17章station↔整稿逐字一致性脚本验证通过；各站更新记录v02均已写。状态fixed_pending_review，待text-eval按b1e98799复审+父代理审定"
+    },
+    {
+      "unit": "map-proposal-v02-errata",
+      "output": "jinci/map-20260922/map-proposal-jinci-20260922-v02.md（勘误版）",
+      "sha256": "5268a10a552e28dc809200550d30ca96eda9490a475d378fdadda40a906b60eb",
+      "note": "吸收visual-eval-20260922-v04（复核v02文档：VE-JC-06..10全部属实fixed_pending_parent、渲染产物零变化声明独立核实成立）的新增finding VE-JC-11（minor引用勘误）：版本说明引用文件由visual-eval-20260922-v01更正为visual-eval-20260922-v02（hash cac151005aa1…acc7）；§9原已正确。单字级勘误，渲染产物不变。状态fixed_pending_review，待visual-eval按新hash复核+父代理审定"
+    },
+    {
+      "unit": "station6-revision-v03",
+      "output": "jinci/jinci-station6-20261006-v03.md",
+      "sha256": "2b5c426749609d6f803f97eca49cff3491f31ec36da73398992c09a8240b9eae",
+      "note": "续完2026-10-06中断的v03修订轮：6.3定点修订（JC-P009：删'注意，这是官网的定性……不替它编'审稿腔，定性保留为'传说就按传说听'；'主线'改'主角'；JC-P008：二层开放边界句保留、无入殿/上楼指令）；6.1/6.2未改（6.2'以现场为准'系JC-P002已确认处置）；S6-C12更新；新增断言无。2026-10-08补字数实测（325/345/360）与章节表时长（约1.5/1.5/1.5分钟）"
+    },
+    {
+      "unit": "duration-recount-v03-errata（JC-P010）",
+      "output": "jinci/count-broadcast-20261006-v01.py + 六站v03文件稿头/章节表/更新记录勘误",
+      "sha256": "count脚本=10893baaa0f4aaeccd90ce5032a2c4c6152a83b09ede593a55ea705248cdf58d；s1=31b79dd9cb1830165d5726bfeab919a7f10d63a9bab987d69ccbf8a6b28ffd1a；s2=ccbc43abf384f02a27be5b264a358c28f1a6ca0c8511a6c2a54a2f64e1beb80a；s3=65f2bab8df1c3c51fd635e6ef826bccd108f92016ad40bdd88731e6ab447372f；s4=fe772b9c060787b12ad4e183c09ebc5a8e647e54db5c04751427bae27ace5bdc；s5=91e0e5f04c70fef983af4518fa008abe90a2951e270bf243c5407fd8e044a058",
+      "note": "发现10-06中断轮五份v03站稿'字数粗估（清洗后口径）'实为沿用旧估（如0.1称约440字、5.3称约740字），与稿头声明口径不符；以脚本实测清洗后播读字数（去【】标记、数字逐字、不含标点）：277/381/605/373/362/482/354/529/494/417/459/262/357/255（+站6的325/345/360），合计6637字；章节表'估计时长'列全部同步（约1-2.5分钟）；各站更新记录加'v03勘误（2026-10-08）'条目；正文零改动"
+    },
+    {
+      "unit": "full-guide-v04",
+      "output": "jinci/jinci-full-guide-20261008-v04.md + jinci/assemble-full-guide-20261008-v04.py",
+      "sha256": "md=7e8c4f409df844fee4279b01ed0265c4a64ce0320db33f9d664b005c0b8225c4；py=7fe3f7429c2c996335435353ed9256506da3eb9256ff95df98e3079e90511999",
+      "note": "吸收parent-review-20260923-v01（needs_revision）整稿级处置：JC-P009十处逐章定位、JC-P008六处、JC-P010全17章实测字数+合计45.5→约28分钟更正、JC-P011（4.1数字入资料卡）、JC-P006续修（5.3'一尊是一尊，没有两张相同的脸'）；JC-M001/M002留地图单元。17章station↔整稿逐字一致性脚本校验通过（verbatim: True）；发音备注汇编同步六站v03；更新记录含v01-v04全链。状态fixed_pending_review，待text-eval按7e8c4f40复审+父代理审定，不自称验收"
+    },
+    {
+      "unit": "map-render-v03（JC-M001/JC-M002修复）",
+      "output": "jinci/map-20260922/map-proposal-jinci-20261008-v03.md + map-harness-jinci-20261008-v02.mjs + map-shot-jinci-20261008-v03.mjs + check-collisions-20261008-v01.mjs + overlay-preview-20261008/（harness.html、四态png/json、overlay-capture-20261008.json、sha256-20261008.txt）",
+      "sha256": "md=3587fad3ee926850611b6f5b3657ae8af39e9611ace9fb000880ac34084e4523；harness=194822120c28e7c289ecdd100db26a7fc54aa1a1cb1893e756ff6d5b60befe15；shot=c7301187f8d16f5703fabd2cb69d0ff44e15bb76b6d60ee29dbb78005eeeed73；check=6d3fec22c3dc472196f6d746943c1bd452cacf9402d6ca2cbe501393d87ce0a5；harness.html=106968e0e7fe62275a9b866b660be479770fd5799dc73a76780027f11e243d0a；capture=77bca961937114292cfda067e0b62562ece097df17f90053ec9b045b6c3dd25e；png c9fc34282b145d2f/0243d185d9a67896/238499b369d0b09e/a05a88a86fb7bcbd（全值见sha256-20261008.txt）",
+      "note": "JC-M001：省略共锚点处'开场'文字标签（起盘保留，图例已含开场说明；注入页副本两处geoStationLabel intro调用点中性化并有计数断言，共享小程序源码只读未改）——默认态'开场×晋祠胜境'26×9.5px叠放消除，四态标签文本核验不含'开场'。JC-M002：图例行1改'编号=站点顺序/开场(入口)/讲解终点(难老泉)·非出口'（maxX1=361.1无溢出），第6节补章节↔站点映射表（6站↔17章，与整稿v04总表一致），终标记明确为讲解终点非出口。布局几何零变化（layout v02沿用）。四态重截（无头Edge CDP dsf=2）：all-pairs碰撞/裁切/图例检查PASS（zoom态3个视口外盘按既定口径记offscreenDiscs），四张PNG逐张目检通过。证据层级=提案预览（含一处已声明页面行为patch），微信IDE模拟器层pending；route_unverified维持。状态fixed_pending_review，待visual-eval按新hash复核+父代理审定"
+    },
+    {
+      "unit": "outline-v03",
+      "output": "jinci/jinci-outline-20261008-v03.md",
+      "sha256": "79fd430ce7c6712b8da4be3c57eb9cfa178695b26c40a026c0772010a7b6ef06",
+      "note": "吸收两项登记待办：17章计数更正（v02'16章/延伸4'系误差，实际17章必听12延伸5）+时长实测口径（JC-P010：6637字/约28分钟，旧42-45与45.5分钟粗估作废）；17行'听取方式'内旧逐章估计时长机械剥离（§5声明以六站v03/整稿v04实测表为准，防双源漂移）；依据升v15+增列parent-review-20260923-v01；章节实质内容/来源/现场对象与v02一致未改；新增断言无。状态fixed_pending_review"
+    },
+    {
+      "unit": "research-p06p03-20261008",
+      "output": "jinci/research-p06p03-20261008-v01.md",
+      "sha256": "c19e421fab05d12c659e1d61cd0e4c1bcdbc51c10a100a58d51c550e25cca589",
+      "note": "P06水温17℃：百度百科/自媒体高度一致但为三次来源；site:jinci.com.cn零结果、site:taiyuan.gov.cn/shanxi.gov.cn/gov.cn未见正式页给出数值（仅2019旅游稿片段与'监测存在'转述）；DuckDuckGo人机验证、Bing失效——维持open留空。P03水镜台分期：'后明前清'仅见旅行笔记/百科/自媒体转抄链，官网仍只有'明清时期'——维持open留空。正文不改"
+    },
+    {
+      "unit": "research-p01p04p08-20261008",
+      "output": "jinci/research-p01p04p08-20261008-v01.md",
+      "sha256": "b99d4d57767a86fadfd6567084e9959a5c1cf0cbdf98b403e07e3332c257dd93",
+      "note": "续上轮中断单元（活动记录停在working）。P01盘龙纪年：重开A24/A25/A26内容未变C7两端在位；新增澎湃转载'晋源发布'（6×1087吕吉捐资+另两条'或是/或是'）、抖音/头条'墨书题记'转抄链、chinajinci.com域名归属未核——维持open。P04：'四大铁人身世之谜'馆方署名文转载（tylyhy/新浪，1089东南/1098西北/1913东北，转载间1913/1914异文）未能获馆方原始页——维持partial_official仅西南隅1097。P08：A24/A27未变，新增知乎第三版（北宋塑/南建国后补）更证C6互斥——维持open。动态发现：圣母殿五尊彩塑围挡公告（馆方2026-08-21，经国家文物局批复，2026-08-24至2027-10-26，sxrtv/gmw/sxwbs等主流转载全文一致，未列哪五尊），是否入5.3/资料卡交父代理，本轮不改稿。渠道环境：百度site安全验证、jinci.com.cn DNS失败、DDG lite可用。台账版本号不变"
+    },
+    {
+      "unit": "research-official-recheck-20261008",
+      "output": "jinci/research-official-recheck-20261008-v01.md",
+      "sha256": "2c55c3d4ca91dec6695e6d0d40fc781f8a61399839f1a7a2457559e41f203342",
+      "note": "jinci.com.cn恢复：A13金人台页/A2圣母殿页2026-10-08重开内容与2026-09-17记录一致（A13四尊均无纪年、台标明代；A2 984创建/副阶周匝/盘龙最早无纪年）；site:jinci.com.cn围挡/身世零结果。tylyhy.cn首页核实=太原市文化和旅游局官方信息网，载馆方署名'四大铁人身世之谜'全文（URL时间戳示2020-03-21，推断）：东南1089/西北1098/东北1913，与A26西南1097互洽——登记为P04升级候选，是否采为官方归属并入3.1交父代理，本轮正文台账不动。围挡公告：官网/文旅局站/搜狗微信均无原文，仅游客笔记旁证，维持主流媒体转载全文为准。失败路径：DDG间歇人机验证、Bing中文失效、tylyhy列表404、公众号登录墙"
+    },
+    {
+      "unit": "stations-v04（F006/F008吸收）",
+      "output": "jinci/jinci-station1-20261008-v04.md + station2 v04 + station3 v04 + station4 v04 + station5 v04 + station6 v04 + jinci/count-broadcast-20261008-v02.py",
+      "sha256": "s1=ec9acf7f7b2d835688e3b70a6fb4350dc57661dd5da408e7398bbb33cb8cc2f4; s2=32624d37f04ebb94eb9cc3f7015400acd81ea4bd408709df975b63e5d088c467; s3=c369590085ad8bf1d73bb9d5a8c59381b2772273580a0bd0740ea8ffe245775f; s4=cee4e2658180e5745dd573c6a5125c207452d7edfa262d44029ac064fd430a3e; s5=2ac2e74f04a78a2437703a1310d9c2d18f376524de606e29a4d1d500c3afa202; s6=821468d9347fe357995824b72fa3c61dc232b05bae7e0ff2d32b923ca26cef7e; count v02=7a2a7569a83cb0a6ecbc79f0fcd4bda89a766c0ab0a5fd72c03afbc935224fea",
+      "note": "吸收text-eval-20261008-v02两条：F008（仅station4正文改动）：4.2'中间隔了一千多年，没法一句话对上'改'那段记载离今天一千五百年，中间的事没法一句话对上'（采评估建议句逐字），S4-C05引用同步，4.2实测字数417→425、章节表时长约1.5→约2分钟；F006：各站字数实测行注明'不含章节标题'口径并改引count-broadcast v02脚本（排除标题行），脚本实际运行验证16章实测值与稿内完全一致（277/381/605/373/362/482/354/529/494/459/262/357/255/325/345/360，4.2=425，TOTAL 6645字~27.7分钟）。stations 1/2/3/5/6正文零改动；各站更新记录追加v04条目；keep清单区域（5.3/4.1/6.2-6.3）未动；新增断言为零"
+    },
+    {
+      "unit": "full-guide-v05",
+      "output": "jinci/jinci-full-guide-20261008-v05.md + jinci/assemble-full-guide-20261008-v05.py",
+      "sha256": "md=c866636ddfabf5caf6465defd06325ebe9e3cc167c675817a7be32e10f1ad60a; py=ebf6dee0a92b0f7c6c35218d6ef82165cbe9d4ea695d9bafc69b3b52997ac185",
+      "note": "吸收text-eval-20261008-v02（fae69753，整稿v04复审pass 98.75指示性，F001-F005 fixed_verified）全部3条minor，按评估revision_order（F008→F006→F007）执行：F008随station4 v04入4.2；F006稿头时长行/合计行注明'不含章节标题'口径、提取规则行加注（标题进语音但不计入字数口径）；F007稿头依据改引大纲v03（79fd430c）、制作总备注'章数更正'行注明已由大纲v03吸收。17章station v04↔整稿逐字一致性脚本自验通过（chapters: 17 verbatim: True）；章节表4.2约2分钟、全线合计6637→6645字（约28分钟结论不变）；更新记录含v01-v05全链；keep清单区域未动。状态fixed_pending_review，待text-eval按c866636d复审+父代理审定，不自称验收"
+    },
+    {
+      "unit": "research-p01-panlong-inscription-20261008",
+      "output": "jinci/research-p01-panlong-20261008-v01.md + jinci/sources-20261008-v07.json + jinci/update-sources-20261008-v07.py",
+      "sha256": "md=63dcf427913d00c9833e88e9ada323f2f51840eb292df35a6b7d8f738b58eb31; json=afe6e47b90d0296cdd1265aba94e3b9710fabf97bb64c7f5ce8fb905b8bb242d; py=06c6915c58309694b313cb6c86f84cbaeffdfdff05a158a99f3b4287a591ce27",
+      "note": "P01→resolved_academic：题记位置纠偏（圣母座束腰非柱身）、释文双录互证（赵世瑜2015'座椅背后'/彭海1996'中腰'，用字小异以高寿田1965原文为准未核B4）、六条系1087成立、8×1087不获支持、A33官方栏目写法在位、A34另证金人'三尊北宋'+绍圣五年铭文（P04辅助）、A36补C1学术端（979-984）与C6总量互证。主线程独立重开四源逐句核；六路子代理检索；失败渠道全记录（ncpssd 404/百度学术403/万方壳/ctext反爬/CNKI安全验证/维普412/国图404·500/Scholar不可达/Bing降级/DDG网络错/百度搜狗验证码）。台账v06→v07（36源/58断言/8冲突/8待核/8书目）。正文台账口径：本轮不改稿，升级建议交父代理"
+    },
+    {
+      "unit": "research-b8-suyue-20261009",
+      "output": "jinci/research-b8-suyue-20261009-v01.md + jinci/sources-20261009-v08.json + jinci/update-sources-20261009-v08.py",
+      "sha256": "md=50851eef0465730bef3099b312088c203ee5c4a14442150b35ded29f94191e35; json=1cb89b8c45f12193ed5e1ade703f66a46a8f2e077f139fec446ae7077b69edd5; py=42feec275f8e85ed3fe5ff7616017c75b4978263ca2692f5cab8444b2efdda7f",
+      "note": "B8→resolved升格A37：出处链闭环（央视新闻客户端2025-05-02 19:16原文直链存在性确认+《新闻直播间》18:21央视网视频页+荆楚网/腾讯/搜狐/网易四转载页实开全文逐字一致）；JC59苏悦表态（彩塑据圣母座背后墨书题记可考证完成于1087之前，现代馆方人员媒体表态，与A34/A36学术层互洽，5.2/5.3辅助归属候选，入稿交父代理）/JC60于灏'98座古建筑'表态（备参不入正文）；台账v07→v08（37源/60断言/8冲突/8待核/8书目）；失败渠道：DDG首查人机验证、今日头条JS墙、客户端原页JS壳、精确标题零结果；本轮不改稿"
+    }
+  ],
+  "inputs_read": [
+    {
+      "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+      "note": "调度政策v03：六制作owner，site-jinci=晋祠端到端"
+    },
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+      "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3",
+      "note": "最新写作规则，v11增量已读并执行"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+      "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce",
+      "note": "最新评估规则，v11增量已读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v01.md",
+      "sha256": "69b06f8092e5b2abc2c7cf44d6aec31269a27665f466ec69cb00fba6d769adac",
+      "note": "JC-P001至P004，已在v02大纲逐条处置"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v02.md",
+      "sha256": "19769f11173672e9d2b8c340eaf47d6410c61ff263ecd71b0dbba588b7789a16",
+      "note": "JC-P005至P008，已在v02大纲逐条处置"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/site-jinci/jinci/sources-20260917-v02.json",
+      "sha256": "27c765c4fa3198c57d0c620177667878160b019327cba8d54f84c461c9a3e5b5",
+      "note": "本路线台账"
+    },
+    {
+      "path": "http://www.jinci.com.cn/a/7533.html / a/7534.html",
+      "note": "2026-09-21重开官网开放时间页与票务页：开馆时间与票价同2026-09-17记录，口罩提示为历史残留不进正文"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt",
+      "sha256": "f632eb1e0a207f3b299e25e9ce1906e54ecbd716dea0c0358870218ef8660fdf",
+      "note": "全文611行已实际读取；2026-09-21第二轮复核hash未变"
+    },
+    {
+      "path": "https://zh.wikisource.org/wiki/水經注_(四庫全書本)/卷06",
+      "note": "2026-09-21重开核对：桐叶封弟（引吕氏春秋）、晋水出晋阳县西悬瓮山、际山枕水有唐叔虞祠结飞梁于水上、县有晋水后改名为晋，四段原文逐句确认"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-20260921-v01.md",
+      "sha256": "b34894bc8186ea9e（前16位）",
+      "note": "双林寺地图资料包，作为本通道地图资料包格式参照（只读）"
+    },
+    {
+      "path": "OSM Nominatim+Overpass（overpass-api.de）",
+      "note": "2026-09-22实际查询7组；原始JSON存jinci/geo-20260922/；数据时点2026-09-22T02:47-02:57Z"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt",
+      "sha256": "f632eb1e0a207f3b（前16位）",
+      "note": "2026-09-22第三轮复核hash未变；dispatch policy与jinci parent-review v01/v02同日复核hash均未变，无新反馈"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt + parallel-dispatch-policy-20260917.md + jinci/parent-review-20260917-v01/v02.md",
+      "sha256": "f632eb1e0a207f3b / f77b3f78682f0005 / 69b06f8092e5b2ab / 19769f11173672e9（前16位）",
+      "note": "2026-09-22第四轮（本轮）重读prompt全文611行与policy，四文件hash与记录一致，jinci无新父代理反馈"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/text-eval/checkpoint.json + visual-eval/checkpoint.json",
+      "note": "2026-09-22读取：jinci整稿v01在text-eval待评队列、地图数据层在visual-eval已就绪待成图，均无已落盘的jinci评审结论；datong-wall visual-eval-20260922-v02不属本地点"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-harness-20260921-v02.mjs + map-overlay-shot-20260921-v02.mjs",
+      "note": "成图harness/截图链路格式参照（只读），本通道map-harness/map-shot据此适配jinci（无routeLegs、终标记、屏定要素、图例条）"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt + parallel-dispatch-policy-20260917.md + narration-guidance/evaluator-20260917-v11 + jinci parent-review v01/v02",
+      "sha256": "f632eb1e0a207f3b / f77b3f78682f0005 / 1fd4560b766df649 / 39dba551aaedb85f / 69b06f8092e5b2ab / 19769f11173672e9（前16位）",
+      "note": "2026-09-22本轮重读prompt全文611行；六文件hash与记录一致，jinci无新父代理反馈"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/text-eval/checkpoint.json + visual-eval/checkpoint.json",
+      "note": "2026-09-22本轮复核：jinci整稿v01在text-eval待评队列、地图在visual-eval待评，均无已落盘评审结论"
+    },
+    {
+      "path": "https://www.taiyuan.gov.cn/fjms2/20251015/30084591.html ; /jcgy/20241010/30167219.html ; /wwzy/20210407/1127792.html ; https://wwj.shanxi.gov.cn/.../t20210908_1984152.shtml ; https://www.shanxi.gov.cn/zjsx/sxfg/ajjq/202209/t20220922_7149391.shtml ; https://www.sohu.com/a/213100875_776727 ; https://www.sohu.com/a/770034311_121124715",
+      "note": "2026-09-22实际打开并摘录原文；搜狐两篇为媒体转载/转引，仅作线索（纪略文水汾阳段、圣母殿描述段）"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt + parallel-dispatch-policy-20260917.md + narration-guidance/evaluator-20260917-v11 + jinci parent-review v01/v02",
+      "sha256": "f632eb1e0a207f3b / f77b3f78682f0005 / 1fd4560b766df649 / 39dba551aaedb85f / 69b06f8092e5b2ab / 19769f11173672e9（前16位）",
+      "note": "2026-09-22本轮再次全读prompt 611行；六文件hash与记录一致，jinci无新父代理反馈；text-eval/visual-eval对jinci仍排队未评"
+    },
+    {
+      "path": "https://www.jgcm.ac.cn/jah/cn/article/doi/10.12329/20969368.2024.03005（PDF全文）+ archive.org检索与借阅墙测试 + 维基文库/书格/微信读书/中华典藏网/国学大师/book118/知乎 尝试记录",
+      "note": "2026-09-22实际执行；成功仅jgcm.ac.cn开放PDF与若干媒体转录页；其余失败原因见research-p07第3节"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt + parallel-dispatch-policy-20260917.md + narration-guidance/evaluator-20260917-v11 + jinci parent-review v01/v02",
+      "sha256": "f632eb1e0a207f3b / f77b3f78682f0005 / 1fd4560b766df649 / 39dba551aaedb85f / 69b06f8092e5b2ab / 19769f11（前16位）",
+      "note": "2026-09-22本轮再读prompt全文611行；hash均未变，jinci无新父代理反馈"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v01.md",
+      "sha256": "3cdb7577e01a3a4408ea630b2a380d0d3639a75b30a9c58f68d9bf69b0f099a2",
+      "note": "visual-eval对我方map-data v01的独立评估：决策revise(minor级)，复算全部属实，VE-JC-01..05；本轮已吸收01..04为map-data v02"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v02.md",
+      "sha256": "cac151005aa1011c（前16位）",
+      "note": "成图提案四态独立视觉评估：决策revise(minor级)，渲染证据独立复算全部成立，K1测量精确；VE-JC-06..10本轮已吸收进map-proposal v02"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v03.md",
+      "sha256": "见visual-eval目录（map-data v02勘误对账：VE-JC-01..04独立复算全部属实fixed_pending_parent，无夹带；VE-JC-05维持外部未核；无需我方动作，关闭权在父代理）",
+      "note": "2026-09-22本轮实读；另确认text-eval整稿v01仍排队未评、visual-eval对map-proposal v02复核未出"
+    },
+    {
+      "path": "https://www.taiyuan.gov.cn/wwxs/20210621/1127805.html ; /fjms2/20251111/30266711.html ; /jcgy/20241010/30167220.html",
+      "note": "2026-09-22实际打开并摘录原文（A30/A31/A32）；DuckDuckGo检索命中，Bing同查询无关弃用；A31页OCR乱码仅首段两次抓取一致"
+    },
+    {
+      "path": "https://www.taiyuan.gov.cn/fjms2/20251015/30084591.html",
+      "note": "2026-09-22本轮重开A24圣母殿页：'前廊深两间，廊下异常宽阔'逐字确认（F001补证）；创建天圣年间1023-1032、1102修葺、1996落架大修、43尊除2尊明塑外41尊宋塑同页确认"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/text-eval/jinci/jinci-evaluation-20260922-v01.md",
+      "sha256": "见text-eval目录",
+      "note": "整稿v01首轮独立评估：pass 93.75（指示性）；F001-F005 minor本轮已全部吸收进整稿v03；route_unverified外部阻断维持；JC-P001..P008核为fixed_pending_review（关闭权在父代理）；C1/C5/C6/C7维持unresolved交父代理"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v04.md",
+      "sha256": "c9f815066e7c62a6（前16位）",
+      "note": "map-proposal v02文档独立复核：VE-JC-06..10全部属实fixed_pending_parent、渲染产物零变化声明独立核实成立；新增VE-JC-11（minor引用勘误）本轮已修复（新hash 5268a10a）"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt",
+      "sha256": "f184f7ec635a2d2787ecb30ed35e8a91b21c4c1a8ec27dcc4bb2e4acb7c1dcc2",
+      "note": "2026-10-06全读727行（新版，嵌v12-v15规则与20260923主审）；旧记录f632eb1e为2026-09版"
+    },
+    {
+      "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+      "note": "2026-10-06复读，hash未变；site-jinci=晋祠端到端owner"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v01.md + v02",
+      "sha256": "69b06f8092e5b2abc2c7cf44d6aec31269a27665f466ec69cb00fba6d769adac / 19769f11173672e9d2b8c340eaf47d6410c61ff263ecd71b0dbba588b7789a16",
+      "note": "2026-10-06复读，hash与历史记录一致；JC-P001..P008处置已于大纲v02/各站落实"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260923-v01.md",
+      "sha256": "57a2b5999b59277edfc9806449c5fcac3f95662cec0aa60674743b23831f3cf8",
+      "note": "2026-10-06首读（新反馈）：结论needs_revision；JC-P009/P010/P011/JC-M001/JC-M002+JC-P008未关闭+JC-P006部分；文本项本轮已全部处置（见整稿v04更新记录逐项定位），地图项入next_action"
+    },
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260924-v15.md + narration-evaluator-20260924-v15.md",
+      "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023 / ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746",
+      "note": "2026-10-06首读v15（prompt内嵌全文+磁盘hash核验）；v12口播不朗读审稿过程、v12时长清洗后逐章重算、v13跨章回归、v14地图门槛、v15图版证据规则已在v03站稿/v04整稿修订中执行"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/site-jinci/checkpoint.json（2026-09-22版）+ jinci目录文件清单",
+      "note": "2026-10-06盘点：发现2026-10-06 17:18-17:23曾有前序运行写出station1-5 v03但station6 v03缺失、checkpoint未更新——本轮续完并修正其字数粗估与声明口径不符问题"
+    },
+    {
+      "path": "Baidu搜索：难老泉水温17℃（通用+site:jinci.com.cn/taiyuan.gov.cn/shanxi.gov.cn/gov.cn）+ 水镜台分期查询；DuckDuckGo（人机验证失败）；Bing（无关结果弃用）",
+      "note": "2026-10-08实际执行；详细渠道与命中见research-p06p03-20261008-v01.md"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt + parallel-dispatch-policy-20260917.md + narration-guidance/evaluator-20260924-v15",
+      "sha256": "f184f7ec635a2d27 / f77b3f78682f0005 / 2d4b8ec70b3d8f3b / ba0aac90e063472d（前16位）",
+      "note": "2026-10-08本轮重读prompt全文727行；四文件hash与checkpoint记录一致，无规则更新"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20261008-v05.md",
+      "sha256": "6888384b506ce503e47593cdce9fd0d537ba7a3091409430f9534920affc8298",
+      "note": "2026-10-08首读（新反馈）：map-proposal v03独立复核，JC-M001/JC-M002修复属实建议fixed_pending_parent、VE-JC-11修复属实；四态像素diff证实布局几何零变化；无新增finding；§3流程备注（已评文件原地改写须重新提交评估）已知悉——本通道此后原地改写即重送hash。无我方内容动作，关闭权在父代理"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v01/v02 + 20260923-v01 + text-eval/jinci目录",
+      "note": "2026-10-08复核：jinci无新父代理文件（目录仍3份，最新20260923-v01）；text-eval目录仍只有20260922-v01，整稿v04复审未出"
+    },
+    {
+      "path": "https://www.taiyuan.gov.cn/fjms2/20251015/30084591.html ; /jcgy/20241010/30167219.html ; https://wwj.shanxi.gov.cn/.../t20210908_1984152.shtml ; https://www.shanxi.gov.cn/zjsx/sxfg/ajjq/202209/t20220922_7149391.shtml ; https://m.thepaper.cn/baijiahao_16702078 ; http://www.tylyhy.cn/wenlvzixun/1584740398915878914.html ; https://www.sxrtv.com/webs/integration/content_250113.shtml + DuckDuckGo lite多组查询",
+      "note": "2026-10-08实际打开并摘录；百度site:安全验证拦截、jinci.com.cn DNS EAI_AGAIN、gmw.cn正文提取失败、site:jgcm.ac.cn无新论文——详见research-p01p04p08-20261008-v01.md"
+    },
+    {
+      "path": "http://www.jinci.com.cn/a/5006.html + /a/5010.html + / ； http://www.tylyhy.cn/ + /wenlvzixun/1584740398915878914.html ； weixin.sogou.com两组查询 ； DuckDuckGo lite多组（含site:jinci.com.cn×2成功、site:taiyuan.gov.cn/tylyhy.cn×2人机验证） ； Bing一组（失效）",
+      "note": "2026-10-08本轮实际打开；tylyhy.cn首页标题'太原市文化和旅游局官方信息网'为身份核实依据；详见research-official-recheck-20261008-v01.md"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/text-eval/jinci/jinci-evaluation-20261008-v02.md",
+      "sha256": "fae697532f63bdbfc90633b0009b7d97ef2b222ea2748d403650a309a7f1e763",
+      "note": "2026-10-08首读（新反馈）：text-eval对整稿v04（7e8c4f40）复审——pass 98.75（指示性）；F001-F005 fixed_verified；JC-P006/P008/P009/P010/P011复核fixed_pending_review；新增3条minor（F006字数口径三方不齐/F007大纲引用滞后/F008 4.2时段歧义，revision_order F008→F006→F007）——本轮已全部吸收为六站v04+整稿v05；keep清单（5.3/4.1/6.2-6.3处置不得再动）已遵守"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt + parallel-dispatch-policy-20260917.md + narration-guidance/evaluator-20260924-v15 + jinci parent-review 20260917-v01/v02 + 20260923-v01",
+      "sha256": "f184f7ec635a2d27 / f77b3f78682f0005 / 2d4b8ec70b3d8f3b / ba0aac90e063472d / 69b06f8092e5b2ab / 19769f11173672e9 / 57a2b5999b59277e（前16位）",
+      "note": "2026-10-08本轮复核：prompt全文727行重读；七文件hash与checkpoint记录一致，无规则更新、jinci无新父代理文件"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/text-eval/jinci/ + visual-eval/jinci/ 目录清单",
+      "note": "2026-10-08复核：text-eval仍仅20260922-v01与20261008-v02（整稿v05复审未出）；visual-eval最新20261008-v05（已吸收，无更新）；无已落盘新评审"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/site-jinci/checkpoint.json + jinci/jinci-station5-20261008-v04.md + jinci/sources-20260922-v06.json + miniprogram-data/jinci.json（只读对照）",
+      "note": "2026-10-08读取：恢复现场；5.2现稿原文（'通行的说法是宋元祐二年——这个年份供你参考'）；台账v06结构；旧产品文案'八条……宋元祐二年（1087年）所作'即不获支持的8×1087版本"
+    },
+    {
+      "path": "https://www.taiyuan.gov.cn/fjms2/20250820/30257306.html ; https://www.sohu.com/a/190278357_231796 ; http://www.cnki.com.cn/Article/CJFDTOTAL-WENW196512009.HTM ; https://www.renrendoc.com/p-46367297.html",
+      "note": "2026-10-08主线程实开并逐句核（A33-A36，详见research-p01-panlong-20261008-v01.md第1.3节）"
+    },
+    {
+      "path": "六路子代理并行检索（360搜索/搜狗首轮/CNKI静态页/转载站原文页）+ 主线程直接渠道失败记录（ncpssd/百度学术/万方/ctext/CNKI-kns/维普/国图/find.nlc/Scholar）",
+      "note": "2026-10-08实际执行；子代理实开回报页含搜狐赵世瑜文两页、CNKI条目两镜像、人人文库彭海OCR、澎湃晋源发布、搜狐艺旅、新浪转载黄河新闻网；全部渠道与成败见research-p01-panlong-20261008-v01.md第1节"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-jinci-prompt.txt + parallel-dispatch-policy-20260917.md + narration-guidance/evaluator-20260924-v15 + jinci parent-review 20260917-v01/v02 + 20260923-v01",
+      "sha256": "f184f7ec635a2d27 / f77b3f78682f0005 / 2d4b8ec70b3d8f3b / ba0aac90e063472d / 69b06f8092e5b2ab / 19769f11173672e9 / 57a2b5999b59277e（前16位）",
+      "note": "2026-10-09本轮重读prompt全文727行与policy；三份jinci parent-review逐份实读；七文件hash与checkpoint记录一致，无规则更新、jinci无新父代理文件"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/text-eval/jinci/ + visual-eval/jinci/ + longrun-20260915/jinci/ 目录清单",
+      "note": "2026-10-09复核：text-eval仍仅20260922-v01与20261008-v02（整稿v05复审未出）；visual-eval最新20261008-v05；jinci父代理目录仍3份（最新20260923-v01）；均无已落盘新反馈"
+    },
+    {
+      "path": "https://news.qq.com/rain/a/20250502A05UQB00 ; http://m.cnhubei.com/content/2025-05/02/content_19149149.html ; https://www.sohu.com/a/891602810_121620820 ; https://www.163.com/dy/article/JUJ054HT0514R9KQ.html ; https://tv.cctv.com/2025/05/02/VIDEB8zhZkTySEEFJigJfDly250502.shtml ; https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=17891720378865809577（JS壳） + DuckDuckGo lite四组查询（一组人机验证拦截）",
+      "note": "2026-10-09实际打开并逐字核；今日头条镜像JS墙、精确标题查询零结果——全部渠道与成败详见research-b8-suyue-20261009-v01.md第1节"
+    }
+  ],
+  "parent_review": "jinci parent-review v01/v02（JC-P001..P008）已处置并于此前轮次记录；v03（20260923，needs_revision）文本项JC-P006续修/P008/P009/P010/P011已在六站v03+整稿v04处置、经text-eval-20261008-v02复核fixed_pending_review，本轮text-eval v02三条新minor（F006/F007/F008）已处置为六站v04+整稿v05；地图项JC-M001/JC-M002修复经visual-eval-20261008-v05独立复核属实、建议fixed_pending_parent；关闭权均在父代理。 2026-10-09：无新父代理文件（目录仍3份，最新20260923-v01）；待审定项不变：整稿v05/地图v03/大纲v03、围挡公告入稿、P04三尊纪年、D-20261008-02（5.2题记升级，本轮B8开核后增A37馆方人员媒体表态端支撑，建议句不变）。",
+  "waiting_inputs": [
+    {
+      "item": "P07《中国营造学社汇刊》1935年5卷3期扫描件",
+      "need": "国图/CADAL/HathiTrust账号资源",
+      "note": "本通道无凭证；献殿'干梁/平梁'异文C5与'宋天圣间遗构'结语句待此核实"
+    },
+    {
+      "item": "text-eval对整稿v05（c866636d）复审",
+      "need": "text-eval通道取最新未评hash",
+      "note": "v04复审（jinci-evaluation-20261008-v02）已出并全部吸收为v05；待按v05新hash复核F006/F007/F008处置；不阻塞本通道研究检索；围挡公告若父代理决定入稿，建议待此复审结论后一并出新版"
+    },
+    {
+      "item": "晋祠天龙山景区/馆方微信公众号文章",
+      "need": "微信登录态（本通道无凭证）",
+      "note": "围挡公告与'四大铁人身世之谜'原始发布页推定在公众号；jinci.com.cn已于2026-10-08恢复并复核A13/A2（无相关内容）；公告是否列明哪五尊待原始页确认"
+    },
+    {
+      "item": "知网/期刊库机构账号（高寿田《晋祠圣母殿宋、元题记》1965全文 WENW196512009；祁英涛1992/陈凤2005/牛慧彪2005《文物季刊》《文物世界》）",
+      "need": "CNKI或维普/万方机构权限（本通道无凭证）",
+      "note": "题记释文校字（'缴柱龙六条/缴龙柱六条''坐物椅/座物'）与三则题记全貌待全文；C1/C6学术层细节可借此再核"
+    }
+  ],
+  "rules_read": [
+    {
+      "file": "narration-guidance-20260924-v15.md",
+      "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+    },
+    {
+      "file": "narration-evaluator-20260924-v15.md",
+      "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+    },
+    {
+      "file": "parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+    },
+    {
+      "file": "parallel-site-jinci-prompt.txt",
+      "sha256": "f184f7ec635a2d2787ecb30ed35e8a91b21c4c1a8ec27dcc4bb2e4acb7c1dcc2"
+    },
+    {
+      "file": "jinci/parent-review-20260917-v01.md",
+      "sha256": "69b06f8092e5b2abc2c7cf44d6aec31269a27665f466ec69cb00fba6d769adac"
+    },
+    {
+      "file": "jinci/parent-review-20260917-v02.md",
+      "sha256": "19769f11173672e9d2b8c340eaf47d6410c61ff263ecd71b0dbba588b7789a16"
+    },
+    {
+      "file": "jinci/parent-review-20260923-v01.md",
+      "sha256": "57a2b5999b59277edfc9806449c5fcac3f95662cec0aa60674743b23831f3cf8"
+    }
+  ],
+  "open_findings": [
+    "JC-P001至P008：此前各轮已处置，fixed_pending_review；其中JC-P008经20260923主审判'仍未关闭'，本轮已在3.2/3.3/4.2/5.2/5.3/6.3逐章再处置（整稿v04更新记录有定位），仍待父代理复核关闭",
+    "JC-P009（口播混入核查过程）：已在0.1/1.1/2.1/3.1/4.1/4.2/5.2/5.3/6.3逐章处置（整稿v04更新记录有定位），fixed_pending_review",
+    "JC-P010（时长与文本量不对应）：17章改脚本实测清洗后播读字数合计6637字、约28分钟（240字/分钟，估计）；旧45.5分钟粗估作废；fixed_pending_review",
+    "JC-P011（4.1数字密度）：精确尺寸/柱高移station4资料卡（不播读），主线保留少数观察尺度；两处保证式表述已删；fixed_pending_review",
+    "JC-P006（部分修复续修）：5.3全体断言已限定为侍女像语境'一尊是一尊，没有两张相同的脸'；C6冲突留台账；fixed_pending_review",
+    "JC-M001：已修复（省略共锚点'开场'文字标签，起盘保留；正式页面侧修改待父代理批准后由源码owner实施），fixed_pending_review，定夺/关闭权在父代理",
+    "JC-M002：已修复（图例改站点顺序+讲解终点·非出口；章节↔站点映射表见proposal v03第6节），fixed_pending_review",
+    "整稿v04（7e8c4f40）已经text-eval-20261008-v02复审（pass 98.75指示性；F001-F005 fixed_verified；3条新minor F006/F007/F008）；整稿v05（c866636d）为当前提交快照非冻结，待text-eval按新hash复审+父代理审定；v04及更早评估结论不覆盖v05",
+    "route_unverified外部阻断维持：园内步道连通性、绕台、题记可辨认、水母楼二层开放等待核（pendingGeo），解除前不制作正式音频不接入",
+    "地图数据层v02/成图提案v02勘误（VE-JC-01..11）均fixed_pending_review，待visual-eval按新hash复核+父代理审定；K1叠标即JC-M001，定夺权在父代理",
+    "map-proposal v03四态经visual-eval-20261008-v05复核：JC-M001/JC-M002修复属实fixed_pending_parent、布局几何零变化声明独立核实成立、无新增finding；§3流程备注（原地改写须重送hash）已知悉；v02轮产物保留overlay-preview-20260922/可对照复算",
+    "大纲v03（79fd430c）：17章计数与时长口径已吸收更正，fixed_pending_review待父代理复核；v02保留备查",
+    "动态信息D-20261008-01：圣母殿内五尊彩塑局部围挡保护修复（馆方公告2026-08-21，经国家文物局批复，围挡期2026-08-24至2027-10-26，未列明哪五尊；sxrtv/gmw/sxwbs等主流转载全文一致，查阅日2026-10-08）；5.3现稿已按进殿/殿前两听法写成不与之冲突，是否加动态提示交父代理决定，本轮不改稿；原始发布页溯源：官网/文旅局站均无，推定微信公众号（登录墙），搜狗微信仅见游客笔记旁证（research-official-recheck-20261008-v01.md第3节）",
+    "P01/P04/P08本轮（2026-10-08）复查：A24/A25/A26/A27内容未变，C6/C7互斥两端在位；新增均为媒体转载/自媒体/百科（澎湃'晋源发布'、'身世之谜'转载、知乎第三版），无权威新增——三项维持原状不进正文，检索边界见research-p01p04p08-20261008-v01.md",
+    "P04升级候选（2026-10-08二轮）：'四大铁人身世之谜'宿主核实为太原市文化和旅游局官方信息网（tylyhy.cn），馆方署名全文给出东南1089/西北1098/东北1913（与A26西南1097互洽；新浪转载东北作1914异文）；是否采为官方归属来源并将三尊纪年写入3.1，交父代理决定，建议与text-eval整稿v04复审结论后并版处理（research-official-recheck-20261008-v01.md第2节）",
+    "P01→resolved_academic（2026-10-08）：盘龙墨书题记学术著录层成立——题记在殿内圣母座束腰（非柱身），元祐二年(1087)金龙社吕吉等献'龙柱六条'；六条可系1087，'八条均1087'不获支持；首刊高寿田1965（B4付费墙）、录文赵世瑜2015/彭海1996互证、A33官方栏目写法在位；释文校字待高寿田全文；另两条年代无来源。入稿决策交父代理（D-20261008-02）",
+    "D-20261008-02（父代理决策项）：5.2'通行的说法是宋元祐二年——供你参考'是否升级为圣母座题记归属转述（建议句见research-p01-panlong-20261008-v01.md第4节：保持'六条'、不要求观察题记、可删第三句控时长；本章262字→约330字、约1→1.5分钟）；建议与P04/围挡并版，随下一修订单元出station5新版+整稿v06重送hash",
+    "C1圣母殿创建年（984 vs 天圣）两说并陈维持：2026-10-08学术端落实——彭海1996落架大修报告判979-984并指天圣说系沿袭（官网984端获学术源头）；天圣端A24/A25/A26/A33在位；最终口径交父代理",
+    "C7盘龙细分更新为三方结构：A24(6×1087+2×1102)/A25(8×1087)/学术层（题记仅及龙柱六条）；8×1087不获支持（旧产品jinci.json即此版本，共享源码只读未改）；1102增雕两条说无学术来源；open维持，口径交父代理",
+    "C6（2尊非宋塑定位）：A36彭海'43躯宋作+明补塑2躯'与A24/A27总量互证，定位仍缺；open维持，正文保守处置不变",
+    "JC57辅助线索（P04）：赵世瑜文'四尊金人三尊北宋'+一尊铭文末署绍圣五年(1098，未指方位)，与tylyhy.cn馆方署名文西北隅1098互洽；三尊纪年入3.1与否仍交父代理",
+    "B8→resolved（2026-10-09）：苏悦2025-05-02央视'文化中国行'表态原页开核完成，升格A37——央视新闻客户端原文（直链存在性确认）+《新闻直播间》同日报道视频页+荆楚网/腾讯/搜狐/网易四转载页全文逐字一致；JC59（馆方人员媒体表态：彩塑据圣母座背后墨书题记可考证完成于1087之前）与学术层A34/A36互洽，D-20261008-02获双端支撑；JC60于灏'98座古建筑'备参不入正文；入稿与否交父代理，本轮正文不改"
+  ],
+  "self_eval_status": "六站17章正文v04、整稿v05（c866636d）为提交快照，非冻结；parent-review-20260923-v01文本项已全部处置为fixed_pending_review，不自称验收；时长为实测字数×240字/分钟的估计值，非音频实测；route_unverified外部阻断维持（解除前不制作正式音频不接入）；地图JC-M001/JC-M002修复经visual-eval v05独立复核属实fixed_pending_parent，关闭权在父代理；彩塑围挡动态信息待父代理决定是否入稿。P01盘龙题记学术著录层成立（resolved_academic）；本轮B8馆方人员媒体表态端开核完成（resolved，A37/JC59），5.2升级建议获双端支撑，交父代理，本轮正文零改动。",
+  "blocked": false
+}

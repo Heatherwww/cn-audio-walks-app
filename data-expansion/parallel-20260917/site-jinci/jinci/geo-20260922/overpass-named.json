@@ -1,0 +1,1136 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-22T02:48:59Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2594682295,
+  "lat": 37.7059385,
+  "lon": 112.4343049,
+  "tags": {
+    "barrier": "gate",
+    "locked": "yes",
+    "name": "惠远门"
+  }
+},
+{
+  "type": "node",
+  "id": 10692043038,
+  "lat": 37.7089358,
+  "lon": 112.4348280,
+  "tags": {
+    "denotation": "natural_monument",
+    "leaf_type": "needleleaved",
+    "name": "周柏",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 12258318017,
+  "lat": 37.7091800,
+  "lon": 112.4347781,
+  "tags": {
+    "name": "云陶洞",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12258694277,
+  "lat": 37.7086914,
+  "lon": 112.4358590,
+  "tags": {
+    "denotation": "natural_monument",
+    "leaf_type": "needleleaved",
+    "name": "长龄柏",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 12258694278,
+  "lat": 37.7088755,
+  "lon": 112.4347640,
+  "tags": {
+    "denotation": "natural_monument",
+    "leaf_type": "needleleaved",
+    "name": "撑天柏",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 12261097300,
+  "lat": 37.7082768,
+  "lon": 112.4344689,
+  "tags": {
+    "man_made": "tower",
+    "name": "张郎塔",
+    "tower:type": "pagoda"
+  }
+},
+{
+  "type": "node",
+  "id": 12273406757,
+  "lat": 37.7080635,
+  "lon": 112.4349847,
+  "tags": {
+    "leaf_type": "broadleaved",
+    "name": "鹊巢槐",
+    "natural": "tree"
+  }
+},
+{
+  "type": "way",
+  "id": 253411128,
+  "center": {
+    "lat": 37.7072569,
+    "lon": 112.4335838
+  },
+  "tags": {
+    "name": "留山湖",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 253411239,
+  "center": {
+    "lat": 37.7071806,
+    "lon": 112.4352545
+  },
+  "tags": {
+    "name": "董寿平美术馆",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 253411977,
+  "center": {
+    "lat": 37.7086896,
+    "lon": 112.4352617
+  },
+  "tags": {
+    "name": "八角莲池",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 253412014,
+  "center": {
+    "lat": 37.7075581,
+    "lon": 112.4344990
+  },
+  "tags": {
+    "historic": "manor",
+    "name": "晋溪书院",
+    "note": "晋溪书院最初是明朝名臣王琼之长子王朝立为其修建的别墅，王琼去世后被王朝立改为了书院。因此将此处标记为古宅。"
+  }
+},
+{
+  "type": "way",
+  "id": 253550545,
+  "center": {
+    "lat": 37.7087925,
+    "lon": 112.4345481
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "temple",
+    "name": "圣母殿"
+  }
+},
+{
+  "type": "way",
+  "id": 253550548,
+  "center": {
+    "lat": 37.7078968,
+    "lon": 112.4349514
+  },
+  "tags": {
+    "name": "傅山纪念馆",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 253550550,
+  "center": {
+    "lat": 37.7080358,
+    "lon": 112.4352069
+  },
+  "tags": {
+    "building": "yes",
+    "name": "胜瀛楼"
+  }
+},
+{
+  "type": "way",
+  "id": 253550647,
+  "center": {
+    "lat": 37.7063971,
+    "lon": 112.4329634
+  },
+  "tags": {
+    "building": "yes",
+    "name": "大雄宝殿"
+  }
+},
+{
+  "type": "way",
+  "id": 253550650,
+  "center": {
+    "lat": 37.7062634,
+    "lon": 112.4334915
+  },
+  "tags": {
+    "building": "yes",
+    "name": "过殿"
+  }
+},
+{
+  "type": "way",
+  "id": 253550651,
+  "center": {
+    "lat": 37.7060956,
+    "lon": 112.4341230
+  },
+  "tags": {
+    "building": "gatehouse",
+    "name": "景清门"
+  }
+},
+{
+  "type": "way",
+  "id": 253550667,
+  "center": {
+    "lat": 37.7062800,
+    "lon": 112.4338875
+  },
+  "tags": {
+    "building": "yes",
+    "name": "唐华严经石刻碑廊"
+  }
+},
+{
+  "type": "way",
+  "id": 253550680,
+  "center": {
+    "lat": 37.7060460,
+    "lon": 112.4337869
+  },
+  "tags": {
+    "building": "yes",
+    "name": "唐华严经石刻碑廊"
+  }
+},
+{
+  "type": "way",
+  "id": 253550685,
+  "center": {
+    "lat": 37.7065469,
+    "lon": 112.4335095
+  },
+  "tags": {
+    "building": "yes",
+    "height": "38",
+    "name": "舍利生生塔",
+    "name:en": "Sarira Reproduction Pagoda",
+    "start_date": "1751"
+  }
+},
+{
+  "type": "way",
+  "id": 253550712,
+  "center": {
+    "lat": 37.7067746,
+    "lon": 112.4335981
+  },
+  "tags": {
+    "building": "yes",
+    "name": "建筑物"
+  }
+},
+{
+  "type": "way",
+  "id": 253550713,
+  "center": {
+    "lat": 37.7068602,
+    "lon": 112.4333159
+  },
+  "tags": {
+    "building": "yes",
+    "name": "柏月山房"
+  }
+},
+{
+  "type": "way",
+  "id": 253550714,
+  "center": {
+    "lat": 37.7066263,
+    "lon": 112.4340543
+  },
+  "tags": {
+    "building": "yes",
+    "name": "翰香馆"
+  }
+},
+{
+  "type": "way",
+  "id": 253550752,
+  "center": {
+    "lat": 37.7068496,
+    "lon": 112.4330352
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "roof",
+    "name": "留山亭",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 253554558,
+  "center": {
+    "lat": 37.7083602,
+    "lon": 112.4343068
+  },
+  "tags": {
+    "name": "难老泉",
+    "natural": "spring",
+    "refitted": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 253554693,
+  "center": {
+    "lat": 37.7086601,
+    "lon": 112.4347624
+  },
+  "tags": {
+    "layer": "1",
+    "man_made": "bridge",
+    "name": "鱼沼飞梁"
+  }
+},
+{
+  "type": "way",
+  "id": 253554917,
+  "center": {
+    "lat": 37.7080830,
+    "lon": 112.4366404
+  },
+  "tags": {
+    "building": "yes",
+    "name": "清华堂",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 253554921,
+  "center": {
+    "lat": 37.7078733,
+    "lon": 112.4380417
+  },
+  "tags": {
+    "building": "yes",
+    "military": "barracks",
+    "name": "警卫部队"
+  }
+},
+{
+  "type": "way",
+  "id": 253554922,
+  "center": {
+    "lat": 37.7084652,
+    "lon": 112.4350886
+  },
+  "tags": {
+    "building": "yes",
+    "ceremonial_gate": "paifang",
+    "man_made": "ceremonial_gate",
+    "name": "对越坊"
+  }
+},
+{
+  "type": "way",
+  "id": 253554978,
+  "center": {
+    "lat": 37.7085270,
+    "lon": 112.4349889
+  },
+  "tags": {
+    "building": "yes",
+    "name": "献殿"
+  }
+},
+{
+  "type": "way",
+  "id": 253554979,
+  "center": {
+    "lat": 37.7083955,
+    "lon": 112.4349513
+  },
+  "tags": {
+    "building": "yes",
+    "name": "鼓楼"
+  }
+},
+{
+  "type": "way",
+  "id": 253554980,
+  "center": {
+    "lat": 37.7085872,
+    "lon": 112.4351394
+  },
+  "tags": {
+    "building": "yes",
+    "name": "钟楼"
+  }
+},
+{
+  "type": "way",
+  "id": 253555147,
+  "center": {
+    "lat": 37.7089517,
+    "lon": 112.4347038
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "historic": "building",
+    "name": "苗裔堂"
+  }
+},
+{
+  "type": "way",
+  "id": 253555148,
+  "center": {
+    "lat": 37.7086274,
+    "lon": 112.4344034
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "台骀庙"
+  }
+},
+{
+  "type": "way",
+  "id": 255636690,
+  "center": {
+    "lat": 37.7097150,
+    "lon": 112.4394102
+  },
+  "tags": {
+    "building": "yes",
+    "name": "晋祠宾馆网球馆",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 255636699,
+  "center": {
+    "lat": 37.7100711,
+    "lon": 112.4405025
+  },
+  "tags": {
+    "building": "yes",
+    "name": "晋祠宾馆国宾会所"
+  }
+},
+{
+  "type": "way",
+  "id": 255636710,
+  "center": {
+    "lat": 37.7111193,
+    "lon": 112.4392391
+  },
+  "tags": {
+    "building": "house",
+    "name": "7号楼"
+  }
+},
+{
+  "type": "way",
+  "id": 255637430,
+  "center": {
+    "lat": 37.7077166,
+    "lon": 112.4371092
+  },
+  "tags": {
+    "building": "yes",
+    "name": "亭"
+  }
+},
+{
+  "type": "way",
+  "id": 255637440,
+  "center": {
+    "lat": 37.7072440,
+    "lon": 112.4366818
+  },
+  "tags": {
+    "building": "yes",
+    "name": "亭"
+  }
+},
+{
+  "type": "way",
+  "id": 255637802,
+  "center": {
+    "lat": 37.7094760,
+    "lon": 112.4360993
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building:part": "yes",
+    "name": "三清洞",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "way",
+  "id": 255637843,
+  "center": {
+    "lat": 37.7092117,
+    "lon": 112.4359735
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "关帝祠",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "way",
+  "id": 255638022,
+  "center": {
+    "lat": 37.7084239,
+    "lon": 112.4341688
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "水母楼"
+  }
+},
+{
+  "type": "way",
+  "id": 255638160,
+  "center": {
+    "lat": 37.7083602,
+    "lon": 112.4343075
+  },
+  "tags": {
+    "building": "yes",
+    "name": "难老泉亭"
+  }
+},
+{
+  "type": "way",
+  "id": 255638473,
+  "center": {
+    "lat": 37.7091134,
+    "lon": 112.4347192
+  },
+  "tags": {
+    "building": "yes",
+    "name": "朝阳洞"
+  }
+},
+{
+  "type": "way",
+  "id": 255638480,
+  "center": {
+    "lat": 37.7092162,
+    "lon": 112.4346625
+  },
+  "tags": {
+    "building": "yes",
+    "name": "吕祖阁"
+  }
+},
+{
+  "type": "way",
+  "id": 255638489,
+  "center": {
+    "lat": 37.7093089,
+    "lon": 112.4349783
+  },
+  "tags": {
+    "building": "yes",
+    "name": "待凤轩"
+  }
+},
+{
+  "type": "way",
+  "id": 255640709,
+  "center": {
+    "lat": 37.7059660,
+    "lon": 112.4350641
+  },
+  "tags": {
+    "building": "yes",
+    "name": "西南门"
+  }
+},
+{
+  "type": "way",
+  "id": 255640739,
+  "center": {
+    "lat": 37.7057948,
+    "lon": 112.4361947
+  },
+  "tags": {
+    "alt_name": "市楼",
+    "building": "yes",
+    "name": "老爷阁"
+  }
+},
+{
+  "type": "way",
+  "id": 256927563,
+  "center": {
+    "lat": 37.7099669,
+    "lon": 112.4410599
+  },
+  "tags": {
+    "name": "智伯渠",
+    "waterway": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1149304484,
+  "center": {
+    "lat": 37.7086608,
+    "lon": 112.4347651
+  },
+  "tags": {
+    "name": "鱼沼",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1193670632,
+  "center": {
+    "lat": 37.7087803,
+    "lon": 112.4350869
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "roof",
+    "name": "松水亭",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 1229701429,
+  "center": {
+    "lat": 37.7089393,
+    "lon": 112.4350826
+  },
+  "tags": {
+    "building": "yes",
+    "name": "善利泉亭"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672775,
+  "center": {
+    "lat": 37.7080715,
+    "lon": 112.4363403
+  },
+  "tags": {
+    "name": "智伯渠",
+    "tunnel": "culvert",
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672776,
+  "center": {
+    "lat": 37.7083084,
+    "lon": 112.4357994
+  },
+  "tags": {
+    "name": "智伯渠",
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672778,
+  "center": {
+    "lat": 37.7079003,
+    "lon": 112.4367314
+  },
+  "tags": {
+    "name": "智伯渠",
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672779,
+  "center": {
+    "lat": 37.7082684,
+    "lon": 112.4351285
+  },
+  "tags": {
+    "name": "智伯渠",
+    "tunnel": "culvert",
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672780,
+  "center": {
+    "lat": 37.7082834,
+    "lon": 112.4347704
+  },
+  "tags": {
+    "name": "智伯渠",
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672795,
+  "center": {
+    "lat": 37.7082728,
+    "lon": 112.4351291
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "roof",
+    "name": "流碧榭",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672798,
+  "center": {
+    "lat": 37.7082731,
+    "lon": 112.4344163
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "roof",
+    "name": "不系舟",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672802,
+  "center": {
+    "lat": 37.7080332,
+    "lon": 112.4346350
+  },
+  "tags": {
+    "historic": "temple",
+    "name": "三圣祠"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672803,
+  "center": {
+    "lat": 37.7083413,
+    "lon": 112.4345472
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "roof",
+    "name": "真趣亭",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672804,
+  "center": {
+    "lat": 37.7085959,
+    "lon": 112.4341755
+  },
+  "tags": {
+    "historic": "temple",
+    "name": "公输子祠"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672809,
+  "center": {
+    "lat": 37.7087168,
+    "lon": 112.4363264
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building:colour": "red",
+    "building:part": "yes",
+    "name": "七贤祠"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672810,
+  "center": {
+    "lat": 37.7087061,
+    "lon": 112.4363143
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building:part": "yes",
+    "name": "文昌阁"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672811,
+  "center": {
+    "lat": 37.7088190,
+    "lon": 112.4355573
+  },
+  "tags": {
+    "building": "yes",
+    "name": "唐碑亭"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672817,
+  "center": {
+    "lat": 37.7090393,
+    "lon": 112.4354914
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "享堂"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672818,
+  "center": {
+    "lat": 37.7090924,
+    "lon": 112.4355281
+  },
+  "tags": {
+    "alt_name": "唐叔虞祠",
+    "historic": "temple",
+    "name": "唐叔祠",
+    "name:en": "Tang Shuyu Memorial Temple",
+    "name:zh": "唐叔祠",
+    "note": "资料上多称为“唐叔虞祠”，但牌匾上是篆书“唐叔祠”三字"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672820,
+  "center": {
+    "lat": 37.7087742,
+    "lon": 112.4359512
+  },
+  "tags": {
+    "historic": "temple",
+    "name": "东岳祠"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672821,
+  "center": {
+    "lat": 37.7085988,
+    "lon": 112.4362545
+  },
+  "tags": {
+    "historic": "temple",
+    "name": "文昌宫"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672822,
+  "center": {
+    "lat": 37.7093483,
+    "lon": 112.4348461
+  },
+  "tags": {
+    "building": "yes",
+    "name": "三台阁"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672823,
+  "center": {
+    "lat": 37.7092733,
+    "lon": 112.4347563
+  },
+  "tags": {
+    "building": "yes",
+    "name": "读书台"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672825,
+  "center": {
+    "lat": 37.7092134,
+    "lon": 112.4359735
+  },
+  "tags": {
+    "historic": "temple",
+    "name": "昊天神祠",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672826,
+  "center": {
+    "lat": 37.7094751,
+    "lon": 112.4361008
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building:part": "yes",
+    "name": "玉皇阁",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672834,
+  "center": {
+    "lat": 37.7086336,
+    "lon": 112.4356883
+  },
+  "tags": {
+    "amenity": "stage",
+    "building": "yes",
+    "name": "钧天乐台"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672835,
+  "center": {
+    "lat": 37.7089376,
+    "lon": 112.4350845
+  },
+  "tags": {
+    "name": "善利泉",
+    "natural": "spring",
+    "refitted": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1324672837,
+  "center": {
+    "lat": 37.7080964,
+    "lon": 112.4356736
+  },
+  "tags": {
+    "amenity": "stage",
+    "building": "yes",
+    "name": "水镜台"
+  }
+},
+{
+  "type": "way",
+  "id": 1326248357,
+  "center": {
+    "lat": 37.7083036,
+    "lon": 112.4353311
+  },
+  "tags": {
+    "man_made": "bridge",
+    "name": "会仙桥"
+  }
+},
+{
+  "type": "way",
+  "id": 1326248358,
+  "center": {
+    "lat": 37.7082759,
+    "lon": 112.4349823
+  },
+  "tags": {
+    "man_made": "bridge",
+    "name": "挂雪桥"
+  }
+},
+{
+  "type": "way",
+  "id": 1327194104,
+  "center": {
+    "lat": 37.7078293,
+    "lon": 112.4339931
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "王琼祠",
+    "religion": "ancestor"
+  }
+},
+{
+  "type": "way",
+  "id": 1327194105,
+  "center": {
+    "lat": 37.7075811,
+    "lon": 112.4345373
+  },
+  "tags": {
+    "building": "yes",
+    "name": "太原堂"
+  }
+},
+{
+  "type": "way",
+  "id": 1327194118,
+  "center": {
+    "lat": 37.7077369,
+    "lon": 112.4341996
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "子乔祠",
+    "religion": "ancestor"
+  }
+},
+{
+  "type": "way",
+  "id": 1334502484,
+  "center": {
+    "lat": 37.7066079,
+    "lon": 112.4335282
+  },
+  "tags": {
+    "name": "浮屠院"
+  }
+},
+{
+  "type": "way",
+  "id": 1334502485,
+  "center": {
+    "lat": 37.7066315,
+    "lon": 112.4330098
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "roof",
+    "name": "伴云亭",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 1334502486,
+  "center": {
+    "lat": 37.7064609,
+    "lon": 112.4334892
+  },
+  "tags": {
+    "landuse": "religious",
+    "name": "奉圣寺",
+    "official_name": "十方奉圣禅寺",
+    "religion": "buddhist"
+  }
+},
+{
+  "type": "relation",
+  "id": 3398671,
+  "center": {
+    "lat": 37.7046481,
+    "lon": 112.4405608
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "晋祠公园",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 18173327,
+  "center": {
+    "lat": 37.7083926,
+    "lon": 112.4352088
+  },
+  "tags": {
+    "access": "no",
+    "area": "yes",
+    "highway": "pedestrian",
+    "name": "金人台",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 18173329,
+  "center": {
+    "lat": 37.7081653,
+    "lon": 112.4349977
+  },
+  "tags": {
+    "heritage": "2",
+    "heritage:operator": "ncha",
+    "heritage:operator:wikidata": "Q7603002",
+    "heritage:operator:wikipedia": "zh:国家文物局",
+    "heritage:since": "1961",
+    "historic": "temple",
+    "historic:civilization": "imperial_chinese",
+    "historic:period": "song",
+    "museum": "history",
+    "name": "晋祠",
+    "name:en": "Jinci Temple",
+    "name:zh": "晋祠",
+    "ncha:inscription_date": "1961-03-04",
+    "ncha:name": "晋祠",
+    "ncha:type": "古建筑及历史纪念建筑物",
+    "official_name": "晋祠博物馆",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "protection_title": "全国重点文物保护单位",
+    "ref:heritage:CN": "1-0085-3-038",
+    "religion": "chinese_folk",
+    "tourism": "museum",
+    "tourism:level:CN": "AAAAA",
+    "type": "multipolygon",
+    "website": "www.chinajinci.com",
+    "wikidata": "Q1413164",
+    "wikipedia": "zh:晋祠"
+  }
+}
+
+  ]
+}

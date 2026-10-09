@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T10:45:07.063Z",
+  "generatedAt": "2026-09-08T11:19:26.036Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -14,9 +14,9 @@
       "file": "yungang/intro.mp3",
       "src": "audio-assets/yungang/intro.mp3",
       "transcript": "yungang/intro.txt",
-      "plannedSeconds": 65.65,
-      "durationSeconds": 66,
-      "sizeBytes": 789046
+      "plannedSeconds": 56.3,
+      "durationSeconds": 56,
+      "sizeBytes": 676824
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "yungang/stop-01.mp3",
       "src": "audio-assets/yungang/stop-01.mp3",
       "transcript": "yungang/stop-01.txt",
-      "plannedSeconds": 377.04999999999995,
-      "durationSeconds": 377,
-      "sizeBytes": 4525601
+      "plannedSeconds": 56.400000000000006,
+      "durationSeconds": 56,
+      "sizeBytes": 678078
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "yungang/stop-02.mp3",
       "src": "audio-assets/yungang/stop-02.mp3",
       "transcript": "yungang/stop-02.txt",
-      "plannedSeconds": 369.79999999999995,
-      "durationSeconds": 370,
-      "sizeBytes": 4438770
+      "plannedSeconds": 54.15,
+      "durationSeconds": 54,
+      "sizeBytes": 650806
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "yungang/stop-03-009-013-caves.mp3",
       "src": "audio-assets/yungang/stop-03-009-013-caves.mp3",
       "transcript": "yungang/stop-03-009-013-caves.txt",
-      "plannedSeconds": 379.3,
-      "durationSeconds": 379,
-      "sizeBytes": 4552873
+      "plannedSeconds": 52.400000000000006,
+      "durationSeconds": 52,
+      "sizeBytes": 629804
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "yungang/stop-04.mp3",
       "src": "audio-assets/yungang/stop-04.mp3",
       "transcript": "yungang/stop-04.txt",
-      "plannedSeconds": 380.05,
-      "durationSeconds": 380,
-      "sizeBytes": 4561650
+      "plannedSeconds": 51.65,
+      "durationSeconds": 52,
+      "sizeBytes": 621026
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "yungang/stop-05.mp3",
       "src": "audio-assets/yungang/stop-05.mp3",
       "transcript": "yungang/stop-05.txt",
-      "plannedSeconds": 365.2999999999999,
-      "durationSeconds": 365,
-      "sizeBytes": 4384853
+      "plannedSeconds": 48.15,
+      "durationSeconds": 48,
+      "sizeBytes": 579022
     }
   ]
 }

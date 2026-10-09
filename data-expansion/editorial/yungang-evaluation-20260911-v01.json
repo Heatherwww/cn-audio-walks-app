@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "route_id": "yungang",
+  "manuscript": {
+    "path": "data-expansion/yungang-full-guide-20260910-v02.md",
+    "version": "20260910-v02",
+    "sha256": "fa90e5e2efdd16670cab65ba6e874cdc6e5c2428cc83e3629a929816b1de31a4"
+  },
+  "audio_version": "20260910-full-v01",
+  "guidance_version": "20260911-v01",
+  "evaluator_version": "20260911-v01",
+  "evaluation_date": "2026-09-11",
+  "decision": "revise",
+  "total_score": 73.9,
+  "hard_gates": [
+    {"id": "G1", "status": "pass", "finding_ids": [], "note": "已核对的关键事实（魏书灭佛/复佛/昙曜五窟/僧祇户、佛所行赞出游与四愿、太和七年题记、第20窟13.7米、五华洞9-13窟清代彩绘、第5窟约17米）均与来源一致，未发现虚构引语或已证实的错误；未核实项已列入 coverage，不构成明知虚构"},
+    {"id": "G2", "status": "pass", "finding_ids": [], "note": "全部移动指令以现场标识为准，明确禁止穿越围挡；3.5 章造像自身左右与观看者左右区分处理正确；无虚构精确方向"},
+    {"id": "G3", "status": "pass", "finding_ids": [], "note": "佛传故事统一标注为《佛所行赞》《法华经》宗教叙事（2.3、2.4、2.5、2.6、2.7、2.8、2.9）；皇帝对应说在 4.5 被正确限定为两种不同判断"},
+    {"id": "G4", "status": "pass", "finding_ids": ["F005"], "note": "本轮为纯文字评审，稿件未声称与音频一致；但稿首状态行与已有音频候选的存在需对齐，记为 minor 制作问题"},
+    {"id": "G5", "status": "pass", "finding_ids": ["F001"], "note": "2.5/2.6 存在实质内容重复（记 major），但全稿约 51 分钟低于一小时目标，无证据表明为凑时长的故意重复，不构成硬门槛"},
+    {"id": "G6", "status": "pass", "finding_ids": ["F006"], "note": "路线主要讲述均有可核对依据并已抽查核实；个别次级断言（第9/10窟主尊身份）未能独立核实，已列 unverified，不影响主线"}
+  ],
+  "dimensions": [
+    {"id": "A", "weight": 25, "level": 3, "weighted_score": 18.8, "evidence": ["魏书卷114全文核对：凉州移民、罗什译经、法果礼帝、灭佛、太子缓宣诏、复佛诏、昙曜开窟、僧祇户/佛图户，全部支持", "佛所行赞卷一全文核对：治路除老病、天神化老人、病人细节、四人持舆、四愿，全部支持", "太和七年题记录文核对：第11窟、483年、五十四人、共相劝合为国兴福、为皇帝及父母亲族发愿，全部支持", "第20窟13.7米、五华洞清代重施彩绘（ccdi转载光明日报）支持；第5窟17米（维基+稿源S2）支持", "S1/S3/S5/S6/S8/S13/S14/S15 未能打开或部分核实，已列 unverified_claim_ids"]},
+    {"id": "B", "weight": 20, "level": 3, "weighted_score": 15.0, "evidence": ["指令以现场标识为准、允许跳窟、禁止穿越围挡，可执行", "3.5 托臂力士左右参照处理准确", "每章开头给现场对象，跳章基本可接上", "扣分：博物馆三章无具体展品锚点（F003），2.6 开头依赖上一章（F007）"]},
+    {"id": "C", "weight": 20, "level": 3, "weighted_score": 15.0, "evidence": ["石窟开凿逻辑、题记、寺院供给制度、残石拼对等实质内容扎实", "扣分：5.1/5.2 通用方法论、云冈特有内容少（F003）；2.7 元评论挤占实质内容（F002）"]},
+    {"id": "D", "weight": 15, "level": 3, "weighted_score": 11.3, "evidence": ["整体语气自然克制，无模板赞叹堆砌", "扣分：『不能/不要误解』式提醒跨约8章累积成说教（F004，major）；2.7 段末自我辩护式说明（F002）"]},
+    {"id": "E", "weight": 10, "level": 3, "weighted_score": 7.5, "evidence": ["主线沿参观顺序，章节任务基本清楚", "扣分：2.5 与 2.6 出游故事重复铺陈（F001，major，云冈校准风险确认）；5.1/5.2 可合并；站名『第二站上/下』与章号对应不直观（F008）"]},
+    {"id": "F", "weight": 5, "level": 3, "weighted_score": 3.8, "evidence": ["术语先解释后命名（龛、璎珞、弥勒），数字不密集", "脱屏首听推断：指代大多可还原；2.6 开头『再展开一点』依赖 2.5（F007）", "未实际试听，不评价发音与声音自然度"]},
+    {"id": "H", "weight": 5, "level": 2, "weighted_score": 2.5, "evidence": ["来源台账可映射，来源限制说明清楚", "缺独立发音表（昙曜、璎珞、伎乐、鸠摩罗什、迦叶式梵语译名等未列），违反 guidance 第4节", "无逐章时长与章节表", "稿首状态行『未交付音频生产』与已有音频候选 20260910-full-v01 的事实需对齐（F005）"]}
+  ],
+  "coverage": {
+    "chapters_total": 30,
+    "chapters_read": ["开场", "1.1", "1.2", "1.3", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "3.1", "3.2", "3.3", "3.4", "3.5", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "5.1", "5.2", "5.3", "5.4", "5.5"],
+    "key_claims_total": 26,
+    "key_claims_verified": 17,
+    "unverified_claim_ids": ["C-S1", "C-S3", "C-S5", "C-S6", "C-S8", "C-S13", "C-S14", "C-S15", "C-S2-partial"],
+    "key_claims_note": "verified 17 项：北魏五至六世纪/平城/皇室支持（部分）、凉州移民、罗什译经、佛所行赞出生/出游/四愿/求道叙事、太和七年题记（第11窟/483年/五十四人/发愿对象）、第5窟约17米、第20窟约13.7米、五华洞=9-13窟清代彩绘、昙曜五窟16-20、灭佛/复佛/太子缓宣诏、昙曜密持法服、开五窟、僧祇户/佛图户、第20窟前部坍塌、西立佛残石1992年出土130余块（维基佐证，非稿源S13原文）、法华经见宝塔品二佛分座（常识性经文内容，未逐字重核 Wikisource 页面）。unverified：S1 UNESCO 页 403；S3 包泥彩绘研究讨论；S5 第9窟释迦/第10窟弥勒主尊身份（F006）；S6 柱子佛龛细节；S8 第12窟乐器清单与复制窟（部分由 ccdi 文佐证数字化复制，乐器清单未核）；S13 拼对报道细节；S14 渗水调查；S15 水岩作用机理；S2 平城区政府页未打开（17米由维基佐证，标 partial）",
+    "sources_opened": [
+      "https://zh.wikisource.org/zh-hans/魏書/卷114（魏书·释老志，全文核对）",
+      "https://zh.wikisource.org/zh/佛所行讚/01（卷一，全文核对）",
+      "https://www.sohu.com/a/382249846_614377（太和七年题记录文，核对）",
+      "https://zh.wikipedia.org/wiki/云冈石窟（线索级：洞窟编号、尺寸、昙曜五窟、西立佛，证据等级：百科线索）",
+      "https://m.ccdi.gov.cn/content/40/5c/60777.html（即稿源 S9，核对13.7米与五华洞）"
+    ],
+    "sources_unavailable": [
+      "https://whc.unesco.org/en/list/1039（HTTP 403，UNESCO 基础事实未直接核实）",
+      "https://www.yungang.org/（DNS 解析失败，云冈研究院官网未访问）",
+      "https://cul.china.com.cn/2020-06/01/content_41168486.htm（稿源 S5，抓取失败，第9/10窟主尊身份未核实）",
+      "稿源 S2/S3/S4/S6/S7/S8/S10/S11/S12/S13/S14/S15/S16 本轮未逐一打开，相关断言列入 unverified 或由旁证部分佐证"
+    ],
+    "random_entry_chapters": ["开场", "1.1", "2.7", "2.6", "5.5", "4.3"],
+    "audio_reviewed": false,
+    "field_verified": false
+  },
+  "chapters": [
+    {"id": "开场", "object": "石窟前入口区域", "core_question": "路线怎样走、名字先认识谁", "status": "pass", "finding_ids": []},
+    {"id": "1.1", "object": "山崖洞口", "core_question": "开凿石窟与盖房子有什么不同", "status": "pass", "finding_ids": []},
+    {"id": "1.2", "object": "武州山崖与平城", "core_question": "为什么这项工程在都城大同", "status": "pass", "finding_ids": []},
+    {"id": "1.3", "object": "平城的佛教来源", "core_question": "僧人、经书与样式怎样到达平城", "status": "pass", "finding_ids": []},
+    {"id": "2.1", "object": "第5窟主佛", "core_question": "人在洞里怎样感受17米大像", "status": "pass", "finding_ids": []},
+    {"id": "2.2", "object": "第5窟大佛表面", "core_question": "眼前表面是不是北魏原貌", "status": "pass", "finding_ids": []},
+    {"id": "2.3", "object": "第6窟中央塔柱", "core_question": "视线怎样被塔柱和壁面组织", "status": "pass", "finding_ids": []},
+    {"id": "2.4", "object": "第6窟佛传降生画面", "core_question": "孩子为什么被画得不同寻常", "status": "pass", "finding_ids": []},
+    {"id": "2.5", "object": "第6窟出游题材", "core_question": "太子出城看见了什么", "status": "revise", "finding_ids": ["F001"]},
+    {"id": "2.6", "object": "第6窟出游题材", "core_question": "三次出游怎样让问题逼近", "status": "revise", "finding_ids": ["F001", "F007"]},
+    {"id": "2.7", "object": "第6窟出家冲突背景", "core_question": "父亲给不出的四个保证", "status": "revise", "finding_ids": ["F002"]},
+    {"id": "2.8", "object": "第6窟修行成道线索", "core_question": "离开宫廷为什么不等于找到答案", "status": "pass", "finding_ids": []},
+    {"id": "2.9", "object": "第6窟塔柱二佛并坐", "core_question": "为什么两尊佛坐在一起", "status": "pass", "finding_ids": []},
+    {"id": "3.1", "object": "第9、10窟列柱与屋形龛", "core_question": "石头里为什么还有屋檐", "status": "revise", "finding_ids": ["F006"]},
+    {"id": "3.2", "object": "第11窟太和七年题记", "core_question": "五十四个人留下的名字说明什么", "status": "pass", "finding_ids": []},
+    {"id": "3.3", "object": "第12窟伎乐", "core_question": "怎样从手的动作认乐器", "status": "pass", "finding_ids": []},
+    {"id": "3.4", "object": "五华洞彩绘", "core_question": "彩色是后来才出现的吗", "status": "pass", "finding_ids": []},
+    {"id": "3.5", "object": "第13窟交脚菩萨与托臂力士", "core_question": "大像手臂下面的小人物", "status": "pass", "finding_ids": []},
+    {"id": "4.1", "object": "第20窟露天大佛", "core_question": "它原来并不在露天", "status": "pass", "finding_ids": []},
+    {"id": "4.2", "object": "昙曜与昙曜五窟", "core_question": "昙曜是谁", "status": "pass", "finding_ids": []},
+    {"id": "4.3", "object": "灭佛与复佛的朝廷决定", "core_question": "朝廷改变了怎样的决定", "status": "pass", "finding_ids": []},
+    {"id": "4.4", "object": "僧祇户与寺院供给", "core_question": "谁让寺院持续运转", "status": "pass", "finding_ids": []},
+    {"id": "4.5", "object": "大佛与皇帝对应说", "core_question": "大佛是不是皇帝的肖像", "status": "pass", "finding_ids": []},
+    {"id": "4.6", "object": "西立佛残石拼对", "core_question": "不见的造像怎样重新被认识", "status": "pass", "finding_ids": []},
+    {"id": "4.7", "object": "第20窟主佛面部", "core_question": "拍照前再看什么", "status": "pass", "finding_ids": []},
+    {"id": "5.1", "object": "博物馆展签", "core_question": "先看展签上的几个字", "status": "revise", "finding_ids": ["F003"]},
+    {"id": "5.2", "object": "博物馆旧照片", "core_question": "一张旧照片能告诉我们多少", "status": "revise", "finding_ids": ["F003"]},
+    {"id": "5.3", "object": "云冈水害与保护", "core_question": "水怎样进入一尊石佛", "status": "pass", "finding_ids": []},
+    {"id": "5.4", "object": "云冈数字化", "core_question": "数字洞窟保住了什么", "status": "pass", "finding_ids": []},
+    {"id": "5.5", "object": "全线收束", "core_question": "从这里离开", "status": "pass", "finding_ids": []}
+  ],
+  "findings": [
+    {
+      "id": "F001", "chapter_id": "2.5", "paragraph": 1,
+      "quote": "可他出城时，遇见衰老、生病和死亡，又见到出家修行的人",
+      "severity": "major", "type": "repetition", "basis": "editorial_judgment",
+      "problem": "2.5 已完整讲完出游情节（老病死+修行者+父子冲突+转折意义），2.6 又把同一故事按三次出游逐段重讲一遍，老人/病人/死者的情节冲突在两章各出现一次；听者连听会觉得同一故事讲了两遍，跳听则两章内容高度重叠。evaluator 第9节校准风险确认成立",
+      "evidence": "对比 2.5 第1、3、5段与 2.6 第2-7段：『父亲继续安排娱乐』（2.5）与『父亲听说太子想出游，就让人整治道路』（2.6）、『老病死并没有只落到某一类不幸的人身上』（2.5）与三次问答的同一结论（2.6）",
+      "action": "二选一：(a) 2.5 压缩为纯现场看画引导（找人物分组、动作方向），情节全部移交 2.6；(b) 合并为一章较长故事章。不要两章都保留完整情节",
+      "suggested_text": null,
+      "verification": "修订后通读 2.5+2.6，确认任一情节（老人问答、病人、送葬）只在全稿出现一次完整叙述",
+      "audio_chapter_ids": ["2.5", "2.6"]
+    },
+    {
+      "id": "F002", "chapter_id": "2.7", "paragraph": 4,
+      "quote": "这里仍然是在讲佛典如何组织一个人物的生命道路，而不是给今天的参观者布置一道生活选择题",
+      "severity": "major", "type": "tone", "basis": "editorial_judgment",
+      "problem": "故事讲完后连续三段元评论（第4段『如果只把佛传听成…』、第5段『这里仍然是在讲…而不是…』）在解释自己为什么讲这个故事，而不是补充内容；guidance 第5节明确将此类句子列为『通常删除』。解释密度过高，是 evaluator 第9节校准风险之一",
+      "evidence": "2.7 第3段已完成四保证的叙事解释，第4、5段删除后无独有信息损失（删除测试不通过这两段）；2.5 第2段『不必替古人补出一段他没有说过的内心独白』属同型自我说明，建议一并处理",
+      "action": "删除或合并 2.7 第4、5段；保留第6段（回到石刻现场）",
+      "suggested_text": "（可替换为一句现场指向）知道这段问答之后，再看太子离城的画面，就能明白他放下的是哪一套安排",
+      "verification": "删除后朗读 2.7，故事因果完整且无『这不是…而是…』式自辩句",
+      "audio_chapter_ids": ["2.7", "2.5"]
+    },
+    {
+      "id": "F003", "chapter_id": "5.1", "paragraph": 1,
+      "quote": "如果看到石雕残件、建筑构件、老照片或测绘资料，可以用接下来的方法把它们与刚才的洞窟联系起来",
+      "severity": "major", "type": "depth", "basis": "editorial_judgment",
+      "problem": "5.1、5.2 两章全部用『如果看到…』的假设语气讲通用看展方法，没有任何一件云冈博物馆的具体展品；换成任何一家博物馆都成立（换景点测试不通过）。云冈博物馆确有可指认对象（如已核实的第20窟3D打印复制佛头、复制窟展示），方法论应与实物绑定，否则博物馆部分云冈含量过低（校准风险确认）",
+      "evidence": "5.1 全章、5.2 全章无专有展品名；ccdi/光明日报稿（S9）证实云冈博物馆有第20窟原比例3D打印佛头（高5米、82块模型体）等具体对象可用",
+      "action": "将 5.1、5.2 合并压缩为一章，方法围绕至少一件可核实的真实展品（如复制佛头）展开；或明确标注为无现场锚点的方法延伸章并缩短",
+      "suggested_text": null,
+      "verification": "修订后 5.1/5.2 至少指认一件有来源的云冈博物馆实物，且『把馆名换掉仍成立』的段落不超过一章体量的一半",
+      "audio_chapter_ids": ["5.1", "5.2"]
+    },
+    {
+      "id": "F004", "chapter_id": "全稿（1.2/2.2/3.2/3.3/3.4/4.5/4.6/5.2/5.4）", "paragraph": 0,
+      "quote": "不能简单当成北魏石雕原貌（2.2）；不能因为佛像脸形端正、神情威严，就说自己看出了某位皇帝（4.5）",
+      "severity": "major", "type": "tone", "basis": "editorial_judgment",
+      "problem": "『不能简单…』『不要由此推成…』『不能直接当作…』式纠偏提醒分散在约九章中，单看每处都有道理，连听累积成持续的说教背景音；guidance 第4节要求『反复教育听众要看证据』时检查是否回避实质内容。本稿多数处有实质内容，但提醒句式雷同、频率偏高（校准风险确认，程度中等）",
+      "evidence": "1.2第3段、2.2第1-2段、3.2第4-5段、3.3第4段、3.4第1段、4.5第2段、4.6第4段、5.2第3段、5.4第2段均含同型否定式提醒",
+      "action": "保留与现场对象直接绑定的2-3处（如2.2包泥、4.5帝像），其余改写为正面陈述（直接说该怎么看），去掉否定式训诫开头",
+      "suggested_text": "（4.5例）先看肩部怎样展开、身体怎样坐稳；帝王对应说可以在这层观察之后再来讨论",
+      "verification": "全稿检索『不能/不要/不必急着』句式，计数较现稿减少一半以上，且每处删除无独有信息损失",
+      "audio_chapter_ids": ["1.2", "2.2", "3.2", "3.3", "3.4", "4.5", "4.6", "5.2", "5.4"]
+    },
+    {
+      "id": "F005", "chapter_id": "全稿（制作）", "paragraph": 0,
+      "quote": "状态：正文写作中，未交付音频生产，未替换小程序资源",
+      "severity": "minor", "type": "production", "basis": "verified_fact",
+      "problem": "稿首状态行说未交付音频生产，但 evaluator 第9节记录已有音频候选 20260910-full-v01 基于本稿生成；状态行需与实际一致，否则后续版本绑定会混乱。另缺独立发音表（昙曜、璎珞、伎乐、鸠摩罗什、昙无谶等），缺逐章时长，均为 guidance 第4、8节要求的交付项",
+      "evidence": "稿首状态行原文；guidance 第4节『读音容易出错的字…写入独立发音表』；第8节交付清单",
+      "action": "更新状态行（注明已有候选音频及其对应版本）；补发音表与逐章时长栏",
+      "suggested_text": null,
+      "verification": "状态行与音频目录版本一致；发音表覆盖全部专名；时长标注区分估计/实测",
+      "audio_chapter_ids": []
+    },
+    {
+      "id": "F006", "chapter_id": "3.1", "paragraph": 1,
+      "quote": "第9窟的主像是释迦，第10窟的主像是弥勒菩萨",
+      "severity": "minor", "type": "source", "basis": "unverified_claim",
+      "problem": "主尊身份属关键事实（造像身份类），稿源 S5（china.com.cn 张焯讲解）本轮无法打开核实，维基条目也未载明；不判错，但按 evaluator 规则不能视为已核实",
+      "evidence": "S5 抓取失败（fetch failed）；已打开的维基云冈条目未提供第9/10窟主尊身份",
+      "action": "补一条可访问的权威来源（云冈研究院或正式出版物）核实两窟主尊身份；无法补证时降精度为『两窟主像题材不同』类表述",
+      "suggested_text": null,
+      "verification": "来源台账中该断言对应来源可打开且明确支持",
+      "audio_chapter_ids": ["3.1"]
+    },
+    {
+      "id": "F007", "chapter_id": "2.6", "paragraph": 1,
+      "quote": "我们把太子出游的故事再展开一点",
+      "severity": "minor", "type": "listenability", "basis": "editorial_judgment",
+      "problem": "随机入章测试：从 2.6 直接点播进入，『再展开一点』指向不存在的上一章，听者不知已讲过什么；其余随机入章检查（开场、1.1、2.7、5.5、4.3）均可独立理解",
+      "evidence": "guidance 第3节要求章节可单独点播，避免『继续上一段』式指代",
+      "action": "首句改为自足的开场，如直接交代本章对应第6窟出游题材",
+      "suggested_text": "第6窟佛传里有一组太子出城的故事。这一章把它讲完整",
+      "verification": "仅读 2.6 一章，不依赖 2.5 即可知道讲的是谁、什么故事、对应哪里",
+      "audio_chapter_ids": ["2.6"]
+    },
+    {
+      "id": "F008", "chapter_id": "全稿（结构）", "paragraph": 0,
+      "quote": "第二站上｜第5窟：大佛与观看它的人；第二站下｜第6窟：沿着石刻读故事",
+      "severity": "minor", "type": "structure", "basis": "editorial_judgment",
+      "problem": "站名用『上/下』拆分第二站，但章号 2.1–2.9 连续编号，用户在章节目录里无法从『第二站上/下』直观判断第5窟是哪几章、第6窟是哪几章",
+      "evidence": "稿件站标题与章号对照：第二站上=2.1-2.2，第二站下=2.3-2.9",
+      "action": "站名直接标洞窟（如『第二站｜第5窟』『第三站｜第6窟』并顺次调整），或在章节表注明每站所含章号",
+      "suggested_text": null,
+      "verification": "从目录任选一窟，一步即可定位对应章号范围",
+      "audio_chapter_ids": []
+    }
+  ],
+  "keep": [
+    {
+      "chapter_id": "3.5", "paragraph": 3,
+      "quote": "注意『右臂』按造像自身的左右来说；如果你正对主像，会在自己左手一侧寻找。先从手臂往下看，找那个相对小得多的人物",
+      "reason": "左右方位参照是本类稿件最易出错处，此段同时给造像自身左右与观看者视角，并落到一个可执行的寻找动作；不要再改"
+    },
+    {
+      "chapter_id": "2.6", "paragraph": 2,
+      "quote": "太子问车夫，这个人是突然变成这样的，还是生来如此？车夫告诉他，这个人也曾是婴儿，也曾年轻，只是岁月使身体改变",
+      "reason": "转述有《佛所行赞》卷一原文支持（『为是身卒变，为受性自尔』），间接引语使用规范，叙事节奏好；修订 F001 时保留这一叙述主干"
+    },
+    {
+      "chapter_id": "4.4", "paragraph": 2,
+      "quote": "其中一项叫僧祇户：按规定向僧曹输送粮食，形成所谓僧祇粟。史书也说到，这些粮食在灾年可以赈给饥民",
+      "reason": "把《魏书》制度记载准确转为可懂语言并明确归属史书，且与『寺院怎样运转』的现场问题直接相连；是内容深度的样板段"
+    }
+  ],
+  "revision_order": [
+    "1. F006（补证或降精度第9/10窟主尊身份）——先修事实",
+    "2. F001（2.5/2.6 去重）——结构性重复，影响音频时长与两章重录",
+    "3. F003（博物馆 5.1/5.2 绑定实物或合并）",
+    "4. F002（2.7 删元评论）与 F004（全稿纠偏提醒减量）",
+    "5. F007、F008（入章自足与站名）",
+    "6. F005（状态行、发音表、逐章时长）——修订定稿后统一处理；涉及改动的章节需重制音频并重测时长"
+  ],
+  "unresolved": [
+    "UNESCO 名录页（S1）HTTP 403，『南亚中亚传统与本土发展』等表述本轮仅依据常识与其他旁证，未直接核实 UNESCO 原文",
+    "云冈研究院官网 DNS 不可达；S3（第5窟包泥彩绘与修理年代讨论）、S14（渗水调查）、S15（水岩作用）等保护类断言未独立核实，修订前建议换可访问来源补核",
+    "第6窟二佛并坐位于中央塔柱的具体位置（S4）未打开核实；仅由常识与题材判断为合理，建议补核",
+    "《法华经·见宝塔品》Wikisource 页本轮未逐字打开（2.9 叙事为通行经文内容，风险低，但严格意义上属未核）",
+    "本轮无音频试听（audio_reviewed: false）、无现场核验（field_verified: false）；文字通过修订后仍需音频试听与现场路线核对"
+  ]
+}

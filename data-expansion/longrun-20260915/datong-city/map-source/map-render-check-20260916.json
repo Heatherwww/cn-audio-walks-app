@@ -1,0 +1,1029 @@
+{
+ "checkVersion": "20260916-v01 (P019 renderer-level: real canvas, ported page pipeline)",
+ "source": "route-layout-proposal-20260916.json + miniprogram/miniprogram/pages/route/index.js renderGeoLayoutMap/geoStationLabel/drawGeoScene (ported verbatim)",
+ "canvasRule": "cssH = clamp(cssW*aspect,230,250); aspect=650/762.6 -> 375x250 and 390x250 real canvases",
+ "textMeasureNote": "text width approximated: CJK glyph = fontSize, other = 0.5*fontSize; PNG draws label rects + per-char boxes (no CJK glyphs in the offline rasterizer). Device measureText may differ by a few px; slot escalation absorbs it.",
+ "initialStateNote": "the app boots with stopIndex=0 (first stop selected, ring shown); default renders use that real initial state.",
+ "plazasNote": "features.plazas exists in data but the page renderer has no plaza layer (verified by grep); not drawn here either.",
+ "renders": [
+  {
+   "name": "default-375",
+   "file": "map-check-20260916-default-375.png",
+   "cssW": 375,
+   "cssH": 250,
+   "bitmap": "750x500 (@2x)",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "stopIndex": 0,
+   "introSelected": false,
+   "fitScalePxPerUnit": 0.3846,
+   "spreadIterations": 54,
+   "discs": [
+    {
+     "key": "intro",
+     "xScreenPx": 149.6204414091471,
+     "yScreenPx": 31.048743466791255,
+     "outerPx": 9,
+     "displaced": true,
+     "sel": false
+    },
+    {
+     "key": "s0",
+     "xScreenPx": 146.5334047446991,
+     "yScreenPx": 62.412794994747216,
+     "outerPx": 16.5,
+     "displaced": true,
+     "sel": true
+    },
+    {
+     "key": "s1",
+     "xScreenPx": 88.42307692307693,
+     "yScreenPx": 44.807692307692314,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s2",
+     "xScreenPx": 112.42307692307696,
+     "yScreenPx": 68.46153846153847,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s3",
+     "xScreenPx": 284.03846153846155,
+     "yScreenPx": 36.53846153846154,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s4",
+     "xScreenPx": 212.8076923076923,
+     "yScreenPx": 198.26923076923077,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    }
+   ],
+   "pairMargins": [
+    {
+     "pair": "intro-s0",
+     "distPx": 31.5,
+     "requiredPx": 31.5,
+     "marginPx": 0
+    },
+    {
+     "pair": "intro-s1",
+     "distPx": 62.7,
+     "requiredPx": 27,
+     "marginPx": 35.7
+    },
+    {
+     "pair": "intro-s2",
+     "distPx": 52.8,
+     "requiredPx": 27,
+     "marginPx": 25.8
+    },
+    {
+     "pair": "intro-s3",
+     "distPx": 134.5,
+     "requiredPx": 27,
+     "marginPx": 107.5
+    },
+    {
+     "pair": "intro-s4",
+     "distPx": 178.8,
+     "requiredPx": 27,
+     "marginPx": 151.8
+    },
+    {
+     "pair": "s0-s1",
+     "distPx": 60.7,
+     "requiredPx": 34.5,
+     "marginPx": 26.2
+    },
+    {
+     "pair": "s0-s2",
+     "distPx": 34.6,
+     "requiredPx": 34.5,
+     "marginPx": 0.1
+    },
+    {
+     "pair": "s0-s3",
+     "distPx": 139.9,
+     "requiredPx": 34.5,
+     "marginPx": 105.4
+    },
+    {
+     "pair": "s0-s4",
+     "distPx": 151.2,
+     "requiredPx": 34.5,
+     "marginPx": 116.7
+    },
+    {
+     "pair": "s1-s2",
+     "distPx": 33.7,
+     "requiredPx": 30,
+     "marginPx": 3.7
+    },
+    {
+     "pair": "s1-s3",
+     "distPx": 195.8,
+     "requiredPx": 30,
+     "marginPx": 165.8
+    },
+    {
+     "pair": "s1-s4",
+     "distPx": 197.5,
+     "requiredPx": 30,
+     "marginPx": 167.5
+    },
+    {
+     "pair": "s2-s3",
+     "distPx": 174.6,
+     "requiredPx": 30,
+     "marginPx": 144.6
+    },
+    {
+     "pair": "s2-s4",
+     "distPx": 164.1,
+     "requiredPx": 30,
+     "marginPx": 134.1
+    },
+    {
+     "pair": "s3-s4",
+     "distPx": 176.7,
+     "requiredPx": 30,
+     "marginPx": 146.7
+    }
+   ],
+   "minPairMarginPx": 0,
+   "stationLabels": [
+    {
+     "text": "开场",
+     "rectScreenPx": {
+      "x0": 136.6204414091471,
+      "y0": 87.04874346679125,
+      "x1": 162.6204414091471,
+      "y1": 103.04874346679125
+     },
+     "dy": 64,
+     "lead": true,
+     "pass": 0,
+     "lastResort": true,
+     "discDisplaced": true
+    },
+    {
+     "text": "华严寺山门",
+     "rectScreenPx": {
+      "x0": 117.03340474469911,
+      "y0": 104.41279499474722,
+      "x1": 176.0334047446991,
+      "y1": 120.41279499474722
+     },
+     "dy": 50,
+     "lead": true,
+     "pass": 0,
+     "dyLevel": 50,
+     "xoLevel": 0,
+     "discDisplaced": true
+    },
+    {
+     "text": "大雄宝殿",
+     "rectScreenPx": {
+      "x0": 64.42307692307693,
+      "y0": 10.807692307692314,
+      "x1": 112.42307692307693,
+      "y1": 26.807692307692314
+     },
+     "dy": -26,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": -26,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "薄伽教藏殿",
+     "rectScreenPx": {
+      "x0": 62.92307692307696,
+      "y0": 84.46153846153847,
+      "x1": 121.92307692307696,
+      "y1": 100.46153846153847
+     },
+     "dy": 24,
+     "lead": true,
+     "pass": 0,
+     "dyLevel": 24,
+     "xoLevel": -20,
+     "discDisplaced": false
+    },
+    {
+     "text": "九龙壁外侧",
+     "rectScreenPx": {
+      "x0": 254.53846153846155,
+      "y0": 2.53846153846154,
+      "x1": 313.53846153846155,
+      "y1": 18.53846153846154
+     },
+     "dy": -26,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": -26,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "善化寺",
+     "rectScreenPx": {
+      "x0": 194.3076923076923,
+      "y0": 214.26923076923077,
+      "x1": 231.3076923076923,
+      "y1": 230.26923076923077
+     },
+     "dy": 24,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": 24,
+     "xoLevel": 0,
+     "discDisplaced": false
+    }
+   ],
+   "placeLabels": {
+    "placed": [
+     {
+      "text": "永泰街",
+      "rectScreenPx": {
+       "x0": 237.42307692307693,
+       "y0": 141.92307692307693,
+       "x1": 269.4230769230769,
+       "y1": 155.92307692307693
+      },
+      "zoomOnly": false
+     },
+     {
+      "text": "鼓楼",
+      "rectScreenPx": {
+       "x0": 244.46153846153848,
+       "y0": 73.88461538461539,
+       "x1": 266.46153846153845,
+       "y1": 87.88461538461539
+      },
+      "zoomOnly": false
+     },
+     {
+      "text": "钟楼",
+      "rectScreenPx": {
+       "x0": 180.57692307692312,
+       "y0": 10.07692307692308,
+       "x1": 202.57692307692312,
+       "y1": 24.07692307692308
+      },
+      "zoomOnly": false
+     }
+    ],
+    "dropped": [
+     {
+      "text": "清远街",
+      "reason": "collision"
+     },
+     {
+      "text": "和阳街",
+      "reason": "collision"
+     },
+     {
+      "text": "下寺坡街",
+      "reason": "collision"
+     },
+     {
+      "text": "永泰门内街",
+      "reason": "collision"
+     },
+     {
+      "text": "华严广场",
+      "reason": "collision"
+     },
+     {
+      "text": "四牌楼",
+      "reason": "collision"
+     },
+     {
+      "text": "善化寺广场",
+      "reason": "zoomOnly@scale1"
+     },
+     {
+      "text": "永泰门",
+      "reason": "zoomOnly@scale1"
+     },
+     {
+      "text": "代王府",
+      "reason": "zoomOnly@scale1"
+     }
+    ]
+   },
+   "leaders": [
+    {
+     "key": "intro",
+     "fromScreenPx": [
+      158.19230769230774,
+      47.15384615384615
+     ],
+     "toScreenPx": [
+      149.6204414091471,
+      31.048743466791255
+     ]
+    },
+    {
+     "key": "s0",
+     "fromScreenPx": [
+      137.96153846153848,
+      46.307692307692314
+     ],
+     "toScreenPx": [
+      146.5334047446991,
+      62.412794994747216
+     ]
+    }
+   ],
+   "pixelProbeSkippedOffCanvas": [],
+   "assertions": {
+    "pairsSeparated": true,
+    "stationLabelsClearOfMarkers": true,
+    "stationLabelsOnCanvas": true,
+    "stationLabelsPlacedForVisibleDiscs": true,
+    "discPixelProbes": true
+   },
+   "pass": true
+  },
+  {
+   "name": "default-390",
+   "file": "map-check-20260916-default-390.png",
+   "cssW": 390,
+   "cssH": 250,
+   "bitmap": "780x500 (@2x)",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "stopIndex": 0,
+   "introSelected": false,
+   "fitScalePxPerUnit": 0.3846,
+   "spreadIterations": 54,
+   "discs": [
+    {
+     "key": "intro",
+     "xScreenPx": 157.1204414091471,
+     "yScreenPx": 31.048743466791255,
+     "outerPx": 9,
+     "displaced": true,
+     "sel": false
+    },
+    {
+     "key": "s0",
+     "xScreenPx": 154.0334047446991,
+     "yScreenPx": 62.412794994747216,
+     "outerPx": 16.5,
+     "displaced": true,
+     "sel": true
+    },
+    {
+     "key": "s1",
+     "xScreenPx": 95.92307692307695,
+     "yScreenPx": 44.807692307692314,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s2",
+     "xScreenPx": 119.92307692307696,
+     "yScreenPx": 68.46153846153847,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s3",
+     "xScreenPx": 291.53846153846155,
+     "yScreenPx": 36.53846153846154,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s4",
+     "xScreenPx": 220.3076923076923,
+     "yScreenPx": 198.26923076923077,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    }
+   ],
+   "pairMargins": [
+    {
+     "pair": "intro-s0",
+     "distPx": 31.5,
+     "requiredPx": 31.5,
+     "marginPx": 0
+    },
+    {
+     "pair": "intro-s1",
+     "distPx": 62.7,
+     "requiredPx": 27,
+     "marginPx": 35.7
+    },
+    {
+     "pair": "intro-s2",
+     "distPx": 52.8,
+     "requiredPx": 27,
+     "marginPx": 25.8
+    },
+    {
+     "pair": "intro-s3",
+     "distPx": 134.5,
+     "requiredPx": 27,
+     "marginPx": 107.5
+    },
+    {
+     "pair": "intro-s4",
+     "distPx": 178.8,
+     "requiredPx": 27,
+     "marginPx": 151.8
+    },
+    {
+     "pair": "s0-s1",
+     "distPx": 60.7,
+     "requiredPx": 34.5,
+     "marginPx": 26.2
+    },
+    {
+     "pair": "s0-s2",
+     "distPx": 34.6,
+     "requiredPx": 34.5,
+     "marginPx": 0.1
+    },
+    {
+     "pair": "s0-s3",
+     "distPx": 139.9,
+     "requiredPx": 34.5,
+     "marginPx": 105.4
+    },
+    {
+     "pair": "s0-s4",
+     "distPx": 151.2,
+     "requiredPx": 34.5,
+     "marginPx": 116.7
+    },
+    {
+     "pair": "s1-s2",
+     "distPx": 33.7,
+     "requiredPx": 30,
+     "marginPx": 3.7
+    },
+    {
+     "pair": "s1-s3",
+     "distPx": 195.8,
+     "requiredPx": 30,
+     "marginPx": 165.8
+    },
+    {
+     "pair": "s1-s4",
+     "distPx": 197.5,
+     "requiredPx": 30,
+     "marginPx": 167.5
+    },
+    {
+     "pair": "s2-s3",
+     "distPx": 174.6,
+     "requiredPx": 30,
+     "marginPx": 144.6
+    },
+    {
+     "pair": "s2-s4",
+     "distPx": 164.1,
+     "requiredPx": 30,
+     "marginPx": 134.1
+    },
+    {
+     "pair": "s3-s4",
+     "distPx": 176.7,
+     "requiredPx": 30,
+     "marginPx": 146.7
+    }
+   ],
+   "minPairMarginPx": 0,
+   "stationLabels": [
+    {
+     "text": "开场",
+     "rectScreenPx": {
+      "x0": 144.1204414091471,
+      "y0": 87.04874346679125,
+      "x1": 170.1204414091471,
+      "y1": 103.04874346679125
+     },
+     "dy": 64,
+     "lead": true,
+     "pass": 0,
+     "lastResort": true,
+     "discDisplaced": true
+    },
+    {
+     "text": "华严寺山门",
+     "rectScreenPx": {
+      "x0": 124.53340474469911,
+      "y0": 104.41279499474722,
+      "x1": 183.5334047446991,
+      "y1": 120.41279499474722
+     },
+     "dy": 50,
+     "lead": true,
+     "pass": 0,
+     "dyLevel": 50,
+     "xoLevel": 0,
+     "discDisplaced": true
+    },
+    {
+     "text": "大雄宝殿",
+     "rectScreenPx": {
+      "x0": 71.92307692307695,
+      "y0": 10.807692307692314,
+      "x1": 119.92307692307695,
+      "y1": 26.807692307692314
+     },
+     "dy": -26,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": -26,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "薄伽教藏殿",
+     "rectScreenPx": {
+      "x0": 70.42307692307696,
+      "y0": 84.46153846153847,
+      "x1": 129.42307692307696,
+      "y1": 100.46153846153847
+     },
+     "dy": 24,
+     "lead": true,
+     "pass": 0,
+     "dyLevel": 24,
+     "xoLevel": -20,
+     "discDisplaced": false
+    },
+    {
+     "text": "九龙壁外侧",
+     "rectScreenPx": {
+      "x0": 262.03846153846155,
+      "y0": 2.53846153846154,
+      "x1": 321.03846153846155,
+      "y1": 18.53846153846154
+     },
+     "dy": -26,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": -26,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "善化寺",
+     "rectScreenPx": {
+      "x0": 201.8076923076923,
+      "y0": 214.26923076923077,
+      "x1": 238.8076923076923,
+      "y1": 230.26923076923077
+     },
+     "dy": 24,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": 24,
+     "xoLevel": 0,
+     "discDisplaced": false
+    }
+   ],
+   "placeLabels": {
+    "placed": [
+     {
+      "text": "永泰街",
+      "rectScreenPx": {
+       "x0": 244.9230769230769,
+       "y0": 141.92307692307693,
+       "x1": 276.9230769230769,
+       "y1": 155.92307692307693
+      },
+      "zoomOnly": false
+     },
+     {
+      "text": "鼓楼",
+      "rectScreenPx": {
+       "x0": 251.9615384615385,
+       "y0": 73.88461538461539,
+       "x1": 273.9615384615385,
+       "y1": 87.88461538461539
+      },
+      "zoomOnly": false
+     },
+     {
+      "text": "钟楼",
+      "rectScreenPx": {
+       "x0": 188.0769230769231,
+       "y0": 10.07692307692308,
+       "x1": 210.0769230769231,
+       "y1": 24.07692307692308
+      },
+      "zoomOnly": false
+     }
+    ],
+    "dropped": [
+     {
+      "text": "清远街",
+      "reason": "collision"
+     },
+     {
+      "text": "和阳街",
+      "reason": "collision"
+     },
+     {
+      "text": "下寺坡街",
+      "reason": "collision"
+     },
+     {
+      "text": "永泰门内街",
+      "reason": "collision"
+     },
+     {
+      "text": "华严广场",
+      "reason": "collision"
+     },
+     {
+      "text": "四牌楼",
+      "reason": "collision"
+     },
+     {
+      "text": "善化寺广场",
+      "reason": "zoomOnly@scale1"
+     },
+     {
+      "text": "永泰门",
+      "reason": "zoomOnly@scale1"
+     },
+     {
+      "text": "代王府",
+      "reason": "zoomOnly@scale1"
+     }
+    ]
+   },
+   "leaders": [
+    {
+     "key": "intro",
+     "fromScreenPx": [
+      165.69230769230774,
+      47.15384615384615
+     ],
+     "toScreenPx": [
+      157.1204414091471,
+      31.048743466791255
+     ]
+    },
+    {
+     "key": "s0",
+     "fromScreenPx": [
+      145.46153846153848,
+      46.307692307692314
+     ],
+     "toScreenPx": [
+      154.0334047446991,
+      62.412794994747216
+     ]
+    }
+   ],
+   "pixelProbeSkippedOffCanvas": [],
+   "assertions": {
+    "pairsSeparated": true,
+    "stationLabelsClearOfMarkers": true,
+    "stationLabelsOnCanvas": true,
+    "stationLabelsPlacedForVisibleDiscs": true,
+    "discPixelProbes": true
+   },
+   "pass": true
+  },
+  {
+   "name": "zoom2-selected-s2-375",
+   "file": "map-check-20260916-zoom-selected-375.png",
+   "cssW": 375,
+   "cssH": 250,
+   "bitmap": "750x500 (@2x)",
+   "mapView": {
+    "scale": 2,
+    "ox": -38.371794871794975,
+    "oy": 18.615384615384627
+   },
+   "stopIndex": 1,
+   "introSelected": false,
+   "fitScalePxPerUnit": 0.3846,
+   "spreadIterations": 1,
+   "discs": [
+    {
+     "key": "intro",
+     "xScreenPx": 278.0128205128205,
+     "yScreenPx": 112.92307692307693,
+     "outerPx": 9,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s0",
+     "xScreenPx": 237.551282051282,
+     "yScreenPx": 111.23076923076925,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s1",
+     "xScreenPx": 138.4743589743589,
+     "yScreenPx": 108.23076923076925,
+     "outerPx": 16.5,
+     "displaced": false,
+     "sel": true
+    },
+    {
+     "key": "s2",
+     "xScreenPx": 186.47435897435895,
+     "yScreenPx": 155.53846153846155,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s3",
+     "xScreenPx": 529.7051282051282,
+     "yScreenPx": 91.69230769230771,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    },
+    {
+     "key": "s4",
+     "xScreenPx": 387.2435897435896,
+     "yScreenPx": 415.1538461538462,
+     "outerPx": 12,
+     "displaced": false,
+     "sel": false
+    }
+   ],
+   "pairMargins": [
+    {
+     "pair": "intro-s0",
+     "distPx": 40.5,
+     "requiredPx": 27,
+     "marginPx": 13.5
+    },
+    {
+     "pair": "intro-s1",
+     "distPx": 139.6,
+     "requiredPx": 31.5,
+     "marginPx": 108.1
+    },
+    {
+     "pair": "intro-s2",
+     "distPx": 101,
+     "requiredPx": 27,
+     "marginPx": 74
+    },
+    {
+     "pair": "intro-s3",
+     "distPx": 252.6,
+     "requiredPx": 27,
+     "marginPx": 225.6
+    },
+    {
+     "pair": "intro-s4",
+     "distPx": 321.4,
+     "requiredPx": 27,
+     "marginPx": 294.4
+    },
+    {
+     "pair": "s0-s1",
+     "distPx": 99.1,
+     "requiredPx": 34.5,
+     "marginPx": 64.6
+    },
+    {
+     "pair": "s0-s2",
+     "distPx": 67.6,
+     "requiredPx": 30,
+     "marginPx": 37.6
+    },
+    {
+     "pair": "s0-s3",
+     "distPx": 292.8,
+     "requiredPx": 30,
+     "marginPx": 262.8
+    },
+    {
+     "pair": "s0-s4",
+     "distPx": 338.8,
+     "requiredPx": 30,
+     "marginPx": 308.8
+    },
+    {
+     "pair": "s1-s2",
+     "distPx": 67.4,
+     "requiredPx": 34.5,
+     "marginPx": 32.9
+    },
+    {
+     "pair": "s1-s3",
+     "distPx": 391.6,
+     "requiredPx": 34.5,
+     "marginPx": 357.1
+    },
+    {
+     "pair": "s1-s4",
+     "distPx": 395.1,
+     "requiredPx": 34.5,
+     "marginPx": 360.6
+    },
+    {
+     "pair": "s2-s3",
+     "distPx": 349.1,
+     "requiredPx": 30,
+     "marginPx": 319.1
+    },
+    {
+     "pair": "s2-s4",
+     "distPx": 328.2,
+     "requiredPx": 30,
+     "marginPx": 298.2
+    },
+    {
+     "pair": "s3-s4",
+     "distPx": 353.4,
+     "requiredPx": 30,
+     "marginPx": 323.4
+    }
+   ],
+   "minPairMarginPx": 13.5,
+   "stationLabels": [
+    {
+     "text": "开场",
+     "rectScreenPx": {
+      "x0": 265.0128205128205,
+      "y0": 128.92307692307693,
+      "x1": 291.0128205128205,
+      "y1": 144.92307692307693
+     },
+     "dy": 12,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": 24,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "华严寺山门",
+     "rectScreenPx": {
+      "x0": 208.051282051282,
+      "y0": 77.23076923076925,
+      "x1": 267.051282051282,
+      "y1": 93.23076923076925
+     },
+     "dy": -13,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": -26,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "大雄宝殿",
+     "rectScreenPx": {
+      "x0": 114.47435897435889,
+      "y0": 60.230769230769255,
+      "x1": 162.4743589743589,
+      "y1": 76.23076923076925
+     },
+     "dy": -20,
+     "lead": true,
+     "pass": 0,
+     "dyLevel": -40,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "薄伽教藏殿",
+     "rectScreenPx": {
+      "x0": 156.97435897435895,
+      "y0": 171.53846153846155,
+      "x1": 215.97435897435895,
+      "y1": 187.53846153846155
+     },
+     "dy": 12,
+     "lead": false,
+     "pass": 0,
+     "dyLevel": 24,
+     "xoLevel": 0,
+     "discDisplaced": false
+    },
+    {
+     "text": "九龙壁外侧",
+     "skippedOffCanvas": true
+    },
+    {
+     "text": "善化寺",
+     "skippedOffCanvas": true
+    }
+   ],
+   "placeLabels": {
+    "placed": [
+     {
+      "text": "下寺坡街",
+      "rectScreenPx": {
+       "x0": 211.9358974358974,
+       "y0": 206.76923076923077,
+       "x1": 295.9358974358974,
+       "y1": 234.76923076923077
+      },
+      "zoomOnly": false
+     },
+     {
+      "text": "钟楼",
+      "rectScreenPx": {
+       "x0": 322.78205128205127,
+       "y0": 38.76923076923079,
+       "x1": 366.78205128205127,
+       "y1": 66.76923076923079
+      },
+      "zoomOnly": false
+     }
+    ],
+    "dropped": [
+     {
+      "text": "清远街",
+      "reason": "collision"
+     },
+     {
+      "text": "和阳街",
+      "reason": "outsideVisibleWindow"
+     },
+     {
+      "text": "永泰街",
+      "reason": "outsideVisibleWindow"
+     },
+     {
+      "text": "永泰门内街",
+      "reason": "outsideVisibleWindow"
+     },
+     {
+      "text": "华严广场",
+      "reason": "collision"
+     },
+     {
+      "text": "鼓楼",
+      "reason": "outsideVisibleWindow"
+     },
+     {
+      "text": "四牌楼",
+      "reason": "outsideVisibleWindow"
+     },
+     {
+      "text": "善化寺广场",
+      "reason": "outsideVisibleWindow"
+     },
+     {
+      "text": "永泰门",
+      "reason": "outsideVisibleWindow"
+     },
+     {
+      "text": "代王府",
+      "reason": "outsideVisibleWindow"
+     }
+    ]
+   },
+   "leaders": [],
+   "pixelProbeSkippedOffCanvas": [
+    "s3",
+    "s4"
+   ],
+   "assertions": {
+    "pairsSeparated": true,
+    "stationLabelsClearOfMarkers": true,
+    "stationLabelsOnCanvas": true,
+    "stationLabelsPlacedForVisibleDiscs": true,
+    "discPixelProbes": true
+   },
+   "pass": true
+  }
+ ],
+ "allPass": true
+}

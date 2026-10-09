@@ -1,0 +1,83 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-08T03:54:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3446064825,
+  "lat": 37.1704306,
+  "lon": 112.1246135,
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "node",
+  "id": 3446064826,
+  "lat": 37.1701038,
+  "lon": 112.1247740,
+  "tags": {
+    "barrier": "gate",
+    "name": "大门"
+  }
+},
+{
+  "type": "node",
+  "id": 4770501622,
+  "lat": 37.1718174,
+  "lon": 112.1238934,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "双林寺",
+    "name:zh": "双林寺",
+    "operator": "Bus 108",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 337531647,
+  "bounds": {
+    "minlat": 37.1698073,
+    "minlon": 112.1244132,
+    "maxlat": 37.1717907,
+    "maxlon": 112.1257436
+  },
+  "nodes": [
+    3446064821,
+    3446064822,
+    3446064823,
+    3446064824,
+    3446064826,
+    3446064821
+  ],
+  "geometry": [
+    { "lat": 37.1716710, "lon": 112.1244132 },
+    { "lat": 37.1717907, "lon": 112.1253144 },
+    { "lat": 37.1699099, "lon": 112.1257436 },
+    { "lat": 37.1698073, "lon": 112.1248423 },
+    { "lat": 37.1701038, "lon": 112.1247740 },
+    { "lat": 37.1716710, "lon": 112.1244132 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "双林寺",
+    "name:de": "Shuanglin-Tempel",
+    "name:en": "Shuanglin Temple",
+    "name:zh": "双林寺",
+    "religion": "buddhist",
+    "source": "http://synyan.net",
+    "tourism": "attraction",
+    "wikidata": "Q837991",
+    "wikipedia": "zh:双林寺 (平遥)"
+  }
+}
+
+  ]
+}

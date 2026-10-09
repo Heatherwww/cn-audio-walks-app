@@ -1,0 +1,41 @@
+timestamp: 2026-09-22T02:54:07Z
+ways: 143 nodes: 446
+entrance_main: nearest graph node (37.7077102, 112.4364546) at 0.0m
+水镜台: nearest graph node (37.708154, 112.435574) at 10.9m
+会仙桥: nearest graph node (37.7082957, 112.4353462) at 1.6m
+金人台: nearest graph node (37.7084298, 112.4351465) at 6.9m
+对越坊: nearest graph node (37.7084618, 112.4350975) at 0.9m
+献殿: nearest graph node (37.7084952, 112.4350402) at 5.7m
+鱼沼飞梁: nearest graph node (37.7086601, 112.4347634) at 0.1m
+圣母殿: nearest graph node (37.7087217, 112.4346624) at 12.8m
+周柏: nearest graph node (37.7089336, 112.4348588) at 2.7m
+难老泉亭: nearest graph node (37.7083148, 112.4343555) at 6.6m
+水母楼: nearest graph node (37.708327, 112.4341424) at 11.0m
+entrance_exit_south: nearest graph node (37.7062323, 112.4351217) at 32.4m
+惠远门: nearest graph node (37.7062176, 112.4344277) at 32.9m
+components: [376, 24, 24, 17, 5]
+entrance_main: in largest component: True (snap 0.0m)
+水镜台: in largest component: True (snap 10.9m)
+会仙桥: in largest component: True (snap 1.6m)
+金人台: in largest component: True (snap 6.9m)
+对越坊: in largest component: True (snap 0.9m)
+献殿: in largest component: True (snap 5.7m)
+鱼沼飞梁: in largest component: True (snap 0.1m)
+圣母殿: in largest component: True (snap 12.8m)
+周柏: in largest component: True (snap 2.7m)
+难老泉亭: in largest component: True (snap 6.6m)
+水母楼: in largest component: True (snap 11.0m)
+entrance_exit_south: in largest component: True (snap 32.4m)
+惠远门: in largest component: True (snap 32.9m)
+
+entrance_main -> 水镜台: 81 m (straight line)
+水镜台 -> 会仙桥: 38 m (straight line)
+会仙桥 -> 金人台: 15 m (straight line)
+金人台 -> 对越坊: 13 m (straight line)
+对越坊 -> 献殿: 11 m (straight line)
+献殿 -> 鱼沼飞梁: 25 m (straight line)
+鱼沼飞梁 -> 圣母殿: 24 m (straight line)
+圣母殿 -> 周柏: 29 m
+献殿 -> 难老泉亭: 63 m
+难老泉亭 -> 水母楼: 14 m
+entrance_main -> entrance_exit_south: 230 m

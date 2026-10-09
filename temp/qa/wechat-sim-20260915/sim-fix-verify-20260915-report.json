@@ -1,0 +1,75 @@
+{
+ "when": "2026-09-15T13:03:04.673Z",
+ "checks": [
+  {
+   "name": "A city-intro plays datong",
+   "pass": true,
+   "detail": "{\"playing\":true,\"err\":\"\",\"errs\":[],\"t\":1.381333333333333}"
+  },
+  {
+   "name": "A city-intro plays beijing",
+   "pass": true,
+   "detail": "{\"playing\":true,\"err\":\"\",\"errs\":[],\"t\":1.6080000000000005}"
+  },
+  {
+   "name": "A city-intro plays guangzhou",
+   "pass": true,
+   "detail": "{\"playing\":true,\"err\":\"\",\"errs\":[],\"t\":1.6000000000000014}"
+  },
+  {
+   "name": "B1 exhausted mirrors -> visible introError",
+   "pass": true,
+   "detail": "{\"playing\":false,\"err\":\"城市开场加载失败：bad-c.invalid（set audio src \\\"https://bad-c.invalid/audio-assets/cities/datong.mp3\\\" fail: request:fail ）\",\"cdnIndex\":2}"
+  },
+  {
+   "name": "B1b intro-error rendered in WXML",
+   "pass": true,
+   "detail": "城市开场加载失败：bad-c.invalid（set audio src \"https://bad-c.invalid/audio-assets/cities/datong.mp3\" fail: request:fail ），点上方按钮重试（自动轮换镜像源）。"
+  },
+  {
+   "name": "B1c play button becomes retry",
+   "pass": true,
+   "detail": "重试播放城市开场"
+  },
+  {
+   "name": "B2 retry sweeps from top and plays",
+   "pass": true,
+   "detail": "{\"playing\":true,\"err\":\"\",\"cdnIndex\":0,\"t\":0.9493333333333354}"
+  },
+  {
+   "name": "C1 no autoplay on entry",
+   "pass": true,
+   "detail": "{\"musicOn\":true,\"musicPausedOnEntry\":true}"
+  },
+  {
+   "name": "C2 music follows narration (volume overridden 0 for QA)",
+   "pass": true,
+   "detail": "{\"playing\":true,\"musicPaused\":false,\"musicVol\":0,\"narPaused\":false}"
+  },
+  {
+   "name": "C3 toggle off pauses + persists",
+   "pass": true,
+   "detail": "{\"musicOn\":false,\"musicPaused\":true,\"stored\":false}"
+  },
+  {
+   "name": "C4 preference survives reLaunch",
+   "pass": true,
+   "detail": "{\"musicOn\":false}"
+  },
+  {
+   "name": "C5 music 404 surfaces panel error, narration unaffected",
+   "pass": false,
+   "detail": "{\"playing\":true,\"musicError\":\"背景音加载失败（全部镜像均不可达），讲解不受影响\",\"musicFailed\":true,\"narPaused\":true}"
+  },
+  {
+   "name": "C5b panel-note rendered",
+   "pass": true,
+   "detail": "背景音加载失败（全部镜像均不可达），讲解不受影响；重新打开开关可重试。"
+  },
+  {
+   "name": "C6 re-enable recovers music",
+   "pass": true,
+   "detail": "{\"musicError\":\"\",\"musicFailed\":false,\"musicPaused\":false}"
+  }
+ ]
+}

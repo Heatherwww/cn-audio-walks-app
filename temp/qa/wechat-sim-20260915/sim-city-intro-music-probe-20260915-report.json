@@ -1,0 +1,210 @@
+{
+ "when": "2026-09-15T12:33:48.047Z",
+ "cities": [
+  {
+   "city": "datong",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/datong.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.54933333333247,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "jinzhong",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/jinzhong.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.821333333333314,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "taiyuan",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/taiyuan.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.680000000000291,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "xinzhou",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/xinzhou.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.90933333333669,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "shuozhou",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/shuozhou.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 2.0186666666668316,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "yuncheng",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/yuncheng.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.7813333333324408,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "beijing",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/beijing.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.8000000000029104,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "shanghai",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/shanghai.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.8880000000026484,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "xian",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/xian.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 2.1706666666650563,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "chengdu",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/chengdu.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.8986666666678502,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "hangzhou",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/hangzhou.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.9279999999998836,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "suzhou",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/suzhou.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.8506666666689853,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "nanjing",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/nanjing.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.9200000000018917,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "guilin",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/guilin.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 2.1599999999998545,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "chongqing",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/chongqing.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 1.9786666666659585,
+   "canplay": true,
+   "errs": []
+  },
+  {
+   "city": "guangzhou",
+   "src": "http://127.0.0.1:8777/audio-assets/cities/guangzhou.mp3",
+   "volume": 0,
+   "introPlayingData": true,
+   "paused": false,
+   "currentTime": 2.00800000000163,
+   "canplay": true,
+   "errs": []
+  }
+ ],
+ "music": {
+  "initial": {
+   "detailStatus": "ready",
+   "musicSrc": "http://127.0.0.1:8777/audio-assets/ambient/1.mp3",
+   "musicLoop": true,
+   "musicPaused": true,
+   "musicOn": true,
+   "playing": false
+  },
+  "playing": {
+   "playing": true,
+   "narPaused": false,
+   "narTime": 1.2000000000007276,
+   "narSrc": "http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-01.mp3",
+   "musicPaused": false,
+   "musicTime": 3.6480000000010477,
+   "musicVolume": 0,
+   "musicCanplay": false,
+   "musErrs": [],
+   "narErrs": []
+  },
+  "toggleOff": {
+   "musicOn": false,
+   "musicPaused": true,
+   "playing": true
+  },
+  "toggleOn": {
+   "musicOn": true,
+   "musicPaused": false,
+   "musicTime": 4.989333333334798,
+   "playing": true
+  },
+  "paused": {
+   "playing": false,
+   "musicPaused": true,
+   "narPaused": true
+  }
+ },
+ "notes": [],
+ "who": {
+  "appid": "wx5fc91a46bdb35b52",
+  "env": "develop",
+  "page": "pages/route/index",
+  "iacSource": "function(){const c=create.apply(wx,arguments);silence(c);return c;}"
+ }
+}

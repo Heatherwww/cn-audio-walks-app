@@ -12,11 +12,11 @@
 
 ## 内容覆盖
 
-- 16 个城市、96 条导览路线、482 个讲解点位；每个城市至少 6 条路线，全部为人文景点（古迹、寺院、城墙、老街、博物馆、故居、书院、石窟、园林、近代建筑群）。
+- 16 个城市、96 条导览路线、483 个讲解点位；每个城市至少 6 条路线，全部为人文景点（古迹、寺院、城墙、老街、博物馆、故居、书院、石窟、园林、近代建筑群）。
 - 山西优先：大同、晋中、太原、忻州、朔州、运城，各 6 线，共 36 线（云冈、辽金古城、平遥、晋祠、五台山、应县木塔、永乐宫 + 悬空寺、佛光寺、南禅寺、雁门关、双林寺、镇国寺、乔家大院、王家大院、张壁古堡、崇福寺、净土寺、广武长城、杀虎口、关帝庙、普救寺、鹳雀楼、蒲津渡、飞云楼等）。
 - 全国 Starter：北京、上海、西安、成都、杭州、苏州、南京、桂林、重庆、广州，各 6 线，共 60 线。
-- 全部 96 条路线均有真实 MP3：每站讲解含开场、看点、细节、故事、驻足/拍照留白和下一站指令，时间轴与页面逐字稿逐段对齐；语音为 edge-tts 神经人声（Yunxi），并经响度归一化。
-- 所有 482 个点位都有来源校对的现场锚点 + 每站 2 条以上补充 notes（UNESCO、文物局、人民日报/新华社、景区官方等，见 `README-HANDOFF.md` 与 `data-expansion/`）。
+- 全部 96 条路线均有真实 MP3：每站讲解含开场、看点、细节、故事、驻足/拍照留白和下一站指令；语音为 edge-tts 神经人声（Yunxi），并经响度归一化。云冈路线自 2026-09-09 起改用审核批准的自然讲解稿（approved-editorial-20260909-v02），其时间轴与逐字稿由 ffprobe 实测逐段对齐（`scripts/export-yungang-audio-v02.mjs`，产物在 `audio-assets/yungang/20260909-v02/`），本地已就绪；线上 @main 远程音频尚未发布更新。
+- 所有点位都有来源校对的现场锚点（云冈为冻结稿章节制讲解） + 每站 2 条以上补充 notes（UNESCO、文物局、人民日报/新华社、景区官方等，见 `README-HANDOFF.md` 与 `data-expansion/`）。
 
 ## 主要功能
 
@@ -37,7 +37,7 @@ python -m http.server 5173        # 项目根目录
 ```powershell
 node --check app.js
 node --check qa-smoke.mjs
-node qa-smoke.mjs                  # 覆盖 16 城/27 线/137 点/全库真实音频断言
+node qa-smoke.mjs                  # 覆盖 16 城/96 线/483 点断言；云冈 editorial 音频走 ffprobe 实测+sha256 产物校验
 node qa-screenshot.mjs 390 920 qa-screenshots/qa-mobile.png "http://127.0.0.1:5173/?review=1"
 ```
 
@@ -50,10 +50,11 @@ MP3 由 App 内同一份时间轴脚本生成，当前使用神经 TTS（edge-tt
 ```powershell
 node scripts/export-audio-assets.mjs --route=yungang --stop=all                 # SAPI 备用管线
 node scripts/export-audio-assets.mjs --route=yungang --stop=all --engine=edge   # 神经 TTS 管线
+node scripts/export-yungang-audio-v02.mjs                                       # 云冈 editorial 版本化管线（分段实测+sha256 绑定）
 node scripts/make-ambient-loop.mjs                                              # 重新生成统一背景氛围音
 ```
 
-产物写入 `audio-assets/<route>/`（MP3 + 逐字稿 .txt + 路线 manifest），并更新 `audio-assets/manifest.json`；App 启动时读取该 manifest 自动发现新音频，无需改 UI。
+产物写入 `audio-assets/<route>/`（MP3 + 逐字稿 .txt + 路线 manifest），并更新 `audio-assets/manifest.json`；App 启动时读取该 manifest 自动发现新音频，无需改 UI。云冈 editorial 产物写入不可变目录 `audio-assets/yungang/20260909-v02/`，指针在 `audio-assets/yungang/current.json`；线上 @main 尚未发布此版本。
 
 ## 部署
 

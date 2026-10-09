@@ -1,0 +1,995 @@
+{
+  "lane": "research",
+  "model": "k3/max",
+  "route_owner": "xuankong-temple",
+  "updated": "2026-10-09",
+  "latest_complete": "开场+11章全部成稿（现行版本 station1 v07／station2 v03／station3 v03／station4 v03／station5 v03）；大纲 outline-20261009-v07；台账 sources v08/claims v11/gaps v09（2026-10-06 动态票务快照复核：S4仅调预约时段与配额、7日预售期不变 XK-42；两道票+0元票口径 XK-43；郝维和题录 S22 经维普核实、全文受限）；text-eval 20261008-v02 修订版（pass／指示性95.0／无 major）F010/F011 已定点修订进 station1 v07 与 outline v07（ch03工作过程句式改游客主语、时长说明补含标点口径声明；字数复算 ch03 423→420、合计 4242→4239 含标点／3680→3677 纯汉字，约17.0分钟不变）；地图数据层 map-data v03（visual-eval-20261008-v02 两条 info 处置：VE-XK-07 谷底距离三口径分列 9/12/22m、VE-XK-08 提案层证据记录+接入层复测项）；地图成图提案 v02 四态真实渲染（visual-eval 20261008-v02：XK-M001~003 与 VE-XK-01~06 全部 fixed_pending_parent、四态零碰撞经独立复算、route_unverified 维持、意见=达父代理复核候选）；text-eval 20261008-v02 修订版复审 pass 已落盘并登记（评估意见不自称验收）；全部待父代理审定",
+  "in_progress": "无中断草稿",
+  "completed_units": [
+    {
+      "route_id": "xuankong-temple",
+      "unit": "initial-source-pack-v01",
+      "date": "2026-09-17",
+      "inputs": [
+        "https://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/depgb/202109/t20210908_1981236.shtml",
+        "https://www.hunyuan.gov.cn/hyxrmzfz/sqgllssy/202307/c225082439fa4738b9b0d9e645b96483.shtml",
+        "http://www.byhs.net.cn/culture_detial/204.html",
+        "http://www.byhs.net.cn/culture_detial/264.html",
+        "http://www.byhs.net.cn/Travel_Guide/2.html",
+        "https://zh.wikipedia.org/wiki/悬空寺"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260917-v01.md",
+          "sha256": "f534cb439a839c506308efc656e005bbcddfa1a5d87cd1e96ebbc055ef315d02"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260917-v01.md",
+          "sha256": "323bbd30b8872e9e68061ff0a952a5f2a370e08a4e71021c03c44d32ffd707df"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260917-v01.md",
+          "sha256": "420c13e9ce70672b336332c4fc9d82ed87426cc3ba24b5a347a531e985971cf0"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "source-pack-v02-price-xuxiake-map",
+      "date": "2026-09-17",
+      "inputs": [
+        "http://www.byhs.net.cn/Travel_Guide/1.html",
+        "https://zh.wikisource.org/wiki/徐霞客遊記/遊恒山日記",
+        "http://www.byhs.net.cn/Travel_Guide/3.html",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024102815235340046/cms/image/a9724e29-c47d-4cf0-bdc9-f91c893b2ca4.webp"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260917-v02.md",
+          "sha256": "57fdbebc1bb94bf978623d00456ff559eb97165fc618b4a44d7cd6f53d9195b3"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260917-v02.md",
+          "sha256": "92d74b9d423f1c1d95a0cc94988317cd213853248fb13aba51300b8c395ca1dc"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260917-v02.md",
+          "sha256": "367a722b5d238629aa8105e166674144e5297d845edbf1e0d789a2c02e531768"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/assets/hengshan-guide-map-official.webp",
+          "sha256": "f3e2aa7c528847ebc75d6862408767d1c133a46e77c7ed91445b15c8d2068d74"
+        }
+      ],
+      "status": "done",
+      "note": "关闭票价/徐霞客原文/外部交通3缺口；新增XK-23~29；修正天下巨观语境。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "outline-v01-chapter-table",
+      "date": "2026-09-17",
+      "inputs": [
+        "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260917-v02.md#92d74b9d423f1c1d95a0cc94988317cd213853248fb13aba51300b8c395ca1dc",
+        "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260917-v02.md#57fdbebc1bb94bf978623d00456ff559eb97165fc618b4a44d7cd6f53d9195b3",
+        "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260917-v02.md#367a722b5d238629aa8105e166674144e5297d845edbf1e0d789a2c02e531768"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260917-v01.md",
+          "sha256": "36f6dfd7cfa928a75320a890cc79afb939f04075ab35ac5ed697e2e8c104c81a"
+        }
+      ],
+      "status": "superseded-by-v02",
+      "note": "开场+11章。已被outline-20260921-v02取代，文件保留。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "manuscript-station1-v01-reviewed-not-checkpointed",
+      "date": "2026-09-17",
+      "inputs": [
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260917-v01.md#36f6dfd7cfa928a75320a890cc79afb939f04075ab35ac5ed697e2e8c104c81a"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260917-v01.md",
+          "sha256": "3edc374cf2c41be2994198b6e120ac3340374002b40b1a11b979015c48d92c1c"
+        }
+      ],
+      "status": "superseded-by-v02",
+      "note": "补登记：该稿即parent-review-20260917-v01审阅对象（hash与v01所记一致），当时未入checkpoint；已被manuscript-station1-20260921-v02取代，文件保留。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "parent-feedback-v01v02-revision-station1-outline",
+      "date": "2026-09-21",
+      "inputs": [
+        "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v01.md#6c2db577c07478f57ba658407331f21c3bf71f729c8a205e42a4586426ac51f9",
+        "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v02.md#bbc6819add526eb6fcc5a5a9cfdd20187173b72c13fd28557dc39d33712a6240",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260917-v01.md#3edc374cf2c41be2994198b6e120ac3340374002b40b1a11b979015c48d92c1c",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260917-v01.md#36f6dfd7cfa928a75320a890cc79afb939f04075ab35ac5ed697e2e8c104c81a",
+        "codex-k3-runner/parallel-research-prompt.txt#b66291c158ba91cc3f97edc6ba957de8f98d182d88c0552abe2440cec2a630a3"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v02.md",
+          "sha256": "93ae5bfa27d1a7b0676bd42b02d0631aa5f6fe827100855cee5cf1122e663d9d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v02.md",
+          "sha256": "4b8f1155dfa23a1f7634e3c8937d5859667fb65c7f1811935b8e780a49bf3364"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "XK-P001~P005及v01待验证项定点修订进首站稿v02；XK-P006~P009定点修订进大纲v02。恢复时发现此前压缩摘要误记20260921产物，以磁盘实际文件为准续作，未重做已完成单元。首站稿v02已被v03取代（ch00恢复经复核的限票句），文件保留。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "ticket-dynamic-recheck-claims-v03-station1-v03-station2-v01",
+      "date": "2026-09-21",
+      "inputs": [
+        "http://www.byhs.net.cn/Travel_Guide/1.html",
+        "http://www.byhs.net.cn/Travel_Guide/2.html",
+        "http://www.byhs.net.cn/culture_detial/204.html",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v02.md#93ae5bfa27d1a7b0676bd42b02d0631aa5f6fe827100855cee5cf1122e663d9d",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v02.md#4b8f1155dfa23a1f7634e3c8937d5859667fb65c7f1811935b8e780a49bf3364"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260921-v03.md",
+          "sha256": "4732dad03bff408e59c3c0f661fb2848275df87bf357ed5b37b888e40011c72b"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v03.md",
+          "sha256": "e73ea97f49bc6fc6d55995d9a730f2cf985e52429af2bda4ae2d4e62192a061f"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20260921-v01.md",
+          "sha256": "a853f6ab0612cceab934b93dd89c2412bbbe5f2441f0d41c02a7426bc44418ef"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "S3/S5/S7官方动态页2026-09-21复核内容未变；新增XK-30/31、修订XK-17；ch00恢复限票说明句（官方归属）；新写ch04限量健康提示、ch05悬空结构（XK-P006口径：仅官方横梁为基层级）。力学专业原文检索：Bing无关结果、DuckDuckGo验证码，未取得，缺口保留。station1 v03→v04、station2 v01→v02另有S1证据修正，见下一单元。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "s1s2-fulltext-recheck-station3-v01-linked-fixes",
+      "date": "2026-09-21",
+      "inputs": [
+        "https://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/depgb/202109/t20210908_1981236.shtml",
+        "https://www.hunyuan.gov.cn/hyxrmzfz/sqgllssy/202307/c225082439fa4738b9b0d9e645b96483.shtml",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v02.md#4b8f1155dfa23a1f7634e3c8937d5859667fb65c7f1811935b8e780a49bf3364",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v03.md#e73ea97f49bc6fc6d55995d9a730f2cf985e52429af2bda4ae2d4e62192a061f",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20260921-v01.md#a853f6ab0612cceab934b93dd89c2412bbbe5f2441f0d41c02a7426bc44418ef"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260921-v04.md",
+          "sha256": "a9ea58312059e2534e0110075f059a3eb8190a9441a48c7bfa329476175875dd"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v04.md",
+          "sha256": "c0dc8527a07252c0422bc9d99d3ac7117addd38280701c0f7a38a4c9c81758e6"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20260921-v02.md",
+          "sha256": "034e6ea7375a1454d9da194618d5faaa94648190a5b8063ffa0a22755dff530a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v03.md",
+          "sha256": "bd3bef9e9ab061623c9f3e7e09d8e89e2e2be458f170f936666b3167b52664d2"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station3-20260921-v01.md",
+          "sha256": "7c11d8ff0c75c37476567f37d05122e614a3d830db227bba916ba63afed27f96"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "S1/S2全文抓取复核；新增XK-32~35；按S1'碗口粗木柱支承'修正station1 ch01与station2 ch05两处目测表述；新写ch06物理骨架（长方形窄带宽约5米）、ch07道佛分区（S1三组+S2统计，不拼接两口径）；ch06/ch07标题调整已同步outline v03。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "station4-v01-ch08-ch09-claims-v05-outline-v04-commit",
+      "date": "2026-09-22",
+      "inputs": [
+        "https://www.hunyuan.gov.cn/hyxrmzfz/sqgllssy/202307/c225082439fa4738b9b0d9e645b96483.shtml",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v04.md#5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57",
+        "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260921-v05.md#f8ad504e54ed4c30814f5be247857c43e635ec18b9e6e0570befbb21be437e78",
+        "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260921-v04.md#a9ea58312059e2534e0110075f059a3eb8190a9441a48c7bfa329476175875dd",
+        "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260917-v02.md#367a722b5d238629aa8105e166674144e5297d845edbf1e0d789a2c02e531768"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260921-v05.md",
+          "sha256": "f8ad504e54ed4c30814f5be247857c43e635ec18b9e6e0570befbb21be437e78"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v04.md",
+          "sha256": "5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station4-20260922-v01.md",
+          "sha256": "1ba80d74aa73186cf060c2ae2141ecd6326f05187edf38e23b3fca101369871e"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "恢复中断单元：claims v05与outline v04已于2026-09-21落盘但未入checkpoint，本轮校验hash后补登记，未重写。新写ch08（两楼之间栈道，行走短章，XK-P008口径不设站定观察）与ch09（全寺最高处三教殿，不播'北楼顶层'与形成时点）。写前发现outline ch09引用的S2'恒山文化传承'未入claims台账，2026-09-22抓取S2全文确认原文（'其独特的三教合一文化是博大精深恒山文化传承的重要组成部分'）后采用。规则与父代理反馈hash核对无变化（prompt/policy/v11规则/parent-review v01v02）。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "manuscript-station5-v01-ch10-ch11-full-manuscript-complete",
+      "date": "2026-09-22",
+      "inputs": [
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v04.md#5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57",
+        "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260917-v02.md#92d74b9d423f1c1d95a0cc94988317cd213853248fb13aba51300b8c395ca1dc",
+        "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260917-v01.md#323bbd30b8872e9e68061ff0a952a5f2a370e08a4e71021c03c44d32ffd707df",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v04.md#c0dc8527a07252c0422bc9d99d3ac7117addd38280701c0f7a38a4c9c81758e6",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20260921-v02.md#034e6ea7375a1454d9da194618d5faaa94648190a5b8063ffa0a22755dff530a",
+        "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v01.md#6c2db577c07478f57ba658407331f21c3bf71f729c8a205e42a4586426ac51f9",
+        "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v02.md#bbc6819add526eb6fcc5a5a9cfdd20187173b72c13fd28557dc39d33712a6240"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station5-20260922-v01.md",
+          "sha256": "c88f20d8f4eb3dff9aacfacffda2f8e7c478eed4b106573bd79d5dfffb709098"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "新写ch10（寺下峭壁李白'壮观'：S2官方仅到'赞其为壮观'，题字明说相传，不播1991重镌/拓片，不作刻字年代断言，不作互证XK-P007）与ch11（'天下巨观'按S8原文语境还原先崖后寺XK-11修订/XK-27；保护仅S3已核口径，与ch00不重复；2010排名按XK-P009不播；周边延伸以当日公告为准，不作出口承诺）。写前通读station1 v04/station2 v02全文核对跨章引用与去重。开场+11章至此全部成稿，各站文件待父代理审定。规则与父代理反馈hash核对无变化。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "archive-source-retrieval-s10-s14-claims-v06",
+      "date": "2026-09-22",
+      "inputs": [
+        "https://web.archive.org/web/20211002002905/http://www.cssn.cn/zjx/zjx_zjys/201410/t20141008_1353483.shtml",
+        "https://web.archive.org/web/20211002002754/http://news.sina.com.cn/o/2015-10-09/doc-ifxirmqz9657233.shtml",
+        "https://web.archive.org/web/20160304193125/http://www.sx.xinhuanet.com/xhjzksx/20151107/2603635_c.html",
+        "https://web.archive.org/web/20160505051314/http://mt.sohu.com/20160428/n446687893.shtml",
+        "https://web.archive.org/web/20160304104432/http://www.sxdt.gov.cn/tszt/zggdtxdt/201012/1903.html",
+        "https://zh.wikipedia.org/wiki/悬空寺"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260922-v03.md",
+          "sha256": "7c3bf23c4151a160b6c06dace09e53f0ae5fbc716d9190cd28c59847909765d2"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260922-v06.md",
+          "sha256": "9d2802a712f847abad6e0bc2e8cb0c1cec801ba195ac5bc29f70e4d7668e7b08"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260922-v03.md",
+          "sha256": "76dfc758861905e3d8e34bf07ae3ea336bf32fc1d4ad0306e7ddc01a8d051806"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "经维基参考列表取得存档URL并读取全文：S10中国社会科学网2014（'部分木柱不受力'为媒体级且自带'据说'，XK-P006来源等级不提高，承重分工维持研究区）；S11新华社2015-10落石关闭、S12新华网2015-11天沟300万修缮（300m/0.6m→600m/1.2m）、S13山西日报2016-04完工五一重开——XK-21的2015-2016段核到原始报道；S14大同市政府旅游散文（修辞化，不作断言依据）。新冲突记录：高度50/70/90余米三说（XK-38）、《时代》年份2010vs2012（XK-39）、始建417-523媒体口径（不引入正文）。正文五站稿本轮无需修改。金开诚书、郝维和论文、王宝库书原文仍未取得（知网/读秀需机构权限）；1991重镌维持待核。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "archive-source-retrieval-s15-s17-gaps-close",
+      "date": "2026-09-22",
+      "inputs": [
+        "https://web.archive.org/web/20160304120559/http://www.zsnews.cn/News/2001/10/05/385885.shtml",
+        "https://web.archive.org/web/20140826015942/http://www.sx.xinhuanet.com/newscenter/2013-10/25/c_117877830.htm",
+        "https://web.archive.org/web/2015/http://www.sach.gov.cn/col/col1645/index.html"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260922-v04.md",
+          "sha256": "9a17e5918acbc6be606d84f336e0215b02b0d38b03c41042b04c385b949a09d2"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260922-v07.md",
+          "sha256": "75481cbb047dc0cd27ccbb20b61805126164b73af7df4784ed26efe41d107357"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260922-v04.md",
+          "sha256": "07da2ca49e8a7c4494bd2e6872531c703d6fbbaf83c5f7b90bb0d654437ccea5"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "S15中山日报转新华社2001电：每次登临限80人（2001时点）；S16新华网2013盗采报道含县政府回应（采坑距寺2.5公里、80年代乡矿旧址采空区；仅支持报道时点，v07口径）；S17国务院1982-02-23第二批国保通知原文：悬空寺编号30/分类号15/时代明（'2-30'为批次-编号组合写法），gaps第4条关闭。archive.today被墙，改用web.archive.org快照取得S17。正文仍无需修改；1990加固无线索维持待核。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "map-data-layer-v01-coordinate-conflict-xk22",
+      "date": "2026-09-22",
+      "inputs": [
+        "data-expansion/parallel-20260917/research/xuankong-temple/xuankong-geo-20260922-v01.json#af28be0900016a62f46c47fb38b3e2e0ed8232dbca5062603e9e80a1d2774218",
+        "data-expansion/parallel-20260917/research/xuankong-temple/geo-20260922/（8份原始查询文件；graph-analysis.txt#918ab077c337cec193293b02d223fd0cc0b0fb3289fc4f103483769c8cbae8d2）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/assets/osm-node-1946786157-tags.txt#a003497bd1d385d4553e3cea3484202bc47e8d84159514e9992b4e3335316361",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q1276887.json",
+        "https://zh.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&titles=悬空寺",
+        "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&titles=Hanging%20Temple",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v04.md#5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57",
+        "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260922-v04.md#07da2ca49e8a7c4494bd2e6872531c703d6fbbaf83c5f7b90bb0d654437ccea5",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-data-jinci-20260922-v01.md（只读格式参照）",
+        "miniprogram/miniprogram/data/routes.js（只读核对旧 xuankong-temple 条目）"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20260922-v01.md",
+          "sha256": "fa6fee53fc97c9bf353821760f19bbc5716d2ee4934b71813a5bf8f2868c3b48"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260922-v08.md",
+          "sha256": "0bbba34f7b36d1389295d0255fe4e422664f83a360ff5caff6784f9a87ac001e"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260922-v05.md",
+          "sha256": "913cbc91c734ad64149b4f5a50818a8a354b70974393ac423cb50b0481c44d55"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260922-v05.md",
+          "sha256": "efa3d2c69c80e57bd0d7721d226b526b5c473b5f1e6d1fa988dbde0654d666ff"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "续写中断单元：geo JSON 与 geo-20260922/ 原始查询为今日早前已落盘，本轮抽查一致性（节点标签/图论连通/步道明细均吻合）后补数据层文档与台账增量，未重做已完成查询。新增查阅 Wikidata 与 zh/en 维基坐标 API：XK-22 三方比对完成——条目坐标 39°39′57″N 113°42′18″E 与 Wikidata 39.6595566,113.7083634 / OSM 39.6596954,113.7079908 相距约 729–755 m，冲突未决；地图工作锚点取 OSM 节点 approx 级，条目坐标不用于成图，正文不播坐标。步行层 route_unverified 维持（known_segments 为空；OSM 图论连通仅几何级）。五站稿与大纲扫描确认无里程/方向指令/出口承诺，不需改稿。记录旧 routes.js xuankong-temple 条目（5 站示意 xy、含单向环线/吊桥/观景平台等未核表述）与现行证据边界不一致，接入数据口径留父代理决定。真实渲染截图证据（P021–P024）未交付，属下一单元。规则四件与 parent-review v01/v02 hash 2026-09-22 复核无变化。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "map-proposal-render-v01-four-state-shots",
+      "date": "2026-09-22",
+      "inputs": [
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20260922-v01.md#fa6fee53fc97c9bf353821760f19bbc5716d2ee4934b71813a5bf8f2868c3b48",
+        "data-expansion/parallel-20260917/research/xuankong-temple/xuankong-geo-20260922-v01.json#af28be0900016a62f46c47fb38b3e2e0ed8232dbca5062603e9e80a1d2774218",
+        "data-expansion/parallel-20260917/research/xuankong-temple/geo-20260922/overpass-cliffs-800m.json#c31e6509062a1ab5b8735f17180fb3820390e67674a6b514241d433c3dc5d249（kumi镜像 osm_base 2026-05-06，主端点406，仅崖线底图）",
+        "miniprogram/miniprogram/pages/route/index.js（只读，逐字注入预览页）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/（只读方法参照：build-layout/map-harness/map-shot/map-proposal）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v04.md#5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/route-layout-proposal-xuankong-20260922-v01.json",
+          "sha256": "03ea877ea39665e23876387728a8676f97ecc0b740ab5462c794a30deee17f37"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/build-layout-xuankong-20260922-v01.py",
+          "sha256": "659c5bcff7bc310912ede105ce895b084dfb192caf06b98de6e1615528a2b0ee"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-harness-xuankong-20260922-v01.mjs",
+          "sha256": "db6afb9b161b2110f30a0e401ab1a7baa714a42771b9899541668b0ca9b91a2d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-shot-xuankong-20260922-v01.mjs",
+          "sha256": "79f2a2b6443e1f64dc5e94720a752b48375282280a84761961949a5c4903c7ca"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-proposal-xuankong-20260922-v01.md",
+          "sha256": "8445282fb8efde385613144a431e09b72268c1fb47130c86d8557c82909f508d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/harness.html",
+          "sha256": "1eb32289134131966cf234af5d12037994b1ce2b924686aa6c655f9c9c248608"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/overlay-capture-20260922.json",
+          "sha256": "64e56040f7fbcada0bcd32a1ba744193e14fe21ce7aa50ccf2ed854877d1b007"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-390-default.png",
+          "sha256": "36cbf1375f1e030af138f9ea45988111404611339d81f5e3162a021d6e8e3af3"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-390-default.json",
+          "sha256": "83c8b01d6944f96a427a67490bb6eb038eee81bdb66e4a3b8bcdafe583dc4c97"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-375-default.png",
+          "sha256": "8f4fa8c28a0dd38b802be89ff1e5ebdae863fb81a526fdad64267748f2d1f246"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-375-default.json",
+          "sha256": "159048af3f5102e42f6870ff4a98799c1f98bb310c65d63970f9d95c95f895e8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-390-zoom2-cluster.png",
+          "sha256": "fab293c6b7c7f92480747f38714b2bfef1fb9d2a92e368c0f9accecb35209181"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-390-zoom2-cluster.json",
+          "sha256": "97de5a62e3dfb17ee49b367b378222f95f4686b21d2cfd40a7e20cfaa78f1d75"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-375-zoom2-cluster.png",
+          "sha256": "f62e7d573c378786c8a9bb55a4897e44081b31d9c34963991faf7b1541227386"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20260922/proposal-v01-375-zoom2-cluster.json",
+          "sha256": "514006ad9617566e4cf315184cc5fe93a580cb8e85be3abe43aec93d7c08eab7"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "成图提案单元完成：4站布局（谷底/登临入口(待核)/悬空寺/寺下；无introXy——开场为行前章不设起标记；routeLegs空，route_unverified明示）；内联提案站点数据，未用 routes.js 旧5站条目（口径差异已记录，接入口径留父代理）。无头Edge CDP四态截图（390/375默认＋390/375放大2倍寺簇），全对碰撞/视口检查通过（zoom2登临入口出视口=缩放子视图正常行为），四张PNG均已逐图目检。K1记录：页面内置比例尺缩放漂移（页面现状行为，叠层已提供屏定替代）；zoom1.2全站共视试拍标签相交，该构图放弃并记录。证据层级=提案预览（桌面Chromium真实页面代码），微信模拟器层未验证（禁用可见GUI），不以离线替身冒充运行通过。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "text-eval-v01-findings-fix-station1v05-station3v02-station4v02-station5v02-outlinev05",
+      "date": "2026-09-22",
+      "inputs": [
+        "data-expansion/parallel-20260917/text-eval/xuankong-temple/xuankong-temple-evaluation-20260922-v01.md#b8d6ccfebc7a13209169b2b2ed91b54fadaeebc3c7fa0706360c5fffde2faca9",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v04.md#c0dc8527a07252c0422bc9d99d3ac7117addd38280701c0f7a38a4c9c81758e6",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station3-20260921-v01.md#7c11d8ff0c75c37476567f37d05122e614a3d830db227bba916ba63afed27f96",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station4-20260922-v01.md#1ba80d74aa73186cf060c2ae2141ecd6326f05187edf38e23b3fca101369871e",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station5-20260922-v01.md#c88f20d8f4eb3dff9aacfacffda2f8e7c478eed4b106573bd79d5dfffb709098",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v04.md#5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260922-v05.md",
+          "sha256": "9a8fdb1102c0e4460678a65d4920bacc1216eaab7cb67887371416958eccf35d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station3-20260922-v02.md",
+          "sha256": "c971b7f5ad1714e19898501545bb4fff4b91bd426c984b71a8844f9e5f5edc25"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station4-20260922-v02.md",
+          "sha256": "a2fed6fff3ed59fc80de40ecbe2b974167579785d26191ce8e1d7c55d8fae53b"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station5-20260922-v02.md",
+          "sha256": "4b0efc51e1be32acde021293a0fc96b94da22df4f0d89c140d62e2782f1fca56"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260922-v05.md",
+          "sha256": "b0b50c40b674460f76b5fb97747818e8a12a1526b9ecab5066094a2f4d3cb116"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "text-eval 20260922-v01（revise，指示性88.75，A/B/C≥3，硬门槛全过）F001–F009 定点修订，按评估 revision_order 全部处理：F001 station1 v05 ch02 删'金、'（S1/S2 均无金代重修记载、台账无此条目，改'后经历代重修'贴 S1'后经历代重修，现存建筑皆明清遗构'）；F002 station3 v02 ch07 末句删'北楼'单独指认改'全寺最高处那一章'（'北楼顶层'仅 S6 转引，不以前瞻指代重新引入；播读区'北楼'仅剩 ch01/ch09 南北并陈，S2 支撑）；F003 outline v05 ch09 核心问题改'三教殿里供的是谁、三教合一说的是什么'，正文不动；F004 station4 v02 ch09 开头改回忆式'从谷底看时'；F005 station5 v02 ch11 保护段压缩为指代式（采用评估选项一，取舍授权见备注、父代理可回退）；F006 ch01/ch06 三处统一'四十来间'（兼容 S1'四十余间'/S2'40间'），ch07'四十间'保留县政府归属；F007 station1 v05 ch03 石坎描述删'见方/整整齐齐'贴 S8 原文；F008 station1 v05 ch00 删'不必觉得遗憾'；F009 station3 v02 ch07'可以进去'改'殿门开着'。本轮无新增/加强断言，claims/sources/gaps 台账无需变更；station2 v02 无 finding 未改。旧版文件全部保留不覆盖。text-eval 建议新增通用规则（跨章前瞻/回顾指代同受证据边界约束）转父代理与规则维护者决定，本通道不改规则文件。规则四件＋parent-review v01/v02 hash 2026-09-22 复核无变化；text-eval 输入与五份送评稿 hash 均核验匹配；visual-eval 尚未评本路线地图提案。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "photo-corroboration-commons-s21-claims-v09-archive-books-retry",
+      "date": "2026-09-22",
+      "inputs": [
+        "https://commons.wikimedia.org/w/api.php（Category:Hanging Temple 成员列表与五张文件 imageinfo/extmetadata 查询，2026-09-22）",
+        "https://commons.wikimedia.org/wiki/Category:Hanging_Temple",
+        "https://archive.org/advancedsearch.php（'悬空寺 金开诚'与'千年悬空寺'两条全文检索，均无相关结果，2026-09-22）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260922-v05.md#913cbc91c734ad64149b4f5a50818a8a354b70974393ac423cb50b0481c44d55",
+        "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260922-v08.md#0bbba34f7b36d1389295d0255fe4e422664f83a360ff5caff6784f9a87ac001e",
+        "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260922-v05.md#efa3d2c69c80e57bd0d7721d226b526b5c473b5f1e6d1fa988dbde0654d666ff",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260922-v05.md#9a8fdb1102c0e4460678a65d4920bacc1216eaab7cb67887371416958eccf35d"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20260922-v06.md",
+          "sha256": "f230ebb1eedc3f78bb767f096faa92eb1c4c9a9e04347b5cf3a0aac5fbb464fd"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20260922-v09.md",
+          "sha256": "1375f6e9f0fdc5b970d1ad6aeade0b813467e254ea624dee84940d01da42b67a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20260922-v06.md",
+          "sha256": "5f87584fd2fc8acf9f836c01afca1a6d085ef404c58ff2ec1a2afd1ac974251a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/photos-20260922/commons-20250604-110136-1280.jpg",
+          "sha256": "d108849fbf2eef7993f691cdf43dcc985e554ad5f464716313e0da4816cc60fe"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/photos-20260922/commons-20250604-122059-1280.jpg",
+          "sha256": "b9cef8a5706cfe6c5e39af14c8385a8106d419b82330bf54197bf0b44e73cb33"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/photos-20260922/commons-2006-hanging-temple-1-1280.jpg",
+          "sha256": "d4d1b645207d2d68aa0084308ed4cc31205579dc1e6947bbbeacfda872eb3a3a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/photos-20260922/commons-2007-vue-du-temple.jpg",
+          "sha256": "cbdd89fae783af90f42b804117e8f6877bf2840d11309a999bbf0ddd19b1ddfc"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/photos-20260922/commons-2012-hanging-monastery-01-1280.jpg",
+          "sha256": "edb983542f9e2636b52c97fc8e8bd19fdaea43c29109dd7e29b78dfc9328834d"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "self-001 处理：Wikimedia Commons 取 2006/2007/2012/2025 五张不同时点照片逐张目检——全寺沿内凹崖壁排开并渐次升高、两座三层檐高楼各层外挑带栏杆廊道、殿阁底部细柱垂向坡面、寺下谷底巨石红漆'壮观'二字、山门砖砌门楼石阶铁链，均与正文可观察描述层级一致，未见矛盾（XK-40）；照片不证明南北楼方位归属/顶层归属/匾字/尺寸，该部分维持开放。新发现表述差异一条：ch10'寺下峭壁'与照片中独立巨石表象（XK-41，低优先待核，正文不改）。XK-P006 补原文追加 archive.org 全文检索两条均无结果，公开渠道已尽，维持研究区。仅台账层增量，正文与大纲本轮无需修改。规则四件与 parent-review v01/v02 hash 2026-09-22 复核无变化。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "parent-review-20260923v01-20260924v01-manuscript-ledger-revision",
+      "date": "2026-10-08",
+      "inputs": [
+        "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v01.md#83c6be18f84ac8240fd93763bdd37c8e5e3afb3bbfdd6ec74074350ea459b107",
+        "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260924-v01.md#a774b45bcbecaed445407f6328faef024f3a0d76a0733ff4d0bfaa0f47c5e759",
+        "http://www.byhs.net.cn/culture_detial/204.html（S3，2026-10-06快照#1aacac8a57e09781166c1538969983776d74b6792654e6e6e1199e5b0eac0082）",
+        "http://www.byhs.net.cn/culture_detial/264.html（S4，2026-10-06快照#cd035c022b47f3f8822e1f5ec052b5c1b29207d6777e1e25e4003e42a152ae3b）",
+        "http://www.byhs.net.cn/Travel_Guide/1.html（S5）、http://www.byhs.net.cn/Travel_Guide/2.html（S7）、https://www.hunyuan.gov.cn/hyxrmzfz/sqgllssy/202307/c225082439fa4738b9b0d9e645b96483.shtml（S2）（均2026-10-06快照，dynamic-20261006/）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260922-v05.md#9a8fdb1102c0e4460678a65d4920bacc1216eaab7cb67887371416958eccf35d",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20260921-v02.md#034e6ea7375a1454d9da194618d5faaa94648190a5b8063ffa0a22755dff530a",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station3-20260922-v02.md#c971b7f5ad1714e19898501545bb4fff4b91bd426c984b71a8844f9e5f5edc25",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station4-20260922-v02.md#a2fed6fff3ed59fc80de40ecbe2b974167579785d26191ce8e1d7c55d8fae53b",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station5-20260922-v02.md#4b0efc51e1be32acde021293a0fc96b94da22df4f0d89c140d62e2782f1fca56",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260922-v05.md#b0b50c40b674460f76b5fb97747818e8a12a1526b9ecab5066094a2f4d3cb116"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20261008-v06.md",
+          "sha256": "4dd197490a9993faa02fdeb160b9b28faf61acde9980ad6a8c10f30159d8b42f"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20261008-v03.md",
+          "sha256": "88c81ed742eecd5b29d5c77a882a5f80b97370579c7109c376f94a6924637fe2"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station3-20261008-v03.md",
+          "sha256": "f0e7b298022a37fb8867c9c5fecec3b6fa943b40eda48feaf58856cf56eeb956"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station4-20261008-v03.md",
+          "sha256": "103d20222947828a6e5cf263b316bab033d571726bbea8db2139df6253319606"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station5-20261008-v03.md",
+          "sha256": "e7701452be5ae111f9a9c496b17b9a3d5e843eda0307e3e18ec82f26d47306c0"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20261008-v06.md",
+          "sha256": "2e489c640dc54797c55b863a4f4fc06fb7e1dfb424f15d84e02df0b2321dc43c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20261008-v10.md",
+          "sha256": "3993b8f5cca02c21b50d636a96e8b0f5976a365a653bc481b3e8d893781c25da"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20261008-v07.md",
+          "sha256": "554ada435486c948a23f49a747c1354fb5a90ff4de37fb7ad04fba7a166d17df"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20261008-v07.md",
+          "sha256": "c8060696918d835c390540e95426765da0225211203420341fb82050cb09ed9f"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "parent-review-20260923-v01（needs_revision）与20260924-v01（需要修订）定点修订：XK-P006 ch02天沟句删（S6维基汇编转引不算解决，留研究区）；XK-P010 ch09删'位置比南北楼都高'（最高层不推相互高度）；XK-P011 ch05删'不是硬钉在石头上'、ch08删'飞'字引申'不贴崖壁/架在半空'；XK-P012 ch00/ch04票务统一（S3第四条两道票+S7(6) 60+入园免票登临0元票占配额；S4原文'仍可预定7日内'，主审所记'当天/前一天放票'实为预约时段与配额调整，7日预售期不变，'七天以内'经三页2026-10-06快照复核保留）；XK-P013时长按清洗后播读字数重算（每分钟约250字，未实测），合计约4242字/约17.0分钟，旧人工区间作废；XK-PH001 ch10'寺下峭壁'改'寺下题刻/岩石'（ch09末句同步）；XK-PH002 ch05停驻指令清除；XK-PH003图像形态与文献结构分层（XK-44）；XK-PH004'公开渠道已尽'改已查渠道清单。ch05-ch09一律行走中听、观看改条件式；ch07雷音殿限'望得见的塑像'。动态票务S2/S3/S4/S5/S7于2026-10-06抓取复核（快照dynamic-20261006/），S3/S5/S7未变。本轮新增断言仅XK-42/XK-43（均有快照），其余为删除/降级。旧版文件全部保留不覆盖。规则四件（prompt新版727行含v15、policy、guidance v15、evaluator v15）本轮实读，hash见rules_read。地图修订（XK-M001~003、VE-XK-01/02/03/05/06）列下一单元。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "map-revision-v02-xk-m001-m003-ve-xk-fixes-four-state-render",
+      "date": "2026-10-08",
+      "inputs": [
+        "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v02.md#126bf91efc893e807f552c23f08dfe15887372202d7243c2bfcf16c1d0c9a46c",
+        "data-expansion/parallel-20260917/visual-eval/xuankong-temple/visual-eval-20260922-v01.md#e498f0035d862b08092e027933c989127689d91443c81d1ee9f3dd05a1100c17",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/route-layout-proposal-xuankong-20261008-v02.json#b908d2ec6c50672196b576a5c0c66e31466d740774a1362ec6f9f51220f426ed",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20260922-v01.md#fa6fee53fc97c9bf353821760f19bbc5716d2ee4934b71813a5bf8f2868c3b48",
+        "data-expansion/parallel-20260917/research/xuankong-temple/geo-20260922/overpass-core-400m.json（隧道5节点全几何复算）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/geo-20260922/overpass-named.json（隧道bbox-center字段）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/geo-20260922/overpass-cliffs-800m.json（寺点→最近崖线段22.4m复算）",
+        "miniprogram/miniprogram/pages/route/index.js（只读；注入副本打两处提案补丁P1/P2，源文件未改）"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-harness-xuankong-20261008-v02.mjs",
+          "sha256": "1cfea1b8bcb90179496e654e6c0c41a795b945758c1b3af572bd7dede3153560"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-shot-xuankong-20261008-v02.mjs",
+          "sha256": "0725398da661ff8cbc71755a870216ce578c59978d83dbc9577ea13704776950"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-proposal-xuankong-20261008-v02.md",
+          "sha256": "53d1a89e5a2f6e4461c2b99e869641e133e902f6142a979e1331aae97530b8f1"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20261008-v02.md",
+          "sha256": "0d585e4ed29f1dc55a567c69977f12a4f431068122b59bb65f6ab50107efa222"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20261008-v11.md",
+          "sha256": "041fa9fbf178a2a986d1d2c6d736506c9d9bf599d408e4731a22fb57a85f816c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20261008-v08.md",
+          "sha256": "60862497b54bcb715ae324de7d8c9c3efe9bb8e97a51e71cb277910e27ae35c5"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/harness.html",
+          "sha256": "bfd1fefb437f5384f1a7690f6f68864a35c22834327fbc572924351b2ad30031"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/proposal-v02-390-default.png",
+          "sha256": "ec001d61cf22eb515f8e95cd4829add54d70c5866a80acb6a6b846b24603b55e"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/proposal-v02-375-default.png",
+          "sha256": "cc8b86a87afa6ec9a14f72a7e64dc7666bac9ce640a81343fc97f5bbaeef21eb"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/proposal-v02-390-zoom2-cluster.png",
+          "sha256": "36373c6c5a4f1a690ed9abd524448232c2d5b0122e76e823c7b90dfe8e5bdb8d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/proposal-v02-375-zoom2-cluster.png",
+          "sha256": "51bd34435397a017e8c9a2d1db0c1f43021d63e5b8c9368a4c136ef8e1781c1f"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/overlay-capture-20261008.json",
+          "sha256": "e8d15cf0f673db4c56b93679f725a3355b7d0375cea6d78b09ddb42a315eef28"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/sha256-20261008.txt",
+          "sha256": "f54f5b7cfa503af3d70258315e8b98ef465b99d08241e0318dab668d24f210da"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "恢复中断单元续写：build-layout v02.py与layout v02.json为今日早前已落盘（pendingStopIndices[1,3]、几何未变），本轮校验后续写成图。XK-M001：注入副本提案补丁P1把页面世界坐标指北针/100m比例尺门控到zoom<=1.02，缩放态仅叠层屏定一对，四态目检确认漂移深色横线消除；XK-M002：图例改'编号＝站点顺序（4站·12章）'，红色'终'标记与红虚线整体删除，终点并入'寺下·终点（以现场为准）'注记，引线中性细线避盘；XK-M003：补丁P2把待核站2/4滤出编号导航层（不画盘不占标签位不散开），登临入口改灰虚线圈候选注记，寺下同寺锚点不虚构第二符号，OSM无寺院建筑面不虚构轮廓，以最近崖线（way 587459639，寺点距最近线段约22m）加'崖壁'参照标注。评估纠错：隧道质心统一节点平均约337m（bbox-center 366.5m记为另一算法不并列，366.5→约370不构成舍入错误）；碰撞审查改渲染后屏幕坐标全对+引线（每态报告pairsChecked），四态均0碰撞；canvas dpr=2与deviceScaleFactor一致（VE-XK-05）；待核注记采用用户措辞（VE-XK-04）。四态PNG均逐张目检。首轮悬崖标签无可放槽位，经线段法向偏移搜索修复后复跑全绿。证据层级=提案预览，微信模拟器/真机层pending（P024）；页面补丁是否并入源码属接入阶段父代理决策。route_unverified维持。正文五站稿与大纲本轮未改（无新增正文断言）。规则四件与parent-review hash本轮复核无变化。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "text-eval-20261008-v02-registration-pass-no-new-findings",
+      "date": "2026-10-08",
+      "inputs": [
+        "data-expansion/parallel-20260917/text-eval/xuankong-temple/xuankong-temple-evaluation-20261008-v02.md#eddc4974622bed98f80b4a9ba9b7ccd2c7fd9c8371f646861512b694881561a5"
+      ],
+      "outputs": [],
+      "status": "done-pending-parent-review",
+      "note": "新反馈处理单元：text-eval 20261008-v02 为 20261008 送评组合复审，决策 pass（指示性总分100，七维均4档；硬门槛 G1/G2/G3/G5/G6 pass、G4 not_checked 标 audio_pending），本轮无新 finding；上轮 F001–F009 经新稿原文＋本轮在线重开 S1/S2/S3/S4/S7 逐条复核 fixed_verified；0923-v01/0924-v01 父代理定点处置（XK-P006/P007/P010/P011/P012/P013/P004+P008/XK-PH001–004）均记 fixed_pending_review，关闭权在父代理；新增回归检查1–8全过。评估输入绑定十份 hash 与磁盘逐项核验一致（其绑定 claims v10/gaps v07 为文稿口径；磁盘现行 claims v11/gaps v08 系地图域增量，评估已声明 map/VE-XK 属 visual-eval 不审）。无新 finding 故正文/大纲/台账零改动、不落新文件，避免 pass 后无谓 churn；评估所附 guidance 建议（时长口径模板补'含标点'明示）转父代理与规则维护者，本通道不改规则文件、不改已评 outline v06。watch 项 ch10'停下来看一眼'已由 gaps v08 第12条覆盖，不新增条目。本轮规则四件与 parent-review 五件 hash 复核无变化；visual-eval 无新版（仍 20260922-v01）；text-eval 评估 hash 记入 parent_review_read。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "gap2-citation-verification-s22-haoweihe-sources-v08-gaps-v09",
+      "date": "2026-10-08",
+      "inputs": [
+        "https://www.cqvip.com/search?k=千年悬空寺（2026-10-08 抓取，服务端渲染）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20261008-v08.md#60862497b54bcb715ae324de7d8c9c3efe9bb8e97a51e71cb277910e27ae35c5",
+        "data-expansion/parallel-20260917/research/xuankong-temple/sources-20261008-v07.md#554ada435486c948a23f49a747c1354fb5a90ff4de37fb7ad04fba7a166d17df"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20261008-v08.md",
+          "sha256": "8b9dcc0498ddc643c40c249b8c286579f53a731793e84ee33560ecffd59e4266"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/gaps-20261008-v09.md",
+          "sha256": "ca66b75f761619d7c07c05affb6c6a830c7d516d158c354af37825a6889a273a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20261008/cqvip-search-qiannianxuankongsi-20261008.html",
+          "sha256": "ab5c85b1f4fbff4c30af43906d649d72665eff5da59aec32d75535cf215c998b"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/sources-20261008/cqvip-record-excerpt-20261008.txt",
+          "sha256": "c272f660dfaee4203dafbe295c079f93c65479de42e1de89c1e688ab0a2889d4"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "缺口#2可远程部分推进单元：郝维和《千年悬空寺》题录与摘要经维普（CQVIP）核实（S22）——《文物世界》2007年第2期56–58页共3页、作者单位山西省浑源县文物局、被引量1、维普id=24197206、CNKI WWJK200702015、万方 wwsj200702016；摘要为科普性'科学解读悬空寺之谜'引入，未含27根横梁/直径50cm/桐油/立柱非承重/1978换梁等具体数据，摘要修辞句不引入正文；全文维普/万方/知网均付费或机构权限受限。本轮已试渠道：Google Books API（网络阻断）、百度学术（302）、万方检索/详情（JS壳）、维普（得题录+摘要）、无头Edge渲染维普（412反爬）、Bing精确查询（无关结果）、DDG lite（网络错误）。金开诚书/王宝库书仍无渠道。同页排除《千年悬空寺的悬与谜》（一墨，中外建筑2024，科普）与福建悬空寺文章（对象不同）。XK-P006/XK-PH004口径维持：媒体级不升级、已试渠道清单不称资料不存在。纯台账增量（sources v08/gaps v09），正文/大纲/claims/地图零改动，不影响 text-eval 20261008-v02 对文稿组合的 pass 绑定。规则四件与反馈文件 hash 本轮复核无变化。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "visual-eval-20261008-v02-processing-map-data-v03-ve-xk-07-08",
+      "date": "2026-10-09",
+      "inputs": [
+        "data-expansion/parallel-20260917/visual-eval/xuankong-temple/visual-eval-20261008-v02.md#99455508d2d1f32dd38c07e275e764bb1499725af9861cea3ca6c209058a2f6c",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20261008-v02.md#0d585e4ed29f1dc55a567c69977f12a4f431068122b59bb65f6ab50107efa222",
+        "data-expansion/parallel-20260917/research/xuankong-temple/geo-20260922/overpass-footways-800m.json（way 587459638 全几何 10 节点逐段复算）",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/overlay-preview-20261008/（harness.html 与四态 QA JSON 抽查）"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20261008-v03.md",
+          "sha256": "3dbac0e3cd3ec8b63f2e301de2a5880b5d0a0843f9519d46242c3886b37e85a7"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "中断单元恢复登记（续写不重做）：2026-10-08 23:07 checkpoint 落盘后发现 visual-eval-20261008-v02（23:07 写入），前一轮已处置其两条 info 并落盘 map-data v03（23:20）但未及登记即中断。本轮核验：v03 diff 与 §13 变更记录相符（VE-XK-07 三口径分列：逐段最近点约9m/最近节点约12m/中心约22m，本通道复算 9.1/12.2/22.2m 与评估一致；VE-XK-08 提案层证据记录+接入层复测项入 §10 第5项）；§13 所述 harness 证据抽查属实（四态 QA pairsChecked 28/28/15/15、collisions 全空；harness.html 使用 10px sans-serif measureText 真实字形与 rectDisc≥2px 阈值，源码确认）。visual-eval-20261008-v02 结论：XK-M001~003 与 VE-XK-01~06 全部 fixed_pending_parent（VE-XK-02 按主审纠错框架关闭并记录原异议被指正）；route_unverified 维持；微信 L4/真机未验证；意见=提案层处置完成、达父代理复核候选，关闭权在父代理。v02 文件保留不覆盖。"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "unit": "text-eval-20261008v02-revised-f010-f011-station1v07-outlinev07",
+      "date": "2026-10-09",
+      "inputs": [
+        "data-expansion/parallel-20260917/text-eval/xuankong-temple/xuankong-temple-evaluation-20261008-v02.md（修订版）#ee422ff32a399188ca987c4ce2600bc6a7432da7a1aabf011001d379b0f4f624",
+        "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20261008-v06.md#4dd197490a9993faa02fdeb160b9b28faf61acde9980ad6a8c10f30159d8b42f",
+        "data-expansion/parallel-20260917/research/xuankong-temple/outline-20261008-v06.md#2e489c640dc54797c55b863a4f4fc06fb7e1dfb424f15d84e02df0b2321dc43c"
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20261009-v07.md",
+          "sha256": "6160651dcb48b08007cbee7f96264ff001e90862782ab743249f5d0d0a401343"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20261009-v07.md",
+          "sha256": "b75cfee717c277c6b8afb1b6651c7308b84e1dedb1a0537b7b34e54f47a03624"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/_duration-count-20261009.json",
+          "sha256": "092d983e9eed5944afce89715bb63a102685691a1c3de9f0c3b9c873b6075bb0"
+        }
+      ],
+      "status": "done-pending-parent-review",
+      "note": "text-eval 20261008-v02 文件于 2026-10-08 22:57 被评估方修订（登记 hash eddc4974→现行 ee422ff3）：决策 pass 维持，指示性总分 100→95.0（D/H 降 3 档），新增 minor F010/F011，回归检查 8→10 项，ch03 标 revise；本轮按现行版处理。F010（minor/tone，ch03 第5段）：'我们没有核实过……要以现场为准'以制作方核查过程为主语进播读（v12 条款范围；评估注明该句经两次主审未要求删除、是否改写由父代理定）——按 v12 通用条款定点改游客主语：'留给您在现场留意。两侧崖壁都可以看一看；……以现场为准'，不确定性/观察邀请/现场边界保留、未新增事实，父代理如倾向原句可回退（v06 保留）。F011（minor/production，outline 时长说明）：补'字数口径含标点'声明并给纯汉字口径对照。字数经脚本复算（口径同 v06：剔除来源标记与章节信息）：脚本先在 v06 稿组精确复现登记值 4242/3680 再用于 v07——ch03 423→420（含标点）/365→362（纯汉字），合计 4242→4239/3680→3677，估计 17.0 分钟不变。station2–5 v03 无 finding 未改；其余台账（claims/sources/gaps）无需变更（本轮无新增/加强断言，仅措辞改写与口径声明）。修订版评估的 guidance 建议（v12 时长口径模板补'含标点'明示）维持转父代理与规则维护者，本通道不改规则文件。"
+    }
+  ],
+  "next_action": "1) 全部已落盘成果待父代理审定：五站稿（station1 v07／station2–5 v03）+大纲v07+台账sources v08/claims v11/gaps v09、地图数据层map-data v03、成图提案v02四态截图；text-eval 20261008-v02 修订版（pass／指示性95.0，F010/F011 已修）与 visual-eval 20261008-v02（提案层处置完成、达父代理复核候选）均已登记，评估意见不自称验收；2) F010 处置（ch03 工作过程句式改游客主语）评估注明是否改写由父代理定——父代理可确认或回退（v06 保留）；3) 纯讲解约17分钟是否扩章（须有新增实质内容与来源）待父代理决定；4) route_unverified（寺内动线/检票口/可停驻处未核）解除前不制作正式音频、不接入页面；routes.js旧条目接入口径与两处页面提案补丁（P1比例尺缩放门控/P2待核站过滤，含VE-XK-08接入层真实字宽复测）是否并入共享源码，均待父代理接入决策；5) 动态票务页临近交付前再核（上次快照2026-10-06，text-eval 2026-10-08在线重开S3/S4/S5/S7未见变化）；6) 郝维和文全文若经机构渠道取得可继续关闭缺口#2（其余缺口均外部阻断）；不为持续运行编造研究或重复评估。",
+  "waiting_inputs": [
+    "父代理对五站稿（station1 v07／station2–5 v03）+大纲v07的审定（2026-10-09单元：F010处置确认或回退；2026-10-08单元 XK-P006~P013/XK-PH001~004处置复核；text-eval 20261008-v02修订版 pass/指示性95.0 可供参考）",
+    "父代理对地图数据层v03与成图提案v02的审定（XK-M001~003/VE-XK-01~08处置复核；visual-eval 20261008-v02：提案层处置完成、达父代理复核候选）",
+    "父代理决定：是否扩章（约17分钟纯讲解）、routes.js接入口径、页面提案补丁P1/P2是否并入共享源码（含VE-XK-08接入层真实字宽复测）、guidance时长口径是否补\"含标点\"明示（text-eval 20261008-v02修订版建议，与jinci通道同类，转规则维护者）",
+    "外部核验（本通道远程不可完成）：寺内动线/检票口/可停驻处、XK-22坐标冲突、寺下题刻近行路线、游客中心/摆渡车下车点——需官方导览图或现场核验"
+  ],
+  "rules_read": [
+    {
+      "path": "codex-k3-runner/parallel-research-prompt.txt",
+      "sha256": "0f3c4722ac0641518a8157247b7b180a31c6213b71e870fcd94b565c83a6fd37",
+      "note": "727行全文已读（含内嵌guidance/evaluator 20260924-v15规则全文）"
+    },
+    {
+      "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+    },
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+      "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023",
+      "note": "全文经prompt内嵌读取（v12~v15增量适用本轮：口播不读审稿过程、时长按清洗字数、跨时代推断桥、误报冲突比对、跨章回归、地图最低内容门槛、图版逐条匹配）"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+      "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746",
+      "note": "全文经prompt内嵌读取"
+    }
+  ],
+  "parent_review_read": "已读本地点父代理全部版本：parent-review-20260917-v01（6c2db577…，XK-P001~P005＋待验证项）、v02（bbc6819a…，XK-P006~P009）、parent-review-20260923-v01（83c6be18…，全部12章主审needs_revision：XK-P006/P010/P011/P012/P007反复/P004+P008/P013＋评估反馈）、parent-review-20260923-v02（126bf91e…，四态地图needs_revision：XK-M001~M003＋对VE-XK-02/06的评估纠错——2026-10-08地图修订单元已处置完，fixed_pending_review）、parent-review-20260924-v01（a774b45b…，照片与claim复审：XK-PH001~PH004）。另已读text-eval 20260922-v01（F001~F009已修）、visual-eval 20260922-v01（VE-XK-01~06）。2026-10-08 已读：text-eval xuankong-temple-evaluation-20261008-v02。2026-10-09 本轮新读：visual-eval-20261008-v02（99455508…，v02修订批独立评审：XK-M001~003与VE-XK-01~06全部fixed_pending_parent＋新增info VE-XK-07/08——已处置进map-data v03；route_unverified维持；提案预览层、微信L4未验证）；text-eval 20261008-v02 现行版 ee422ff3（评估方2026-10-08 22:57修订，替代先前登记的 eddc4974：决策pass维持、指示性总分100→95.0、D/H降3档、新增minor F010/F011、回归检查8→10项、ch03标revise）——F010/F011已定点修订进station1 v07/outline v07。本轮复核：prompt/policy/guidance v15/evaluator v15 规则四件与 parent-review 五件 hash 均无变化（2026-10-09 实算）。其他路线反馈归各自专线，未逐份读取。",
+  "open_findings": [
+    {
+      "id": "XK-P001",
+      "chapter": "ch03",
+      "issue": "石坎形状相似不能鉴定为同一遗存",
+      "fix": "manuscript-station1-20260921-v02 制作备注1；正文末段删除确定指认",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-P002",
+      "chapter": "ch02/ch03",
+      "issue": "废已久不能推出栈道先于寺",
+      "fix": "v02删除两处先后断言（ch02‘先是通道然后才有寺’、ch03‘在寺出现之前很久’）",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-P003",
+      "chapter": "ch02",
+      "issue": "471–523跨迁都不能统一称都城在平城",
+      "fix": "v02删除都城/要路整句；大道描写移ch03仅说明代行程",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-P004",
+      "chapter": "ch01",
+      "issue": "未核动线却承诺南楼走到北楼最高处",
+      "fix": "v02改为‘如果登寺，可以就近再看这两座楼’，不承诺通行",
+      "status": "fixed_pending_review（二次处置：0923-v01指ch05/ch06/ch09停驻指令仍未关闭→已全部清除，ch05–ch09改行走中听、观看条件式）"
+    },
+    {
+      "id": "XK-P005",
+      "chapter": "ch00",
+      "issue": "到达前章节预设峡谷视线",
+      "fix": "v02开场改为到达前可听的介绍，现场对象改为‘到达前任何位置’",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "v01-待验证",
+      "chapter": "ch00",
+      "issue": "所有游客/两张都要有/逐年减少/纯木悬挑概括需适用条件",
+      "fix": "2026-09-21复核S3/S7：‘纯木质悬挑结构古建筑’‘为加强文物保护’‘今后将逐年减量供给’均为购票须知原文，已按官方归属恢复进manuscript-station1-20260921-v03 ch00；‘两张都要有’保留例外口径；‘所有游客’保留2025年起日期限定",
+      "status": "verified_and_restored_pending_review"
+    },
+    {
+      "id": "XK-P006",
+      "chapter": "outline ch05/ch10",
+      "issue": "承重分工/1978换梁/1991重镌仅百科转引，不能以待核口播绕过",
+      "fix": "outline-20260921-v02将三项移出播读内容留研究区；ch01前瞻句同步去承重结论；manuscript-station2-20260921-v01 ch05按该口径写成",
+      "status": "broadcast_fixed_pending_review（20260923-v01指仍未关闭→ch02天沟句已删station1 v06；专业原文公开渠道已尝试未取得，维持研究区）"
+    },
+    {
+      "id": "XK-P007",
+      "chapter": "outline ch03/ch10",
+      "issue": "‘在寺之前是什么路’无年代证据；李白题刻与徐霞客不能互证",
+      "fix": "outline-20260921-v02：ch03核心问题改为‘徐霞客进峡时还看到了什么’；ch10删‘互证’",
+      "status": "fixed_pending_review（20260923-v01指反复→ch10\"同一面崖壁同一座寺\"与审稿说明句已删station5 v03，仅留\"相传\"自然归属）"
+    },
+    {
+      "id": "XK-P008",
+      "chapter": "outline ch08",
+      "issue": "栈道站定回望无可停驻处证据",
+      "fix": "outline-20260921-v02：ch08删站定观察，行走段只给通行安全提示，听取方式改行走中听",
+      "status": "fixed_pending_review（二次处置：同XK-P004）"
+    },
+    {
+      "id": "XK-P009",
+      "chapter": "outline ch11",
+      "issue": "2010排名与保护泛说不补深度",
+      "fix": "outline-20260921-v02：删2010《时代》排名（移研究区）与‘逐年减票’；保护只讲已核限量口径",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "self-001",
+      "chapter": "ch01",
+      "issue": "南北楼‘三层高楼、挑出回廊’依据S1/S2文字，未做照片级比对",
+      "fix": "2026-09-22 Commons 五张不同时点照片形态级比对（claims v09 XK-40）：两座三层檐高楼各层外挑带栏杆廊道等形态与正文一致，未见矛盾；南北楼具体方位归属、‘最顶上一层＝三教殿’仍待现场或带标注图版确认，维持低优先开放",
+      "status": "photo_corroborated_morphology_pending_review（方位归属部分 open_low_priority）"
+    },
+    {
+      "id": "self-002",
+      "chapter": "地图",
+      "issue": "XK-22 坐标冲突：维基条目 39°39′57″N 113°42′18″E 与 Wikidata 39.6595566,113.7083634 / OSM 39.6596954,113.7079908 相距约 729–755 m，远程不可裁决",
+      "fix": "地图工作锚点取 OSM 节点 approx 级，条目坐标不用于成图，正文不播坐标；待官方导览图可定位坐标或现场核验关闭",
+      "status": "open_low_priority"
+    },
+    {
+      "id": "TE-F001",
+      "chapter": "ch02",
+      "issue": "（text-eval 20260922-v01，major）'金、明、清历代都修过'的'金'无来源（S1 仅'后经历代重修，现存建筑皆明清遗构'，台账无此条目）",
+      "fix": "manuscript-station1-20260922-v05 ch02 删'金、'，改'后经历代重修'贴 S1 原文",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "TE-F002",
+      "chapter": "ch07",
+      "issue": "（text-eval，major）末句'后面北楼那一章'以前瞻指代引入仅 S6 转引的'北楼顶层'归属（XK-P001 同类边界）",
+      "fix": "manuscript-station3-20260922-v02 ch07 改'后面全寺最高处那一章专门讲'；播读区'北楼'仅剩 ch01/ch09 南北并陈（S2 支撑）",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "TE-F003",
+      "chapter": "outline ch09",
+      "issue": "（text-eval，minor）章表核心问题'为什么…同坐一殿'超出证据可答（形成时点无确证），正文处置正确",
+      "fix": "outline-20260922-v05 ch09 核心问题改'三教殿里供的是谁、三教合一说的是什么'，正文不动",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "TE-F004",
+      "chapter": "ch09",
+      "issue": "（text-eval，minor）'在谷底抬头看'与站点'全寺最高处'位置不一致",
+      "fix": "manuscript-station4-20260922-v02 ch09 开头改回忆式'从谷底看时'",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "TE-F005",
+      "chapter": "ch11×ch00",
+      "issue": "（text-eval，minor）S3 四句在两章逐字重复",
+      "fix": "manuscript-station5-20260922-v02 ch11 压缩为指代式（采用评估选项一）；评估注明取舍交父代理，若选择维持逐字重复可回退本句",
+      "status": "fixed_pending_review（方案选择待父代理确认）"
+    },
+    {
+      "id": "TE-F006",
+      "chapter": "ch01/ch06/ch07",
+      "issue": "（text-eval，minor）间数三口径并存（约四十间/四十多间/四十间）",
+      "fix": "station1 v05 ch01、station3 v02 ch06 两处统一'四十来间'（兼容 S1'四十余间'/S2'40间'）；ch07'四十间'保留县政府归属",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "TE-F007",
+      "chapter": "ch03",
+      "issue": "（text-eval，minor）'四五尺见方''整整齐齐'超出 S8'大四五尺，深及丈，上下排列'原文",
+      "fix": "manuscript-station1-20260922-v05 ch03 改'大小四五尺，一丈来深，上下排列在崖壁上'",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "TE-F008",
+      "chapter": "ch00",
+      "issue": "（text-eval，minor）'不必觉得遗憾'替游客规定感受（轻度）",
+      "fix": "manuscript-station1-20260922-v05 ch00 删该句，保留 S3 支撑的'限票本身，也是保护它的一种方式'",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "TE-F009",
+      "chapter": "ch07",
+      "issue": "（text-eval，minor）'可以进去'为未核的进入承诺（殿内可否进入未核）",
+      "fix": "manuscript-station3-20260922-v02 ch07 改'如果看到雷音殿、殿门开着，可以对照…'",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-P010",
+      "chapter": "ch09/ch01",
+      "issue": "三教殿与南北楼并列并称'位置比它们都高'：'最高层'不能推出第三座独立高楼及相互高度关系；ch01回廊备注原仅旧稿沿用",
+      "fix": "station4 v03 ch09删比高句，保留S1/S2支持的'全寺位置最高/最高层'与屋顶形制；ch01回廊证据层级经照片形态比对升级（XK-40②/XK-44），方位归属仍开放",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-P011",
+      "chapter": "ch05/ch08",
+      "issue": "'不是硬钉在石头上'把徐霞客审美评论改写成现代结构否定；ch08从'飞起'引申'不贴崖壁'无结构依据",
+      "fix": "station2 v03 ch05删该句（保留引文与平实释义）；station4 v03 ch08删引申，只保留S2引文",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-P012",
+      "chapter": "ch04（及ch00口径）",
+      "issue": "ch04'同时有景区门票和登临票'与station1删'两张都要有'不一致；'可约七天以内的票'被质疑与S4六月调整冲突",
+      "fix": "经2026-10-06快照对照：S3第四条'登临需同时购买入园票、登临票'+S7(6) 60+入园免票登临0元票占配额→两章统一口径；S4原文'仍可预定7日内'，调整为预约时段与配额非预售期（claims v10 XK-42），'七天以内'保留；删'偶尔调整'含混句",
+      "status": "fixed_pending_review（新旧政策对照结论待父代理确认）"
+    },
+    {
+      "id": "XK-P013",
+      "chapter": "全稿时长/ch00×ch04×ch11",
+      "issue": "ch10很短却标约2分钟、ch06/07标3–4分钟为人工粗估；限票保护信息三章重复",
+      "fix": "各章按清洗后播读字数重算（每分钟约250字，未实测），合计约4242字/约17.0分钟，旧区间作废；三章分工：ch00规则+官方动机、ch04操作细节、ch11只点规则",
+      "status": "fixed_pending_review（是否扩章留父代理决定）"
+    },
+    {
+      "id": "XK-PH001",
+      "chapter": "ch10（ch09末句）",
+      "issue": "宽景照片'壮观'位于寺下前景岩石，'寺下峭壁'引导高处寻找有误；XK-41曾归为无矛盾不改",
+      "fix": "station5 v03 ch10标题改'寺下题刻'、正文改'寺下岩石上的两个大字'；station4 v03 ch09末句同步；claims v10 XK-41修订；近行路线与观景点仍待核（gaps v07第12条）",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-PH002",
+      "chapter": "ch05",
+      "issue": "近景入口台阶/狭窄空间不支持梁下停留安全站位；照片不支持今日通行、驻足许可或人流条件",
+      "fix": "station2 v03 ch05停驻指令全清，改'走到殿阁底下时抬头看一眼'、行走中听",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-PH003",
+      "chapter": "ch01/ch09等",
+      "issue": "宽景支持楼阁/连接廊道/支杆/凹崖形态，不证明房间身份、承重机理、方位与独立第三座更高楼；图像形态证据与文献结构说明须分开",
+      "fix": "claims v10 XK-44分层口径；ch09不比高、方位归属维持开放；ch01回廊升为照片形态佐证",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-PH004",
+      "chapter": "sources/gaps台账",
+      "issue": "'公开渠道已尽'超出检索证据",
+      "fix": "sources v07/gaps v07改已查渠道清单（Bing/DuckDuckGo/archive.org/知网权限），不写资料不存在",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-M001",
+      "chapter": "地图成图",
+      "issue": "zoom两图左下漂入无标签深色横线（页面内置比例尺世界坐标随缩放漂移）",
+      "fix": "成图提案v02：注入副本提案补丁P1把drawGeoScene指北针/100m比例尺块门控到zoom<=1.02（共享源码未改，并入与否属接入决策），缩放态仅叠层屏定一对；四态目检确认漂移线段消除",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-M002",
+      "chapter": "地图成图",
+      "issue": "图例'站点编号=章节顺序'错误（4站对应12章）；末站与终点红虚线引回相同点且穿过4号盘",
+      "fix": "成图提案v02：图例改'编号＝站点顺序（4站·12章）'；红色'终'标记与红虚线整体删除，终点并入'寺下·终点（以现场为准）'注记；位移引线中性细线且放置搜索逐位避盘（渲染后坐标审查四态0碰撞）",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "XK-M003",
+      "chapter": "地图数据层/成图",
+      "issue": "无可辨寺院建筑轮廓与关键参照；寺与寺下共用坐标散开非真实空间定位；'登临入口(待核)'不能以固定盘导航",
+      "fix": "布局v02 pendingStopIndices[1,3]+补丁P2：待核站移出编号层，登临入口改灰虚线圈注记、寺下同寺锚点不虚构第二符号；OSM无寺院建筑面不虚构轮廓，以最近崖线（way 587459639，约22m）加'崖壁'参照；VE-XK-01/02/03/05/06文档口径与两点评估纠错（隧道质心统一节点平均约337m；碰撞审查用渲染后坐标含引线）已同步进map-data v02/提案v02",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "VE-XK-07",
+      "chapter": "地图数据层",
+      "issue": "（visual-eval-20261008-v02，info）map-data v02 三处'（步道）最近点约12m'实为最近节点口径（12.2m）；严格逐段最近点（点到线段）复算 9.1m，'最近点'写法高估约3m，不影响方向级结论",
+      "fix": "map-data v03 §3/§4.3/§6/§13 改三口径分列：中心约22m／最近节点约12m／逐段最近点约9m；本通道以 way 587459638 全几何独立复算 9.1/12.2/22.2m 与评估一致",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "VE-XK-08",
+      "chapter": "地图成图/注记",
+      "issue": "（visual-eval-20261008-v02，info）(a)注记引线端点止于文字中心（晕圈遮盖，四态不影响可读性，记录备查）；(b)默认态登临入口注记与虚线圈余量按10px/全角字估算约1px偏紧，真实字宽下可能相触",
+      "fix": "map-data v03 §13 记录提案层实测证据（Edge真实字形 measureText 10px sans-serif＋rectDisc≥2px 阈值、四态0碰撞含该注记×虚线圈对、双方目检未见相触）；(a)不改动；(b)接入页面层按目标容器真实字宽复测余量、必要时注记外移2–4px，列 §10 第5项随 P1/P2 并入决策一并处理；提案层不因 info 级余项重渲染",
+      "status": "proposal_layer_recorded_integration_recheck_pending"
+    },
+    {
+      "id": "F010",
+      "chapter": "ch03",
+      "issue": "（text-eval 20261008-v02修订版，minor/tone）第5段'我们没有核实过……要以现场为准'以制作方核查过程为主语进播读，属v12口播不朗读审稿过程范围；评估注明该句经0917-v01/0923-v01两次主审未要求删除、是否改写由父代理定",
+      "fix": "station1 v07 改游客主语：'今天，这面峡壁上还能不能找到当年的石坎，留给您在现场留意。两侧崖壁都可以看一看；对不对得上游记里的描述，以现场为准。'不确定性/观察邀请/现场边界保留、未新增事实；父代理如倾向原句可回退（v06 保留）。ch03 播读字数 423→420（含标点）",
+      "status": "fixed_pending_review（处置方案待父代理确认，可回退）"
+    },
+    {
+      "id": "F011",
+      "chapter": "outline 时长与取舍说明",
+      "issue": "（text-eval 20261008-v02修订版，minor/production）时长口径实际含标点（纯汉字口径3680/约14.7分钟）但稿面方法说明未声明，复核者需反推",
+      "fix": "outline v07 时长说明补'字数口径含标点'声明并给纯汉字口径对照（v07稿组合计 3677 字/约14.7 分钟，两口径结论方向一致）；字数经脚本复算（v06 复现 4242/3680 后用于 v07：合计 4239/3677，约17.0分钟不变）",
+      "status": "fixed_pending_review"
+    }
+  ]
+}

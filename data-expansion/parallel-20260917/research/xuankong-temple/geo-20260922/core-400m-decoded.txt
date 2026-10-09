@@ -1,0 +1,6 @@
+osm_base 2026-09-22T05:53:23Z
+node 1946786157 39.6596954,113.7079908 | amenity=place_of_worship historic=heritage name=悬空寺 tourism=attraction
+node 5611409439 39.6612764,113.7092257 | barrier=toll_booth
+node 11043966735 39.6629327,113.7076031 | amenity=toilets
+node 11755091069 39.6600542,113.7096102 | amenity=toilets
+way 1316287390 39.65956294,113.71192122 | layer=-1 man_made=tunnel name=恒山隧道

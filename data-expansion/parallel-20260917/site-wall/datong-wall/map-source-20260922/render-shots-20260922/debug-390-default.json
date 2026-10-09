@@ -1,0 +1,109 @@
+{
+ "state": {
+  "file": "debug.html",
+  "name": "debug-390-default",
+  "query": "w=390&zoom=1",
+  "cssW": 390,
+  "cssH": 250,
+  "note": "L2调试：390全览（真实Chromium字形；非页面代码）；标签↔盘避让已启用"
+ },
+ "qa": {
+  "cssW": 390,
+  "cssH": 250,
+  "zoom": 1,
+  "markers": [
+   {
+    "id": "intro",
+    "num": "起",
+    "x": 147.3,
+    "y": 149.4,
+    "displaced": true
+   },
+   {
+    "id": "s1",
+    "num": "1",
+    "x": 147.3,
+    "y": 176.4,
+    "displaced": true
+   },
+   {
+    "id": "s3",
+    "num": "3",
+    "x": 199.2,
+    "y": 174.5,
+    "displaced": false
+   },
+   {
+    "id": "s5",
+    "num": "5",
+    "x": 271.3,
+    "y": 41.6,
+    "displaced": false
+   }
+  ],
+  "labelRects": [
+   {
+    "text": "永泰门",
+    "x": 96.8,
+    "y": 156.9,
+    "w": 33,
+    "h": 12,
+    "nudge": [
+     -34,
+     0
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "永泰门广场",
+    "x": 121.6,
+    "y": 217.1,
+    "w": 55,
+    "h": 12,
+    "nudge": [
+     0,
+     0
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "和阳门",
+    "x": 254.8,
+    "y": 15.5,
+    "w": 33,
+    "h": 12,
+    "nudge": [
+     0,
+     -20
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "云路街",
+    "x": 179.5,
+    "y": 139.7,
+    "w": 33,
+    "h": 12,
+    "nudge": [
+     0,
+     0
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "东南角楼(区域)",
+    "x": 162.5,
+    "y": 188.5,
+    "w": 73.4,
+    "h": 12,
+    "nudge": [
+     0,
+     20
+    ],
+    "unresolvedCollision": false
+   }
+  ],
+  "labelPlateCollisions": [],
+  "labelLabelOverlaps": []
+ }
+}

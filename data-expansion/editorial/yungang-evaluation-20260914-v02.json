@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "route_id": "yungang",
+  "manuscript": {
+    "path": "data-expansion/yungang-full-guide-20260914-v04.md",
+    "version": "v04",
+    "sha256": "2e3756d2ee3c6755959f999db9b8b874e8188f0f30c6952d19eba61423406ed0",
+    "sha256_round1": "70ef367b8e8d2f828d85ba7c42accf0ed734114fddefc9583dc55f8ea7a32256"
+  },
+  "guidance_version": "20260911-v01",
+  "evaluator_version": "20260911-v01",
+  "evaluation_round": 2,
+  "evaluation_date": "2026-09-14",
+  "decision": "pass",
+  "decision_round2": "pass",
+  "total_score": 92.5,
+  "total_score_round2": 92.5,
+  "score_arithmetic": "A 4/4×25=25.0; B 3/4×20=15.0; C 4/4×20=20.0; D 4/4×15=15.0; E 4/4×10=10.0; F 3/4×5=3.75; H 3/4×5=3.75; Σ=92.5",
+  "round2_review": {
+    "date": "2026-09-14",
+    "new_sha256_verified": true,
+    "spoken_body_changes": ["2.5 ¶1 首句改为自足句（采用评估建议文本，无新事实）"],
+    "nonspoken_changes": ["状态行更新", "台账 S1/S10/S13/S15 核实状态与替代来源", "断言记录 C01/C02/C18/C23", "Changelog 第二轮记录"],
+    "new_problems_found": [],
+    "sources_opened_round2": [
+      "https://www.thepaper.cn/newsDetail_forward_1638017 （澎湃/大同日报，支持 C23：1992–1993年出土130余块、编号封存、2014年起拼对、衣纹与岩色人工拼接；文中道武帝形象说正文未采用）",
+      "https://web.archive.org/web/2024/https://whc.unesco.org/en/list/1039 （S1 Wayback 存档，原文支持 C01/C02）"
+    ],
+    "findings_closure": [
+      {"id": "F009", "status": "retained", "severity": "minor", "note": "S10/S15 仍 404；台账已如实标注，C18 仍为唯一未核断言；换有效来源的动作未完成"},
+      {"id": "F010", "status": "closed", "note": "评估者本轮打开 S1 Wayback 存档，原文逐项支持 C01/C02"},
+      {"id": "F011", "status": "closed", "note": "2.5 ¶1 采用建议替代句，自足可独立点播"},
+      {"id": "F012", "status": "closed", "note": "评估者本轮打开澎湃替代来源，支持 C23；道武帝形象说未被正文采用，4.5 限定不变"}
+    ],
+    "score_note": "C01/C02/C23 由旁证升为直接核实、F011 瑕疵消除，属消除既有扣分依据；档位与总分不因修订勤勉上调"
+  },
+  "hard_gates": [
+    {"id": "G1", "status": "pass", "finding_ids": [], "note": "21 项直接核实 + 3 项旁证全部一致，无虚构；未核项 C18 稿内已保守表述；3D 打印佛头未作为当前展品写入"},
+    {"id": "G2", "status": "pass", "finding_ids": [], "note": "指令以现场标识为准，禁穿围挡；3.5 造像自身左右处理正确"},
+    {"id": "G3", "status": "pass", "finding_ids": [], "note": "宗教叙事均归属《佛所行赞》《法华经》《魏书》；帝像说限定恰当"},
+    {"id": "G4", "status": "pass", "finding_ids": [], "note": "v04 明示无音频，不挂接 v02 音频，时长待实测"},
+    {"id": "G5", "status": "pass", "finding_ids": [], "note": "51分26秒仅作 v02 参照；本稿不填逐章时长，无凑时长"},
+    {"id": "G6", "status": "pass", "finding_ids": ["F009"], "note": "主线断言均有依据；第二轮后 C18 为唯一未核断言（方法论限定句），记为 minor 且未关闭"}
+  ],
+  "dimensions": [
+    {"id": "A", "weight": 25, "level": 4, "weighted_score": 25.0, "evidence": ["P4/P1/P2/P5 原文本轮打开逐项相符", "S4 第6窟词条、S5 Wayback 存档、S9、S14、S16、S3、S2、S7/S11 本轮打开核实", "C23/C01/C02 由本轮打开的维基条目等旁证", "C18 未核（S10 链接 404）→ F009"]},
+    {"id": "B", "weight": 20, "level": 3, "weighted_score": 15.0, "evidence": ["指令可执行且以现场开放为准", "2.5 首句入章小瑕疵 → F011", "未做现场站位核验"]},
+    {"id": "C", "weight": 20, "level": 4, "weighted_score": 20.0, "evidence": ["题记、僧祇户、残石拼对、渗水机理扎实", "5.1 换景点测试通过，方法锚定云冈实物"]},
+    {"id": "D", "weight": 15, "level": 4, "weighted_score": 15.0, "evidence": ["纠偏式否定句减至 3 处现场绑定句", "其余否定句式为解释性对比"]},
+    {"id": "E", "weight": 10, "level": 4, "weighted_score": 10.0, "evidence": ["2.6/5.2 合并落实、正文无悬空引用", "站名直接标洞窟，章节表含站—章号对应"]},
+    {"id": "F", "weight": 5, "level": 3, "weighted_score": 3.75, "evidence": ["专名先解释，发音表齐备", "仅文本层面推断，未试听"]},
+    {"id": "H", "weight": 5, "level": 3, "weighted_score": 3.75, "evidence": ["状态行、ID 方案、时长状态真实", "Getty 两条来源链接本轮 404 → F009"]}
+  ],
+  "coverage": {
+    "chapters_total": 28,
+    "chapters_read": ["开场", "1.1", "1.2", "1.3", "2.1", "2.2", "2.3", "2.4", "2.5", "2.7", "2.8", "2.9", "3.1", "3.2", "3.3", "3.4", "3.5", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "5.1", "5.3", "5.4", "5.5"],
+    "key_claims_total": 25,
+    "key_claims_verified": 24,
+    "verification_detail": "第二轮更新：24 项经我本人打开的来源直接核实（含第二轮新增的 S1 Wayback 存档与澎湃新闻 1638017）；1 项（C18）未核实（S10 链接 404）",
+    "unverified_claim_ids": ["C18"],
+    "corroborated_claim_ids": [],
+    "sources_opened": [
+      "https://zh.wikisource.org/zh-hans/魏書/卷114 (P4)",
+      "https://zh.wikisource.org/zh/佛所行讚/01 (P1)",
+      "https://zh.wikisource.org/zh-hant/佛所行讚/03 (P2)",
+      "https://zh.wikisource.org/zh/妙法蓮華經/11 (P5)",
+      "https://ygx.sxu.edu.cn/portals/shuYuCiBiao (S4 第6窟词条)",
+      "https://ygx.sxu.edu.cn/portals/teSeZaoxiangdetail?id=7 (S3 第5窟主尊)",
+      "https://web.archive.org/web/2024/https://cul.china.com.cn/2020-06/01/content_41168486.htm (S5 Wayback 存档)",
+      "https://m.ccdi.gov.cn/content/40/5c/60777.html (S9)",
+      "https://www.sohu.com/a/382249846_614377 (P3 题记录文)",
+      "https://www.news.cn/science/20240101/924e24e93ede4250a71b8fa2bf7d5464/c.html (S14)",
+      "https://www.news.cn/politics/20251226/168fd8f535264801b83cc8d2a1a82b5b/c.html (S8)",
+      "https://www.news.cn/culture/20220622/4fbb5fac1d484222a118b4eb8d0c8109/c.html (S16)",
+      "https://lib.zafu.edu.cn/info/1148/4235.htm (S7/S11)",
+      "https://www.pingcheng.gov.cn/pcqrmzfz/pingcheng1/202210/0a080041104d4d5a8d6116799cba55ee.shtml (S2)",
+      "https://zh.wikipedia.org/wiki/云冈石窟 (旁证)",
+      "https://web.archive.org/web/2024/https://whc.unesco.org/en/list/1039 (S1 Wayback 存档, 第二轮)",
+      "https://www.thepaper.cn/newsDetail_forward_1638017 (S13 替代来源, 第二轮)"
+    ],
+    "sources_unavailable": [
+      "https://whc.unesco.org/en/list/1039 (S1, 403, 连续两轮)",
+      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/silkroad6_b.pdf (S10, 404)",
+      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad5.pdf (S15, 404)",
+      "https://art.people.com.cn/n1/2017/0330/c226026-29179773.html (S13, 网络错误, 连续两轮)",
+      "https://www.neac.gov.cn/seac/c103391/202306/1164735.shtml (S6, 本轮未尝试, 3.1 已由 S5 覆盖)"
+    ],
+    "random_entry_chapters": ["开场", "1.1", "2.7", "2.5", "5.5", "4.3"],
+    "audio_reviewed": false,
+    "field_verified": false
+  },
+  "prior_findings_closure": [
+    {"id": "F001", "status": "closed", "evidence": "2.6 移除，出游三遇仅 2.5 完整出现一次"},
+    {"id": "F002", "status": "closed", "evidence": "2.7 元评论段已删"},
+    {"id": "F003", "status": "closed", "evidence": "5.1 锚定第20窟残石/第6窟彩绘/第12窟复制；未把 3D 打印佛头写成当前展品"},
+    {"id": "F004", "status": "closed", "evidence": "纠偏句减至 3 处现场绑定句"},
+    {"id": "F005", "status": "closed", "evidence": "状态行、发音表、时长表述均更新为真实状态"},
+    {"id": "F006", "status": "closed", "evidence": "S5 经 Wayback 打开，主尊断言原文成立"},
+    {"id": "F007", "status": "closed", "evidence": "2.6 已移除；同类小瑕疵在 2.5 首句另立 F011"},
+    {"id": "F008", "status": "closed", "evidence": "站名直接标洞窟，章节表含所属站列"}
+  ],
+  "chapters": [
+    {"id": "开场", "object": "石窟前入口区域", "core_question": "这条路线怎么走、会遇到谁", "status": "pass", "finding_ids": []},
+    {"id": "1.1", "object": "山崖洞口外观", "core_question": "石窟与地面建筑有何不同", "status": "pass", "finding_ids": ["F010"]},
+    {"id": "1.2", "object": "武州山山崖", "core_question": "为什么石窟造在都城平城", "status": "pass", "finding_ids": ["F010"]},
+    {"id": "1.3", "object": "前往第5、6窟途中", "core_question": "僧人与经书怎样到达平城", "status": "pass", "finding_ids": []},
+    {"id": "2.1", "object": "第5窟主佛", "core_question": "17米大像怎样占据洞窟空间", "status": "pass", "finding_ids": []},
+    {"id": "2.2", "object": "第5窟大佛表面", "core_question": "表面颜色是不是北魏原貌", "status": "pass", "finding_ids": []},
+    {"id": "2.3", "object": "第6窟中央塔柱", "core_question": "怎样在这座洞窟里读画面", "status": "pass", "finding_ids": []},
+    {"id": "2.4", "object": "第6窟佛传降生画面", "core_question": "孩子的出生为什么画得不同寻常", "status": "pass", "finding_ids": []},
+    {"id": "2.5", "object": "第6窟出游题材画面", "core_question": "太子三次出城看见了什么", "status": "pass", "finding_ids": ["F011"]},
+    {"id": "2.7", "object": "第6窟逾城出家相关画面", "core_question": "父亲给不出的四个保证", "status": "pass", "finding_ids": []},
+    {"id": "2.8", "object": "第6窟求道、苦行题材", "core_question": "离开宫廷是否等于找到答案", "status": "pass", "finding_ids": []},
+    {"id": "2.9", "object": "第6窟塔柱二佛并坐", "core_question": "为什么两尊佛坐在一起", "status": "pass", "finding_ids": []},
+    {"id": "3.1", "object": "第9、10窟窟门柱与屋形龛", "core_question": "石头里为什么还有屋檐", "status": "pass", "finding_ids": []},
+    {"id": "3.2", "object": "第11窟太和七年题记", "core_question": "五十四个人留下了什么", "status": "pass", "finding_ids": []},
+    {"id": "3.3", "object": "第12窟伎乐人物", "core_question": "怎样从手的动作认出演奏", "status": "pass", "finding_ids": []},
+    {"id": "3.4", "object": "五华洞彩绘表面", "core_question": "彩色是后来才出现的吗", "status": "pass", "finding_ids": ["F009"]},
+    {"id": "3.5", "object": "第13窟交脚菩萨与托臂力士", "core_question": "大像手臂下面的小人物", "status": "pass", "finding_ids": []},
+    {"id": "4.1", "object": "第20窟露天大佛", "core_question": "它原来并不在露天", "status": "pass", "finding_ids": []},
+    {"id": "4.2", "object": "第20窟（昙曜五窟）", "core_question": "昙曜是谁", "status": "pass", "finding_ids": []},
+    {"id": "4.3", "object": "昙曜五窟背景", "core_question": "朝廷怎样改变了对佛教的决定", "status": "pass", "finding_ids": []},
+    {"id": "4.4", "object": "寺院供给制度", "core_question": "谁让寺院持续运转", "status": "pass", "finding_ids": []},
+    {"id": "4.5", "object": "第20窟大佛", "core_question": "大佛是不是皇帝的肖像", "status": "pass", "finding_ids": []},
+    {"id": "4.6", "object": "第20窟西立佛残石", "core_question": "不见的造像怎样重新被认识", "status": "pass", "finding_ids": ["F012"]},
+    {"id": "4.7", "object": "第20窟主佛面部", "core_question": "拍照前再看什么", "status": "pass", "finding_ids": []},
+    {"id": "5.1", "object": "博物馆展签、残件与复制展示", "core_question": "用云冈的实物读懂展品", "status": "pass", "finding_ids": ["F009", "F012"]},
+    {"id": "5.3", "object": "保护展示：水患", "core_question": "水怎样进入一尊石佛", "status": "pass", "finding_ids": ["F009"]},
+    {"id": "5.4", "object": "数字化与第12窟复制窟", "core_question": "数字洞窟保住了什么", "status": "pass", "finding_ids": []},
+    {"id": "5.5", "object": "出口方向", "core_question": "结束与回听", "status": "pass", "finding_ids": []}
+  ],
+  "findings": [
+    {"id": "F009", "chapter_id": "3.4/5.1/5.3（台账 S10/S15）", "paragraph": 0, "quote": "[S10 Getty：第6窟彩绘研究](…/silkroad6_b.pdf)", "severity": "minor", "type": "source", "basis": "verified_fact", "problem": "两条 Getty 链接本轮均 404，C18 成为全稿唯一未核断言，台账来源不可映射", "evidence": "2026-09-14 FetchURL 两条均返回 404", "action": "找回有效地址或更换可访问来源；正文断言保守无需改", "suggested_text": null, "verification": "链接可打开且支持区分原有与后加表面材料", "audio_chapter_ids": []},
+    {"id": "F010", "chapter_id": "1.1/1.2（台账 S1）", "paragraph": 0, "quote": "[S1 UNESCO 云冈名录](https://whc.unesco.org/en/list/1039)", "severity": "minor", "type": "source", "basis": "verified_fact", "problem": "S1 连续两轮 403；C01/C02 仅有旁证，指定来源始终未打开", "evidence": "2026-09-14 FetchURL 返回 403；维基条目、S2、S5 提供间接佐证", "action": "换用可访问权威来源或在台账标注替代佐证链", "suggested_text": null, "verification": "C01/C02 有可打开的指定来源", "audio_chapter_ids": ["1.1", "1.2"]},
+    {"id": "F011", "chapter_id": "2.5", "paragraph": 1, "quote": "接下来是一组更容易理解的情节。", "severity": "minor", "type": "listenability", "basis": "editorial_judgment", "problem": "单独点播时「接下来」无所依，与已关闭的 F007 同型，问题随合并迁移到 2.5 首句", "evidence": "编辑判断：随机入章测试中 2.5 首句不自足", "action": "改为自足句", "suggested_text": "第6窟的佛传画面里，有一组太子出城的故事，情节比较容易辨认。", "verification": "不读前章直接听 2.5，首句可独立理解", "audio_chapter_ids": ["2.5"]},
+    {"id": "F012", "chapter_id": "4.6/5.1（台账 S13）", "paragraph": 0, "quote": "[S13 西立佛残石拼对报道](https://art.people.com.cn/n1/2017/0330/c226026-29179773.html)", "severity": "minor", "type": "source", "basis": "unverified_claim", "problem": "S13 连续两轮未打开，C23 仅靠维基条目旁证", "evidence": "2026-09-14 FetchURL 网络错误；维基条目（本轮打开）载 1992 年出土 130 余块衣纹石块", "action": "补可访问的一手或学术来源；正文低精度表述无需改", "suggested_text": null, "verification": "S13 或替代来源可打开并支持 C23", "audio_chapter_ids": ["4.6", "5.1"]}
+  ],
+  "keep": [
+    "3.5 ¶3 造像自身左右与观看者视角并给出可执行寻找动作（沿用 v02 keep）",
+    "2.5 ¶2–3 老人问答叙事主干，有《佛所行赞》卷一原文支持",
+    "4.4 ¶2 僧祇户段，制度白话转写准确、归属明确",
+    "5.1 全章方法锚定云冈实物、拒绝把约2020年报道的3D打印佛头写成当前展品的事实克制",
+    "来源台账逐轮核实状态标注格式"
+  ],
+  "revision_order": ["F009", "F010", "F012", "F011"],
+  "unresolved": [
+    "F009 未关闭：C18（S10/S15 Getty 链接 404）仍为唯一未核断言，待换有效来源",
+    "本轮无音频试听、无现场核验；文字通过后仍需新音频制作、试听与现场路线核对"
+  ]
+}

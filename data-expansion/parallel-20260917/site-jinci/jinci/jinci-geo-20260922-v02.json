@@ -1,0 +1,507 @@
+{
+ "routeId": "jinci",
+ "routeName": "晋祠水源木构线",
+ "version": "jinci-geo-20260922-v02",
+ "compiledAt": "2026-09-22",
+ "compiledBy": "k3 (site-jinci lane)",
+ "pairedManuscript": {
+  "path": "jinci/jinci-full-guide-20260921-v01.md",
+  "sha256": "6b868e56984d805af505fbaaf690b0bf075fbbad50ef0b900af693263b2a4b08"
+ },
+ "natureOfPackage": "站点锚点与步行衔接证据分级的数据层。不含成图、不含截图证据；真实容器渲染证据（P021-P024）属后续单元。",
+ "osmAttribution": "© OpenStreetMap contributors, ODbL 1.0，志愿者测绘众包数据，不称本团队实测、不标 unconditional surveyed（P016-P018）",
+ "queries": [
+  {
+   "tool": "Nominatim",
+   "what": "晋祠检索",
+   "at": "2026-09-22",
+   "raw": "geo-20260922/nominatim-jinci.json"
+  },
+  {
+   "tool": "Overpass (overpass-api.de)",
+   "what": "周边500m命名要素 nwr[name]",
+   "osmBaseTimestamp": "2026-09-22T02:48:59Z",
+   "raw": "geo-20260922/overpass-named.json"
+  },
+  {
+   "tool": "Overpass",
+   "what": "大门/入口/停车场/公交站（bus_stop 与 public_transport=platform 1500m 内零结果）",
+   "osmBaseTimestamp": "2026-09-22T02:48:05Z / 02:55:16Z",
+   "raw": "geo-20260922/overpass-gates-transport.json, overpass-bus.json"
+  },
+  {
+   "tool": "Overpass",
+   "what": "周边500m footway/path/pedestrian/steps 中心点（196条）",
+   "osmBaseTimestamp": "2026-09-22T02:52:00Z",
+   "raw": "geo-20260922/overpass-footways.json"
+  },
+  {
+   "tool": "Overpass",
+   "what": "核心框(37.7070,112.4338)-(37.7095,112.4372)内 highway 步道全几何（143条way）",
+   "osmBaseTimestamp": "2026-09-22T02:54:07Z",
+   "raw": "geo-20260922/overpass-core-geom.json"
+  },
+  {
+   "tool": "Overpass",
+   "what": "relation 18173329（晋祠）与 3398671（晋祠公园）几何",
+   "osmBaseTimestamp": "2026-09-22T02:57:20Z",
+   "raw": "geo-20260922/overpass-relations.json"
+  },
+  {
+   "tool": "Overpass",
+   "what": "名称匹配 晋祠胜境|牌坊|大门|入口|检票（1200m 内零结果）",
+   "osmBaseTimestamp": "2026-09-22T02:55:16Z",
+   "raw": "geo-20260922/overpass-entrance-named.json"
+  }
+ ],
+ "areaGeometries": {
+  "jinciHeritageRelation": {
+   "osm": "relation 18173329",
+   "center": [
+    37.7081653,
+    112.4349977
+   ],
+   "bbox": {
+    "lat": [
+     37.705751,
+     37.71058
+    ],
+    "lon": [
+     112.432526,
+     112.437469
+    ]
+   },
+   "tags": "historic=temple, heritage=2, heritage:since=1961, heritage:operator=ncha",
+   "note": "bbox约530m南北×420m东西；multipolygon outer为分片返回，不估算面积、不作边界精确表达",
+   "centerKind": "bbox_center"
+  },
+  "jinciParkRelation": {
+   "osm": "relation 3398671",
+   "center": [
+    37.7046481,
+    112.4405608
+   ],
+   "bbox": {
+    "lat": [
+     37.699385,
+     37.709911
+    ],
+    "lon": [
+     112.434902,
+     112.44622
+    ]
+   },
+   "tags": "leisure=park",
+   "note": "外围晋祠公园（免费区方向，未核实票务分界），其中心距晋祠heritage中心直线约626m",
+   "centerKind": "bbox_center"
+  },
+  "centerKindNote": "VE-JC-02勘误：两处center均为外接矩形中心（bbox中值逐位吻合），非nominatim/形心口径；nominatim晋祠relation中心=37.7081513,112.4351337（偏约12m）；两bbox中心距离626.5m复算吻合，结论不受影响",
+  "heritageBBoxSizeMeters": {
+   "note": "VE-JC-03勘误：haversine复算南北537.0m、东西434.8m；v01 md'约530×420'东西向低估约15m，md v02已改约537×435",
+   "ns": 537.0,
+   "ew": 434.8
+  }
+ },
+ "anchors": [
+  {
+   "station": "0.1/第一站",
+   "object": "晋祠入口区域（晋祠胜境牌坊方向）",
+   "coord": [
+    37.7077102,
+    112.4364546
+   ],
+   "osmRef": "node 2613156601 entrance=main",
+   "anchorKind": "osm_feature",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "OSM入口节点，位于核心建筑群东侧；'晋祠胜境'牌坊在OSM 1200m名称检索内无要素（不等于不存在）；该节点是否即当前检票入口未核实"
+  },
+  {
+   "station": "第二站",
+   "object": "水镜台",
+   "coord": [
+    37.7080964,
+    112.4356736
+   ],
+   "osmRef": "way 1324672837",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "amenity=stage, building=yes；面质心仅锚点，不是已核实站位"
+  },
+  {
+   "station": "第三站（行进章）",
+   "object": "会仙桥",
+   "coord": [
+    37.7083036,
+    112.4353311
+   ],
+   "osmRef": "way 1326248357",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "man_made=bridge；跨智伯渠，与官网'跨过智伯渠上的会仙桥就是金人台'方向一致"
+  },
+  {
+   "station": "第三站（行进章）",
+   "object": "金人台",
+   "coord": [
+    37.7083926,
+    112.4352088
+   ],
+   "osmRef": "relation 18173327",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "highway=pedestrian 面，OSM标 access=no（志愿者标注，不等于官方当前通行规定，仅记录）；四铁人属官网内容，OSM无铁人单体要素"
+  },
+  {
+   "station": "第三站（行进章）",
+   "object": "对越坊",
+   "coord": [
+    37.7084652,
+    112.4350886
+   ],
+   "osmRef": "way 253554922",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "ceremonial_gate=paifang；与官网'金人台西有对越坊'方向一致"
+  },
+  {
+   "station": "第三站",
+   "object": "献殿",
+   "coord": [
+    37.708527,
+    112.4349889
+   ],
+   "osmRef": "way 253554978",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "building=yes；面质心仅锚点"
+  },
+  {
+   "station": "第四站",
+   "object": "鱼沼飞梁/鱼沼",
+   "coord": [
+    37.7086601,
+    112.4347624
+   ],
+   "osmRef": "way 253554693（桥，man_made=bridge, layer=1）+ way 1149304484（沼，natural=water）",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "桥与沼两个要素同址，坐标互相印证"
+  },
+  {
+   "station": "第五站",
+   "object": "圣母殿",
+   "coord": [
+    37.7087925,
+    112.4345481
+   ],
+   "osmRef": "way 253550545",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "amenity=place_of_worship, building=temple"
+  },
+  {
+   "station": "第五站（延伸）",
+   "object": "周柏（卧龙柏）",
+   "coord": [
+    37.7089358,
+    112.434828
+   ],
+   "osmRef": "node 10692043038",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "natural=tree, denotation=natural_monument；位于圣母殿质心以北偏东（北约16m、东约24m），与正文'圣母殿北面'方向级一致（偏东分量存在，精确相对方位以现场为准）"
+  },
+  {
+   "station": "第六站",
+   "object": "难老泉/难老泉亭",
+   "coord": [
+    37.7083602,
+    112.4343068
+   ],
+   "osmRef": "way 253554558（natural=spring, refitted=yes）+ way 255638160（难老泉亭）",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "泉与亭两要素同址互证；refitted=yes为OSM标注，不与断流复涌史实冲突（泉眼设施整治属实），但不作更多解读"
+  },
+  {
+   "station": "第六站（延伸）",
+   "object": "水母楼",
+   "coord": [
+    37.7084239,
+    112.4341688
+   ],
+   "osmRef": "way 255638022",
+   "anchorKind": "osm_named",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "amenity=place_of_worship；位于难老泉亭以西约14m（直线），与'水母楼在难老泉源头'方向一致；二层开放状态OSM无法证明"
+  },
+  {
+   "station": "离园（候选，不进正文承诺）",
+   "object": "南侧exit/西南门/惠远门",
+   "coord": [
+    37.7059411,
+    112.4351001
+   ],
+   "osmRef": "node 2613146328 entrance=exit；way 255640709 西南门（距exit节点直线约4m）；node 2594682295 惠远门 barrier=gate locked=yes",
+   "anchorKind": "osm_feature",
+   "approx": true,
+   "visitorAccess": "unverified",
+   "evidence": "OSM标了exit方向与西南门建筑，惠远门标locked=yes；当前游客实际出口未核实，正文未承诺出口"
+  }
+ ],
+ "otherNamedFeaturesInArea": "关帝祠、三清洞、文昌阁、昊天神祠、玉皇阁（北侧窑洞区）；唐叔祠（alt_name=唐叔虞祠，OSM注：牌匾篆书'唐叔祠'）、唐碑亭、七贤祠、文昌阁、东岳祠、钧天乐台（东北区）；善利泉+善利泉亭、苗裔堂、台骀庙、云陶洞、三台阁、读书台（北区）；晋溪书院、王琼祠、子乔祠、太原堂、奉圣寺、舍利生生塔（start_date=1751,height=38）、浮屠院、唐华严经石刻碑廊（西南区）；董寿平美术馆、傅山纪念馆、清华堂（东南区）；智伯渠 waterway 6段（ditch/culvert，约37.7079-37.7083纬度带东西向穿园）、八角莲池、留山湖、张郎塔、胜瀛楼、流碧榭、不系舟、真趣亭、松水亭、长龄柏、撑天柏、鹊巢槐、钟楼、鼓楼、享堂、三圣祠、公输子祠、挂雪桥等",
+ "transport": {
+  "busStops": "1500m 内 highway=bus_stop 与 public_transport=platform 零结果（OSM未测绘，不等于没有公交）",
+  "parking": "amenity=parking 三处面要素，位于东北约300-390m直线（way 256926672 中心 37.7100717,112.4397383；256926673；256927093），是否游客停车场与开放状态未核实",
+  "note": "晋祠宾馆建筑在其东侧；公园东缘之外道路未在本包快照范围"
+ },
+ "connectivityAnalysis": {
+  "method": "核心框内143条highway类way（footway/path/pedestrian/steps/service/unclassified）按共享坐标建图；446节点；最大连通分量376节点",
+  "anchorSnapping": [
+   [
+    "entrance_main",
+    0.0
+   ],
+   [
+    "水镜台",
+    10.9
+   ],
+   [
+    "会仙桥",
+    1.6
+   ],
+   [
+    "金人台",
+    6.9
+   ],
+   [
+    "对越坊",
+    0.9
+   ],
+   [
+    "献殿",
+    5.7
+   ],
+   [
+    "鱼沼飞梁",
+    0.1
+   ],
+   [
+    "圣母殿",
+    12.8
+   ],
+   [
+    "周柏",
+    2.7
+   ],
+   [
+    "难老泉亭",
+    6.6
+   ],
+   [
+    "水母楼",
+    11.0
+   ],
+   [
+    "exit_south",
+    32.4
+   ],
+   [
+    "惠远门",
+    32.9
+   ]
+  ],
+  "result": "全部站点锚点与东入口、南exit均落在同一最大连通分量（snap距离0-33m）",
+  "hardLimit": "此为OSM志愿者测绘几何的图论连通，不等于步行通行已核实（P017）：不证明当前开放、不证明无围挡、不证明检票边界、不证明折返与否。步道衔接证据分级仍为：known_segments=无（无任何本团队实测/官方动线文件/可核对步行记载）"
+ },
+ "straightLineDistancesMeters_referenceOnly": {
+  "warning": "全部为中心点haversine直线距离，非步行距离，不得当已验证里程使用（P019-P020）；不报告全程长度",
+  "segments": [
+   [
+    "东入口entrance_main",
+    "水镜台",
+    81
+   ],
+   [
+    "水镜台",
+    "会仙桥",
+    38
+   ],
+   [
+    "会仙桥",
+    "金人台",
+    15
+   ],
+   [
+    "金人台",
+    "对越坊",
+    13
+   ],
+   [
+    "对越坊",
+    "献殿",
+    11
+   ],
+   [
+    "献殿",
+    "鱼沼飞梁",
+    25
+   ],
+   [
+    "鱼沼飞梁",
+    "圣母殿",
+    24
+   ],
+   [
+    "圣母殿",
+    "周柏",
+    29
+   ],
+   [
+    "圣母殿",
+    "难老泉亭",
+    53
+   ],
+   [
+    "献殿",
+    "难老泉亭",
+    63
+   ],
+   [
+    "难老泉亭",
+    "水母楼",
+    14
+   ],
+   [
+    "东入口entrance_main",
+    "南侧exit",
+    230
+   ],
+   [
+    "东北停车场256927093",
+    "东入口",
+    304
+   ],
+   [
+    "东北停车场256926672",
+    "东入口",
+    390
+   ]
+  ]
+ },
+ "axisObservation": {
+  "chain": "entrance_main(112.4364546) → 水镜台(112.4356736) → 会仙桥(112.4353311) → 金人台(112.4352088) → 对越坊(112.4350886) → 献殿(112.4349889) → 鱼沼飞梁(112.4347624) → 圣母殿(112.4345481) → 难老泉(112.4343068) → 水母楼(112.4341688)",
+  "finding": "经度自东向西单调递减，纬度缓慢北移（37.7077→37.7088）；OSM命名要素坐标在方向级独立印证官网'大门-水镜台-会仙桥-金人台-对越坊'链条，并延伸到对越坊以西：献殿、鱼沼飞梁、圣母殿依次偏西偏北；难老泉、水母楼在圣母殿西南方向",
+  "level": "方向级（相对方位），非步行路线级"
+ },
+ "pendingGeoReview": [
+  {
+   "item": "园内步道连通性",
+   "checked": "OSM核心框143条步道/广场way图论连通（见connectivityAnalysis）",
+   "verdict": "几何连通有记录；步行通行仍未核实（无实测/官方动线）",
+   "status": "partially_informed_remains_unverified"
+  },
+  {
+   "item": "0.1内容顺序实地核验",
+   "checked": "内容顺序与OSM坐标的西向单调链方向一致，各站锚点同在一个OSM连通分量",
+   "verdict": "方向级一致；实际走法、折返与否仍标以现场标识为准",
+   "status": "direction_consistent_walk_unverified"
+  },
+  {
+   "item": "1.1对越坊以西相对方位",
+   "checked": "OSM：献殿、鱼沼飞梁、圣母殿依次在西（偏北）；难老泉/水母楼在西南",
+   "verdict": "相对方位获OSM方向级独立印证；正文'再往里的献殿和圣母殿怎么走，看现场标识就好'保持有效、不需改",
+   "status": "direction_level_supported"
+  },
+  {
+   "item": "2.1绕台通行",
+   "checked": "水镜台东侧紧邻有footway=link几何（way 253413124中心37.7080909,112.4356913）；OSM无法证明游客可绕台看西立面",
+   "verdict": "不可核；正文已作对象辨认、不作绕行指令，保持",
+   "status": "unverified"
+  },
+  {
+   "item": "3.3题记现场可辨认",
+   "checked": "远程不可核（需现场或可定位图版）",
+   "verdict": "维持待核；正文已标来源表述+现场待核",
+   "status": "unverified_not_checkable_remotely"
+  },
+  {
+   "item": "6.3水母楼二层开放（只核可见/通行前提）",
+   "checked": "OSM无开放状态信息；2026-09-22必应检索'晋祠 水母楼 二层 开放'未获可用官方明示（检索结果页被无关内容填充）",
+   "verdict": "本次查阅未见官方明示二层开放状态，维持待核；正文主线对象为一层，不承诺二层可观察，保持",
+   "status": "unverified_no_official_statement_found"
+  }
+ ],
+ "manuscriptCrossCheck": {
+  "manuscript": "jinci-full-guide-20260921-v01.md (sha256 6b868e56…)",
+  "checks": [
+   {
+    "text": "0.1 '十七章的顺序是内容的顺序，不是走路的指令…以现场标识为准'",
+    "package": "与本包 route_unverified 口径一致",
+    "conclusion": "一致"
+   },
+   {
+    "text": "1.1 大门在东、水镜台-会仙桥-金人台-对越坊自东向西",
+    "package": "OSM坐标方向级独立印证",
+    "conclusion": "一致（且证据升级：官网文字+OSM方向级）"
+   },
+   {
+    "text": "1.1 '再往里的献殿和圣母殿怎么走，看现场标识就好'",
+    "package": "OSM方向级显示二者继续偏西偏北，但正文保守表述仍正确",
+    "conclusion": "一致，不改稿"
+   },
+   {
+    "text": "3.1 '从水镜台往里…一座小桥，四个铁人，一座牌坊'",
+    "package": "会仙桥→金人台→对越坊西向链方向一致",
+    "conclusion": "一致"
+   },
+   {
+    "text": "5.4 '圣母殿北面'周柏",
+    "package": "OSM周柏节点在圣母殿质心北偏东（北16m/东24m）",
+    "conclusion": "方向级基本一致；偏东分量记录在此，精确方位以现场为准"
+   },
+   {
+    "text": "全稿无里程数字、无出口承诺、无绕行指令",
+    "package": "与本包证据边界一致",
+    "conclusion": "一致"
+   }
+  ]
+ },
+ "routeStatus": "route_unverified（整线步行层）：成图时站点间连线只能按示意顺序表达并配用户可见'站点位置约示·步行以现场标识为准'文案，不得画成连续导航保证（P016-P020）",
+ "notDelivered": [
+  "成图与真实容器截图证据（P021-P024）：渲染方案、375/390视口默认与缩放截图、逐张目检——下一单元",
+  "当前游客入口/出口与检票边界：需官方公告或现场核验",
+  "公交站位置：OSM 1500m内无数据，需官方/地图商数据另核",
+  "晋祠胜境牌坊坐标：OSM无要素",
+  "水母楼二层开放、绕台通行、题记可辨认：远程不可核"
+ ],
+ "evidenceLevels": {
+  "canSupport": "各命名建筑/泉/桥/树的存在与坐标（志愿者测绘精度，OSM数据时点2026-09-22）；站点间相对方位（方向级）；OSM步道几何的图论连通（几何级）；东入口/南exit/停车场要素存在",
+  "cannotSupport": "任何'实测/已验证'表述；当前开放与通行状态；步行连通与步行距离；全程里程；殿内、二层、绕台等现场可见性；晋祠胜境牌坊位置；公交接驳"
+ },
+ "errataFromVisualEval": {
+  "evalFile": "visual-eval/jinci/visual-eval-20260922-v01.md",
+  "evalSha256": "3cdb7577e01a3a4408ea630b2a380d0d3639a75b30a9c58f68d9bf69b0f099a2",
+  "absorbed": [
+   "VE-JC-01 命名要素87（md v02 §1已改；本json不含该计数字段）",
+   "VE-JC-02 centerKind=bbox_center（本文件areaGeometries已标注）",
+   "VE-JC-03 bbox尺寸537.0x434.8m（本文件已补）",
+   "VE-JC-04 500m查询圆心未留痕（下轮重拉记录查询参数）"
+  ],
+  "pendingExternal": "VE-JC-05 评估环境overpass 406未能对外重查，留有网环境抽查",
+  "status": "fixed_pending_review",
+  "geometryChanged": false,
+  "note": "仅口径/勘误标注，全部坐标与几何不变；成图提案v01输入不受影响"
+ }
+}

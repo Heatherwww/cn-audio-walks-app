@@ -5,10 +5,10 @@
     "pages/route/index"
   ],
   "window": {
-    "navigationBarBackgroundColor": "#f4f1e9",
+    "navigationBarBackgroundColor": "#faf9f6",
     "navigationBarTextStyle": "black",
     "navigationBarTitleText": "山河听路",
-    "backgroundColor": "#f4f1e9"
+    "backgroundColor": "#faf9f6"
   },
   "sitemapLocation": "sitemap.json"
 }

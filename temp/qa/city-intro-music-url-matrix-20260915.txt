@@ -1,0 +1,65 @@
+audio-assets/cities/datong.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/jinzhong.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/taiyuan.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/xinzhou.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/shuozhou.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/yuncheng.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/beijing.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/shanghai.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/xian.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/chengdu.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/hangzhou.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/suzhou.mp3  cdn=200  fastly=000  testingcf=403
+audio-assets/cities/nanjing.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/guilin.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/chongqing.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/cities/guangzhou.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/ambient/1.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/ambient/2.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/ambient/3.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/ambient/4.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/ambient/5.mp3  cdn=200  fastly=200  testingcf=200
+audio-assets/ambient/6.mp3  cdn=200  fastly=200  testingcf=200
+NON-200 count: 2
+
+=== POST-PURGE RE-TEST (2026-09-15 13:2x UTC, after jsDelivr purge of 22 paths) ===
+Format: path  cdn=<code> fastly=<code> testingcf=<code> raw=<code>
+(raw = https://raw.githubusercontent.com/Heatherwww/cn-audio-walks/main/, new 4th fallback host)
+Each non-200 was retried once after 1s; "a/b" = first/second attempt.
+
+audio-assets/cities/datong.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/jinzhong.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/taiyuan.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/xinzhou.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/shuozhou.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/yuncheng.mp3  cdn=000/403 fastly=200 testingcf=200 raw=200
+audio-assets/cities/beijing.mp3  cdn=403/403 fastly=200 testingcf=200 raw=200
+audio-assets/cities/shanghai.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/xian.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/chengdu.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/hangzhou.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/suzhou.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/nanjing.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/guilin.mp3  cdn=000/000 fastly=200 testingcf=200 raw=200
+audio-assets/cities/chongqing.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/cities/guangzhou.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/ambient/1.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/ambient/2.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/ambient/3.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/ambient/4.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/ambient/5.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+audio-assets/ambient/6.mp3  cdn=200 fastly=200 testingcf=200 raw=200
+NON-200 count: 3 (all on cdn.jsdelivr.net, all flapping)
+
+KEY OBSERVATIONS POST-PURGE:
+1. suzhou.mp3 recovered to 200 on ALL hosts after purge (pre-purge: fastly=000, testingcf=403).
+2. The 403 "Package size exceeded the configured limit of 50 MB" failure mode RECURS on
+   cdn.jsdelivr.net for other paths (yuncheng/beijing/guilin flapped to 403/000 during the
+   matrix, then recovered to 200 on retry 10s later once an edge node re-fetched OK).
+   => Purge is NOT a durable fix. Any edge cache eviction on this 2.2 GB repo can re-enter
+      the failed-fetch state. Rotation across mirrors + raw.githubusercontent.com fallback
+      in the app is required for reliability.
+3. raw.githubusercontent.com: 22/22 paths 200, Range requests honored (206, bytes=0-1023
+   returned exactly 1024 bytes for suzhou.mp3).
+4. Yungang 20260914-full-v02 spot check (7 files incl. 7.3 MB stop-04-009-013-caves.mp3):
+   all 206 on BOTH raw and cdn.jsdelivr.net.

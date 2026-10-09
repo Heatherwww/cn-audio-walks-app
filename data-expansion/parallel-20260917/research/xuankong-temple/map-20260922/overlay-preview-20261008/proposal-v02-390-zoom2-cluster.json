@@ -1,0 +1,153 @@
+{
+ "state": {
+  "name": "proposal-v02-390-zoom2-cluster",
+  "query": "w=390&stop=2&zoom=2&focus=0,2,3",
+  "cssW": 390,
+  "note": "390px 放大2倍聚焦谷底/悬空寺簇，第3站(悬空寺)选中；屏定指北针/比例尺为唯一指北针/比例尺（页内置一对已按提案补丁P1在缩放态关闭）；登临入口注记出视口属缩放子视图正常行为"
+ },
+ "qa": {
+  "cssW": 390,
+  "cssH": 250,
+  "dpr": 2,
+  "dprNote": "canvas backing scale; equals CDP deviceScaleFactor=2 (PNG pixel size = cssW*2)",
+  "mapView": {
+   "scale": 2,
+   "ox": -116.1672155140871,
+   "oy": -266.83132089279184
+  },
+  "stopIndex": 2,
+  "introSelected": false,
+  "geoDebug": {
+   "discs": [
+    {
+     "x": 166.21295279912187,
+     "y": 189.0093304061471,
+     "r": 6,
+     "rOuter": 6,
+     "sel": false
+    },
+    {
+     "x": 150.2689352360044,
+     "y": 199.36882546652032,
+     "r": 6,
+     "rOuter": 8.25,
+     "sel": true
+    }
+   ],
+   "labels": [
+    {
+     "x0": 161.46295279912187,
+     "y0": 197.0093304061471,
+     "x1": 190.96295279912187,
+     "y1": 205.0093304061471,
+     "t": "金龙峡谷底"
+    },
+    {
+     "x0": 131.0189352360044,
+     "y0": 175.36882546652032,
+     "x1": 149.5189352360044,
+     "y1": 183.36882546652032,
+     "t": "悬空寺"
+    }
+   ]
+  },
+  "geoDebugSpace": "fit (pre-mapView) coordinates as drawn by the page; overlay.collision uses rendered screen px",
+  "stopPoints": [
+   {
+    "x": 166.21295279912187,
+    "y": 189.0093304061471
+   },
+   null,
+   {
+    "x": 150.2689352360044,
+    "y": 199.36882546652032
+   },
+   null
+  ],
+  "introPoint": null,
+  "overlay": {
+   "pendingAnnotations": [
+    {
+     "index": 3,
+     "text": "寺下·终点（以现场为准）",
+     "x": 201.37065495792172,
+     "y": 161.35119376891973,
+     "displaced": true
+    }
+   ],
+   "cliffLabels": [
+    {
+     "text": "崖壁",
+     "x": 260.3613245517746,
+     "y": 208.88766922795458,
+     "nearestSegDistLayout": 14
+    }
+   ],
+   "screenFixed": {
+    "compass": true,
+    "scaleBarMeters": 50,
+    "scaleBarPx": 85.8
+   },
+   "legend": {
+    "w": 390,
+    "h": 58,
+    "rects": [
+     {
+      "x0": 10,
+      "y0": 5,
+      "x1": 176.64996337890625,
+      "y1": 19,
+      "t": "编号＝站点顺序（4站·12章）"
+     },
+     {
+      "x0": 192.64996337890625,
+      "y0": 5,
+      "x1": 332.64996337890625,
+      "y1": 19,
+      "t": "虚线圈＝位置以现场为准"
+     },
+     {
+      "x0": 10,
+      "y0": 25.5,
+      "x1": 214.3407745361328,
+      "y1": 37.5,
+      "t": "底图 © OpenStreetMap contributors · 站点位置约示"
+     },
+     {
+      "x0": 10,
+      "y0": 43,
+      "x1": 226.3079833984375,
+      "y1": 55,
+      "t": "站间未画步行线：景区步道未核实 · 步行以现场标识为准"
+     }
+    ],
+    "maxX1": 332.6,
+    "rowOverflow": false
+   },
+   "skipped": [
+    {
+     "kind": "pendingAnnotation",
+     "index": 1,
+     "reason": "out of viewport (zoom sub-view)"
+    }
+   ],
+   "collision": {
+    "space": "rendered screen css px (post-mapView transform), leaders included",
+    "discs": 2,
+    "labels": 4,
+    "leaders": 1,
+    "pairsChecked": 15,
+    "collisions": []
+   }
+  },
+  "pendingStopIndices": [
+   1,
+   3
+  ],
+  "dataFlags": {
+   "mapSchematic": false,
+   "mapGeoFit": true,
+   "mapHeight": null
+  }
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "routeId": "datong-city",
+ "manuscriptVersion": "20260916-v04",
+ "evaluatedAt": "2026-09-16",
+ "evaluator": "author-self-check (independent evaluation deferred to parent; Kimi subagents forbidden by parent directive 2026-09-16)",
+ "round": 5,
+ "verdict": "awaiting_parent_review",
+ "totalScore": null,
+ "scoreNote": "父代理驳回 round4 的 100/100（parent-review-20260916-v02），明确自评不作为验收依据；本轮按规则不打分、不宣称 pass，总分置 null",
+ "manuscriptSha256": "d5dd40fd8611389eccab03cff7ba1f6e7c0bb0f7d12f349285805e3b6c4993d4",
+ "sourcesSha256": "40f4b4b1e91952b1a1a31e7131972c847275790e47066fdf14463de566dcfff7",
+ "reviewAck": "review-ack-20260916.json（P001–P020 全部 fixed_pending_review，无自行关闭）",
+ "decisionNote": "作者自检 delta：v03→v04 改动 16 播读单元（0.0/1.1/1.2/1.3/2.1/2.3/2.4/3.1/4.1/4.4/4.5/5.1/5.4/5.5/5.6/5.7），未变 12 个；S4/H2 原文重开核对；地图 20260916 新版四脚本运行通过并逐张看图；音频保留标 text_revision_pending 未重生成。详见 datong-city-evaluation-20260916-v05.md",
+ "hardGatesSelfObservation": {
+  "note": "作者逐项自检未发现触发，均待独立复核，不写成 pass",
+  "G1": "改动为删收窄/按原文归属，无新事实断言；S4、H2 两处 2026-09-16 重开原文核对",
+  "G2": "路口转向指令已删，5.1 标 route_pending；站点全部 approx:true/visitor_stop:false",
+  "G3": "动机/心声表述已改背景陈述或限缩归属（2.3/3.1/4.5/5.6）",
+  "G4": "v04 无新音频且如实声明；既有音频标 text_revision_pending，不宣称一致",
+  "G5": "无凑时长改动；删数字句后体量略减，未补无关内容",
+  "G6": "无新增缺据核心断言；5.1 路线连通待现场核实"
+ },
+ "dimensions": "不出自评档位/分数，留待独立评审（父代理 2026-09-16 指令）",
+ "openResiduals": [
+  "F001（minor 残余，体量低于大纲下限）交父代理裁量",
+  "5.1 路线 route_pending 待现场核实",
+  "读音风险词未有声音频核验（待批准后小样，volume=0）",
+  "地图：plazas 无页面渲染图层；默认态 6 个地点标签按页面逻辑弃放（与真机一致）"
+ ],
+ "coverage": {
+  "chaptersTotal": 28,
+  "changedSpokenUnits": 16,
+  "unchangedSpokenUnits": 12,
+  "sourcesReopenedThisRound": [
+   "S4",
+   "H2"
+  ],
+  "audioRegenerated": false,
+  "fieldVerified": false
+ },
+ "history": {
+  "round4_rejected": {
+   "routeId": "datong-city",
+   "manuscriptVersion": "20260915-v03",
+   "evaluatedAt": "2026-09-15",
+   "evaluator": "independent-k3-subagent",
+   "round": 4,
+   "verdict": "pass",
+   "totalScore": 100,
+   "manuscriptSha256": "69a4a289e2d5a561d4d7a6f63021bbd82b1671b9ff47551a997cd6052fafbe72",
+   "sourcesSha256": "40f4b4b1e91952b1a1a31e7131972c847275790e47066fdf14463de566dcfff7",
+   "decisionNote": "第四轮 record-level 增量确认。自行 diff v02→v03：仅作者所述 5 类改动（版本头/状态行、开场里程句、4.1 里程、发音表删棊枰、制作边界版本号+Changelog 追加），其余逐字一致。三处里程表述与地图管线实测（leg1–4=[243,303,1200,1260] m，合计 3006 m、街路 2460 m）相符且不夸大，降级语保留；无新断言；F016 残余关闭。pendingGeo 回填完成（B 升档）、棊枰删除（H 升档），总分 93.75→100.0。pass 仅代表文字层评估通过；无音频、未现场。F001 残余（minor）维持交主审。",
+   "hardGates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G4": "pass",
+    "G5": "pass",
+    "G6": "pass"
+   },
+   "hardGateNotes": {
+    "G2": "里程句现为可复算实测值+降级语，无虚构通行表述",
+    "G4": "v03 无音频且如实声明，audio_pending",
+    "G5": "里程回填依据为 OSM 快照+含硬断言提取脚本（map-source/），非注水扩写"
+   },
+   "dimensions": [
+    {
+     "id": "A",
+     "name": "事实与归属",
+     "level": 4,
+     "score": 25,
+     "max": 25,
+     "round1Score": 18.75,
+     "round2Score": 18.75,
+     "round3Score": 25,
+     "evidence": [
+      "16 条 findings 全关闭后无未解决事实/归属问题；两轮 6 源直接抽查全中；限定措辞恰当"
+     ]
+    },
+    {
+     "id": "B",
+     "name": "现场可用性",
+     "level": 4,
+     "score": 20,
+     "max": 20,
+     "round1Score": 15,
+     "round2Score": 15,
+     "round3Score": 15,
+     "evidence": [
+      "pendingGeo 里程已按 OSM 实测回填且措辞不夸大（约三公里/3006m、两公里半/2460m、一公里出头/1200m、十几分钟/1260m），唯一压档原因解除，按三轮明示条件升档",
+      "我未重跑提取脚本，确认为记录级"
+     ]
+    },
+    {
+     "id": "C",
+     "name": "实质内容与解释",
+     "level": 4,
+     "score": 20,
+     "max": 20,
+     "round1Score": 15,
+     "round2Score": 20,
+     "round3Score": 20,
+     "evidence": [
+      "不变"
+     ]
+    },
+    {
+     "id": "D",
+     "name": "自然口语与克制",
+     "level": 4,
+     "score": 15,
+     "max": 15,
+     "round1Score": 15,
+     "round2Score": 15,
+     "round3Score": 15,
+     "evidence": [
+      "不变；新里程句措辞平实"
+     ]
+    },
+    {
+     "id": "E",
+     "name": "章节与信息分配",
+     "level": 4,
+     "score": 10,
+     "max": 10,
+     "round1Score": 7.5,
+     "round2Score": 7.5,
+     "round3Score": 10,
+     "evidence": [
+      "不变"
+     ]
+    },
+    {
+     "id": "F",
+     "name": "听觉可理解性",
+     "level": 4,
+     "score": 5,
+     "max": 5,
+     "round1Score": 3.75,
+     "round2Score": 5,
+     "round3Score": 5,
+     "evidence": [
+      "不变；未试听"
+     ]
+    },
+    {
+     "id": "H",
+     "name": "制作交付完整性",
+     "level": 4,
+     "score": 5,
+     "max": 5,
+     "round1Score": 3.75,
+     "round2Score": 3.75,
+     "round3Score": 3.75,
+     "evidence": [
+      "棊枰已删，发音表与自声明范围一致（F016 残余关闭），唯一压档原因解除，升档；Changelog v03 条目记录准确"
+     ]
+    }
+   ],
+   "roundComparison": {
+    "round1": {
+     "manuscriptVersion": "20260915-v01",
+     "totalScore": 78.75,
+     "verdict": "fail(revise)",
+     "findings": {
+      "blocker": 0,
+      "major": 2,
+      "minor": 10
+     },
+     "spokenCjkChars": 7656,
+     "estMinutes": "32–35"
+    },
+    "round2": {
+     "manuscriptVersion": "20260915-v02",
+     "totalScore": 85,
+     "verdict": "fail(revise)",
+     "findings": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 4
+     },
+     "spokenCjkChars": 9319,
+     "estMinutes": "39–46（口径见报告）"
+    },
+    "round3": {
+     "manuscriptVersion": "20260915-v02 定点修补",
+     "totalScore": 93.75,
+     "verdict": "pass",
+     "findings": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "newThisRound": 0
+     },
+     "spokenCjkChars": 9343,
+     "estMinutes": "39–42.5"
+    },
+    "round4": {
+     "manuscriptVersion": "20260915-v03",
+     "totalScore": 100,
+     "verdict": "pass",
+     "findings": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "newThisRound": 0
+     },
+     "spokenCjkChars": 9380,
+     "estMinutes": "39–43"
+    },
+    "dimensionDelta": {
+     "A": 0,
+     "B": 5,
+     "C": 0,
+     "D": 0,
+     "E": 0,
+     "F": 0,
+     "H": 1.25
+    }
+   },
+   "closedFindings": {
+    "F001": "保留，minor（体量 9,380 CJK 估 39–43 分钟，低于大纲 50–65 分钟下限；大纲自注不硬凑，交主审裁量，非通过障碍；evaluator 禁止仅为时长扣分，不入维）",
+    "F002": "已关闭（引语修复为真引语+史家归属，样板级）",
+    "F003": "已关闭",
+    "F004": "已关闭",
+    "F005": "已关闭",
+    "F006": "已关闭",
+    "F007": "已关闭",
+    "F008": "已关闭",
+    "F009": "已关闭",
+    "F010": "已关闭",
+    "F011": "已关闭",
+    "F012": "已关闭",
+    "F013": "已关闭（第三轮）",
+    "F014": "已关闭（第三轮，4/4）",
+    "F015": "已关闭（第三轮）",
+    "F016": "已关闭（第四轮）：计数矛盾第三轮已消除，棊枰残余本轮删除"
+   },
+   "findings": [],
+   "keep": [
+    "5.5¶3 双引结构（真引语+史家归属，引语修复样板）",
+    "5.5¶4 修补后收束段（寺在，碑在，字在）",
+    "3.5 现场诚实：不可见对象如实说明+华严广场替代方案",
+    "2.5 天花段（H11 数字已直接核实）",
+    "4.4 开放式数爪；1.1 契丹崇日处理、2.2 南吻冲突并列、5.4 褒贬并引（前轮 keep 沿用）",
+    "开场与 4.1/5.1 里程句（实测回填+降级语并存的表述方式）"
+   ],
+   "coverage": {
+    "chaptersTotal": 28,
+    "chaptersRead": "全部（本轮以 diff 核实改动范围+改动章复读）",
+    "claimsTotal": 85,
+    "claimsNewThisRound": "无（sources.json 未动；里程数字依据 map-source 管线产物，不计入叙述台账）",
+    "sourcesOpenedByMeCumulative": [
+     "P1",
+     "P2",
+     "P3",
+     "H1",
+     "H11",
+     "H4"
+    ],
+    "mapPipelineChecked": "map-validation-20260915.md 与 datong-city-geo-20260915.json(meta) 已打开比对，数字与稿件一致；提取脚本未由我重跑",
+    "spotCheckResult": "diff 确认仅 5 类改动；三处里程与实测相符；棊枰删除无悬挂引用",
+    "audioReviewed": false,
+    "fieldVerified": false
+   },
+   "unresolved": [
+    "F001（minor 残余）：体量低于大纲下限，交主审裁量",
+    "地图管线几何未由我复算（提取脚本未重跑），如需更高置信可另起独立会话重跑",
+    "无音频试听、无现场核验；任何后续修订须重新绑定版本复审"
+   ],
+   "notes": "第四轮（record-level）：总分 93.75→100.0（B+5.0、H+1.25）；F016 残余关闭、pendingGeo 解除；无新增 findings；未解决仅 F001 残余（交主审）。详细依据见 datong-city-evaluation-20260915-v04.md。",
+   "rejectedBy": "parent-review-20260916-v02",
+   "rejectionNote": "v03 与音频未被接受；P001 指代冲突与 P020 缺段口径在 v03 仍存在；自评 100/100 不作验收依据"
+  }
+ }
+}

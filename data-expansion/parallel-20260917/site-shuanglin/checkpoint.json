@@ -1,0 +1,764 @@
+{
+  "lane": "site-shuanglin",
+  "route_id": "shuanglin-temple",
+  "updated": "2026-10-09",
+  "status": "waiting_inputs",
+  "latest_complete": "integrity-audit-v01：待审期间托管性审计——43个全hash登记输出全部匹配、0缺失；4处差异均为跨单元升版的合理superseded（sources.json与map.html历史登记值，现行与后续单元一致）；plates16/16短hash集合比对通过；报告tools/integrity-check-20261008.txt（f0ae3e15）",
+  "in_progress": null,
+  "completed_units": [
+    {
+      "unit": "research-packet-v01",
+      "description": "双林寺官方资料小包：12个来源全部实际开读，事实6集群、冲突12条、动态信息查阅日期2026-09-17",
+      "inputs": [
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260917-v01.md",
+          "sha256": "392826b7fff50bddcbd1a3b44afb6b361aa2085da34abdbdadd529e04ac153d9"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "4b0b9b02b89341adbd312e194bc79d7f3c77ce7b3fd9e32ed68594bcfc8cda09"
+        }
+      ]
+    },
+    {
+      "unit": "outline-v01",
+      "description": "双林寺彩塑线大纲v01：14章（C00-C13）章节表；父代理阶段审核v01/v02已收",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260917-v01.md",
+          "sha256": "392826b7fff50bddcbd1a3b44afb6b361aa2085da34abdbdadd529e04ac153d9"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/outline-shuanglin-20260917-v01.md",
+          "sha256": "8de7c480afaf2780e6a5c7441adf70ecf69f5c083e86409dd72a7049c475a684"
+        }
+      ]
+    },
+    {
+      "unit": "manuscript-S0S1-v01",
+      "description": "逐站正文首批：C00-C02；处置SL-P001/SL-P004；含2026-09-21动态信息复核",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/outline-shuanglin-20260917-v01.md",
+          "sha256": "8de7c480afaf2780e6a5c7441adf70ecf69f5c083e86409dd72a7049c475a684"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v01.md",
+          "sha256": "bdc94ea23d85d35af5fe77fb59af52589eca470dabebfd4519d3304ff7af7404"
+        }
+      ]
+    },
+    {
+      "unit": "manuscript-S2S3-v02",
+      "description": "逐站正文第二批：C03-C07升版v02；处置SL-P007(C03)/SL-P005",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v01.md",
+          "sha256": "bdc94ea23d85d35af5fe77fb59af52589eca470dabebfd4519d3304ff7af7404"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v02.md",
+          "sha256": "d95bd2182ecc34c14939ddf9785aaab9175dacb1295c9fe1cdbf1b73156bd947"
+        }
+      ]
+    },
+    {
+      "unit": "manuscript-S4-v03",
+      "description": "逐站正文第三批：C08-C10升版v03；处置SL-P007后半(C09)/SL-P002(C10)",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v02.md",
+          "sha256": "d95bd2182ecc34c14939ddf9785aaab9175dacb1295c9fe1cdbf1b73156bd947"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v03.md",
+          "sha256": "40f01ac087f7c435fd4658727895ddcfaf23da68615bce6bcd5f177146cd0f22"
+        }
+      ]
+    },
+    {
+      "unit": "manuscript-full-v04",
+      "description": "逐站正文收尾：C11-C13升版v04，全稿14章补齐，台账52条；处置SL-P003（C11柱础证据边界）、SL-P002（C12定位短章）、SL-P006（C13改'彩塑怎么做出来、怎么看'）、SL-P008（UNESCO转述声誉非评语）；C00-C10沿用未变；全稿估计约40分钟（估计非实测）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v03.md",
+          "sha256": "40f01ac087f7c435fd4658727895ddcfaf23da68615bce6bcd5f177146cd0f22"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/outline-shuanglin-20260917-v01.md",
+          "sha256": "8de7c480afaf2780e6a5c7441adf70ecf69f5c083e86409dd72a7049c475a684"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260917-v01.md",
+          "sha256": "392826b7fff50bddcbd1a3b44afb6b361aa2085da34abdbdadd529e04ac153d9"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "4b0b9b02b89341adbd312e194bc79d7f3c77ce7b3fd9e32ed68594bcfc8cda09"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v01.md",
+          "sha256": "bfbb07f9222413f19cce5dc4172687b21d29323c208aa7c5e05cc0eb59cdbfae"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v02.md",
+          "sha256": "aebdbed011be6c2d38c4feb6e3af536f1bfbe5a66f06c0e7dd06638b34c11dbc"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v04.md",
+          "sha256": "62cd9d833384e18465b8df176801de4a6d4fdcdd292bca61d1efcde1fdb53d2a"
+        }
+      ]
+    },
+    {
+      "unit": "map-data-v01",
+      "description": "地图资料数据层v01：OSM Nominatim/Overpass实查（2026-09-21，osm_base 12:17:35Z）得寺域polygon(way 337531647)、大门node 3446064826、公交站4770501622、停车场3446064825、双林寺路；S0-S6锚点表（S1-S5无OSM殿内数据如实标literature_approx无坐标）；known_segments为空、full_route_distance不标verified、route_unverified；与v04正文双向校验无冲突；成图截图证据列后续依赖",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v04.md",
+          "sha256": "62cd9d833384e18465b8df176801de4a6d4fdcdd292bca61d1efcde1fdb53d2a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260917-v01.md",
+          "sha256": "392826b7fff50bddcbd1a3b44afb6b361aa2085da34abdbdadd529e04ac153d9"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+        },
+        {
+          "path": "OpenStreetMap Nominatim+Overpass API（查询时间2026-09-21，© OpenStreetMap contributors, ODbL 1.0）",
+          "sha256": null
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-20260921-v01.md",
+          "sha256": "b34894bc8186ea9e6a88243a284d43e335d841c3b947a4f405fb6430166207c3"
+        }
+      ]
+    },
+    {
+      "unit": "map-render-v01",
+      "description": "地图成图证据单元：预览容器（本通道自绘map.html，不动共享页面代码）+OSM Overpass 2026-09-22实查38要素存档+Edge headless四态截图逐张目检；迭代修复5项实际问题（标签叠压/图例对齐/图例遮标记/寺名叠压/本机Edge视口怪癖）；VE-SL-01/02/03全部落实；无步行连线、S1-S5约示声明、出口不画点",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-20260921-v01.md",
+          "sha256": "b34894bc8186ea9e6a88243a284d43e335d841c3b947a4f405fb6430166207c3"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20260921-v01.md",
+          "sha256": null,
+          "note": "跨通道评估意见（只读引用）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "OpenStreetMap Overpass API（查询时间2026-09-22，osm_base 2026-09-22T02:44:00Z，© OpenStreetMap contributors, ODbL 1.0）",
+          "sha256": null
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20260922-v01.md",
+          "sha256": "60e46238082fe8ff60990458a4bb0d80177cc26d0c6ad98b2442cf451cdf3b78"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/map.html",
+          "sha256": "8ed8b03d3315a522c2209ea486b54ae5f49d5e3f16d5c23e31060eee2b1e2364"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/osm-base-20260922.json",
+          "sha256": "c82c5b686e83476fbc698a46fb6c1e32695563f9492a0cf355854f1b3fd990f5"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/osm-data.js",
+          "sha256": "2e7384f87f469648c0c09f7c4d67ab87bcf6a974c10bca96bd949d80bf123619"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-overview.png",
+          "sha256": "ea17c46c18864c2739d12d3b67ec1e1790bf3aafad381741b4cbe2bae618b0a8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-temple.png",
+          "sha256": "05ef0934be9d2c438d0a21c67eaa7b80c900603eae8606733fb1faf2408d5ff6"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-overview.png",
+          "sha256": "fbeffcae05389220f9564d6591030684d79241efd7f2ddbd0fb38493b5c9061f"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-temple.png",
+          "sha256": "a646485df5f244e8431f59df90431429b8d58c9086a593142638b6adedc80fdf"
+        }
+      ]
+    },
+    {
+      "unit": "map-render-v02",
+      "description": "处置visual-eval-20260922-v02新增VE-SL-04（图例第4行验证状态措辞改用户口径'停车场与公交站（以现场为准）'）：map.html唯一一处文字改动，四态截图以-v02文件名重出并逐张目检通过；v01四图与文档全部保留；几何/数据未动，VE-SL-01/02维持落实，VE-SL-03维持open；环境新发现：Edge --screenshot本环境不接受相对路径，改绝对路径",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20260922-v02.md",
+          "sha256": null,
+          "note": "跨通道评估意见（只读引用）；触发本单元"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20260922-v01.md",
+          "sha256": "60e46238082fe8ff60990458a4bb0d80177cc26d0c6ad98b2442cf451cdf3b78"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20260922-v02.md",
+          "sha256": "d493a7288c86cfd909de85a629fef47248110eb18f33ea861f4d012063726f6e"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/map.html",
+          "sha256": "cdad0cbded815b87590f6d7fbbc5acd0606fa0bf85e0f1d87d5dce576b3cbaf4",
+          "note": "唯一改动：图例第4行文字；v01 hash 8ed8b03d…对应修改前版本"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-overview-v02.png",
+          "sha256": "1fc50cc0c5bf68e5edb553bbe8ea26da761d11230e524f249bf88f562968896d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-temple-v02.png",
+          "sha256": "f67a854cac86ab23cafee201c2efef56c285ad22bee667a4855d6f45a4998406"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-overview-v02.png",
+          "sha256": "ffdbc994dfa74b31b08b33d77a2336a6bd25ff1ee66d765b3566ad0709449b43"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-temple-v02.png",
+          "sha256": "4c3b1b5d1b91a38ca0883bd0201ed955efbffe0debf35668563cbe445218e3ae"
+        }
+      ]
+    },
+    {
+      "unit": "research-packet-v02",
+      "description": "补源单元（对应OF3/OF4/OF5）：上轮中断草稿research-shuanglin-20260922-v02.md经全文复核内容完整（五节齐），本单元正式收尾；新增来源SL13-SL19（SL13/SL14已开全文、SL15仅标题、SL16-SL19快照降级标注）；核心增量：千佛殿2026-07-12起分段半封闭修缮工期至2028-08-31（景区公告/新闻互证/采购佐证）、菩萨殿悬塑400余尊、释迦殿背壁渡海观音定位、贞义祠睡姑姑药婆婆、SL8多条断言获同语系第二来源、'伙房失火'殿名冲突升级留资料区；sources.json升v02补登并扩sourcesUnavailable；对全稿v04的影响清单列于research-v02 §三（转下一单元执行）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260917-v01.md",
+          "sha256": "392826b7fff50bddcbd1a3b44afb6b361aa2085da34abdbdadd529e04ac153d9"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "4b0b9b02b89341adbd312e194bc79d7f3c77ce7b3fd9e32ed68594bcfc8cda09",
+          "note": "v01输入hash；本单元输出为v02"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260922-v02.md",
+          "sha256": "45a9da5376bd657e239b216024617f8c4d7eabea1909060a39ecc92620c2a15d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "49887a90a03cdaffa0a5aaf09d40db7e16aff6f75247094478720a3245cf8bf8",
+          "note": "v02：新增SL13-SL19，sourcesUnavailable扩5条"
+        }
+      ]
+    },
+    {
+      "unit": "manuscript-v05",
+      "description": "全稿v05补源修订（依据research-v02 §三影响清单，无新parent-review）：C00增千佛殿2026-07-12起分段半封闭修缮动态（工期至2028-08-31，SL16-18快照层级，查阅2026-09-22）；C06增释迦殿影壁墙后渡海观音（SL13）；C08/C09章首增修缮可见性提示；C10升级为千手千眼观音+四壁悬塑400余尊（SL13）；C11七层楼阁表述加SL13同语系佐证；C12增送子娘娘清代重妆/送子图与贞义祠睡姑姑药婆婆（SL19，标地方传说）；另做时长口径修正：逐章标称统一为口播字数÷250字/分钟（全稿约26分钟估计非实测），v04'约40分钟'旧标称明示作废并写入修订记录；14章齐全、台账62条、逐章标称经脚本复算一致",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260921-v04.md",
+          "sha256": "62cd9d833384e18465b8df176801de4a6d4fdcdd292bca61d1efcde1fdb53d2a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260922-v02.md",
+          "sha256": "45a9da5376bd657e239b216024617f8c4d7eabea1909060a39ecc92620c2a15d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "49887a90a03cdaffa0a5aaf09d40db7e16aff6f75247094478720a3245cf8bf8"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260922-v05.md",
+          "sha256": "7fb64e18e54ef5f02f2fc77386875103783e6fc536a3a6ae01f0609c979b91e4"
+        }
+      ]
+    },
+    {
+      "unit": "plates-ledger-v01",
+      "description": "OF8图版台账首版：Wikimedia Commons Category:Shuanglin Temple (Pingyao) API实查（2026-09-22），15个描述性命名文件下载1024px缩略图存档，13张逐张实看（2张备选金刚未看如实标注，全部©Patrick20242023 CC BY-SA 4.0，2024-07摄）；PL-01~13条目覆盖天王殿金刚/弥勒、释迦殿主像胁侍背壁渡海观音、千佛殿自在观音韦驮东壁、菩萨殿多臂观音北壁悬塑、大雄宝殿外观；C08/C09/C06/C10核心观察点获实看印证，黑琉璃眼珠/臂数/尊数确认不可辨；新观察：多处造像前有护栏（C01'凑近看'措辞建议酌改，本单元未改正文）、弥勒右侧胁侍文官装束（身份留待图录）；官方出版图录未系统检索列后续线索",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260922-v05.md",
+          "sha256": "7fb64e18e54ef5f02f2fc77386875103783e6fc536a3a6ae01f0609c979b91e4"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "Wikimedia Commons API + Category:Shuanglin Temple (Pingyao) 15 files（查询下载2026-09-22，© Patrick20242023, CC BY-SA 4.0）",
+          "sha256": null
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates-ledger-shuanglin-20260922-v01.md",
+          "sha256": "0bf5a1d544afdd7d6657956a5d145ad7f8eab7aee3769e4f1232cb288af38fc1"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates/（img-*.jpg×15＋imageinfo.json）",
+          "sha256": "各文件sha256：img-千佛殿东壁左侧 6b8724ba｜img-韦陀 8a95c3ae｜img-自在观音正面 8634373e｜img-大雄宝殿 435ce8ef｜img-弥勒右侧塑像 a3db6821｜img-弥勒菩萨 982c9099｜img-当心间右侧金刚 7875c847｜img-当心间左侧金刚 be7d0248｜img-最右侧金刚 f8bb7774｜img-最左侧金刚 64224202｜img-二十六臂观音特写 05a868c6｜img-菩萨殿北壁左侧 0819ffb0｜img-释迦殿左胁侍特写 ef4d621e｜img-背面观音正面 b86e6404｜img-释迦摩尼正面 64ce6dc5｜imageinfo.json f0afd565",
+          "note": "1024px缩略图存档（原图URL见imageinfo.json）；13张已实看，最右侧/当心间右侧金刚2张未看"
+        }
+      ]
+    },
+    {
+      "unit": "research-packet-v03",
+      "description": "学术与官方图录补源检索第一轮（对应OF3/OF4与图版台账§四线索）：新增来源SL20-SL26。核心增量：①文物出版社2009《双林寺彩塑佛像》豆瓣书目页已开（目录/简介/原文摘录）——'天王殿八大菩萨'获导游词语系之外正式出版物独立支持，'帝释梵天'降为自媒体异说；赵昌本《双林寺纪事》摘录支持'宋碑载北齐武平重修、景泰弘治重建、现存建筑为明清'；②SL22省文物局彩塑艺术馆页已开（三进院落十一座堂、二千余尊木胎泥塑、一万五千余平方米）；③图录书目五部（2009文物社/2003与1998天津人美/1984文物社/2024浙摄杨平主编）+学术论文群六篇确认存在（全文未获）；④冲突区扩记：SL23摘要'完好566尊'与SL1'完好1500余'冲突；⑤SL18采购公告候选URL定位但403未开。第二轮定向补查（罗汉分组/《画塑记》/柱础90cm/娘娘殿正德/省文物局2026-07页）网络全阻无突破，维持留白。正文未改，影响清单见research-v03 §三（建议与图版台账§五(b)合并为v06，待父代理）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260922-v02.md",
+          "sha256": "45a9da5376bd657e239b216024617f8c4d7eabea1909060a39ecc92620c2a15d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "49887a90a03cdaffa0a5aaf09d40db7e16aff6f75247094478720a3245cf8bf8",
+          "note": "v02输入hash；本单元输出为v03"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+        },
+        {
+          "path": "豆瓣书目页ISBN 9787501025152与9787530519615、山西省文物局彩塑艺术馆页、晋中市博物馆页（SL3复核）（2026-09-22实际打开）",
+          "sha256": null
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260922-v03.md",
+          "sha256": "eac0d8eee5c5932646fe821b42ced12784950f821c5253470d885477e1844ff6"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "aaaf1b2fcf915301cc5fe1abfdf6b48355c3b823a49115bb3e9fb66a5db12c60",
+          "note": "v03：新增SL20-SL26，sourcesUnavailable扩2条并改写2条、SL18补记候选URL"
+        }
+      ]
+    },
+    {
+      "unit": "plates-ledger-v02",
+      "description": "（补登）图版台账增量v02：Commons全目275件API实查存档，第二批13件下载连同v01未看2件共15张全部实看；新增PL-14~PL-28；拍摄限制告示/护栏跨条目观察；本单元当时只建台账不改正文。交付后未入checkpoint，本轮回补登记（父代理0924复审、text-eval 20261006均实际读取过此版）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates-ledger-shuanglin-20260922-v01.md",
+          "sha256": "0bf5a1d544afdd7d6657956a5d145ad7f8eab7aee3769e4f1232cb288af38fc1"
+        },
+        {
+          "path": "Wikimedia Commons Category API + 13 files（查询下载2026-09-22，© Patrick20242023, CC BY-SA 4.0）",
+          "sha256": null
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates-ledger-shuanglin-20260922-v02.md",
+          "sha256": "a1c3feef00030942fe02237eff01d7307853a6ee0b411e9f6826f538c8909c3a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates/imageinfo-20260922-batch2.json",
+          "sha256": "495d22c91a26997ba5caa46d20aac27382070c59bf5f1ff82ba3e95f4d0347b7"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates/（第二批img-*.jpg×13）",
+          "sha256": "各文件sha256前12见 tools/plates-meta-verify-20261008.txt"
+        }
+      ],
+      "note": "补登：文件实际创建于2026-09-22 21:26"
+    },
+    {
+      "unit": "plates-ledger-v03",
+      "description": "处置父代理parent-review-20260924-v01（SL-PH001-007）与text-eval F014/F015：重看13张所指照片并逐条改写（旧句/改句/文件名/受影响章节对照表）；PL-01/02/14/15/27金刚实为坐姿、手在低处握竖立兵器、缠帛非铠甲；PL-21天王右手高举单手持兵左手在膝；PL-26/09韦驮删'双手拄杵'；PL-08/25删'重心'力学印证升级；PL-20中央人物改坐姿；PL-24撤'骑兽观音'定名只记可见特征；PL-16章号C04→C03、PL-18标正文无独立章；'约一米'距离全删；28/28授权元数据复核（全部Patrick20242023/CC BY-SA 4.0，拍摄登记日期多为2024-04-04）；正文v05检索确认无复用错误描述",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260924-v01.md",
+          "sha256": "f7e4c8b94a04217677522fb3251a99df58223329de7c27b2eb4274d52b460ef0"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/shuanglin-temple/shuanglin-temple-evaluation-20261006-v01.md",
+          "sha256": "56ca888dfc3fa6edcb1ece32a10887d3d0a11ffc5c335d5ca03243287cf5835b",
+          "note": "跨通道评估意见（只读引用）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates-ledger-shuanglin-20260922-v02.md",
+          "sha256": "a1c3feef00030942fe02237eff01d7307853a6ee0b411e9f6826f538c8909c3a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates/img-*.jpg×13（本轮重看）",
+          "sha256": null
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates-ledger-shuanglin-20261008-v03.md",
+          "sha256": "011f2e4f1a6f0d270ffa1fb227332949b2f31b748c85b52dfc8de7487767a00d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/verify-plates-meta-20261008.py",
+          "sha256": "773450cc6f7529570a68ea8c034176756ef0a0b92ba1d483bba1954823d607b0"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/plates-meta-verify-20261008.txt",
+          "sha256": "1f190e3db9aa5459c36481f58acefb4f56bebb27e71d2aeb6465e4ec8d6d8c48"
+        }
+      ]
+    },
+    {
+      "unit": "manuscript-v07",
+      "description": "全稿v07主审与独立评估处置版：F001/SL-P009删C07来源比对审稿句（同段加SL20佐证）；F002/SL-P007残留删C09'全国韦驮之冠'排名及辩护整句（留台账CL-C09-4备查）；F003/SL-P009删C10工作日志句；F004/SL-P009删C13 UNESCO否定辩护句（归属句保留）；F005/SL-P010 C08改对象辨认式并给替代分支（'如果今天她没被遮住/能看到的话/等看到她的时候'）；F006/SL-P010 C09'还站在千佛殿'改'也在千佛殿'不承接已进入假设；F007/SL-P011 C11柱础收窄为'柱子很粗'删体量推断桥；F008/SL-P011小力士恢复'像是用背扛着'观感口径；F009/0923末段C13收束枚举改'今天能看到哪几处，以现场开放为准'；F010逐章标称按成文取整规则重标（C13改约2.5分钟，其余13章旧标称恰好合规不改）；F011台账CL-C01-3来源更正SL8→SL4/SL13；F013 C02'南墙'改对象辨认优先；research-v03 §三执行：C02八大菩萨SL20出版物佐证、C12台账补记SL3/SL20异称；SL-P012处置：v06标v05副本/别名。生成方式：tools/make-v07.py从v05做29条带断言替换；字数复算tools/count-chapter-chars.py（口径与text-eval对齐）；终稿345行已全文通读验证；正文禁用词（高举/持剑/立像/骑兽/约一米/铠甲/双手拄/全身甲胄/全国韦驮之冠）检索仅台账与修订记录引述命中、口播正文零命中",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260922-v05.md",
+          "sha256": "7fb64e18e54ef5f02f2fc77386875103783e6fc536a3a6ae01f0609c979b91e4"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v01.md",
+          "sha256": "d832357771a42698a8a020e3dba7d2e01e84a7b466f3a075fbf862bf54b30c6d"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260924-v01.md",
+          "sha256": "f7e4c8b94a04217677522fb3251a99df58223329de7c27b2eb4274d52b460ef0"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/shuanglin-temple/shuanglin-temple-evaluation-20261006-v01.md",
+          "sha256": "56ca888dfc3fa6edcb1ece32a10887d3d0a11ffc5c335d5ca03243287cf5835b",
+          "note": "跨通道评估意见（只读引用）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/research-shuanglin-20260922-v03.md",
+          "sha256": "eac0d8eee5c5932646fe821b42ced12784950f821c5253470d885477e1844ff6"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates-ledger-shuanglin-20261008-v03.md",
+          "sha256": "011f2e4f1a6f0d270ffa1fb227332949b2f31b748c85b52dfc8de7487767a00d"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20261008-v07.md",
+          "sha256": "e75a851e9282e9e1e7c4e4ecd0cdd6511bf07df0a97dfbfce46da568a207bc6d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/make-v07.py",
+          "sha256": "cbf34c7560de1b64e0f801eea047f6d4bf791af51a4662762d93e587d7d6553c",
+          "note": "生成脚本：29条替换规则每条断言恰好命中1次"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/count-chapter-chars.py",
+          "sha256": "c77cc5f1cde0f2bddada0113476e32ae2d5076adf522d08ec614cd50cc4d2eca",
+          "note": "逐章字数复算工具，口径=去空白去[SL#]含标点不含标题"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/bing-xiushan-20261008.txt",
+          "sha256": "30f66623648876bf3d5b14d3834916e5078cc2e90c61284b528cd9f4e88dd509",
+          "note": "修缮动态时效复核证据：2026-10-08两次Bing检索均被'双林股份'无关结果淹没，未获更新；沿用SL16-18公告口径，查阅日期仍记2026-09-22"
+        }
+      ],
+      "review_status": "fixed_pending_review：待独立evaluator复审（按finding ID定点）与父代理阶段审核"
+    },
+    {
+      "unit": "outline-v02",
+      "description": "大纲升v02对齐正稿v07（text-eval F012）：依据升sources.json v03（SL1-SL26）与规则v15；时长口径改'÷250字/分钟四舍五入0.5分钟、合计约26分钟'；C10/C12已由SL13/SL19升级为有实质内容短章（待核清单第3条勾销）；C13核心问题改'彩塑怎么做出来、怎么看'；C09核心问题删'凭什么称全国之冠'（排名已不口播）；待核清单第7/8条勾销（步数已删、图版台账已建v03）；新增口径11（半封闭前提自洽）与12（图版口径）；新增千佛殿修缮动态与2026-10-08复核未获更新记录；v01保留备查",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/outline-shuanglin-20260917-v01.md",
+          "sha256": "8de7c480afaf2780e6a5c7441adf70ecf69f5c083e86409dd72a7049c475a684"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20261008-v07.md",
+          "sha256": "e75a851e9282e9e1e7c4e4ecd0cdd6511bf07df0a97dfbfce46da568a207bc6d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "aaaf1b2fcf915301cc5fe1abfdf6b48355c3b823a49115bb3e9fb66a5db12c60"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/outline-shuanglin-20261008-v02.md",
+          "sha256": "120adc4115e4104f7de5751dec2f6bbc2aa5ac679012a0a3b56e7088f5b00e07"
+        }
+      ],
+      "review_status": "fixed_pending_review：随v07一并待父代理审定"
+    },
+    {
+      "unit": "map-render-v03",
+      "description": "处置父代理0923-v02 SL-M001/002/003：map.html整体重写（cdad0cbd→787449ca）——总览固定视窗寺院居中、补周边道路网与双林寺路名；S1-S5移出地理画布入独立'章节顺序示意（非地理位置·不按比例）'面板，地理画布只留OSM实测要素；图例改底部独立横带；删'位置见底图数据'/'当前选中站点（示例）'制作说明与静态蓝圈样例；寺内殿宇无公开测绘坐标按主审条款明示未绘、明确交付未完成不虚构；四态截图-v03重出逐张目检通过（375overview标签区局部放大复核）；VE-SL-01/02/04维持落实、VE-SL-03维持open；route_unverified与小程序未验证声明不变",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v02.md",
+          "sha256": "9a6c8048165fae3319ecfc09f9a005ecbb50101500888da178fdef48ea6d2f00",
+          "note": "本轮实际重读，hash未变；触发本单元"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20260922-v02.md",
+          "sha256": "d493a7288c86cfd909de85a629fef47248110eb18f33ea861f4d012063726f6e"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-20260921-v01.md",
+          "sha256": "b34894bc8186ea9e6a88243a284d43e335d841c3b947a4f405fb6430166207c3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20261008-v03.md",
+          "sha256": "d3b3217b66ad622cef429f9f32db75f2d533287715446de95ae58dd12baed074"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/map.html",
+          "sha256": "787449ca0ed5a9decd6eb5bb13cb84982063d3a677d670f5dde9bcdea8948d14",
+          "note": "整体重写；v02 hash cdad0cbded815b…对应修改前版本"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-overview-v03.png",
+          "sha256": "b686424aa53bfe76123036945924e02e9abb3c60a3f223741ebbbbbe3dcb5c01"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-temple-v03.png",
+          "sha256": "873cd782e93c7dce453ad63c43d6f34aa1a1cdaca4d6f66e760370a626e84a90"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-overview-v03.png",
+          "sha256": "7542aa3033eafdb4e317567ad1b07115f355834b2626489b1c969083c13377fd"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-temple-v03.png",
+          "sha256": "9695a2e287e994b289a721f1329ff850ef46caffa34cfc7f05a7dc8ae34f0629"
+        }
+      ],
+      "review_status": "fixed_pending_review：SL-M001/002/003待visual-eval按新hash复评与父代理审定"
+    },
+    {
+      "unit": "map-data-recheck-v01",
+      "description": "VE-SL-03证据单元：本环境重试Overpass——GET(默认头) 406与visual-eval环境现象一致，POST+显式User-Agent即200（406为方法/请求头问题非网络阻断）；way337531647寺域几何与大门/停车场/公交站三节点获独立重查，与9/22存档逐字段IDENTICAL（osm_base 2026-10-08T03:54:34Z）；道路网bbox重查：存档34条highway way无缺失/无几何/无标签变化，bbox内另9条不在存档的way全部位于成图视窗之外且两查询范围未必一致、不断言OSM新增（osm_base 2026-10-08T03:55:39Z）；成图数据无变化，osm-data.js/map.html/四图无重出必要；VE-SL-03关闭权在visual-eval复评与父代理，本单元只供证据",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20260922-v03.md",
+          "sha256": "9b6577caed53144069cfd6a2dd945438eb80a2a2dfa0f9397eb4b5491fb6e33f",
+          "note": "跨通道评估意见（只读引用）；VE-SL-03 open触发本单元"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/osm-base-20260922.json",
+          "sha256": "c82c5b686e83476fbc698a46fb6c1e32695563f9492a0cf355854f1b3fd990f5"
+        },
+        {
+          "path": "OpenStreetMap Overpass API POST重查（2026-10-08，osm_base 03:54:34Z与03:55:39Z，© OpenStreetMap contributors, ODbL 1.0）",
+          "sha256": null
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-recheck-20261008-v01.md",
+          "sha256": "36b20472e83df05862a9de428308f5dd8d35468749838f2355626422ffa52a57"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/overpass-recheck-20261008.json",
+          "sha256": "69a8b28e95103ff23d414ecfac4db5858b77af5728ce2dc0441f723dd246fa72"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/overpass-roads-20261008.json",
+          "sha256": "97bff45c4bf5089a3800077c7f3525b3f48b7e974002e1bc6c0381a9ca5e5081"
+        }
+      ],
+      "review_status": "证据已交付：VE-SL-03待visual-eval按本单元hash复评、父代理审定"
+    },
+    {
+      "unit": "integrity-audit-v01",
+      "description": "待审期间托管性完整性审计：对checkpoint completed_units全部登记输出重新计算sha256并与登记值比对——43个全hash输出全部OK、0缺失、0不匹配；4处差异均为同一文件跨单元升版的合理superseded（sources.json v01/v02登记值、map.html v01/v02登记值，现行hash与后续单元登记一致）；plates-ledger-v01登记的16个短hash（15 jpg＋imageinfo.json，8位前缀）按内容前缀集合比对16/16各命中唯一文件（文件名缩写为检索标签不作映射依据）；2个SKIPPED为目录模式与外部API条目。结论：全部交付物在位且与登记一致，可供父代理审定",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/checkpoint.json",
+          "sha256": null,
+          "note": "审计基准为checkpoint completed_units登记值本身（本文件持续更新，不固定hash）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/tools/integrity-check-20261008.txt",
+          "sha256": "f0ae3e1575e54ab0290d1d0077d4edaa29f7f8d21d3af25495db917794fb0a08"
+        }
+      ],
+      "review_status": "托管性自检通过（非内容评估，不打分）；供父代理审定参考"
+    }
+  ],
+  "next_action": "本通道全部已知可做单元已完成：v07全稿/outline-v02/plates-ledger-v03/map-render-v03/map-data-recheck-v01均fixed_pending_review。进入waiting_inputs等待复审；收到新父代理意见或eval新finding（新hash）后按finding ID定点处置，不为持续运行编造研究或重复评估。",
+  "waiting_inputs": [
+    "父代理审定：全稿v07（e75a851e）、outline-v02（120adc41）、plates-ledger-v03（011f2e4f）、map-render-v03（d3b3217b）、map-data-recheck-v01（36b20472），均fixed_pending_review，本通道不自称验收",
+    "text-eval复审：按新hash e75a851e复核F001-F013处置、011f2e4f复核F014/F015处置",
+    "visual-eval复评已到：20261008-v04（ae3af4a9）确认SL-M001/002/003处置与VE-SL-03证据、建议fixed_pending_parent、无新增finding；地图域转待父代理一并定夺（含SL-M001'足够辨认现场'充分性）",
+    "外部依赖（非本通道可做）：寺内殿宇测绘坐标无公开数据；小程序真实容器验证属接入阶段；现行票价/开放时间无2025-2026官方明文"
+  ],
+  "rules_read": [
+    {
+      "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+      "note": "本轮hash未变"
+    },
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+      "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023",
+      "note": "当前最新（全文经prompt文件与本地文件核对）"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+      "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746",
+      "note": "当前最新"
+    }
+  ],
+  "parent_review_read": {
+    "shuanglin-temple": [
+      {
+        "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v01.md",
+        "sha256": "bfbb07f9222413f19cce5dc4172687b21d29323c208aa7c5e05cc0eb59cdbfae",
+        "status": "SL-P001/P002/P003/P004全部处置完毕（v01-v04）"
+      },
+      {
+        "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v02.md",
+        "sha256": "aebdbed011be6c2d38c4feb6e3af536f1bfbe5a66f06c0e7dd06638b34c11dbc",
+        "status": "SL-P005/P006/P007/P008全部处置完毕（v02-v04）；P007残留随v07再处置"
+      },
+      {
+        "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v01.md",
+        "sha256": "d832357771a42698a8a020e3dba7d2e01e84a7b466f3a075fbf862bf54b30c6d",
+        "status": "SL-P009/010/011/012+C13收束全部随v07处置完毕，fixed_pending_review待父代理复核"
+      },
+      {
+        "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v02.md",
+        "sha256": "9a6c8048165fae3319ecfc09f9a005ecbb50101500888da178fdef48ea6d2f00",
+        "status": "SL-M001/002/003已随map-render-v03处置完毕（本轮重读hash未变），fixed_pending_review待visual-eval复评与父代理复核"
+      },
+      {
+        "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260924-v01.md",
+        "sha256": "f7e4c8b94a04217677522fb3251a99df58223329de7c27b2eb4274d52b460ef0",
+        "status": "SL-PH001-007已随plates-ledger-v03处置完毕，fixed_pending_review待父代理复核"
+      }
+    ],
+    "cross_lane_eval_read": [
+      {
+        "path": "data-expansion/parallel-20260917/text-eval/shuanglin-temple/shuanglin-temple-evaluation-20261006-v01.md",
+        "sha256": "56ca888dfc3fa6edcb1ece32a10887d3d0a11ffc5c335d5ca03243287cf5835b",
+        "status": "F001-F013随v07处置完毕（F014/F015随plates-ledger-v03）；fixed_pending_review待复审"
+      },
+      {
+        "path": "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20260922-v03.md",
+        "sha256": "9b6577caed53144069cfd6a2dd945438eb80a2a2dfa0f9397eb4b5491fb6e33f",
+        "status": "已读：VE-SL-04 fixed_pending_parent；VE-SL-03独立重查证据已随map-data-recheck-v01补交，仍待复评关闭"
+      },
+      {
+        "path": "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20261008-v04.md",
+        "sha256": "ae3af4a927b0ce29e72995c44eabca83033270d5c6db8d93f123dc09b9b05eff",
+        "status": "第十一轮新反馈已处置（实读全文并核对hash绑定）：SL-M001/002/003处置经源码+四态截图两层独立核实、建议fixed_pending_parent；VE-SL-03证据经其环境复现与比对确认、建议fixed_pending_parent；VE-SL-01/02/04维持；无新增finding；route_unverified与250px真实容器未验证维持。关闭权在父代理，本通道不自称验收"
+      }
+    ],
+    "note": "其他地点parent-review属对应专线，不抢占本通道"
+  },
+  "open_findings": [
+    "OF1 彩塑总数口径：C00保守级+C13省文物局2052/完好1500余归属表述——待父代理确认",
+    "OF2 殿名异称方案已执行（C04武圣殿/伽蓝殿、C12佛母殿/娘娘殿），待审",
+    "OF3 SL8单一来源断言：'八大菩萨'已获正式出版物独立支持（SL20）；多条已获SL13同语系第二来源；仍单源：柱础90cm、罗汉分组、《画塑记》对照、清初彩妆、礼佛图细节、三身佛像名/接引佛/小力士；学术论文全文未获",
+    "OF4 C10千手观音臂数与悬塑年代、C12娘娘殿'明正德年间'、千佛殿悬塑分组细节、唐槐与明钟断代物证：定向检索无突破，维持留白；'宋碑载北齐武平重修'已多源",
+    "OF5 现行票价/开放时间：无2025-2026官方明文；C00不播固定值；修缮动态查阅2026-09-22，2026-10-08复核未获更新（两次检索均被无关结果淹没），沿用SL16-18公告口径",
+    "OF6 弃用项均已避开：'UNESCO真正独一无二珍宝'/'北魏早期'/'元代建筑'/'四进院落'/'怒斩华雄'/韦驮盔甲细节/'真人骨骼肉身泥塑'",
+    "OF7 现场动线/开放范围/拍摄限制/出口与返程交通未核实：正文未写精确行走指令；图版告示（2024时点）不证明当前",
+    "OF8 图版台账v03（011f2e4f）为当前有效版：SL-PH001-007已处置fixed_pending_review；正文仍未使用'图版上更容易看清'类表述，是否引入待父代理决定；C01'凑近看'/C05'再走近'护栏相容措辞维持待决（text-eval认为可接受）",
+    "OF9 全稿v07（e75a851e）已交付：F001-F013与SL-P007残留/009/010/011/012全部处置；待text-eval复审与父代理审定；v06文件（与v05同hash 7fb64e18）为副本/别名，非交付版本",
+    "OF10 地图：SL-M001/002/003已随map-render-v03（d3b3217b）处置完毕；visual-eval v04（ae3af4a9）在源码与四态截图两层独立核实、建议fixed_pending_parent（'足够辨认现场'充分性定夺权在父代理）；寺内殿级坐标仍无数据，按主审条款明示未绘、布局交付明确未完成；小程序真实容器未验证",
+    "OF11 VE-SL-01/02/04维持fixed_pending_parent；VE-SL-03：独立重查证据（map-data-recheck-v01，36b20472）经visual-eval v04环境复现406/POST-200与存档比对确认，建议fixed_pending_parent；全部待父代理关闭",
+    "OF12 千佛殿2026-07-12起分段半封闭修缮（工期至2028-08-31）已入C00与C08/C09章首；现场可见范围未核",
+    "OF13 时长口径：v07逐章标称已按成文取整规则（÷250字/分钟、四舍五入0.5分钟）重标，复算工具与text-eval口径一致（合计6557字≈26.2分钟，C13改约2.5分钟，其余13章旧标称合规未动）",
+    "OF14 SL20目录'天王殿渡海观音'与SL13/PL-07'释迦殿背壁渡海观音'两处表述未裁断；PL-20/PL-24不足以定；待图录正文",
+    "OF15 已处置：v06（7fb64e18）标为v05副本/别名不算新内容；真实修订已落v07新文件（e75a851e）；本条随v07交付关闭，待父代理确认",
+    "OF16 text-eval 20261006-v01（56ca888d）：F001-F013已随v07处置、F014/F015已随plates-ledger-v03处置；台账CL-C01-3来源映射已更正；全部fixed_pending_review",
+    "OF17 v07末行'下一步'仍引用map-render v01/v02并称SL-M001–003待处置——该指针已过时（map-render-v03 d3b3217b已处置）。仅非播读制作备注，不为单句更新制造v08新hash（会打断text-eval按e75a851e的复审绑定）；登记备办：下一次因实质反馈修订全稿时一并更新该指针"
+  ],
+  "notes": "本轮（2026-10-09 第八轮）第二十八轮：重读任务说明全文（727行）与调度政策v02/v03全文；复算7个关键文件sha256全部与登记一致（父代理20260924-v01 f7e4c8b9、text-eval 20261006-v01 56ca888d、visual-eval 20261008-v04 ae3af4a9、guidance-v15 2d4b8ec7、evaluator-v15 ba0aac90、policy f77b3f78、待审全稿v07 e75a851e）；三个反馈目录合计10个md文件无新增、editorial最新仍v15（narration文件共30个），本通道成果目录无静默变化（最新mtime仍2026-10-08）。无可做新单元：全部20个交付单元fixed_pending_review，输入hash未变禁止重复评估；修缮时效10-08已两次检索复核无更新，不制造无变化新版（v07待审hash绑定text-eval复审，OF17备办不变）；图录正文/现场核验/小程序容器/官方票价均属外部依赖。维持waiting_inputs等待复审。其他通道目录、旧longrun、共享源码均未改动。第二十一至二十七轮（2026-10-09稍早）：同样核查无新反馈，状态已记waiting_inputs。"
+}

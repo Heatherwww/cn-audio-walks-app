@@ -1,0 +1,1121 @@
+{
+  "checkVersion": "20260916-v02 (P019 rewrite: real canvas, all pairs, all selection states)",
+  "pageCanvasRule": "miniprogram/miniprogram/pages/route/index.js: cssH = clamp(cssW * geoFitAspect, 230, 250); fit scale = min(cssW/winW, cssH/winH); marker symbols are screen-constant CSS px (R_STOP=12, R_INTRO=9, R_SEL=13, R_RING=16.5) with all-pairs spread relaxation (outerA+outerB+6px, <=240 iterations)",
+  "supersedes": "map-geometry-check-20260915.json (wrongly assumed canvas grows to fitted height 319.6/332.4px; adjacent pairs only)",
+  "geoFit": {
+    "minX": 98.7,
+    "minY": 15,
+    "maxX": 861.3,
+    "maxY": 665
+  },
+  "contentWidthUnits": 762.6,
+  "contentHeightUnits": 650,
+  "zoomStateNote": "marker sizes and the separation guarantee are screen-px constant at any mapView zoom (page design), so default-zoom margins bound all zoom levels; a rendered zoom state is checked separately in map-render-check-20260916.json",
+  "viewports": {
+    "375": {
+      "canvasCssPx": {
+        "width": 375,
+        "height": 250,
+        "heightRule": "clamp(vw*aspect,230,250) per route page"
+      },
+      "scalePxPerUnit": 0.3846,
+      "fittedContentPx": {
+        "width": 293.3,
+        "height": 250
+      },
+      "horizontalPadPx": 40.8,
+      "allPairsPreSpreadPx": {
+        "intro-s1": 20.2,
+        "intro-s2": 69.8,
+        "intro-s3": 50.5,
+        "intro-s4": 126.3,
+        "intro-s5": 160.7,
+        "s1-s2": 49.6,
+        "s1-s3": 33.8,
+        "s1-s4": 146.4,
+        "s1-s5": 169.4,
+        "s2-s3": 33.7,
+        "s2-s4": 195.8,
+        "s2-s5": 197.5,
+        "s3-s4": 174.6,
+        "s3-s5": 164.1,
+        "s4-s5": 176.7
+      },
+      "states": {
+        "default": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 51.4,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 41.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 69.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 46.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s1": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 54,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 31.5,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 62.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 52.8,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 134.5,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 178.8,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 60.7,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 34.6,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 139.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 151.2,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s2": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 53,
+          "displaced": [
+            "intro",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 37.1,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 31.5,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 32.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 160.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 166.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 51.8,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 68.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 123.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 157.3,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 49.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 169.7,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 191.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 170.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s3": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 32.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 52.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 64.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 34.5,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 177.3,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 190,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 193.4,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 172.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s4": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 51.4,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 41.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 69.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 46.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 34.5
+            }
+          ]
+        },
+        "selected_s5": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 51.4,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 41.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 69.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 46.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 34.5
+            }
+          ]
+        }
+      }
+    },
+    "390": {
+      "canvasCssPx": {
+        "width": 390,
+        "height": 250,
+        "heightRule": "clamp(vw*aspect,230,250) per route page"
+      },
+      "scalePxPerUnit": 0.3846,
+      "fittedContentPx": {
+        "width": 293.3,
+        "height": 250
+      },
+      "horizontalPadPx": 48.3,
+      "allPairsPreSpreadPx": {
+        "intro-s1": 20.2,
+        "intro-s2": 69.8,
+        "intro-s3": 50.5,
+        "intro-s4": 126.3,
+        "intro-s5": 160.7,
+        "s1-s2": 49.6,
+        "s1-s3": 33.8,
+        "s1-s4": 146.4,
+        "s1-s5": 169.4,
+        "s2-s3": 33.7,
+        "s2-s4": 195.8,
+        "s2-s5": 197.5,
+        "s3-s4": 174.6,
+        "s3-s5": 164.1,
+        "s4-s5": 176.7
+      },
+      "states": {
+        "default": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 51.4,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 41.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 69.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 46.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s1": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 54,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 31.5,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 62.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 52.8,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 134.5,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 178.8,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 60.7,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 34.6,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 139.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 151.2,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s2": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 53,
+          "displaced": [
+            "intro",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 37.1,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 31.5,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 32.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 160.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 166.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 51.8,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 68.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 123.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 157.3,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 49.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 169.7,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 191.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 170.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s3": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 32.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 52.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 64.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 34.5,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 177.3,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 190,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 193.4,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 172.9,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s4": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 51.4,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 41.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 69.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 46.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 34.5
+            }
+          ]
+        },
+        "selected_s5": {
+          "baseScalePxPerUnit": 0.3846,
+          "iterations": 44,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s2",
+              "distPx": 51.4,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 41.6,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s4",
+              "distPx": 144.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 177.7,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "s1-s2",
+              "distPx": 69.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 46.1,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s4",
+              "distPx": 128.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 152,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s2-s3",
+              "distPx": 33.7,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s4",
+              "distPx": 195.8,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s2-s5",
+              "distPx": 197.5,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s4",
+              "distPx": 174.6,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 164.1,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s4-s5",
+              "distPx": 176.7,
+              "requiredPx": 34.5
+            }
+          ]
+        }
+      }
+    }
+  },
+  "worstCaseMinMarginPx": 0
+}

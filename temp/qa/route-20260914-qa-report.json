@@ -1,0 +1,102 @@
+{
+  "asserts": [
+    {
+      "name": "20260914-375x812 harness clean (collapsed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-375x812 harness clean (open)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-375x812 transcript visible",
+      "pass": true,
+      "detail": "height=7252px, lines=9"
+    },
+    {
+      "name": "20260914-375x812 transcript extends below fold",
+      "pass": true,
+      "detail": "bottom=8343 vs viewport=812"
+    },
+    {
+      "name": "20260914-375x812 chapter rows >=44px",
+      "pass": true,
+      "detail": "min=44px over 9 rows"
+    },
+    {
+      "name": "20260914-375x812 no editorial ids in titles",
+      "pass": true
+    },
+    {
+      "name": "20260914-375x812 active chapter set",
+      "pass": true,
+      "detail": "跨过洞口以后"
+    },
+    {
+      "name": "20260914-375x812 settings panel open",
+      "pass": true
+    },
+    {
+      "name": "20260914-375x812 error state shown",
+      "pass": true
+    },
+    {
+      "name": "20260914-390x844 harness clean (collapsed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-390x844 harness clean (open)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-390x844 transcript visible",
+      "pass": true,
+      "detail": "height=6991px, lines=9"
+    },
+    {
+      "name": "20260914-390x844 transcript extends below fold",
+      "pass": true,
+      "detail": "bottom=8082 vs viewport=844"
+    },
+    {
+      "name": "20260914-390x844 chapter rows >=44px",
+      "pass": true,
+      "detail": "min=44px over 9 rows"
+    },
+    {
+      "name": "20260914-390x844 no editorial ids in titles",
+      "pass": true
+    },
+    {
+      "name": "20260914-390x844 active chapter set",
+      "pass": true,
+      "detail": "跨过洞口以后"
+    },
+    {
+      "name": "20260914-390x844 settings panel open",
+      "pass": true
+    },
+    {
+      "name": "20260914-390x844 error state shown",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "route-20260914-375x812-collapsed.png",
+    "route-20260914-375x812-open-full.png",
+    "route-20260914-375x812-open-scrolled.png",
+    "route-20260914-375x812-settings.png",
+    "route-20260914-375x812-error.png",
+    "route-20260914-375x812-active-chapter.png",
+    "route-20260914-390x844-collapsed.png",
+    "route-20260914-390x844-open-full.png",
+    "route-20260914-390x844-open-scrolled.png",
+    "route-20260914-390x844-settings.png",
+    "route-20260914-390x844-error.png",
+    "route-20260914-390x844-active-chapter.png"
+  ]
+}

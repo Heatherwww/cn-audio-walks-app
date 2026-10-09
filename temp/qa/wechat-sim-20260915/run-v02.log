@@ -1,0 +1,56 @@
+PASS systemInfo(devtools simulator) :: platform=devtools model=iPhone 12/13 (Pro) dpr=3 SDK=3.8.0
+PASS reLaunch route=yungang :: path=pages/route/index query={"route":"yungang"} 
+PASS detail ready (loopback 8777) :: detailStatus=ready
+PASS route data :: id=yungang stops=6
+PASS geoFit map active :: mapGeoFit=true
+PASS canvas dpr bitmap :: {"cssW":390.3999938964844,"cssH":230,"bmpW":1171,"bmpH":690,"pageDpr":3,"winDpr":3,"pageCssW":390.3999938964844,"pageCssH":230}
+PASS canvas css width > 0 :: cssW=390.3999938964844
+FAIL screenshot 01-initial-zoom1 :: timeout waiting for automator response
+PASS rings sel2 @zoom1 gap>=5.9px(design 6) :: worstGap=6.00px pair=d2-d4 mv={"scale":1,"ox":0,"oy":0}
+PASS rings sel3 @zoom1 gap>=5.9px(design 6) :: worstGap=6.00px pair=d2-d4 mv={"scale":1,"ox":0,"oy":0}
+PASS rings sel4 @zoom1 gap>=5.9px(design 6) :: worstGap=6.00px pair=d0-d1 mv={"scale":1,"ox":0,"oy":0}
+PASS pinch zoom-in works :: scale=4.00 mapZoomed=true
+PASS pan after zoom moves viewport :: ox=-60.0 oy=-30.0
+PASS rings sel2 @zoom3 gap>=5.9px(design 6) :: worstGap=6.00px pair=d2-d3 mv={"scale":3,"ox":-347.48184887210255,"oy":-142.97872100729023}
+FAIL screenshot 02-zoom3-sel2 :: timeout waiting for automator response
+PASS rings sel3 @zoom3 gap>=5.9px(design 6) :: worstGap=6.00px pair=d2-d3 mv={"scale":3,"ox":-347.48184887210255,"oy":-142.97872100729023}
+FAIL screenshot 02-zoom3-sel3 :: timeout waiting for automator response
+PASS rings sel4 @zoom3 gap>=5.9px(design 6) :: worstGap=6.01px pair=d2-d3 mv={"scale":3,"ox":-347.48184887210255,"oy":-142.97872100729023}
+PASS screenshot 02-zoom3-sel4 :: 
+PASS reset button visible when zoomed :: found
+PASS reset restores zoom1 :: scale=1 mapZoomed=false
+PASS tap stop-2 disc selects+plays :: at={"x":192.25029309485043,"y":72.45324548594743} → stopIndex=1 playing=true src=http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-02.mp3
+PASS audio src is loopback (devtools) :: http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-02.mp3
+PASS stop-2 audio canplay (simulator loopback) :: http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-02.mp3
+PASS stop-2 playback ticking :: currentTime=2.9 progressSec=2
+PASS tap stop-4 disc selects+plays :: stopIndex=3 src=http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3
+PASS stop1 chapter[1] seek+highlight :: ch[1] expect=87s active=87 t=88.0 playing=true OK
+PASS stop1 chapter[2] seek+highlight :: ch[2] expect=165.888s active=165.888 t=166.9 playing=true OK
+PASS screenshot 05-chapters-stop1 :: 
+PASS stop3 chapter[1] seek+highlight :: ch[1] expect=70.704s active=70.704 t=71.7 playing=true OK
+PASS stop3 chapter[3] seek+highlight :: ch[3] expect=307.56s active=307.56 t=308.6 playing=true OK
+PASS stop3 chapter[5] seek+highlight :: ch[5] expect=491.616s active=491.616 t=492.8 playing=true OK
+PASS stop6 chapter[1] seek+highlight :: ch[1] expect=132.864s active=132.864 t=133.9 playing=true OK
+PASS stop6 chapter[2] seek+highlight :: ch[2] expect=228.552s active=228.552 t=229.6 playing=true OK
+PASS intro marker exists on geo map :: {"x":289.38057042658716,"y":94.06683765265501}
+PASS intro independent select+play :: {"introSelected":true,"mode":"intro","src":"http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/intro.mp3","stopIndex":2}
+PASS intro audio canplay :: 
+FAIL screenshot 06-intro-playing :: timeout waiting for automator response
+PASS intro transcript opens :: transcriptOpen=true el=true
+PASS intro transcript collapses :: 
+PASS skip-to-first-stop leaves intro :: {"introSelected":false,"stopIndex":0}
+PASS stop transcript opens with content :: open=true h=332
+FAIL screenshot 07-transcript-open :: timeout waiting for automator response
+PASS stop transcript collapses :: 
+PASS player dock fixed :: position=fixed
+PASS player dock stays on screen after scroll :: scrollTop 0→292.79998779296875 viewportTop before=654.5 after=654.5
+PASS dock play button present :: 暂停
+PASS screenshot 08-player-scrolled :: 
+PASS no console errors :: consoleEntries=0 errLike=0 exceptions=0
+
+== 44/49 passed ==
+FAIL: screenshot 01-initial-zoom1 :: timeout waiting for automator response
+FAIL: screenshot 02-zoom3-sel2 :: timeout waiting for automator response
+FAIL: screenshot 02-zoom3-sel3 :: timeout waiting for automator response
+FAIL: screenshot 06-intro-playing :: timeout waiting for automator response
+FAIL: screenshot 07-transcript-open :: timeout waiting for automator response

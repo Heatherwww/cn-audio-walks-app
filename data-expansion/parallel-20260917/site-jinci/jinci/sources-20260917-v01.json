@@ -1,0 +1,123 @@
+{
+  "routeId": "jinci",
+  "routeName": "晋祠水源木构线（晋祠胜境—难老泉）",
+  "phase": "parallel-20260917 site-jinci",
+  "version": "20260917-v01",
+  "compiledAt": "2026-09-17",
+  "compiledBy": "k3 (site-jinci lane)",
+  "method": "v01 骨架：登记线索源与 pendingFacts，未打开任何外部页面；下一步逐源 FetchURL 落实为 opened 并摘关键原文。",
+  "sources": [
+    {
+      "id": "J1",
+      "title": "晋祠博物馆官方网站（景点介绍/圣母殿、献殿、鱼沼飞梁、难老泉各页）",
+      "publisher": "晋祠博物馆",
+      "url": "待落实",
+      "accessDate": null,
+      "status": "lead_only",
+      "tier": "官方（文物保护机构/景区）",
+      "note": "jinci.json sourceNote 提及；需找到实际官网域名并打开各建筑专页，摘建造年代、形制、计数原文。"
+    },
+    {
+      "id": "J2",
+      "title": "第一批全国重点文物保护单位名单（1961 年国务院公布）",
+      "publisher": "国务院/中国政府网",
+      "url": "待落实",
+      "accessDate": null,
+      "status": "lead_only",
+      "tier": "官方（国务院名单原文）",
+      "note": "落实晋祠 1961 年首批国保的身份与分类号。"
+    },
+    {
+      "id": "J3",
+      "title": "山西省文物局不可移动文物记录页（晋祠）",
+      "publisher": "山西省文物局",
+      "url": "待落实（wwj.shanxi.gov.cn 记录页，参照大同路线同栏目）",
+      "accessDate": null,
+      "status": "lead_only",
+      "tier": "官方（文物业务系统记录）",
+      "note": "落实圣母殿、献殿、鱼沼飞梁、盘龙柱、宋塑的官方断代与描述口径。"
+    },
+    {
+      "id": "J4",
+      "title": "文化和旅游部 2024 年 5A 级景区公告（晋祠天龙山景区）",
+      "publisher": "文化和旅游部",
+      "url": "待落实",
+      "accessDate": null,
+      "status": "lead_only",
+      "tier": "官方（部委公告原文）",
+      "note": "落实 2024 年晋升 5A 的公告日期与景区全称。"
+    },
+    {
+      "id": "J5",
+      "title": "难老泉复流官方通报/权威报道（山西省政府、太原市政府或新华社）",
+      "publisher": "待定（官方或权威媒体）",
+      "url": "待落实",
+      "accessDate": null,
+      "status": "lead_only",
+      "tier": "官方/权威媒体（动态信息）",
+      "note": "落实断流起始年、彻底断流年、复流时间与当前水位口径；查阅日期必须记录，正文标注动态信息以现场公告为准。"
+    },
+    {
+      "id": "J6",
+      "title": "《水经注·晋水》相关原文（可定位版本）",
+      "publisher": "中华书局点校本或可靠公开古籍库",
+      "url": "待落实",
+      "status": "lead_only",
+      "tier": "史料记载（原始文献）",
+      "note": "核对《水经注》写晋祠/晋水的原文语境，确认北魏时已有祠庙记载的确切表述，不断章取义。"
+    },
+    {
+      "id": "J7",
+      "title": "梁思成、林徽因《晋汾古建筑预查纪略》（原文）",
+      "publisher": "《中国营造学社汇刊》原文或可靠文集",
+      "url": "待落实",
+      "status": "lead_only",
+      "tier": "现代研究（原始文献）",
+      "note": "核对鱼沼飞梁“古画中偶有所见、实物仅此一例”与献殿评价的确切原文，引用须短且可定位。"
+    },
+    {
+      "id": "J8",
+      "title": "李白《忆旧游寄谯郡元参军》（“晋祠流水如碧玉”出处）",
+      "publisher": "可靠公开古籍库",
+      "url": "待落实",
+      "status": "lead_only",
+      "tier": "史料记载（诗文）",
+      "note": "核对诗句原文与诗题，只作诗句归属，不作现场实景证据。"
+    },
+    {
+      "id": "J9",
+      "title": "晋祠门票/预约/开放现行口径（2026-09 查阅）",
+      "publisher": "晋祠博物馆官方公众号/官网或太原市文旅",
+      "url": "待落实",
+      "accessDate": null,
+      "status": "lead_only",
+      "tier": "官方（动态信息）",
+      "note": "门票、开放时间、拍摄限制（圣母殿闪光灯）、限流区域；记录查阅日期。"
+    }
+  ],
+  "claims": [],
+  "pendingFacts": [
+    {"id": "P01", "fact": "圣母殿始建年（北宋天圣年间 1023–1032）与崇宁元年（1102）重修", "needs": "J1 或 J3", "status": "pending"},
+    {"id": "P02", "fact": "前檐廊柱八条木雕盘龙为宋元祐二年（1087）作、现存最早木雕盘龙柱实物", "needs": "J1/J3；“最早”口径须说明否则降精度", "status": "pending"},
+    {"id": "P03", "fact": "鱼沼飞梁三十四根小八角石柱、宋代做法、梁思成“实物仅此一例”", "needs": "J1/J3 + J7", "status": "pending"},
+    {"id": "P04", "fact": "献殿建于金大定八年（1168）", "needs": "J1 或 J3", "status": "pending"},
+    {"id": "P05", "fact": "殿内 43 尊宋代彩塑（侍女像）计数与保存状态、拍摄限制", "needs": "J1/J3 + J9", "status": "pending"},
+    {"id": "P06", "fact": "难老泉断流起始年/彻底断流年/复流时间/当前水位", "needs": "J5", "status": "pending"},
+    {"id": "P07", "fact": "1961 年首批全国重点文物保护单位", "needs": "J2", "status": "pending"},
+    {"id": "P08", "fact": "2024 年晋祠天龙山景区晋升国家 5A 级（公告日期）", "needs": "J4", "status": "pending"},
+    {"id": "P09", "fact": "全线里程“约 1.5 公里”", "needs": "地图阶段 OSM 实测片段；否则删数字（P020 规则）", "status": "pending"},
+    {"id": "P10", "fact": "水镜台明乐楼/清卷棚分期、杨二酉“水镜台”匾（乾隆）、杨廷翰“三晋名泉”匾（康熙）", "needs": "J1 或方志来源", "status": "pending"},
+    {"id": "P11", "fact": "《水经注》已载晋祠（北魏）的确切表述", "needs": "J6", "status": "pending"},
+    {"id": "P12", "fact": "李白“晋祠流水如碧玉”诗句归属", "needs": "J8", "status": "pending"},
+    {"id": "P13", "fact": "“晋祠三绝”“古建三绝”“三大名匾”合称口径", "needs": "J1 官方介绍", "status": "pending"},
+    {"id": "P14", "fact": "难老泉水温约 17℃、自悬瓮山断层涌出的地质表述", "needs": "J1 或 J5", "status": "pending"},
+    {"id": "P15", "fact": "现行门票/预约/开放区域（动态）", "needs": "J9", "status": "pending"}
+  ],
+  "conflicts": [],
+  "geoLeads": {
+    "baseLayer": "OSM（地图阶段快照，署名 OSM，非实测）",
+    "stops": ["晋祠胜境（入口牌坊）", "水镜台", "献殿", "鱼沼飞梁", "圣母殿", "难老泉"],
+    "candidateExtra": ["金人台", "对越坊", "唐叔虞祠", "周柏"],
+    "note": "园内步道连通性逐段核；anchor 均为 approx 级，面质心不标 precise（P016–P018）。"
+  }
+}

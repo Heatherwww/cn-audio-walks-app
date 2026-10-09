@@ -1,0 +1,1035 @@
+{
+ "schema": "parallel-writing-checkpoint/1.1",
+ "lane": "writing",
+ "writtenAt": "2026-10-09",
+ "actor": "K3 (parallel-writing, 古城专线)",
+ "route_scope": "datong-city only（dispatch v03：writing=大同古城；datong-wall→site-wall，datong-axis 待分配返工，本通道不再触碰）",
+ "latest_complete": {
+  "manuscript": {
+   "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20261008-v09.md",
+   "sha256": "30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195",
+   "status": "awaiting_parent_review（v08 获父代理 20260923-v01/v02 主审 needs_revision：DT-C-P030–P037＋地图意见；v09 已定点处置全部 8 条文字项：P030 5.2 删跨时代/容量推断、P031 碑两侧位置经重开 S3 核实维持、P032 1.3 限缩记录口径、P033 四处现场指令限缩/归属、P034 结尾删公共财产推断并修北魏时间框架、P035 3.2 删误导与跨时代概括、P036 四处修订含删爪数传说整段、P037 和议/归国分开并删成文时间推断；新增/加强断言仅 5.2 名字沿用区间一句；改动播读单元 13 个，其余与 v08 逐字一致；diff 25 hunk 全部对应声明改动点）"
+  },
+  "map_proposal": {
+   "path": "data-expansion/parallel-20260917/writing/datong-city/map-dt-c-map-p01-p03-proposal-20261008-v05.md",
+   "sha256": "5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617",
+   "status": "proposal / awaiting_parent_review（父代理 20260923-v02 地图意见 DT-C-MAP-P01/P02/P03 定点整改：不透明盘底+末位重绘、刻度折线行走避让/宁缺跳过、默认态'开场'标签遮盖+道路回补、街道/寺内参考段拆分虚线化、图例四行；四态重拍+16 局部图逐张目检+元素级回归；几何与原 layout 逐点一致，共享源码只读未动；待 visual-eval 按新 hash 独立评估）"
+  },
+  "ledger_reference": {
+   "path": "data-expansion/parallel-20260917/writing/datong-city/sources-ledger-reference-20260921-v01.md",
+   "sha256": "596e5f00c925b7174158b5f2fde46227721e170bf31f555383486d8a0da73bf6",
+   "status": "v11 台账路径明示+v06 差异表；已落盘"
+  },
+  "full_read": {
+   "path": "data-expansion/parallel-20260917/writing/datong-city/full-read-v06-20260921-v01.md",
+   "sha256": "afbf7a4639a674efdc0a45c82c2e2614bdfa1db50b0806d39651d6b8328bd95f",
+   "status": "v06 全文补读记录（v10/v11 回归清单）；非评分；FR-01 排入 v07"
+  }
+ },
+ "in_progress": null,
+ "completed_units": [
+  {
+   "unit": "datong-wall 父代理问题修复实核（v01–v04 复核意见 vs v09 全文）",
+   "when": "2026-09-17（当时分工；现归 site-wall）",
+   "inputs": [
+    {
+     "path": "data-expansion/longrun-20260915/datong-wall/datong-wall-full-guide-20260916-v09.md",
+     "sha256": "f446d58fe6a179df1b77d984705f9efb6d82a6733fe5248bbc7b2b30f54c357b"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v01.md",
+     "sha256": "eb3a51a457211724a5781b93c58819c2e38293dd6fa1f0a0176418719617056a"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v02.md",
+     "sha256": "260e52b36212c967715ca73a4dce6df72e3a80d0ce6b2fad06e99c2209111426"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v03.md",
+     "sha256": "06a826a7544291a5e33257f2ef19c1070c15e8d5c1c2643ac00bed2e1981b28c"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v04.md",
+     "sha256": "b98b5cfa41ccf772c8d1f28e7f44012d29b9fd1c426ac408eb3e974cb5bf2bdd"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-wall/review-ack-20260916.json",
+     "sha256": "44406d6fede1c716963a2d4d4a6028ef26131126635081308d7ebc5f37fd0002"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-wall/fix-verification-20260917-v01.md",
+     "sha256": "0ac4d6f6a939cd3243cd2fa837240214d42391b640db499e6776dec230291242"
+    }
+   ],
+   "result": "W-P001–W-P011 及 v04 核源四点修复均实际在稿；无需再修；awaiting_parent_review"
+  },
+  {
+   "unit": "datong-city 文字项状态实核（v08–v10 复核＋版本绑定）",
+   "when": "2026-09-17",
+   "inputs": [
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v08.md",
+     "sha256": "1cbf2b28440d18d160664699e653f9860428750afe292ea7b08fd3a98e8faf45"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v09.md",
+     "sha256": "ebfb8d1896a9d8696fbbd4b36e8d15d02b8fe0ff96b114ae20f951d303c1a834"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v10.md",
+     "sha256": "5e5ed0fecc85a11a18a8909e760139f37e16798b8e5f5b2d90b700872ab8d7ef"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/datong-city-full-guide-20260916-v05.md",
+     "sha256": "e6e8c4bb6251def6f3bcc585ea82f0d771babfe4ff5061e6eb9e37aec7da41b8"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/review-ack-20260916.json",
+     "sha256": "f793dc0fe677c4ed9d0a7e5481851db4f8200868571d3e7977fe3c8513c046a2"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/fix-verification-20260917-v01.md",
+     "sha256": "c01e0c2b5873be29fde7a127851d309516b52b8650bf0edc9c1d46543b130b1e"
+    }
+   ],
+   "result": "v10 对当时 hash 关闭全部文字项；v06 随后另存（3.5 删除'十来分钟'），v11 认可该删除"
+  },
+  {
+   "unit": "datong-city 地图提案 v02：parent-review v11（P026–P029+终点标识）整改、四态重拍与逐张目检",
+   "when": "2026-09-21",
+   "inputs": [
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+     "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/visual/datong-city/map-p022-p023-proposal-20260917-v01.md",
+     "sha256": "192e45c07db3d41cf4b37b0eb597939a116fe45bce0d1362525c0f2c15d6435e"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/visual/datong-city/map-overlay-harness-20260917.mjs",
+     "sha256": "50dc7abaef194005118e386f0f425ba0510187e27ffc79a59e199b386b067c16"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/visual/datong-city/map-overlay-shot-20260917.mjs",
+     "sha256": "59300d09c2017f40f48dbb50d875b1881ab1efa0e7d2d4bc9b41894c06f64092"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/map-source/route-layout-proposal-20260916.json",
+     "sha256": "1cc59532bc10791ec479d6055d7143b02f31cc98482f85834248c6d7a3f7cee9"
+    },
+    {
+     "path": "miniprogram/miniprogram/pages/route/index.js",
+     "sha256": "6e011e99efb5338e6fb5acb9d8be13eaa1e64770161cee2ac311ae947f0a3639"
+    },
+    {
+     "path": "miniprogram/miniprogram/data/routes.js",
+     "sha256": "4447377c239ef9b2d9c8a12e14e0b949f13d2d2efb7616e023dcf3175675befe"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-p026-p029-proposal-20260921-v02.md",
+     "sha256": "e6d64b11e21d02f6a7b409c1af8b311c55f814318652e075fb5f9937438a7c39"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-harness-20260921-v02.mjs",
+     "sha256": "85e71978789fa32e44980604742e0149175fc591c33700ac8d9fa369132b5eb1"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-shot-20260921-v02.mjs",
+     "sha256": "ad88407493c0b00f823fa7b173511d21dc0ef141e976b2b01d739be9168adc75"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/harness.html",
+     "sha256": "7fa6bac1ad257293d474c132db67893c5ad842f5bc9e4e7df700c31c9e509b40"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-default.png",
+     "sha256": "f01e5c594bf25a1a84b179ec1642507b1a61db210db46ebb252975bcedc249fe"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-default.png",
+     "sha256": "c1965a384da0eaa3ec851d5750c64a007e164cf8b304f7899cb80dae77437243"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-zoom2-sel2.png",
+     "sha256": "5b11f52e017d6df646694bdb6b5ec90c6bf3491017947df93d2057de6ea4b1a5"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-zoom2-sel2.png",
+     "sha256": "869d637cff8dafb3d8e4a98dde073608508eb8040fae2bf2075f2b4c4a8ee69f"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-default.json",
+     "sha256": "ce4f467e1bc8f604e72ba7a9590fc27d0594432a051ceeb98b05ab94c434766e"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-default.json",
+     "sha256": "6dcd5d9776fcb1ce6370991d0d05f6afcab2cd6062bbe8fc9d36734f734d5d48"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-zoom2-sel2.json",
+     "sha256": "d303cdadc571313d31a3988e83edcfe9a5d68a1dbff29043932cc47c8a26191a"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-zoom2-sel2.json",
+     "sha256": "2c00f316d0e2869ab427abe5b696c9991b70682dabe8996cee22425ba076cf2a"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/overlay-capture-20260921.json",
+     "sha256": "d758dd0760725833abebb211140feec5bf010b5aae9b3e7a0cb891772b630ca0"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/sha256-20260921.txt",
+     "sha256": "665ddb8fd9de2d5621fff591f21c9ca46db9f18dfd173642a1db66907869add7"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick0.png",
+     "sha256": "c84493f009a02bb36fa55871b6e388b2a58f26b4fbf847df51900a0ed19ebf84"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick1.png",
+     "sha256": "34ad02dfa286edef5f7bc25f55d9f8ad209eb4c6ab8340e48435e7c490f4883c"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick2.png",
+     "sha256": "db1eaabe87c1a1682f5c044d61786e2c88ce30cc1442e2c68798e220bb33b390"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick3.png",
+     "sha256": "e42e5ece0babf818ee242b85d800baacd548386e5dd3fae8aebc1d3bd5e6f87a"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-end-default.png",
+     "sha256": "3994ab30fe831cfa4184117df073bcbef9401dcb06593f14bcfba58fc4e50ddb"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-compass-zoom.png",
+     "sha256": "d7cfdc6622a49038ea16fe9e0a9589b37d6ab02a9fd63e2b8e5344607eda8af7"
+    }
+   ],
+   "result": "P026 图例文字样式泄漏修复（先画样符后重置样式）；P027 缩放态屏定指北针+比例尺（按当前缩放重算、100→50→25m 降档，zoom2 实测 48.1px=默认2倍）；P028 图例行3 改用户文案“站点位置约示 · 步行以现场标识为准”，技术口径移文档；P029 断口刻度回拉4px（四枚局部图目检可读）、默认态缺段短标签碰撞搜索未放置（宁缺不压，图例行2常驻解释）、新增终标记（善化寺，位移28px+红色虚线引线）与图例“终 善化寺”。四态重拍并逐张目检；图例 maxX1=332 无溢出。不新增地理/史实断言；未画任何虚构连接。1号/开场引线拥挤、入口approx、L4微信层保持 open。awaiting_parent_review；待 visual-eval 按新 hash 独立评估。"
+  },
+  {
+   "unit": "台账引用路径明示 + v06 新增断言差异表（v11 台账条款落实）",
+   "when": "2026-09-21",
+   "inputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260917-v06.md",
+     "sha256": "f12617443a99f15893b9b5655f2e8936835f7d5135162cc1b7c0ab40760777e9"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/datong-city-full-guide-20260916-v05.md",
+     "sha256": "e6e8c4bb6251def6f3bcc585ea82f0d771babfe4ff5061e6eb9e37aec7da41b8"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/sources.json",
+     "sha256": "40f4b4b1e91952b1a1a31e7131972c847275790e47066fdf14463de566dcfff7"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/datong-city-outline-20260915-v01.md",
+     "sha256": "5a5bd96ce6caaa4816fc1344ece7bf0edf661756e44c9f92051f4b7dfbdd3c4a"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/review-ack-20260916.json",
+     "sha256": "f793dc0fe677c4ed9d0a7e5481851db4f8200868571d3e7977fe3c8513c046a2"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/integration-plan-20260915.md",
+     "sha256": "5068c238159038b5d149c976f6b3c6d51287f228c3e2d8d0ab0919c09873f366"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/audio/20260915-full-v01/manifest.json",
+     "sha256": "b9898788405949aa74528173a5e53d79f656b8c85746d521b8f66558fe075356"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/map-source/route-layout-proposal-20260916.json",
+     "sha256": "1cc59532bc10791ec479d6055d7143b02f31cc98482f85834248c6d7a3f7cee9"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/map-source/datong-city-geo-20260916.json",
+     "sha256": "fea94a7db1cb83f75921c5fb7fe284ca3a699bc1d82c5c77b09b5f079b51d4d3"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/research-huayansi-20260915.md",
+     "sha256": "dac4d2e9e9977d4a7e591afcb690141d6f1f7497a192ed135d5602d8b07a6309"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/sources-ledger-reference-20260921-v01.md",
+     "sha256": "596e5f00c925b7174158b5f2fde46227721e170bf31f555383486d8a0da73bf6"
+    }
+   ],
+   "result": "v06 全部相对引用（同目录 sources.json/大纲/review-ack/integration-plan/audio manifest/地图来源/研究包）逐一核实存在并哈希，列明示路径对照表；v06 vs v05 全文 diff 复核：新增/加强断言 0 条（仅 C107 删除记录）；核源抽查 C107 依据成立（sources.json 无“十来分钟”，“十几分钟”仅 C05←S2 省政府页）。v06 哈希未动；“同目录”字样订正排入 v07（DOC-REF-01 open）。"
+  },
+  {
+   "unit": "datong-city v06 全文补读（v10/v11 回归清单；v11 纠偏允许的补审，非重复评分）",
+   "when": "2026-09-21",
+   "inputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260917-v06.md",
+     "sha256": "f12617443a99f15893b9b5655f2e8936835f7d5135162cc1b7c0ab40760777e9"
+    },
+    {
+     "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+     "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+    },
+    {
+     "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+     "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+     "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/full-read-v06-20260921-v01.md",
+     "sha256": "afbf7a4639a674efdc0a45c82c2e2614bdfa1db50b0806d39651d6b8328bd95f"
+    }
+   ],
+   "result": "402 行逐章通读；8 项回归检查通过（不确定指认/年代换算/现场引导匹配/章节问题实质回答/来源算术与限定词/现状vs旧报道/单章自足/年号转写）；新发现 FR-01（minor：5.2 行220 “据《元史》记载”实为 S4 转引，归属精度应收紧）排入 v07；无新 blocker/major。不构成评估分数，v06 维持 awaiting_parent_review。"
+  },
+  {
+   "unit": "datong-city 地图提案 v03：visual-eval v03（VE-CT-07 指北针压钟楼标签）整改、四态重拍与逐张目检",
+   "when": "2026-09-22",
+   "inputs": [
+    {
+     "path": "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260921-v03.md",
+     "sha256": "93ce0fd70958eb3944e21dfd9d7a077c4aa0a8002e036b299b433520cb50bfbf"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-harness-20260921-v02.mjs",
+     "sha256": "85e71978789fa32e44980604742e0149175fc591c33700ac8d9fa369132b5eb1"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-shot-20260921-v02.mjs",
+     "sha256": "ad88407493c0b00f823fa7b173511d21dc0ef141e976b2b01d739be9168adc75"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+     "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v03.md",
+     "sha256": "e7636d51408ce6b65d7ee8c3581e02c5f12017240d2dd235fbd1837ba5f779fe"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-harness-20260922-v03.mjs",
+     "sha256": "7ed3e3b7e4a2286d606541e98511bc6279bc55e9a537cc7d0f330f717aeaa4ee"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-shot-20260922-v03.mjs",
+     "sha256": "9beb444b0f4fd2bac1a4ea37946a627a1d1328c567aea2f08ac071bf34bf2a4d"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/harness.html",
+     "sha256": "3947d8ef7795d417e40312e4b4c86b540a685e1eeecd349f76c5995706e8d209"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-default.png",
+     "sha256": "f01e5c594bf25a1a84b179ec1642507b1a61db210db46ebb252975bcedc249fe"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-default.png",
+     "sha256": "c1965a384da0eaa3ec851d5750c64a007e164cf8b304f7899cb80dae77437243"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-zoom2-sel2.png",
+     "sha256": "16ff67e52d70cae3ffe2c8365651da6933019f7655736b94786b6f0bddc0edcb"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-zoom2-sel2.png",
+     "sha256": "8aed4f4889889a46926411d0e4f3b1152f620ca91bc0298bf1aaec8dedb9302c"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-default.json",
+     "sha256": "9ebb60e9b8f6d70e30bfd707e6ebacf45e4701ce69b43cab8380fc241312b933"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-default.json",
+     "sha256": "66d9bd31d0295b1e3b70bc5f9fb626b7421fded6961ac809df1e189f1ab906a0"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-zoom2-sel2.json",
+     "sha256": "02baa332c6c6d1b206a4abc3fa2b12f4e09d58abefce28194e0455078a529fc6"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-zoom2-sel2.json",
+     "sha256": "716136dac9813557c4cdf997a1aba39c58d7961b38d5d1b31c3069fac2fa0e08"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/overlay-capture-20260922.json",
+     "sha256": "cff2a4dea5c77e58c1c6ac38e1a202463a2ecd6b22f30c6f43d224ed43bf82f1"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-compass-390-zoom.png",
+     "sha256": "fbd2a2365e3866030ad0daa8e7ccdfa721b36edb32b7915fe2ce87e216fec5af"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-compass-375-zoom.png",
+     "sha256": "2b66d2363b472c870c21f25ede32a55244d25e8cda0d1ae568e99c79199c09de"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-end-default.png",
+     "sha256": "5374103555ddad4e938744cb5acc7c2cfdacdd1fdd56f91f1aec283cff960221"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick0.png",
+     "sha256": "43b7f8361ad57b3cf86e4ef3ffc3e3ae97ea965f76c07fe6fa7a4a065cb9a512"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick1.png",
+     "sha256": "3ba8d35167a39b3fd1dcd74452fc2d13d4312defbe1d4754cb0e1291c6135d88"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick2.png",
+     "sha256": "64ad146a069a2983d406824daf64c8e9d359c5470c0909f6e8546d2b8184835f"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick3.png",
+     "sha256": "d49f3715d05c14b91e9cacf7356bc1511227d6efa19903e2413b6f05b5e853c0"
+    }
+   ],
+   "result": "VE-CT-07 已修：屏定指北针改碰撞搜索（顶行先左步进再下步进，对页面标签/编号盘屏幕矩形避让），390-zoom 位移至(280,30)、375-zoom(265,30)，displaced=true 可机器审计；屏定指北针+比例尺矩形换算回世界坐标纳入 chromeRects，overlay 标签不再被放到屏定层下。两 zoom 态指北针与钟楼标签无相交（局部图目检）。回归：默认两态 PNG 与 v02 逐字节相同；zoom 态比例尺 100m=48.1px 口径不变、gap1 标签照常、gap2 出视野 skipped。VE-CT-08（页面层山门标签压1号盘）保持 open 待接入授权。不新增地理/史实断言；route_unverified 与 L4 未验证保持。awaiting_parent_review；待 visual-eval 按新 hash 独立评估。"
+  },
+  {
+   "unit": "datong-city 文稿 v07：text-eval v01 首轮独立评估（8 条 minor）＋在册 DOC-REF-01/FR-01 定点修订",
+   "when": "2026-09-22",
+   "inputs": [
+    {
+     "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20260922-v01.md",
+     "sha256": "c85c24d8b4132ee7325d608c40a050e3cf9db60ccd9dfbca688ee72c8e0689e8"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260917-v06.md",
+     "sha256": "f12617443a99f15893b9b5655f2e8936835f7d5135162cc1b7c0ab40760777e9"
+    },
+    {
+     "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+     "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+    },
+    {
+     "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+     "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v07.md",
+     "sha256": "81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/yuanshi-juan013-wikisource-20260922.json",
+     "sha256": "6112663aeb1c1d286ab1b345ba19f970b633b007c8667e852fa52c76be6cb3c9"
+    }
+   ],
+   "result": "text-eval 对 v06 评 pass 88.75＋8 条 minor（F001–F008），与本通道在册 FR-01/DOC-REF-01 独立重合。v07 定点 21 处替换（脚本逐处断言 count==1）＋diff 与尾部目检核验：F001 5.2 标题改“三个名字”；F002 金碑删计数、S1/S3 冲突入 C109；F003/FR-01 补开《元史》卷十三维基文库原文（“集諸路僧四萬於西京普恩寺，作資戒會七日夜”，至元二十二年是歲条）升级直引、补至元二十二年/1285、主语降“朝廷”、新增来源 P4（C108）；F004 开场改“最老的一座已经站了将近一千年”（C110）；F005 5.4 不预设听众经历；F006 赐名句标签改单引 [S1]（C111）；F007/DOC-REF-01 五处相对引用改明确路径；F008 章节表 1.3 核心问题对齐。发音表补“至元/资戒会”。改动播读单元 4 个（开场、5.2、5.4、5.5），其余与 v06 逐字一致；评估 keep 清单（2.2/5.5 朱弁/1.1/3.2）未触碰。行尾修正为 LF。pass 不等于父代理验收，仍 awaiting_parent_review；音频 20260915-full-v01 继续 text_revision_pending。"
+  },
+  {
+   "unit": "datong-city 地图提案 v04：visual-eval v04（VE-CT-09 文档更正）",
+   "when": "2026-09-22",
+   "inputs": [
+    {
+     "path": "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260922-v04.md",
+     "sha256": "52b9d3eaaac23466fb8705fc54f0537411f48d54c0fd9fcab04095ae6068759c"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v03.md",
+     "sha256": "e7636d51408ce6b65d7ee8c3581e02c5f12017240d2dd235fbd1837ba5f779fe"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v04.md",
+     "sha256": "6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf"
+    }
+   ],
+   "result": "visual-eval v04 对 v03 提案（hash e7636d51…）三层核实：VE-CT-07 修复成立、连带 VE-CT-04，均 fixed_pending_parent；默认态同字节与 zoom 仅指北针变动的回归声明全部属实。VE-CT-08 经 eval 实测推翻（标签矩形与 1 号盘缘余量≈6 CSS px 无接触）由其撤回（retracted_by_eval）。新增 VE-CT-09（v03 文档“压叠仍可见”与图不符，minor）：v04 仅文档更正——VE-CT-08 条目改撤回更正、§6 待判清单移出、登记 VE-CT-09 处置；地图产物（四态 PNG/JSON、局部图、脚本、harness、sha256 txt）字节未动，hash 沿用。VE-CT-06 维持；P029 充分性仍待父代理；route_unverified 与 L4 未验证保持。awaiting_parent_review；待 eval 按 v04 新 hash 复看更正句。"
+  },
+  {
+   "unit": "datong-city 动态信息与入口/站位证据复核（P029 尾项入口 approx 待核＋route_unverified 的文献层补课；v09 当前实用信息单独核验）",
+   "when": "2026-09-22",
+   "inputs": [
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+     "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v04.md",
+     "sha256": "6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v07.md",
+     "sha256": "81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/map-source/route-layout-proposal-20260916.json",
+     "sha256": "1cc59532bc10791ec479d6055d7143b02f31cc98482f85834248c6d7a3f7cee9"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/map-source/datong-city-geo-20260916.json",
+     "sha256": "fea94a7db1cb83f75921c5fb7fe284ca3a699bc1d82c5c77b09b5f079b51d4d3"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/map-source/datong-city-geo-extract-20260916.mjs",
+     "sha256": "548fef39360c407fe6bd22fcfd7f410934ab13358f5a46b50dd712669fc2dbcc"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/dynamic-info-entrance-recheck-20260922-v01.md",
+     "sha256": "27a9261e57c60f926058dac667c662d9b3658ebdf018d78537f88ee302ea41ad"
+    }
+   ],
+   "result": "研究区记录，不改任何待审产物。实际打开 6 源：N1 华严寺2026旺季公告全文转载（落款大同市辽金文化艺术博物院2026-03-31：4-01至10-31 8:30—17:30停售，50/25元）＋N2/N3 大同市政府门户与12345旁证（2026-04-01/04-03）＋N4 搜狐2025-07-09（九龙壁坐落和阳街南侧、10/5元恢复收费；善化寺南寺街6号坐北朝南、2025-07-15起优惠40/20元）＋N5/N6 市政府门户英文站（善化寺在大同古城南内环之西侧坐北朝南；华严寺在古城西南隅坐西向东）。台账 H6'旺季口径未获官方原文'缺口已补（留作候选 v08 材料）；三条入口注记获方向一致的文献旁证但 approx/route_unverified 维持不解除。仅摘要未开原文：U1 黄河新闻网2026-01-22九龙壁时间调整（toutiao反爬）、U2 2026-08'门票免费'说法（与收费政策冲突，未见官方免费通知）、U3 善化寺2026旺季公告知乎转载（403）、U5 本地宝'大东街18号'街名对应未核。文稿 v07 保守口径'以景区现场公告为准'复核仍然成立，无需改动；v07/v04 hash 未动。"
+  },
+  {
+   "unit": "datong-city 文稿 v08：text-eval v02 复审（v07 pass 93.75＋F009）定点修订",
+   "when": "2026-09-22",
+   "inputs": [
+    {
+     "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20260922-v02.md",
+     "sha256": "765c9c82c706fa4f5f5157f4a04f821fbefc6940481afbfbf7a20f5de50e24f9"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v07.md",
+     "sha256": "81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v08.md",
+     "sha256": "2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/s1-pingcheng-shanhuasi-recheck-20260922.json",
+     "sha256": "7e6d1dd179a8bd269ae8dbcf3e5af1a15b4229aa31ca0f4a9213675d4cdb2001"
+    }
+   ],
+   "result": "第十轮续跑：目录扫描发现第九轮后两项新输入——①text-eval v02（16:25 落盘，v07 复审 pass 93.75，F001–F008 中 7 条 fixed_verified，F006 部分落实残留转 F009）；②本目录 16:32 中断草稿 v08（与 v07 逐字节相同、未入 checkpoint，按 v11 视为在写草稿，续写而非重做）。F009 定点处置：本通道 2026-09-22 实际重开 S1 原文（证据归档 s1-pingcheng-shanhuasi-recheck-20260922.json），确认仅'正统十年（1445）明英宗赐名善化寺，一直沿用至今'、不含'取教化向善'取义（与 eval 同日重开结论一致）→5.2 删取义短语；同步修正 C111 与 S1 条目注的支持范围记录（v07 误记取义由 S1 支持）；版本行/状态段/制作边界/Changelog 同步，新增 v08 定点修订记录。纯删除修订，无新增/加强断言。diff v07↔v08 共 8 hunk 全部对应声明改动点；播读区仅 5.2 一句变动，其余与 v07 逐字一致；行尾 LF 保持；'取教化向善'仅留存于非播读审计区。修订句与 S1 原文已对照（eval 验收口径）；修改句前后两段通读无断裂。pass 不等于父代理验收，awaiting_parent_review；音频 20260915-full-v01 继续 text_revision_pending。"
+  },
+  {
+   "unit": "datong-city 文稿 v09：父代理 20260923-v01/v02 主审（DT-C-P030–P037 文字部分）定点修订",
+   "when": "2026-10-08",
+   "inputs": [
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v01.md",
+     "sha256": "fa77d4321f25b849d1a6086446ad7e07f20461cc26a220a4651bad5128b9162b"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v02.md",
+     "sha256": "3e00d3e4762da3dcf5d6e8525c6cc04aa3a352b09b0e6f50de59d072f0d6c07d"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v08.md",
+     "sha256": "2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b"
+    },
+    {
+     "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+     "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+    },
+    {
+     "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+     "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+    },
+    {
+     "path": "codex-k3-runner/parallel-writing-prompt.txt",
+     "sha256": "4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780"
+    },
+    {
+     "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+     "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20261008-v09.md",
+     "sha256": "30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/source-recheck-20261008.json",
+     "sha256": "014adf866bb02670d427fef17d0c0f84134a91ba3ef6e21de44e3b5389ba23ca"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/_apply-v09-edits.py",
+     "sha256": "（修订脚本，25 处替换逐处断言 count==1，见结果说明）"
+    }
+   ],
+   "result": "第十三轮（2026-10-08 恢复续跑）：任务说明与调度策略已变更（prompt 727 行、规则升至 v15、队列扩至 96 路线、datong-city 新增两批主审），全量重读。目录扫描：text-eval 最新仍 v02、visual-eval 最新仍 v04（均已处置）、旧 visual 无新文件；新输入为 datong-city parent-review-20260923-v01（needs_revision：DT-C-P030 必改/P031 待核）与 v02（needs_revision：DT-C-P032–P037＋地图意见＋eval 口径纠偏）。实际重开四个来源原文核对（证据 source-recheck-20261008.json）：S3 确认'（三圣殿）殿内两侧有金碑4通'（提取作'金牌'，上下文均指碑）→P031 正文维持；P1《宋史》'十三年，和議成，弁得歸'→P037 和议不系于1143、归国年份保持；H1'除两座主殿为辽金建筑外，余皆清代重建'为其 1.67万㎡ 记录口径→P032 限缩；H4（2024-08）确认广场放大制作句在文中→3.5 补日期并以现场为准（2026 现状未决，2025-06 抖音摘要级线索附记不独立支持）。v09 定点 25 处替换（脚本逐处断言 count==1）＋diff 25 hunk 全部对应声明改动点＋播读区删除项残留清零检查通过；修订句前后两段一致性逐处通读。台账新增 C112–C118、C87 补注、未决项更新（C85 爪数观察随整段删除撤下、朱弁撰文年份维持无记载但删推断措辞、广场现状列未决）。改动播读单元 13 个（1.3、2.5、3.2、3.3、3.5、4.3、4.4、4.5、5.1、5.2、5.4、5.5、6.1），未变 15 个与 v08 逐字一致；行尾 LF 保持。主审 needs_revision 处置为 fixed_pending_review，不自称验收；v08 及更早版本保留不覆盖；音频 20260915-full-v01 继续 text_revision_pending。地图意见排入提案 v05 单元。未改共享源码、旧 longrun、其他通道目录；未读密钥/会话日志；后台静音，未开可见 GUI；云冈未触碰。"
+  },
+  {
+   "unit": "datong-city 地图提案 v05：父代理 20260923-v02 地图意见（DT-C-MAP-P01/P02/P03）整改、四态重拍与逐张目检（接续本目录 12:13–12:34 中断草稿，核验后续写而非重做）",
+   "when": "2026-10-08",
+   "inputs": [
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v01.md",
+     "sha256": "fa77d4321f25b849d1a6086446ad7e07f20461cc26a220a4651bad5128b9162b"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v02.md",
+     "sha256": "3e00d3e4762da3dcf5d6e8525c6cc04aa3a352b09b0e6f50de59d072f0d6c07d"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20261006-v05.md",
+     "sha256": "556189439eb16f62b1d71985c1f1e767ff939041e86cec1fb1957cdd1695d583"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20261008-v03.md",
+     "sha256": "654c1e53f0c3d3b3788144e2a7a1c5e7c890d26718109bc76371ac194ae192a0"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v04.md",
+     "sha256": "6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-harness-20261008-v05.mjs",
+     "sha256": "fc07bfad54de522e94e267cd02fc59fa438d6d15a6ffd083a620f3baa2538ff8"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-shot-20261008-v05.mjs",
+     "sha256": "eff0b1f7dd6ef6e8cf60e5ecff2d36906e96a2df41aa08b615874ecc147075b5"
+    },
+    {
+     "path": "data-expansion/longrun-20260915/datong-city/map-source/route-layout-proposal-20260916.json",
+     "sha256": "1cc59532bc10791ec479d6055d7143b02f31cc98482f85834248c6d7a3f7cee9"
+    },
+    {
+     "path": "miniprogram/miniprogram/pages/route/index.js",
+     "sha256": "6e011e99efb5338e6fb5acb9d8be13eaa1e64770161cee2ac311ae947f0a3639"
+    },
+    {
+     "path": "miniprogram/miniprogram/data/routes.js",
+     "sha256": "4447377c239ef9b2d9c8a12e14e0b949f13d2d2efb7616e023dcf3175675befe"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-dt-c-map-p01-p03-proposal-20261008-v05.md",
+     "sha256": "5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/harness.html",
+     "sha256": "5dd2424fcb93de4fcbf8e5beee00be77ac6a0c37d6432db05a4c06a74554fcd1"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/route-layout-derived-20261008-v05.json",
+     "sha256": "04ec750d2c0b16053ca47ebafc25da2505b550bd22495949c1c4f710c0b49c21"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/proposal-v05-390-default.png",
+     "sha256": "468b661baad29b27f10c27ebba013a6b7be7aa19c0ea7827f43170eeffa386bb"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/proposal-v05-375-default.png",
+     "sha256": "af85c8f86487a2df3024c7e3513fd7d09ea2e989c3bfddcf88e8ef2f1e142d62"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/proposal-v05-390-zoom2-sel2.png",
+     "sha256": "d9ceb72063b427e2e88ff917ac3d92d7f3f80fb00f6beff1e95aa358f91c7f24"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/proposal-v05-375-zoom2-sel2.png",
+     "sha256": "9a75daf58c4c4071ea9b4fadca47f3c8943dee269874655966cbb705fc7e8c49"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/overlay-capture-20261008.json",
+     "sha256": "9cc78f4888ec613f885d3b36850e06ef1c0aff4288937e2622a280b7274df16a"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20261008/sha256-20261008.txt",
+     "sha256": "（27 项清单，sha256sum -c 全部 OK；四态 JSON、16 张局部图 hash 见该清单）"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/diag-tick-walk-20261008.mjs",
+     "sha256": "c3b79c3b490a7acd9ada951c2c87e78c05106c36d261b1a2ee88a74627be04ed"
+    }
+   ],
+   "result": "第十四轮：目录扫描发现两项未处置新输入（visual-eval v05 确认 VE-CT-09 更正成立并登记 DT-C-MAP-P01/P02/P03；text-eval v03 评 v08 的 F010–F017 与 DT-C-P030–P037 一一对应、文稿侧 v09 已处置无需再改）与本目录 v05 中断草稿（脚本+四态+16 局部图，12:13–12:34 未入 checkpoint）。按 v11 续写：v03↔v05 脚本 diff 逐段审阅；派生 layout 机器核验（四段与原 routeLegs 逐字节相等、仅分组，原文件 hash 未变）；v03 问题实测复核（tick gap1/a 距3号盘心 6.6px、gap2/a 距4号盘心 3.8px，均<r12）；页面 connector 惯用语对照 index.js:560–573 逐项一致；sha256sum -c 27 项全 OK；四态整图+16 张局部图全部逐张目检——P01 盘内无杂线、'1'无环带透出；P02 默认态'开场'标签遮盖、道路回补连续；P03 寺内段虚线与街道实线可辨、图例四行无溢出（maxX1=303.1）；VE-CT-07 指北针/比例尺、终标记、箭头与缺段标签口径回归一致。不新增地理/史实断言；route_unverified 与 L4 未验证保持；VE-CT-01 保持 open。awaiting_parent_review；待 visual-eval 按新 hash 独立评估。"
+  },
+  {
+   "unit": "华严广场放大壁藏制作 2026 当前状态复核（台账未决项/waiting_inputs 的不阻塞研究单元；研究区记录，不动待审产物）",
+   "when": "2026-10-08",
+   "inputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20261008-v09.md",
+     "sha256": "30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195",
+     "note": "仅核对 3.5 现行句与未决项记录，未改动"
+    },
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/dynamic-info-entrance-recheck-20260922-v01.md",
+     "sha256": "27a9261e57c60f926058dac667c662d9b3658ebdf018d78537f88ee302ea41ad",
+     "note": "前次动态信息复核（2026-09-22），本次为其未决项的当前窗口续查"
+    }
+   ],
+   "outputs": [
+    {
+     "path": "data-expansion/parallel-20260917/writing/datong-city/huayan-plaza-enlarged-recheck-20261008-v01.md",
+     "sha256": "c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248"
+    }
+   ],
+   "result": "第十五轮：两任务文件全量重读（hash 未变）；目录扫描确认无新主审/新评估/新中断草稿（text-eval 仍 v03、visual-eval 仍 v05、主审仍 0923-v02，均已处置）。执行不阻塞研究单元：黄金周窗口复核华严广场放大壁藏制作 2026 当前状态。实际经查渠道：必应×2（结果污染）、搜狗×4（至验证码 23:01）、360×6、携程直连（验证码）。新获摘要级旁证按时点推进：设施通称'天宫阁'（澎湃 2023 称'大同地标建筑华严广场天宫阁'）；抖音 2025-10-09 访客帖显示 2025 黄金周在现场（'按7倍比例放大'）；携程游记页 2026-07-28 与 meet99 地图页 2026-08-12 两条 2026 时点汇编仍将'天宫阁楼'列为广场组成；全部可查描述中无拆除/撤展记录。比例说法冲突（7倍/数十倍）不采用。证据等级判断：2026 时点来源均为摘要级/汇编级未开原文，不足以把'今天仍在'升级为正文断言；v09 3.5 保守句复核仍然成立，无需改动（hash 未动）。waiting_inputs 条目保留并附记新旁证时点。检索覆盖声明仅限本轮实际查过渠道。"
+  }
+ ],
+ "next_action": "text-eval v04 差异复审已到件（pass 指示性 95.0；无新 finding、revision_order 空）→ 文本层无可修订项，不出 v10、不产同 hash 副本。继续等待：①父代理对文稿 v09（sha256 30b9fb6d…）复核（DT-C-P030–P037/F010–F017 关闭确认、音频与接入授权）；②父代理对地图提案 v05（sha256 5b097c3d…）复核（DT-C-MAP-P01/P02/P03 关闭确认、页面层接入授权）；③visual-eval 对提案 v05 的评估文档 v06 落盘（其复算脚本 verify-v05-20261009.py 已在对方目录，落盘后立即读取并定点处置）；④华严广场放大壁藏制作 2026 当前展出状态官方/现场级来源（现持摘要级旁证不独立支持，见 waiting_inputs）；⑤L4 微信模拟器/真机地图验证外部阻塞解除。期间不做 churn，不重复检索，不动共享源码与其他通道目录。",
+ "waiting_inputs": [
+  {
+   "route": "datong-city",
+   "dependency": "父代理对文稿 v09（sha256 30b9fb6d…）的复核：DT-C-P030–P037 处置是否充分；音频/接入批准",
+   "blocked_work": "新文字 finding 定点修订出 v10；批准后按章节 hash 增量音频"
+  },
+  {
+   "route": "datong-city",
+   "dependency": "父代理对地图提案 v05（sha256 5b097c3d…）的复核：DT-C-MAP-P01/P02/P03 处置是否充分；页面层接入授权",
+   "blocked_work": "按新意见修订出 v06；经授权后接入页面层"
+  },
+  {
+   "route": "datong-city",
+   "dependency": "visual-eval 对地图提案 v05 四态新图与文档的独立评估（新 hash）",
+   "blocked_work": "如评估有异议再修提案"
+  },
+  {
+   "route": "datong-city",
+   "dependency": "华严广场放大壁藏制作 2026 年当前展出状态的官方/现场级更新来源（H4 为 2024-08；2026-10-08 复核新获摘要级旁证：抖音 2025-10-09 访客帖、携程游记页 2026-07-28、meet99 地图页 2026-08-12，均未开原文，不独立支持；设施通称'天宫阁'，无拆除记录；详见 huayan-plaza-enlarged-recheck-20261008-v01.md）",
+   "blocked_work": "3.5 该句升级或维持现场为准口径"
+  },
+  {
+   "route": "datong-city",
+   "dependency": "L4 微信模拟器/真机地图验证（外部阻塞：禁开可见 GUI）",
+   "blocked_work": "模拟器层截图验证"
+  }
+ ],
+ "rules_read": [
+  {
+   "path": "codex-k3-runner/parallel-writing-prompt.txt",
+   "sha256": "742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237",
+   "note": "本通道完整任务说明，2026-09-21 全量重读"
+  },
+  {
+   "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+   "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+   "note": "v03：writing=大同古城独占，接管旧 visual 成果"
+  },
+  {
+   "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+   "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+  },
+  {
+   "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+   "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+  },
+  {
+   "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+   "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099",
+   "ack": "已实际读取并处置：文稿 3.5 删除项获认可（无新文字 finding）；地图 P026–P029+终点标识已全部按条整改为提案 v02 并重拍四态；执行纠偏（不得以同hash为由不补审/推地图责任）已接受并落实到 next_action。P022/P023 页面层不关闭、L4 微信层未验证，如实保留 open。"
+  },
+  {
+   "path": "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260921-v03.md",
+   "sha256": "93ce0fd70958eb3944e21dfd9d7a077c4aa0a8002e036b299b433520cb50bfbf",
+   "ack": "2026-09-22 实际读取并处置：VE-CT-07 按建议修复（碰撞搜索+屏定层纳入 chromeRects）并四态重拍目检；VE-CT-08 属页面层保持 open；VE-CT-06 维持现状与 eval 意见一致；route_unverified/L4 未验证不解除。"
+  },
+  {
+   "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20260922-v01.md",
+   "sha256": "c85c24d8b4132ee7325d608c40a050e3cf9db60ccd9dfbca688ee72c8e0689e8",
+   "ack": "2026-09-22 实际读取并处置：pass 88.75 不作为验收；8 条 minor（F001–F008）全部在 v07 定点落实（见 v07 定点修订记录与 C108–C111）；keep 清单（2.2 鸱吻/5.5 朱弁/1.1 朝向/3.2 计数）未触碰。"
+  },
+  {
+   "path": "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260922-v04.md",
+   "sha256": "52b9d3eaaac23466fb8705fc54f0537411f48d54c0fd9fcab04095ae6068759c",
+   "ack": "2026-09-22 实际读取并处置：接受 VE-CT-07/04 fixed_pending_parent 结论（待父代理关闭）；接受 VE-CT-08 撤回并据实更正文档；VE-CT-09 已在提案 v04 处置；VE-CT-06 维持、P029 待父代理、route_unverified/L4 不解除，均与 eval 口径一致。"
+  },
+  {
+   "path": "（2026-09-22 本轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；narration-guidance-20260917-v11.md=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；narration-evaluator-20260917-v11.md=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-20260917-v11.md=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099",
+   "ack": "本轮开始全量重读任务说明与调度策略；确认 2026-09-22 11:22 后无新父代理反馈、无新 text-eval/visual-eval 输入（各目录最新文件 mtime 均早于既有 checkpoint）；规则与主审 hash 未变，按 v11 纠偏执行不阻塞的文献补课单元。"
+  },
+  {
+   "path": "（2026-09-22 第四轮复验，hash 逐一复算未变）",
+   "sha256": "五文件复算全部与上轮一致：parallel-writing-prompt.txt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；narration-guidance-20260917-v11.md=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；narration-evaluator-20260917-v11.md=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-20260917-v11.md=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099。产物复算亦一致：v07文稿=81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf、元史证据=6112663aeb1c1d286ab1b345ba19f970b633b007c8667e852fa52c76be6cb3c9、dynamic-info=27a9261e57c60f926058dac667c662d9b3658ebdf018d78537f88ee302ea41ad、台账引用=596e5f00c925b7174158b5f2fde46227721e170bf31f555383486d8a0da73bf6、full-read=afbf7a4639a674efdc0a45c82c2e2614bdfa1db50b0806d39651d6b8328bd95f",
+   "ack": "第四轮全量重读 parallel-writing-prompt.txt 与 dispatch-policy；重读 datong-city 最新主审 parent-review-20260917-v11（hash 未变）；目录 mtime 逐一比对：主审最新仍 v11、text-eval 最新仍 v01（已处置入 v07）、visual-eval 最新仍 v04（已处置入提案 v04）、editorial 最新仍 v11；只读查看 text-eval/visual-eval checkpoint：v07 复审与 VE-CT-09 v04 文档复看已分别在两个 eval 队列中，属其职责，本通道不越权代评。无新 finding 可修、页面层接入未获授权、L4 外部阻塞依旧；按任务规则 5 与既有 next_action⑤ 不 churn、不重复评估、不编造研究，waiting_inputs 维持不变。"
+  },
+  {
+   "path": "（2026-09-22 第五轮复验，hash 逐一复算未变）",
+   "sha256": "五文件复算与第四轮完全一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099",
+   "ack": "第五轮按指示再次全量重读 parallel-writing-prompt.txt（611 行分两次）与 dispatch-policy 全文；实际重读 parent-review-20260917-v11 正文（P026–P029/终点标识均已在提案 v02–v04 处置为 fixed_pending_review 或 partially_fixed_pending_review，P022/P023 页面层保持 open，纠偏条款继续执行）；find 与 mtime 双重确认：主审、text-eval、visual-eval、旧 visual、editorial 五处目录自第四轮以来零新文件，codex-k3-runner 无新调度策略（各通道 prompt 为调度器例行再生，内容 hash 未变）。本轮仍无新输入、无新 finding，不 churn，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-09-22 第六轮复验，hash 逐一复算未变）",
+   "sha256": "五文件复算与第五轮完全一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099；产物复算：v07文稿=81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf，均一致",
+   "ack": "第六轮按指示第三次全量重读 parallel-writing-prompt.txt（611 行分三次）与 dispatch-policy 全文；再次实际重读 parent-review-20260917-v11 正文（处置状态同前，无新增意见）；目录扫描确认主审/text-eval/visual-eval/旧 visual/editorial 五处零新文件，无新调度或规则文件。无新输入、无新 finding；不 churn、不重复评估、不编造研究，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-09-22 第七轮复验，hash 逐一复算未变）",
+   "sha256": "五文件复算与第六轮完全一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099；产物复算：v07文稿=81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf，均一致",
+   "ack": "第七轮按指示第四次全量重读 parallel-writing-prompt.txt（611 行分三次）与 dispatch-policy 全文；再次实际重读 parent-review-20260917-v11 正文（处置状态同前，无新增意见）；目录扫描确认主审/text-eval/visual-eval/旧 visual/editorial 五处零新文件，无新调度或规则文件。无新输入、无新 finding；不 churn、不重复评估、不编造研究，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-09-22 第八轮复验，hash 逐一复算未变）",
+   "sha256": "五文件复算与第七轮完全一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099；产物复算：v07文稿=81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf，均一致",
+   "ack": "第八轮按指示第五次全量重读 parallel-writing-prompt.txt（611 行分三次）与 dispatch-policy 全文；再次实际重读 parent-review-20260917-v11 正文（处置状态同前，无新增意见）；目录扫描确认主审/text-eval/visual-eval/旧 visual/editorial 五处零新文件，无新调度或规则文件。无新输入、无新 finding；不 churn、不重复评估、不编造研究，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-09-22 第九轮复验，hash 逐一复算未变）",
+   "sha256": "五文件复算与第八轮完全一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099；产物复算：v07文稿=81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf，均一致",
+   "ack": "第九轮按指示第六次全量重读 parallel-writing-prompt.txt（611 行分三次）与 dispatch-policy 全文；再次实际重读 parent-review-20260917-v11 正文（处置状态同前，无新增意见）；目录扫描确认主审/text-eval/visual-eval/旧 visual/editorial 五处零新文件，无新调度或规则文件。无新输入、无新 finding；不 churn、不重复评估、不编造研究，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-09-22 第十轮复验：规则 hash 未变，发现两项新输入并已处置）",
+   "sha256": "五规则文件复算与第九轮一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099。新增输入：text-eval datong-city-evaluation-20260922-v02.md=765c9c82c706fa4f5f5157f4a04f821fbefc6940481afbfbf7a20f5de50e24f9。产物：v08文稿=2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b、S1重开证据=7e6d1dd179a8bd269ae8dbcf3e5af1a15b4229aa31ca0f4a9213675d4cdb2001、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf（未动）",
+   "ack": "第十轮全量重读 parallel-writing-prompt.txt（611 行一次读完）与 dispatch-policy 全文；复算五规则文件 hash 未变；目录扫描发现第九轮后两项新输入：①text-eval v02（16:25，v07 复审 pass 93.75＋F009）——已实际读取全文并处置，产出 v08；②本目录中断草稿 v08（16:32，与 v07 同字节、未入 checkpoint）——按 v11 续写完成而非重做。S1 原文本通道实际重开核实（证据 json 归档）。主审仍 v11 无新反馈；visual-eval 仍 v04（其 VE-CT-09 复看在对方队列）；editorial 仍 v11。"
+  },
+  {
+   "path": "（2026-09-22 第十一轮复验，hash 逐一复算未变）",
+   "sha256": "五规则文件复算与第十轮一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099；产物复算：v08文稿=2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf，均一致",
+   "ack": "第十一轮按指示全量重读 parallel-writing-prompt.txt（611 行分三次）与 dispatch-policy 全文；主审仍 v11、editorial 仍 v11，无新反馈/新规则；目录扫描：text-eval 最新仍 v02（已处置入 v08，其对 v08 的复看未落盘）、visual-eval 最新仍 v04（已处置入提案 v04，其 VE-CT-09 复看未落盘）、旧 visual 无新文件、本目录仅第十轮自产文件、无新中断草稿。checkpoint 第十轮末 hash 复算一致（28a5cb55…），无外部改动。无新输入、无新 finding；不 churn、不重复评估、不编造研究，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-09-22 第十二轮复验，hash 逐一复算未变）",
+   "sha256": "五规则文件复算与第十一轮一致：prompt=742951670aa59d561eaad8184d7e79b6952cf3aba69f89547f1be08b5701e237；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v11=1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3；evaluator-v11=39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce；parent-review-v11=a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099；产物复算：v08文稿=2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b、v04提案=6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf，均一致",
+   "ack": "第十二轮按指示全量重读 parallel-writing-prompt.txt（611 行分三次）与 dispatch-policy 全文；主审仍 v11、editorial 仍 v11，无新反馈/新规则；目录扫描：text-eval 最新仍 v02（已处置入 v08，其对 v08 的复看未落盘）、visual-eval 最新仍 v04（已处置入提案 v04，其 VE-CT-09 复看未落盘）、旧 visual 无新文件、本目录无新中断草稿。checkpoint 第十一轮末 hash 复算一致（0bcc2be3…），无外部改动。无新输入、无新 finding；不 churn、不重复评估、不编造研究，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-08 第十三轮复验：任务说明与规则已变更，全部重读）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780（727 行，内嵌 RULE 为 v15）；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；narration-guidance-20260924-v15.md=2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023；narration-evaluator-20260924-v15.md=ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746；parent-review-20260923-v01.md=fa77d4321f25b849d1a6086446ad7e07f20461cc26a220a4651bad5128b9162b；parent-review-20260923-v02.md=3e00d3e4762da3dcf5d6e8525c6cc04aa3a352b09b0e6f50de59d072f0d6c07d",
+   "ack": "第十三轮全量重读任务说明（727 行，含内嵌 guidance/evaluator v15 全文）与调度策略；实际读取 datong-city 全部 13 个版本主审（20260915-v01 至 20260923-v02）及 datong-axis v01（仅知悉，本通道不触碰）；目录扫描确认 text-eval/visual-eval/旧 visual/editorial 无未处置新文件（editorial 新增 k3-review-coverage 两文件与 datong-city 无关）。新主审 DT-C-P030–P037 已实际处置入文稿 v09；v12–v15 新增规则（口播不读审稿腔、推断桥梁核查、跨章回归、地图最低内容门槛、图版逐条匹配等）已在 v09 处置中执行。v01–v11 历史问题状态沿用既有记录，无复发。"
+  },
+  {
+   "path": "（2026-10-08 第十四轮复验：两项未处置新输入已实际读取并处置）",
+   "sha256": "规则文件复算与第十三轮一致：prompt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；dispatch=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；guidance-v15=2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023；evaluator-v15=ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746；parent-review-0923-v01=fa77d4321f25b849d1a6086446ad7e07f20461cc26a220a4651bad5128b9162b、v02=3e00d3e4762da3dcf5d6e8525c6cc04aa3a352b09b0e6f50de59d072f0d6c07d。新输入：visual-eval-20261006-v05=556189439eb16f62b1d71985c1f1e767ff939041e86cec1fb1957cdd1695d583；text-eval-20261008-v03=654c1e53f0c3d3b3788144e2a7a1c5e7c890d26718109bc76371ac194ae192a0",
+   "ack": "第十四轮实际读取：visual-eval v05 全文（VE-CT-09 更正核实成立转 fixed_pending_parent；DT-C-MAP-P01/P02/P03 登记即本单元整改对象；VE-CT-08 撤回父代理接受）与 text-eval v03 全文（对象 v08：F009 fixed_verified；F010–F017 对应 DT-C-P030–P037，v09 已处置，文稿本轮无需再改；route_unverified 扩列知悉）；重读 parent-review-20260923-v02 地图段原文；重读 v04 提案文档与 v03 脚本作基线；检查本目录 v05 中断草稿（12:13–12:34，未入 checkpoint）按 v11 续写而非重做。目录扫描：主审最新仍 0923-v02、旧 visual 无新文件、editorial 仍 v15；文稿 v09 hash 复算未变。"
+  },
+  {
+   "path": "（2026-10-08 第十五轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617，均一致",
+   "ack": "第十五轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy 全文；目录扫描：主审最新仍 20260923-v02、text-eval 最新仍 v03（已处置）、visual-eval 最新仍 v05（已处置）、旧 visual 无新文件、editorial 仍 v15、本目录无新中断草稿。无新反馈可修；页面层接入未获授权；L4 外部阻塞依旧。按规则 10 对台账未决项执行当前窗口的研究区复核（不阻塞、不改产物），其余 waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-08 第十六轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第十六轮按指示全量重读 parallel-writing-prompt.txt（727 行）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（9-23）、text-eval 最新仍 v03（10-08 10:01，已处置）、visual-eval 最新仍 v05（10-06，已处置）、旧 visual 仍 9-17、editorial 空、本目录最新文件均为第十四/十五轮自有产物与脚本，无新中断草稿。无可抢占新输入；第十五轮刚完成华严广场复核，重复检索属 churn（规则禁止），故本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-08 第十七轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第十七轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（9-23）、text-eval 最新仍 v03（10-08 10:01，第十四轮已处置）、visual-eval 最新仍 v05（10-06，第十四轮已处置）、editorial 仍 v15（9-24）、本目录最新文件均为第十四至十六轮自有产物与脚本，无新中断草稿。距第十六轮扫描仅约 3 分钟，无任何文件 mtime 变化；无可抢占新输入，本轮不新增研究单元（重复检索属 churn）、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-08 第十八轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第十八轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（9-23）、text-eval 最新仍 v03（10-08 10:01，第十四轮已处置）、visual-eval 最新仍 v05（10-06，第十四轮已处置）、editorial 仍 v15（9-24）、本目录最新文件均为第十四至十七轮自有产物与脚本，无新中断草稿。距第十七轮扫描仅约 3 分钟，无任何文件 mtime 变化；无可抢占新输入，本轮不新增研究单元（重复检索属 churn）、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-09 第十九轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第十九轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（2026-09-23 21:02，第十三/十四轮已处置）、text-eval 最新仍 v03（2026-10-08 10:01，第十四轮已处置）、visual-eval 最新仍 v05（2026-10-06 17:36，第十四轮已处置）、旧 visual 仍 2026-09-17 无新文件、editorial 仍 v15（2026-09-24）、本目录最新文件为第十八轮 checkpoint 脚本（2026-10-08 23:16），无新中断草稿。无可抢占新输入；华严广场 2026 状态复核 10-08 晚刚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-09 第二十轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第二十轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（2026-09-23 21:02，第十三/十四轮已处置）、text-eval 最新仍 v03（2026-10-08 10:01，第十四轮已处置）、visual-eval 最新仍 v05（2026-10-06 17:36，第十四轮已处置）、旧 visual 仍 2026-09-17 无新文件、editorial 仍 v15（2026-09-24）、本目录最新文件为第十九轮 checkpoint 脚本（2026-10-09 09:40），无新中断草稿。无可抢占新输入；华严广场 2026 状态复核 10-08 晚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-09 第二十一轮复验，hash 逐一复算未变；visual-eval 复算脚本已读）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致；visual-eval 工作脚本 verify-v05-20261009.py=1ea85fdabcffc0e21ca42a9e4cfac111edc7e0a851dc276ad5fff754066c3a07",
+   "ack": "第二十一轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（第十三/十四轮已处置）、text-eval 最新仍 v03（第十四轮已处置）、visual-eval 最新评估文档仍 v05（第十四轮已处置），但其目录新增只读复算脚本 verify-v05-20261009.py（2026-10-09 09:47）——已实际读取：该脚本对提案 v05 派生 layout 逐点比对、四态盘/标签/裁切/刻度/终标记/指北针碰撞复算、比例尺独立重算、v03 对照与 capture-QA 一致性核对，系 visual-eval 对提案 v05 独立评估的工作文件（只读、不写文件），评估文档 v06 尚未落盘，无 finding 可处置；旧 visual 无新文件、editorial 仍 v15、本目录最新为第二十轮脚本，无新中断草稿。无可抢占新输入；华严广场 2026 状态复核 10-08 晚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-09 第二十二轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第二十二轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（第十三/十四轮已处置）、text-eval 最新仍 v03（第十四轮已处置）、visual-eval 最新评估文档仍 v05（第十四轮已处置）；其只读复算脚本 verify-v05-20261009.py 有更新 （09:47→09:49，9212→10046 字节，系对方通道对提案 v05 评估的工作文件，评估文档 v06 仍未落盘，无 finding 可处置）；旧 visual 无新文件、editorial 仍 v15、本目录最新为第二十一轮脚本（09:48），无新中断草稿。距第二十一轮扫描仅约 1 分钟，无任何可抢占新输入；华严广场 2026 状态复核 10-08 晚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-09 第二十三轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第二十三轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（第十三/十四轮已处置）、text-eval 最新仍 v03（第十四轮已处置）、visual-eval 最新评估文档仍 v05（第十四轮已处置），其复算脚本 verify-v05-20261009.py 自 09:49 起未再变动、评估文档 v06 仍未落盘（无 finding 可处置）；旧 visual 无新文件、editorial 仍 v15、本目录最新为第二十二轮脚本（09:51），无新中断草稿。距第二十二轮扫描仅约 1 分钟，无任何可抢占新输入；华严广场 2026 状态复核 10-08 晚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-09 第二十四轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第二十四轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（第十三/十四轮已处置）、text-eval 最新仍 v03（第十四轮已处置）、visual-eval 最新评估文档仍 v05（第十四轮已处置），其复算脚本 verify-v05-20261009.py 自 09:49 起未再变动、评估文档 v06 仍未落盘（无 finding 可处置）；旧 visual 无新文件、editorial 仍 v15、本目录最新为第二十三轮脚本（09:55），无新中断草稿。无任何可抢占新输入；华严广场 2026 状态复核 10-08 晚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "（2026-10-09 第二十五轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第二十五轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（第十三/十四轮已处置）、text-eval 最新仍 v03（第十四轮已处置）、visual-eval 最新评估文档仍 v05（第十四轮已处置），其复算脚本 verify-v05-20261009.py 自 09:49 起未再变动、评估文档 v06 仍未落盘（无 finding 可处置）；旧 visual 无新文件、editorial 仍 v15、本目录最新为第二十四轮脚本（10:03），无新中断草稿。无任何可抢占新输入；华严广场 2026 状态复核 10-08 晚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持。"
+  },
+  {
+   "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20261009-v04.md",
+   "sha256": "text-eval-v04=b766af412550ac917dcc9de7f0dba5374492a3b90c0df691c306244fddf1b356；本轮同时全量重读 parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780、parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第二十六轮扫描发现 text-eval 新评估 v04（2026-10-09 10:09 落盘，178 行），已全文实读。评估对象 v09 绑定 hash 30b9fb6d… 与本通道实算一致。结论 pass（指示性 95.0，不作验收依据）：DT-C-P030–P037 八条中 F010/F012–F017 七条 fixed_verified、F011（＝P031）维持 fixed_pending_review；v08↔v09 全量 diff 69 行全部账户化；唯一新增断言 C112 区间句核成立；无新 finding、revision_order 为空、keep 四条（5.2 改名链直引、3.5 双限定、3.2 观察路径、5.5 系年分开）主张不再动。处置：文本层无可修订项，不出 v10（同内容新文件名仅属副本/别名，违反 v12）；keep 四条对应段落保持不动；F011 与 route_unverified 残余（殿内可入前提、4.1/5.1 步行连通、华严广场 2026 状态）均归外部阻断/父代理复核，非文本层动作。"
+  },
+  {
+   "path": "（2026-10-09 第二十七轮复验，hash 逐一复算未变）",
+   "sha256": "parallel-writing-prompt.txt=4f49d93f396fd7b0b6059880a23d75f4bc6ae8f49ce7a2500b5393d2d55b3780；parallel-dispatch-policy-20260917.md=f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0；产物复算：v09文稿=30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195、v05提案=5b097c3df87351417b1de6de8cc72023c4f192d0aac1b75f49c35db0008ad617、广场复核记录=c372562625f96712091436e0fb4be9ea2e09c64a04bbe83c2eb8f1675e2ef248，均一致",
+   "ack": "第二十七轮按指示全量重读 parallel-writing-prompt.txt（727 行一次读完）与 dispatch-policy v03 全文；目录扫描：主审最新仍 20260923-v02（第十三/十四轮已处置）、text-eval 最新仍 20261009-v04（第二十六轮已处置：pass、无新 finding、waiting_inputs 已减至 5）、visual-eval 最新评估文档仍 v05（第十四轮已处置），其复算脚本 verify-v05-20261009.py 自 09:49 起未再变动、评估文档 v06 仍未落盘（无 finding 可处置）；旧 visual 无新文件、editorial 仍 v15、本目录最新为第二十六轮脚本（10:12），无新中断草稿。无任何可抢占新输入；华严广场 2026 状态复核 10-08 晚完成（覆盖当前黄金周窗口），重复检索属 churn，本轮不新增研究单元、不新增 completed_units；页面层接入未获授权、L4 外部阻塞依旧，waiting_inputs 维持 5 条。"
+  }
+ ],
+ "open_findings": [
+  {
+   "id": "P022",
+   "source": "parent-review-20260916-v08 / v11 复核",
+   "status": "open（提案层改善，页面层未接入、不关闭）",
+   "note": "方向与缺段表达在提案 v02 中；接入待授权"
+  },
+  {
+   "id": "P023",
+   "source": "parent-review-20260916-v08 / v11 复核",
+   "status": "open（提案层改善，页面层未接入、不关闭）",
+   "note": "图例在提案 v02 中；接入待授权"
+  },
+  {
+   "id": "P026",
+   "source": "parent-review-20260917-v11",
+   "status": "fixed_pending_review",
+   "note": "图例 item() 样式泄漏已修，四态重拍目检确认"
+  },
+  {
+   "id": "P027",
+   "source": "parent-review-20260917-v11",
+   "status": "fixed_pending_review",
+   "note": "缩放态屏定指北针+比例尺（重算+降档），zoom 两态目检确认"
+  },
+  {
+   "id": "P028",
+   "source": "parent-review-20260917-v11",
+   "status": "fixed_pending_review",
+   "note": "图例行3 用户文案已替换，技术口径移文档"
+  },
+  {
+   "id": "P029",
+   "source": "parent-review-20260917-v11",
+   "status": "partially_fixed_pending_review",
+   "note": "断口刻度回拉+终点标识已修；1号/开场引线拥挤为页面层待办（§6 给出修法）；入口 approx 保持待核——2026-09-22 文献层旁证已收（N4 九龙壁临和阳街南侧／N4+N5 善化寺南寺街6号·南内环西侧·坐北朝南／N6 华严寺古城西南隅坐西向东，见 dynamic-info-entrance-recheck-20260922-v01.md），方向与现行注记一致，但不构成现场核实，approx 不升级、route_unverified 不解除"
+  },
+  {
+   "id": "终点标识",
+   "source": "parent-review-20260917-v11",
+   "status": "fixed_pending_review",
+   "note": "终标记+引线+图例样符已交付（默认两态；zoom 态按视区跳过）"
+  },
+  {
+   "id": "VE-CT-07",
+   "source": "visual-eval-20260921-v03",
+   "status": "fixed_pending_parent",
+   "note": "visual-eval v04 三层核实（图像/JSON/像素 diff 7396px 全在指北针条带）成立，连带 VE-CT-04 解决；处置充分性待父代理判定"
+  },
+  {
+   "id": "VE-CT-08",
+   "source": "visual-eval-20260921-v03",
+   "status": "retracted_by_eval（2026-09-22 visual-eval v04 撤回）",
+   "note": "eval 实测：标签矩形与 1 号盘缘余量≈6 CSS px 无接触，“1”形似 L 系小尺寸字形观感；v03 文档误记已在提案 v04 更正，移出页面层接入待办"
+  },
+  {
+   "id": "L4-WeChat",
+   "source": "多轮评审",
+   "status": "open",
+   "note": "微信模拟器/真机层未验证（外部阻塞）"
+  },
+  {
+   "id": "DOC-REF-01",
+   "source": "parent-review-20260917-v11 台账条款",
+   "status": "fixed_pending_review",
+   "note": "v07 已落实：状态段/资料记录/断言记录三处“同目录 sources.json”与两处 audio 相对路径改明确路径 data-expansion/longrun-20260915/datong-city/...，状态段加历史文件名目录说明（对应 text-eval F007）"
+  },
+  {
+   "id": "FR-01",
+   "source": "full-read-v06-20260921-v01.md（本通道补读）",
+   "status": "fixed_pending_review",
+   "note": "v07 已落实：补开《元史》卷十三维基文库原文（证据 yuanshi-juan013-wikisource-20260922.json）升级直引，补至元二十二年/1285、主语降“朝廷”，新增来源 P4，台账 C108（对应 text-eval F003）"
+  },
+  {
+   "id": "TE-F001–F008",
+   "source": "text-eval datong-city-evaluation-20260922-v01（对象 v06）",
+   "status": "fixed_pending_review",
+   "note": "8 条 minor 全部在 v07 定点落实：F001 标题三个名字／F002 金碑删计数（C109 冲突在册）／F003 元史直引升级（C108）／F004 开场换算（C110）／F005 不预设经历／F006 赐名标签（C111）／F007 路径明示／F008 章节表对齐；逐项见 v07 定点修订记录。text-eval v02（2026-09-22，对象 v07）复审：7 条 fixed_verified，F006 部分落实、残留'取教化向善'取义无源转 F009（见 TE-F009）"
+  },
+  {
+   "id": "TE-F009",
+   "source": "text-eval datong-city-evaluation-20260922-v02（对象 v07）",
+   "status": "fixed_pending_review",
+   "note": "v08 已处置：5.2 删无源取义'取教化向善的意思'（本通道 2026-09-22 重开 S1 核实不含取义，证据 s1-pingcheng-shanhuasi-recheck-20260922.json），同步修正 C111 与 S1 条目注的支持范围记录；影响音频章节 5.2（未制作）"
+  },
+  {
+   "id": "VE-CT-09",
+   "source": "visual-eval-20260922-v04",
+   "status": "fixed_pending_parent（visual-eval-20261006-v05 核实更正成立）",
+   "note": "v04 文档更正经 visual-eval v05 全量 diff（31 行）与 19 项 hash 重算核实：变更严格限于更正范围、产物零改动属实；关闭权在父代理"
+  },
+  {
+   "id": "DT-C-P030",
+   "source": "parent-review-20260923-v01",
+   "status": "fixed_pending_review",
+   "note": "v09：5.2 删'金代规模极大'跨时代推断与'想象体量'容量推断；资戒会保留元代事件与 P4 直引；新增名字沿用区间句（C112）"
+  },
+  {
+   "id": "DT-C-P031",
+   "source": "parent-review-20260923-v01",
+   "status": "fixed_pending_review",
+   "note": "2026-10-08 重开 S3 原文核实'（三圣殿）殿内两侧有金碑4通'，存在/年代/两侧位置均获直接支持；正文'两侧立着的金代石碑'维持不变（C113）；计数冲突仍不写（C109）"
+  },
+  {
+   "id": "DT-C-P032",
+   "source": "parent-review-20260923-v02",
+   "status": "fixed_pending_review",
+   "note": "v09：1.3 限缩为'文物部门对寺院建筑的记录'口径并明示后来扩建不在其中（C87 注/C115，重开 H1）"
+  },
+  {
+   "id": "DT-C-P033",
+   "source": "parent-review-20260923-v02",
+   "status": "fixed_pending_review",
+   "note": "v09：3.3 删绕行指令、5.4 删站殿中央指令、2.5 天花题字归属研究者记录、3.5 放大制作补 H4 日期并以现场为准（C118）；广场 2026 现状列未决/waiting_inputs"
+  },
+  {
+   "id": "DT-C-P034",
+   "source": "parent-review-20260923-v02",
+   "status": "fixed_pending_review",
+   "note": "v09：6.1 删'公共财产'推断；北魏都城移出近千年框架（C118）"
+  },
+  {
+   "id": "DT-C-P035",
+   "source": "parent-review-20260923-v02",
+   "status": "fixed_pending_review",
+   "note": "v09：3.2 删'泥土做骨'、辽塑/明塑跨时代概括改本殿观察、删香炉'敌国'解读（C116）"
+  },
+  {
+   "id": "DT-C-P036",
+   "source": "parent-review-20260923-v02",
+   "status": "fixed_pending_review",
+   "note": "v09：4.3'废而复起'、4.4 删爪数传说整段（C85 撤下）、4.5 倒影条件句、5.1 删入口向下承诺（C117）"
+  },
+  {
+   "id": "DT-C-P037",
+   "source": "parent-review-20260923-v02",
+   "status": "fixed_pending_review",
+   "note": "v09：和议与归国年份分开（重开 P1'十三年，和議成，弁得歸'，和议不系于1143）；删撰文成文时间推断（C114）"
+  },
+  {
+   "id": "DT-C-MAP-20260923",
+   "source": "parent-review-20260923-v02 地图段",
+   "status": "fixed_pending_review（提案 v05 已定点处置，待父代理复核）",
+   "note": "拆为 P01/P02/P03 三条全部在提案 v05 处置：P01 不透明盘底+末位重绘+刻度折线行走避让（v03 实测 tick 距盘心 6.6/3.8px 入盘已消）；P02 默认态'开场'标签遮盖+道路回补（zoom 不动，VE-CT-01 关联 open）；P03 街道段实线/寺内参考段虚线拆分+图例四行区分（不用'已核'字样，route_unverified 不解除）；VE-CT-08 撤回父代理已接受；页面接入与真机未验证维持"
+  },
+  {
+   "id": "EVAL-SCOPE-20260923",
+   "source": "parent-review-20260923-v02 评估反馈",
+   "status": "open（eval 通道职责，本通道仅登记）",
+   "note": "text-eval 差异通过与整稿通过须分开，其余 24 单元不得无条件继承旧 pass；其'可以想象体量'允许结论已被 v01 主审推翻——v09 已删该句"
+  },
+  {
+   "id": "TE-F010–F017",
+   "source": "text-eval datong-city-evaluation-20261008-v03（对象 v08）",
+   "status": "fixed_pending_review（与 DT-C-P030–P037 一一对应，均已在文稿 v09 定点处置；2026-10-09 text-eval v04 差异复审：F010/F012–F017 七条 fixed_verified、F011 维持 fixed_pending_review；评估非验收，关闭权在父代理）",
+   "note": "text-eval v03 将父代理 0923-v01/v02 八条文字 finding 映射为 F010–F017 并对 v08 核为 open；v09（30b9fb6d…）已处置全部八条（见 v09 单元记录与 C112–C118）；text-eval 对 v09 新 hash 的整稿复看在其通道队列"
+  }
+ ],
+ "notes": "2026-09-22 轮：读取 visual-eval v03（覆盖 v02 地图提案 hash），完成有边界单元——地图提案 v03（VE-CT-07 修复+四态重拍+逐张目检+回归核验），checkpoint 更新。未改共享源码、旧 longrun、其他通道目录、文稿 v06 与 v02 提案文件。此前轮次：地图提案 v02（读 v11→整改→重拍→目检→文档）。未改共享源码、旧 longrun、其他通道目录；旧 visual 成果仅读取并在本通道目录另存 v02。未读密钥/会话日志；后台静音截图，未开可见 GUI。评估结论均待父代理审定，未自称正式验收。云冈未触碰。datong-axis 完整性确认（2026-09-17 单元）现归待分配路线，记录保留于 wire 日志。 2026-09-21 第二轮：补登 v06 全文补读单元（输出 full-read-v06-20260921-v01.md），FR-01 入 open_findings；本轮未改任何文稿/地图产物哈希。 2026-09-22 第二轮：①收 text-eval v01（v06 pass 88.75＋8 minor）出文稿 v07（81737827…），定点 21 处替换＋diff/目检核验，补开《元史》卷十三原文升级直引（证据 json 归档），行尾修正 LF，Changelog 时序订正；②收 visual-eval v04（v03 提案：VE-CT-07/04 fixed_pending_parent、VE-CT-08 撤回、新 VE-CT-09）出提案文档 v04（6dc8e3cb…）仅文档更正、地图产物零改动。未改共享源码、旧 longrun、其他通道目录；v06/v03 及更早版本保留不覆盖；音频继续 text_revision_pending；未自称验收，全部结论待父代理审定。云冈未触碰。 2026-09-22 第三轮：确认无新父代理反馈/新评估输入（规则与主审 hash 复算未变）后，按 v11 纠偏做不阻塞单元——动态信息与入口/站位证据复核，落盘 dynamic-info-entrance-recheck-20260922-v01.md（27a9261e…，研究区记录）：实际打开 6 源（华严寺2026旺季公告全文转载+市政府门户/12345旁证、搜狐2025-07九龙壁与善化寺收费与地址、市政府门户英文站两寺位置朝向），台账 H6 旺季缺口得补、三入口注记得文献旁证；approx/route_unverified 维持不解除；U1–U5 仅摘要/未开原文列待核（含 2026-08'九龙壁免费'冲突说法，未见官方通知）。文稿 v07、地图提案 v04 及其全部产物 hash 未动；未改共享源码、旧 longrun、其他通道目录；未读密钥/会话日志；未开可见 GUI。云冈未触碰。 2026-09-22 第四轮：全量重读任务说明与调度策略；重读 datong-city 最新主审 v11；复算规则五文件与六项产物 hash 全部一致未变；目录比对确认无新父代理反馈、无新 text-eval/visual-eval 输入；只读查看两 eval 通道 checkpoint，确认 v07 复审与 VE-CT-09 v04 文档复看已在其队列（其职责，不越权）。本轮无适合本职责的新工作单元：文稿 v07 与地图提案 v04 均 awaiting_parent_review，页面层接入未授权，L4 外部阻塞，U1 重试以父代理要求为条件。按规则 5 保存 waiting_inputs 正常退出；未改任何产物文件、共享源码、旧 longrun、其他通道目录；未读密钥/会话日志；未开可见 GUI；云冈未触碰。 2026-09-22 第五轮：按指示再次全量重读任务说明（611 行两次读完）与调度策略；重读主审 v11 正文；五规则文件 hash 复算未变；find+mtime 确认五处相关目录零新文件、无新调度策略。结论与第四轮相同：v07 文稿与 v04 地图提案 awaiting_parent_review，eval 复审在对方通道队列中，页面层接入未授权，L4 外部阻塞；无适合本职责的新单元，按规则 5 保存 waiting_inputs 正常退出，不 churn。未改任何产物/共享源码/旧 longrun/他通道目录；未读密钥；未开可见 GUI；云冈未触碰。 2026-09-22 第六轮：按指示第三次全量重读任务说明（611 行三次读完）与调度策略；再次实际重读主审 v11 正文；五规则文件与 v07/v04 产物 hash 复算全部一致未变；五处相关目录零新文件、无新调度/规则文件。结论同第四、五轮：v07 文稿与 v04 地图提案 awaiting_parent_review，eval 复审在对方通道队列，页面层接入未授权，L4 外部阻塞；无适合本职责的新单元，按规则 5 保存 waiting_inputs 正常退出，不 churn。未改任何产物/共享源码/旧 longrun/他通道目录；未读密钥；未开可见 GUI；云冈未触碰。 2026-09-22 第七轮：按指示第四次全量重读任务说明（611 行三次读完）与调度策略；再次实际重读主审 v11 正文；五规则文件与 v07/v04 产物 hash 复算全部一致未变；五处相关目录零新文件、无新调度/规则文件。结论同第四至六轮：v07 文稿与 v04 地图提案 awaiting_parent_review，eval 复审在对方通道队列，页面层接入未授权，L4 外部阻塞；无适合本职责的新单元，按规则 5 保存 waiting_inputs 正常退出，不 churn。未改任何产物/共享源码/旧 longrun/他通道目录；未读密钥；未开可见 GUI；云冈未触碰。 2026-09-22 第八轮：按指示第五次全量重读任务说明（611 行三次读完）与调度策略；再次实际重读主审 v11 正文；五规则文件与 v07/v04 产物 hash 复算全部一致未变；五处相关目录零新文件、无新调度/规则文件。结论同第四至七轮：v07 文稿与 v04 地图提案 awaiting_parent_review，eval 复审在对方通道队列，页面层接入未授权，L4 外部阻塞；无适合本职责的新单元，按规则 5 保存 waiting_inputs 正常退出，不 churn。未改任何产物/共享源码/旧 longrun/他通道目录；未读密钥；未开可见 GUI；云冈未触碰。 2026-09-22 第九轮：按指示第六次全量重读任务说明（611 行三次读完）与调度策略；再次实际重读主审 v11 正文；五规则文件与 v07/v04 产物 hash 复算全部一致未变；五处相关目录零新文件、无新调度/规则文件。结论同第四至八轮：v07 文稿与 v04 地图提案 awaiting_parent_review，eval 复审在对方通道队列，页面层接入未授权，L4 外部阻塞；无适合本职责的新单元，按规则 5 保存 waiting_inputs 正常退出，不 churn。未改任何产物/共享源码/旧 longrun/他通道目录；未读密钥；未开可见 GUI；云冈未触碰。 2026-09-22 第十轮：全量重读任务说明与调度策略；复算规则五文件与 v07/v04 产物 hash 一致；目录扫描发现第九轮后两项新输入——text-eval v02（16:25 落盘，v07 复审 pass 93.75，7/8 minor fixed_verified，F006 残留转 F009）与本目录中断草稿 v08（16:32 与 v07 同字节、未入 checkpoint，按 v11 续写而非重做）。实际读取 eval v02 全文；实际重开 S1 原文确认不含取义表述（证据 s1-pingcheng-shanhuasi-recheck-20260922.json=7e6d1dd1…）；完成有边界单元——文稿 v08（2c1e45a3…）：5.2 删'取教化向善的意思'＋C111/S1 条目注支持范围修正＋版本行/状态段/制作边界/Changelog/修订记录同步，纯删除无新增断言，diff 8 hunk 全部对应声明改动点，播读区仅 5.2 一句变动，行尾 LF。v07 及更早版本保留不覆盖；音频继续 text_revision_pending；未改共享源码、旧 longrun、其他通道目录；未读密钥/会话日志；未开可见 GUI；云冈未触碰。评估 pass 不等于验收，全部结论待父代理审定；text-eval 复看 v08 与 visual-eval 复看 v04 文档均在对方队列。 2026-09-22 第十一轮：按指示全量重读任务说明（611 行分三次）与调度策略；五规则文件与 v08/v04 产物 hash 复算全部一致未变，checkpoint 第十轮末值无外部改动；五处相关目录零新文件（text-eval 对 v08 的复看、visual-eval 对 v04 文档的复看均未落盘，属对方队列；本目录无新中断草稿）。结论同第四至十轮：v08 文稿与 v04 地图提案 awaiting_parent_review，页面层接入未授权，L4 外部阻塞；无适合本职责的新单元，按规则 5 保存 waiting_inputs 正常退出，不 churn。未改任何产物/共享源码/旧 longrun/他通道目录；未读密钥；未开可见 GUI；云冈未触碰。 2026-09-22 第十二轮：按指示全量重读任务说明（611 行分三次）与调度策略；五规则文件与 v08/v04 产物 hash 复算全部一致未变，checkpoint 第十一轮末值（0bcc2be3…）无外部改动；五处相关目录零新文件（text-eval 对 v08 的复看、visual-eval 对 v04 文档的复看均未落盘，属对方队列；本目录无新中断草稿）。结论同第四至十一轮：v08 文稿与 v04 地图提案 awaiting_parent_review，页面层接入未授权，L4 外部阻塞；无适合本职责的新单元，按规则 5 保存 waiting_inputs 正常退出，不 churn。未改任何产物/共享源码/旧 longrun/他通道目录；未读密钥；未开可见 GUI；云冈未触碰。 2026-10-08 第十三轮：任务说明（727 行，内嵌规则 v15）与调度策略全量重读；datong-city 全部 13 版主审实际读取，新反馈 20260923-v01/v02（needs_revision，DT-C-P030–P037＋地图意见）优先处置。完成有边界单元——文稿 v09（30b9fb6d…）：8 条文字 finding 全部定点处置，重开 S3/P1/H1/H4 四源原文核对（证据 source-recheck-20261008.json），25 处替换逐处断言 count==1，diff 25 hunk 全部对应声明，播读区删除项残留清零，行尾 LF。改动播读单元 13 个、未变 15 个与 v08 逐字一致；新增/加强断言仅 5.2 名字沿用区间一句。台账 C112–C118、C87 注、未决项同步；主审结论处置为 fixed_pending_review，不自称验收，awaiting_parent_review；音频继续 text_revision_pending。地图意见排入下一单元（提案 v05）；eval 口径纠偏（差异通过≠整稿通过）登记转 eval 通道。未改共享源码、旧 longrun、其他通道目录、调度器与凭证；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-08 第十四轮：完成有边界单元——地图提案 v05（5b097c3d…）及全部产物（v05 harness/shot 脚本、派生 layout、四态 PNG/JSON、16 张局部图、overlay-capture、sha256 清单、只读诊断脚本）。本轮同时处置两项未处置新输入：visual-eval v05（VE-CT-09 更正核实成立→fixed_pending_parent；DT-C-MAP-P01/P02/P03 即本单元）与 text-eval v03（F010–F017=DT-C-P030–P037，v09 已处置，无新增文稿工作）；接续本目录 12:13–12:34 v05 中断草稿，按 v11 核验后续写：脚本 diff 逐段审阅、派生 layout 几何逐点一致机器核验、v03 tick 入盘实测复核（6.6/3.8px）、页面 connector 样式对照 index.js:560–573、sha256sum -c 27 项全 OK、四态整图+16 局部图逐张目检。P01/P02/P03 全部 fixed_pending_review，不自称验收；文稿 v09、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-08 第十五轮：全量重读任务两文件（hash 未变）；扫描确认无新主审/新评估/新草稿。完成不阻塞研究单元——华严广场放大壁藏制作 2026 当前状态复核（huayan-plaza-enlarged-recheck-20261008-v01.md=c3725626…）：设施通称'天宫阁'获多源确认，时点推进至 2026-08 汇编仍列为广场组成、2025-10 黄金周访客帖显示在现场，无拆除记录；但 2026 来源均为摘要级/汇编级未开原文，不升级正文断言；v09 3.5 保守句维持不变。文稿 v09、提案 v05、共享源码、旧 longrun、其他通道目录均未改；未读密钥；后台静音未开可见 GUI；云冈未触碰。 2026-10-08 第十六轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估/新中断草稿（主审仍 20260923-v02、text-eval 仍 v03、visual-eval 仍 v05、editorial 空）。无可抢占输入；距第十五轮广场复核仅数分钟，重复研究属 churn，本轮不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-08 第十七轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估/新中断草稿（各目录 mtime 与第十六轮 23:09 扫描时完全相同，仅隔约 3 分钟）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-08 第十八轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估/新中断草稿（各目录 mtime 与第十六、十七轮扫描时完全相同，仅隔约 3 分钟）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第十九轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估/新中断草稿（主审仍 20260923-v02、text-eval 仍 v03、visual-eval 仍 v05、旧 visual 仍 9-17、editorial 仍 v15、本目录最新为第十八轮脚本）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估/新中断草稿（主审仍 20260923-v02、text-eval 仍 v03、visual-eval 仍 v05、旧 visual 仍 9-17、editorial 仍 v15、本目录最新为第十九轮脚本）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十一轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估文档/新中断草稿；visual-eval 目录新增只读复算脚本 verify-v05-20261009.py （对提案 v05 的独立复算，评估文档未落盘，属对方通道工作文件，本通道只读知悉、无可处置 finding）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十二轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估文档/新中断草稿（visual-eval 复算脚本有更新但仍为其工作文件，评估文档未落盘）。距上轮约 1 分钟，无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十三轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估文档/新中断草稿（各目录 mtime 与第二十二轮扫描时完全相同，仅隔约 1 分钟）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十四轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估文档/新中断草稿（各目录 mtime 与第二十三轮扫描时相同）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十五轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估文档/新中断草稿（各目录 mtime 与第二十四轮扫描时相同）。无可抢占输入，不新增实质单元，completed_units 维持 13。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十六轮：全量重读任务两文件（hash 复算未变）；扫描发现 text-eval 新评估 datong-city-evaluation-20261009-v04.md 并全文实读（绑定 v09 hash 一致）。结论 pass（指示性 95.0）：F010/F012–F017 fixed_verified、F011 维持 fixed_pending_review，无新 finding、revision_order 空、keep 四条。处置：无文本层修订项，不出 v10（避免同内容副本）；waiting_inputs 移除已到件项（6→5）；open_findings 的 TE-F010–F017 注记更新为 eval 已验证、关闭权在父代理；next_action 刷新。completed_units 维持 13；文稿 v09、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。 2026-10-09 第二十七轮：全量重读任务两文件（hash 复算未变）；扫描确认无新主审/新评估文档/新中断草稿（各目录 mtime 与第二十六轮扫描时相同，text-eval v04 已于上轮处置）。无可抢占输入，不新增实质单元，completed_units 维持 13、waiting_inputs 维持 5。文稿 v09（awaiting_parent_review）、提案 v05、广场复核记录、共享源码、旧 longrun、其他通道目录均未改；未读密钥/会话日志；后台静音未开可见 GUI；云冈未触碰。"
+}

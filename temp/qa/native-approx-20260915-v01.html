@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>native approx harness · route page</title>
+<style>* { margin: 0; padding: 0; box-sizing: border-box; } body { background: #faf9f6; } #routeMap { width: 100vw; display: block; }</style>
+</head><body>
+<canvas id="routeMap"></canvas>
+<script>
+// Native-approximation harness: runs the REAL miniprogram route page code
+// (miniprogram/miniprogram/pages/route/index.js) in a headless browser with
+// stubbed wx/Page/getApp and a real canvas 2d context, fed the REAL current
+// miniprogram-data/<route>.json + routes.js over the loopback dev server.
+// Not the WeChat renderer — a code-level approximation for QA.
+window.__error = "";
+window.__ready = (async () => {
+  try {
+    const routeId = new URLSearchParams(location.search).get("route") || "yungang";
+    const [idxSrc, routesSrc] = await Promise.all([
+      fetch("/miniprogram/miniprogram/pages/route/index.js").then((r) => r.text()),
+      fetch("/miniprogram/miniprogram/data/routes.js").then((r) => r.text())
+    ]);
+    const routesMod = { exports: {} };
+    new Function("module", "exports", routesSrc)(routesMod, routesMod.exports);
+
+    const canvas = document.getElementById("routeMap");
+    const audioStub = () => {
+      const handlers = {};
+      return {
+        _src: "", currentTime: 0, playbackRate: 1, loop: false, volume: 1, paused: true,
+        set src(v) { this._src = v; }, get src() { return this._src; },
+        onTimeUpdate(cb) { handlers.timeUpdate = cb; }, onEnded(cb) { handlers.ended = cb; },
+        onError(cb) { handlers.error = cb; }, onCanplay(cb) { handlers.canplay = cb; },
+        play() { this.paused = false; }, pause() { this.paused = true; },
+        stop() { this.paused = true; this.currentTime = 0; },
+        seek(s) { this.currentTime = s; }, destroy() {},
+        __fire(name) { if (handlers[name]) handlers[name](); }
+      };
+    };
+    const appStub = {
+      globalData: { cdnBases: ["http://127.0.0.1:8777/"], cdnIndex: 0 },
+      cdnUrl: (p) => "/" + p,
+      rotateCdn: () => false
+    };
+    let config = null;
+    const wxStub = {
+      setNavigationBarTitle() {},
+      showToast() {},
+      getWindowInfo() { return { pixelRatio: window.devicePixelRatio || 1 }; },
+      createInnerAudioContext() { return audioStub(); },
+      createSelectorQuery() {
+        return { in: () => ({ select: () => ({ fields: () => ({ exec: (cb) => cb([{ node: canvas, width: canvas.clientWidth, height: canvas.clientHeight }]) }) }) }) };
+      },
+      request(o) {
+        fetch(o.url).then((r) => r.json()).then((data) => o.success({ statusCode: 200, data }))
+          .catch((err) => o.fail && o.fail({ errMsg: String(err) }));
+      }
+    };
+    new Function("require", "module", "exports", "Page", "getApp", "wx", idxSrc)(
+      (p) => (p.includes("data/routes.js") ? routesMod.exports : {}),
+      { exports: {} }, {},
+      (c) => { config = c; },
+      () => appStub,
+      wxStub
+    );
+    if (!config) throw new Error("Page() not called");
+    const page = Object.assign(Object.create(null), config);
+    page.data = JSON.parse(JSON.stringify(config.data));
+    page.setData = (o) => {
+      Object.assign(page.data, o);
+      if (o.mapHeight) canvas.style.height = o.mapHeight + "px";
+    };
+    window.__page = page;
+    canvas.addEventListener("click", (e) => {
+      const r = canvas.getBoundingClientRect();
+      page.onMapTap({ touches: [{ x: e.clientX - r.left, y: e.clientY - r.top }] });
+    });
+    page.onLoad({ route: routeId });
+    for (let i = 0; i < 100 && !page.data.detailReady; i += 1) await new Promise((r) => setTimeout(r, 100));
+    return { route: routeId, detailReady: page.data.detailReady };
+  } catch (e) {
+    window.__error = String((e && e.stack) || e);
+    return { error: window.__error };
+  }
+})();
+</script>
+</body></html>

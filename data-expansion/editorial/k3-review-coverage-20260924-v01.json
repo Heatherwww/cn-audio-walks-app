@@ -1,0 +1,193 @@
+{
+  "date": "2026-09-24",
+  "prior_batch": "k3-review-coverage-20260923-v01.json",
+  "note": "Incremental coverage only. Prior records preserved in prior batch. Review does not mean passed. Metadata, raw research and scripts not implicitly covered.",
+  "images_actually_viewed": 33,
+  "files": [
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿东壁左侧塑像.jpg",
+      "sha256": "6b8724ba5d76ac036e64270edaa0bd8a819bde6b28762e67e4eb68da30046f29",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音仰视视角.jpg",
+      "sha256": "1bd68f66fd1a943b26ed98d6e7027af731b064ac7a476cad20158ef32c3999f2",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音左侧韦陀.jpg",
+      "sha256": "8a95c3aeb01dc438a6f129578f05cc60954423130835de557cb32e28e877f963",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音左侧韦陀特写.jpg",
+      "sha256": "8809eeaa900d4803b928aa618e9d12acf09464f0516e6b690da9275899d0d375",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音正面.jpg",
+      "sha256": "8634373e1f3d48a293d56b92fcaea7ba94915c797333aaa07cdf60cb6850329b",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺土地殿殿内塑像.jpg",
+      "sha256": "fe84881358998ab73e7805a97e604549aabe95671a5f4ec69df41461368a7016",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺大雄宝殿.jpg",
+      "sha256": "435ce8ef7aa54677ea5b4eaa5672ef9e490ff0dcc28f0a0dffd7cf25c77490ad",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿右侧天王.jpg",
+      "sha256": "ab33248a4f865cbd343d79cbd837715bf23fdb3fe0a33eebb8e0372846780183",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿弥勒右侧塑像.jpg",
+      "sha256": "a3db682169509cd1d9ecd781198aba674831ce68bf2b73cf082d904fb8825171",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿弥勒左侧塑像.jpg",
+      "sha256": "11aa18dbfe786f0bd14317bfdf6dcb00a4eca40f080232511a2a3903454b09db",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿弥勒菩萨.jpg",
+      "sha256": "982c9099f32b433d3135bc8e591656556168544c13b0d697adf9715cbd0f8024",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿当心间右侧金刚正面.jpg",
+      "sha256": "7875c84727ee22ff9bc4103a23be3cbcc98ecacefdd266b06cb253612eecd6c1",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿当心间左侧金刚正面.jpg",
+      "sha256": "be7d02484fef61b362eda4a6fdf4328c25663e7251583659fc70677025277f7b",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿最右侧金刚正面.jpg",
+      "sha256": "f8bb7774ec1d8b9d47b51ea552f596f17294bde78793b374eb1007c0b750d5b1",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿最左侧金刚正面.jpg",
+      "sha256": "642242028fd7b3bcea3486a54fee0b33d06b4b9088da9dad582b1a0335bbf5cf",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿最左侧金刚正面特写.jpg",
+      "sha256": "72c2daa1f4238febebf1e406f1281a3813754da3647e465eb46f84452eed49ba",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿背面.jpg",
+      "sha256": "4ab4c91878dc0466aa4dfef49502fd04ea8b9ef797c4c5af5e01ef8dff85e1f6",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺武圣殿殿内塑像.jpg",
+      "sha256": "001ffeb38922524c486768a159d12d05d289fa8e9733d7d5b241052d10bf9a70",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺罗汉殿殿内塑像.jpg",
+      "sha256": "234a0724e5a777c873e719457321794b1f74315b6e21cc701aa42d3bbfe5aa4f",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿二十六臂观音座下方龙.jpg",
+      "sha256": "ba89cc94d38a9f82d338f60d6b7748a7941fbaf87b313bd932c46cb5fe8020ac",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿二十六臂观音菩萨.jpg",
+      "sha256": "d759152dac5ff5870baf2297556f2d5e220820a5d3cc9a4967a20fb8a69d86e1",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿二十六臂观音菩萨特写.jpg",
+      "sha256": "05a868c610ed32b3036c01e92bd265e0784daef56425fa1d7914eaa730e0b9ba",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿北壁右侧塑像.jpg",
+      "sha256": "326f0d0cf30e327666c748e5ad5119ab05005335f992f4cd11467d54b20e1284",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿北壁左侧塑像.jpg",
+      "sha256": "0819ffb0c2c89fecba7dfdcc5fe5e8ef0735e10713f5df26930730555b1c2c0f",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿南壁观音塑像.jpg",
+      "sha256": "d0cbec1d2cbd8f7dedf276129ad7f7abc4eb9467bbf18481fec2446fa3aff1b4",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿左侧胁侍菩萨特写.jpg",
+      "sha256": "ef4d621e4163d20840310d94b610d06fc909c414f4602ca41c038352f33d7856",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿背面观音塑像正面.jpg",
+      "sha256": "b86e6404b40d6773f729388d1143468588bb32039a2babda3dfd4d25647e96be",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿释迦摩尼正面.jpg",
+      "sha256": "64ce6dc50315acdfa7c13f4eeb358552bca88439d36d438b81b03b15e27fe5ab",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-2006-hanging-temple-1-1280.jpg",
+      "sha256": "d4d1b645207d2d68aa0084308ed4cc31205579dc1e6947bbbeacfda872eb3a3a",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-2007-vue-du-temple.jpg",
+      "sha256": "cbdd89fae783af90f42b804117e8f6877bf2840d11309a999bbf0ddd19b1ddfc",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-2012-hanging-monastery-01-1280.jpg",
+      "sha256": "edb983542f9e2636b52c97fc8e8bd19fdaea43c29109dd7e29b78dfc9328834d",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-20250604-110136-1280.jpg",
+      "sha256": "d108849fbf2eef7993f691cdf43dcc985e554ad5f464716313e0da4816cc60fe",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-20250604-122059-1280.jpg",
+      "sha256": "b9cef8a5706cfe6c5e39af14c8385a8106d419b82330bf54197bf0b44e73cb33",
+      "coverage_this_batch": "image_actually_viewed"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates-ledger-shuanglin-20260922-v01.md",
+      "sha256": "0bf5a1d544afdd7d6657956a5d145ad7f8eab7aee3769e4f1232cb288af38fc1",
+      "coverage_this_batch": "full_text_read"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates-ledger-shuanglin-20260922-v02.md",
+      "sha256": "a1c3feef00030942fe02237eff01d7307853a6ee0b411e9f6826f538c8909c3a",
+      "coverage_this_batch": "full_text_read"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260922-v09.md",
+      "sha256": "1375f6e9f0fdc5b970d1ad6aeade0b813467e254ea624dee84940d01da42b67a",
+      "coverage_this_batch": "full_text_read"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\sources-20260922-v06.md",
+      "sha256": "f230ebb1eedc3f78bb767f096faa92eb1c4c9a9e04347b5cf3a0aac5fbb464fd",
+      "coverage_this_batch": "full_text_read"
+    }
+  ]
+}

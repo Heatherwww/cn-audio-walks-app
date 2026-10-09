@@ -1,0 +1,52 @@
+{
+ "when": "2026-09-15T12:42:11.213Z",
+ "cases": [
+  {
+   "scope": "city-intro/datong",
+   "src": "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/audio-assets/cities/datong.mp3",
+   "canplay": true,
+   "paused": false,
+   "t": 2.770666666663601,
+   "errs": [],
+   "playing": true
+  },
+  {
+   "scope": "city-intro/datong",
+   "src": "https://fastly.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/audio-assets/cities/datong.mp3",
+   "canplay": true,
+   "paused": false,
+   "t": 0.9386666666650854,
+   "errs": [],
+   "playing": true
+  },
+  {
+   "scope": "city-intro/datong",
+   "src": "https://testingcf.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/audio-assets/cities/datong.mp3",
+   "canplay": true,
+   "paused": false,
+   "t": 2.768000000000029,
+   "errs": [],
+   "playing": true
+  },
+  {
+   "scope": "ambient/track1",
+   "src": "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/audio-assets/ambient/1.mp3",
+   "canplay": false,
+   "paused": false,
+   "t": 4.029333333332033,
+   "errs": [],
+   "narPaused": true,
+   "narSrc": "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/audio-assets/yungang/20260914-full-v02/stop-01.mp3"
+  },
+  {
+   "scope": "ambient/track1",
+   "src": "https://fastly.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/audio-assets/ambient/1.mp3",
+   "canplay": true,
+   "paused": false,
+   "t": 1.6106666666673846,
+   "errs": [],
+   "narPaused": true,
+   "narSrc": "https://fastly.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/audio-assets/yungang/20260914-full-v02/stop-01.mp3"
+  }
+ ]
+}

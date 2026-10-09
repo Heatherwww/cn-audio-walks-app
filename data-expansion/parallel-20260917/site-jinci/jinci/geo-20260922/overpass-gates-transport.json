@@ -1,0 +1,128 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-22T02:48:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2594682295,
+  "lat": 37.7059385,
+  "lon": 112.4343049,
+  "tags": {
+    "barrier": "gate",
+    "locked": "yes",
+    "name": "惠远门"
+  }
+},
+{
+  "type": "node",
+  "id": 2613146328,
+  "lat": 37.7059411,
+  "lon": 112.4351001,
+  "tags": {
+    "entrance": "exit"
+  }
+},
+{
+  "type": "node",
+  "id": 2613156601,
+  "lat": 37.7077102,
+  "lon": 112.4364546,
+  "tags": {
+    "entrance": "main"
+  }
+},
+{
+  "type": "node",
+  "id": 12258317970,
+  "lat": 37.7092205,
+  "lon": 112.4347526,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12258694296,
+  "lat": 37.7090540,
+  "lon": 112.4351958,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12258698420,
+  "lat": 37.7092660,
+  "lon": 112.4348250,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12258698421,
+  "lat": 37.7091479,
+  "lon": 112.4346453,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12258821044,
+  "lat": 37.7088909,
+  "lon": 112.4348139,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12270951344,
+  "lat": 37.7084506,
+  "lon": 112.4363418,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "way",
+  "id": 256926672,
+  "center": {
+    "lat": 37.7100717,
+    "lon": 112.4397383
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 256926673,
+  "center": {
+    "lat": 37.7099671,
+    "lon": 112.4401265
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 256927093,
+  "center": {
+    "lat": 37.7092217,
+    "lon": 112.4393276
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+}
+
+  ]
+}

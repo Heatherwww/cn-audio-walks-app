@@ -1,0 +1,887 @@
+{
+  "schema": "parallel-site-wall-checkpoint/1.0",
+  "lane": "site-wall",
+  "writtenAt": "2026-10-09",
+  "actor": "K3 (site-wall, 承接 all-sites-longrun-20260915 datong-wall 成果)",
+  "scope_note": "唯一负责 datong-wall；不动云冈及其他路线。旧 longrun 目录、其他通道目录、共享小程序源码、全局 progress 均只读。",
+  "completed_units": [
+    {
+      "unit": "datong-wall v10 定点修订（父代理 20260917-v01/v02 复核：W-P005 四轮收尾、W-P012、W-P013、W-P014、W-P015、W-P016）",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/datong-wall-full-guide-20260916-v09.md",
+          "sha256": "f446d58fe6a179df1b77d984705f9efb6d82a6733fe5248bbc7b2b30f54c357b"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v01.md",
+          "sha256": "eb3a51a457211724a5781b93c58819c2e38293dd6fa1f0a0176418719617056a"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v02.md",
+          "sha256": "260e52b36212c967715ca73a4dce6df72e3a80d0ce6b2fad06e99c2209111426"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v03.md",
+          "sha256": "06a826a7544291a5e33257f2ef19c1070c15e8d5c1c2643ac00bed2e1981b28c"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v04.md",
+          "sha256": "b98b5cfa41ccf772c8d1f28e7f44012d29b9fd1c426ac408eb3e974cb5bf2bdd"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v01.md",
+          "sha256": "0efbf9f4cb14eb0d6d7023e94ef1f9e92b33968506ad5fcefeca2ca1e90353db"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v02.md",
+          "sha256": "e9fc572b3fa3d07f7bcb20f00ed3f3ba948f402fdfd13bdb00158f67a25d3dd2"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/wp005-sourcecheck-20260916-v02.md",
+          "sha256": "a37d5f26cf224b4747d6ec6dd3b8c3a69687f3cc6f8030c372b3d94f4637fba5"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-wall/fix-verification-20260917-v01.md",
+          "sha256": "0ac4d6f6a939cd3243cd2fa837240214d42391b640db499e6776dec230291242",
+          "note": "writing 通道接管前尽调（W-P001–W-P011 修复在稿实核），本通道未重复验证；父代理 20260917-v04 已声明该结论不作 v10/v11 依据"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260917-v10.md",
+          "sha256": "dd829d479435209e41d9be4e3e03e53d8d2c4200c5a560e979abdc95d5a3c865"
+        }
+      ],
+      "result": "v10 落盘（2026-09-17）：W-P005 四轮、W-P012 迁移、W-P013 删下城承诺、W-P014 城圈口径、W-P015 票务、W-P016 残墙米数定点修订。状态 awaiting_parent_review。"
+    },
+    {
+      "unit": "datong-wall v11 续写中断草稿完成全稿 + 定点修订（父代理 20260917-v03/v04 与 text-eval 20260917-v01：W-P017/W-P005/W-P013/W-P014/W-P015/W-P018/W-P019 与 F001–F010）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260917-v10.md",
+          "sha256": "dd829d479435209e41d9be4e3e03e53d8d2c4200c5a560e979abdc95d5a3c865"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v03.md",
+          "sha256": "ecd58f7536038f2f400f2208d325957cd4e774cb6eb5db9df8782311279bf9f3"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v04.md",
+          "sha256": "9d149cd8f1344a08019786586e487b0cd22694c0e247a4f843e49408cb8e380d"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260917-v01.md",
+          "sha256": "d7448b85c291ee60b31db5f4e1ec3c5a23e0e8ee93eb0a0b24c57b2da4f99ec1",
+          "note": "评估对象 v09；v02 亦评 v09，不套用于 v10/v11（父代理 v04 口径）"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "http://dt.sxgov.cn/content/2026-05/10/content_13623709.htm",
+          "sha256": null,
+          "note": "W13/W44 公告原页，2026-09-21 经 FetchURL 重开：政策内容无更新，'6 月中旬以前'封闭期限已过、解除无确认"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260917-v11.md",
+          "sha256": "f8cea1fb1d82bcb41a5bca16433467bc6f69455a78ae229b6407a6d4742a1d6b"
+        }
+      ],
+      "result": "v11 全稿落盘（2026-09-21，84526 字节，开场+五站 12 章+台账齐全）：续写中断草稿完成全稿（W-P017）并按父代理 v04 与 text-eval v01 定点修订 10 章+台账，2.2 正文逐字未变。状态 awaiting_parent_review；不自称正式验收。"
+    },
+    {
+      "unit": "datong-wall v12 续写中断草稿完成定点修订（text-eval 20260921-v03，对象 v10：新增 major F011 动态票务失效、F008 三处一致性；v12 草稿 2026-09-21 仅更新稿头即中断，本轮补齐完成）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260917-v11.md",
+          "sha256": "f8cea1fb1d82bcb41a5bca16433467bc6f69455a78ae229b6407a6d4742a1d6b"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260921-v12.md",
+          "sha256": "43f0170bab451c69605802beca1b9eda133a5a7e1e7211dbdcafe865801389bc",
+          "note": "本轮开始时的中断草稿状态（仅稿头 3 行更新）；续写后 hash 见 outputs"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260921-v03.md",
+          "sha256": "28fd3b855a552ae6ff9836b69774cbafb3194b67850edf1da47a82059f4198bf",
+          "note": "对象 v10 的 reject（G2=route_unverified）+新增 major F011；其 W-P013/014/015/018/019 与 F001–F010 各条 v11 已处置，v12 不重复改正文"
+        },
+        {
+          "path": "https://www.10100.com/article/147962717",
+          "sha256": null,
+          "note": "大数跨境转载 2026-06-12 公告全文（标注来源'大同古城墙景区'），2026-09-22 直开复核：2026-06-13 起城墙全域全时段 7:00—22:00 免费、灯组分期分批拆除"
+        },
+        {
+          "path": "https://www.sohu.com/a/1036335243_121123747",
+          "sha256": null,
+          "note": "大同广播电视台 2026-06-14 报道，2026-09-22 直开复核：佐证 6-13 起全时段全域免费，分段施工期间部分墙体临时封闭（6-13 至 6-17 排期已过）"
+        },
+        {
+          "path": "http://dt.sxgov.cn/content/2026-05/10/content_13623709.htm",
+          "sha256": null,
+          "note": "2026-05-10 公告黄河新闻网原页，2026-09-22 直开：仍在线、内容未改，确认为已被取代的历史口径"
+        },
+        {
+          "path": "https://www.bing.com/search?q=大同古城墙+6月13日+免费+公告",
+          "sha256": null,
+          "note": "2026-09-22 检索 6 月公告官方原页可直开地址：未定位到（结果不相关），如实标注"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260921-v12.md",
+          "sha256": "84eef2907049c5c8828df1680e4f314178a1aac3e57cef701a7f5455f2855f90"
+        }
+      ],
+      "result": "v12 完成（2026-09-22，92314 字节）：稿头复核注/实用信息卡/断言表 W44/W45 行/缺口区四处同步为 2026-06-12 公告口径并标查阅日期与来源形态；核查方式教训写入稿头；新增七轮处置表与 v12 自评记录、Changelog。正文各章与 v11 逐字相同（diff 复核）。状态 awaiting_parent_review；不自称正式验收。"
+    },
+    {
+      "unit": "datong-wall 地图重出图 20260922（visual-eval v02 触发：VE-WA-01 渲染器修复+旧报告失实更正、VE-WA-04 第5站'和阳门下城'标签提案与双态取证；几何沿用 20260916 零变化）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260922-v02.md",
+          "sha256": "ac049fdbd0a58ac5141032e433ee4f365855a00628a015e57995817a9143fb12",
+          "note": "新 finding VE-WA-04（major）：生产示意图第5站标题'和阳门下城'与正文撤销出口承诺不同步；含 VE-WA-01 处置责任指派与两处超证据更正"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260917-v01.md",
+          "sha256": null,
+          "note": "VE-WA-01/02/03 原始意见（2026-09-22 重读全文）"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/map-source/route-layout-proposal-20260916.json",
+          "sha256": "534aae2b6c40893dc530708de6224f2da55096d79c26d4c47cc50e7dfe7fc870",
+          "note": "只读沿用：锚点/features/geoFit/missingSegments 逐字节不变"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/map-source/datong-wall-geo-20260916.json",
+          "sha256": "4a95e892ab5b0d8c（旧记录沿用）",
+          "note": "OSM 提取（osm_base 2026-07-28，kumi 镜像），本轮未重新提取"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/map-source/map-render-shots-20260916.mjs",
+          "sha256": null,
+          "note": "渲染管线参照（只读），本轮在本通道目录改写为 20260922 版"
+        },
+        {
+          "path": "miniprogram/miniprogram/pages/route/index.js",
+          "sha256": null,
+          "note": "共享页面源码只读引用：placeLabel 渲染 stop.title；mapNote 字段未被页面使用（休眠数据）"
+        },
+        {
+          "path": "miniprogram/miniprogram/data/routes.js",
+          "sha256": null,
+          "note": "共享数据只读引用：stops[4].title='和阳门下城'等 9 处口径不同步字符串已列 proposedRouteText，未改共享文件"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/route-layout-proposal-20260922.json",
+          "sha256": "3907c3ff66044debe19098f23877bcfc19e0c219136ba43048ffdfe41a084bbd"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/build-proposal-20260922.mjs",
+          "sha256": "964ae7d016bc61a73743b4cded185b6725d7de9fdf5beecb82216bb6192d0b47"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-render-shots-20260922.mjs",
+          "sha256": "b7d5b16712452f06e42771cb57f17c0f3d368293d98e2e5d3e599736aab32878"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-390-default.png",
+          "sha256": "87aa6216d1ec34e651b5918502be5e7a099e975c7cd0e4cecb89acf77d566a10"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-375-default.png",
+          "sha256": "3995f931e092aaba47ccf42d64b5da921f44093bb15c5c71bc5d9fdfa60d5018"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-390-zoom2-yongtai.png",
+          "sha256": "8965b08c7ee12ef7dabdbc2223626713a734dc7bab3ac713ecbed2f2149990be"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-375-zoom2-yongtai.png",
+          "sha256": "95d3a3a2bf0043eb7847a4a8042310a1b1330bfc348bb8d693caaa33d9d0c65b"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-390-schematic-current.png",
+          "sha256": "12222aadcb80dc7387d05f12a4c91569bd161f00b6c5f83192c2da0bd6cebd51",
+          "note": "与 20260916 生产截图 hash 逐字节相同=零回归直接证据；第5站'和阳门下城'=VE-WA-04 现状记录"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-375-schematic-current.png",
+          "sha256": "6ba5a3f1da5ee95428e56e363b2fb0f5a4b3e612cc8ec117e5b615705cdf0a16",
+          "note": "同上，与旧生产截图 hash 相同"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-390-schematic-proposed.png",
+          "sha256": "c4f9d67b5d26d7881e652439c28de5818ccd8a1cf52df186d150fc068910de77"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-375-schematic-proposed.png",
+          "sha256": "a50448ce10cfd10def70145efff728b6cf8d4989b4cc4b4d86ed20faeaa8ccb3"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/render-capture-20260922.json",
+          "sha256": "28b7225ff5e34624d4aa93212cf883f5719e02ead74b86de440339254d14e2c8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-validation-20260922-v01.md",
+          "sha256": "87063b97048737d3498229a34d0548a63c3bac445986585c3a65a1b79e85aed7"
+        }
+      ],
+      "result": "地图重出图完成（2026-09-22，8 态截图全部目检）：①L2 调试渲染器加确定性标签避让，4 调试态 label↔盘/label↔label 碰撞均为空（capture JSON 算术可复算）——VE-WA-01 实质修复，zoom 态 3 盘不再被压；旧报告 §7'zoom 无压叠'失实表述的更正在新验证文档 §2.3 登记（旧目录只读）；②L3 页面原代码双数据变体：current 态两图与 20260916 生产截图 hash 逐字节相同（零回归）且如实记录'和阳门下城'现状，proposed 态第5站'和阳门'渲染干净——VE-WA-04 取证完成，routes.js 9 处文案修订清单交父代理决策接入（共享文件未动）；③诚实纪律维持：routeLegs=[]、drawnTotal=0、fullRouteDistanceMeters=null、不补假点不补连成环、无 surveyed/实测表述；④L4 微信/真机仍未验证（外部阻塞）。状态 awaiting_parent_review。"
+    },
+    {
+      "unit": "datong-wall v13 定点修订（text-eval 20260922-v04，对象 v12：决策 pass 91.3 文字评估意见；新增 minor F012 主语口径、F013 次序词——本轮处置 F012，F013 按评估口径保持 open）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260921-v12.md",
+          "sha256": "84eef2907049c5c8828df1680e4f314178a1aac3e57cef701a7f5455f2855f90"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260922-v04.md",
+          "sha256": "d1a70226d058eae8a0b2e01a4f2cefe8f61b628a2b30b76893b916681706474e",
+          "note": "2026-09-22 本轮实读全文：v12 复审 pass 91.3（仅文字意见）；G2 转 pass；F001–F011 fixed_verified；新增 F012/F013 两条 minor"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260922-v03.md",
+          "sha256": "8e15e91945d342caf3ff7a8450115107957e7b79e06f7f0946f38e0bc31ee63e",
+          "note": "2026-09-22 本轮实读全文：地图 20260922 全部自报经独立核验属实；VE-WA-01/04 建议 fixed_pending_parent；新增 VE-WA-05（验证文档方位误述）列下一单元"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260922-v13.md",
+          "sha256": "079345dbb6af9da9fba60f865bb65d76e0e1421660e1855a7e1f97740e154170"
+        }
+      ],
+      "result": "v13 完成（2026-09-22，408 行）：5.1 第二段首句主语由可见墙体改城/城圈（'这道墙所在的这座城，来历比墙面老得多'，评估给出替代句），同章第六段删残留轻度框架'站在这段墙上要记一句：'（评估注明随 F012 一并处理，边界句逐字保留）；稿头/章节表 5.1 行/八轮处置表/自评记录/Changelog 同步；F013 按评估口径维持 open（待 pendingGeo 解除或父代理指示），未动 0.1/1.1。正文其余各章与 v12 逐字相同（diff 复核仅 6 处预期改动）。状态 awaiting_parent_review；不自称正式验收。"
+    },
+    {
+      "unit": "datong-wall 地图验证文档更正 v02（visual-eval 20260922-v03 新增 minor VE-WA-05：v01 §4 zoom 态方位误述'3 盘右侧'，实为正上方）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-validation-20260922-v01.md",
+          "sha256": "87063b97048737d3498229a34d0548a63c3bac445986585c3a65a1b79e85aed7"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260922-v03.md",
+          "sha256": "8e15e91945d342caf3ff7a8450115107957e7b79e06f7f0946f38e0bc31ee63e"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/render-capture-20260922.json",
+          "sha256": "28b7225ff5e34624d4aa93212cf883f5719e02ead74b86de440339254d14e2c8",
+          "note": "本通道自核：zoom 两态东南角楼(区域)标签 nudge=[0,-20]、标签x中心=盘心x（298.8/291.3 对齐）、垂直间隙 2.0 CSS px，与 visual-eval v03 实测一致，更正有据"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-validation-20260922-v02.md",
+          "sha256": "3976ea394e66a2b3ef64cd231f369dc400e89f2a6bccc8476e20d59ae82cdf86"
+        }
+      ],
+      "result": "v02 落盘（2026-09-22，10735 字节）：§4 zoom 态更正为'标签上移至 3 号盘正上方（nudge [0,-20]，x 中心与盘心对齐，垂直间隙约 2.0 CSS px）'；§2.5 登记更正、§5 增列 VE-WA-05 行、§1 补 visual-eval v03 与文稿 v13 输入行、§7 补决策项 5；v01↔v02 diff 26 行均为预期区；截图与数据产物零变化（VE-WA-05 仅文档叙述失准）。v01 保留不覆盖。状态 awaiting_parent_review。"
+    },
+    {
+      "unit": "datong-wall v14 定点修订落盘核验与 checkpoint 补记（父代理 20260923-v01 复审六条：W-P020/W-P018 残留/W-P013 仍未关闭/W-P019 部分修复/W-P021/W-P022；草稿 2026-10-06 由本通道前轮写成、未及 checkpoint 即中断，本轮按恢复规则核验续收，不重做）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260922-v13.md",
+          "sha256": "079345dbb6af9da9fba60f865bb65d76e0e1421660e1855a7e1f97740e154170"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v01.md",
+          "sha256": "d116c11f7cb15693dbd3cf32914238c0dc9ecf1ac3a40cfb5ea6141d75f91b79",
+          "note": "2026-10-06 本轮实读全文：v13 复审 needs_revision；W-P020/W-P021/W-P022 新增，W-P013/W-P018/W-P019 未关闭项"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v02.md",
+          "sha256": "a2b1368d398bd08c5532d2d761235c2e35132757ebb2e210bf1f69e9e68bae1c",
+          "note": "2026-10-06 本轮实读全文：地图八态复审 needs_revision；W-M001/W-M002 新增 major；VE-WA-01/04 有限关闭；visual-eval v03 的底图/锚点地理有效性判断不获认可"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20261006-v04.md",
+          "sha256": "326f307f7eb994f07239d82a367dac3c602f94a7f9a9af4ca69646eb29aea882",
+          "note": "2026-10-06 本轮实读全文：map-validation-v02 更正经 diff+capture 字段级复核属实精确，VE-WA-05 建议 fixed_pending_parent；登记 W-M001/W-M002 待本通道处置"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        },
+        {
+          "path": "codex-k3-runner/parallel-site-wall-prompt.txt",
+          "sha256": "d981f9f9d9b28c66ffa55b1ce9ba8152426b88bbffa56b7482c5f277c29a3ce4",
+          "note": "2026-10-06 本轮开始完整读取（727 行，含任务说明与内嵌 v15 规则全文；较 09-22 的 611 行/hash 41bf32f2… 已升版）"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+          "note": "2026-10-06 重读，hash 与 09-22 记录逐字节一致"
+        },
+        {
+          "path": "https://www.10100.com/article/147962717",
+          "sha256": null,
+          "note": "2026-10-06 本轮直开复核：2026-06-12 公告全文仍在线、口径未变（2026-06-13 起全域全时段 7:00—22:00 免费、灯组分期分批拆除）"
+        },
+        {
+          "path": "https://www.sohu.com/a/1036335243_121123747",
+          "sha256": null,
+          "note": "2026-10-06 本轮直开复核：大同广播电视台 2026-06-14 报道仍在线、口径未变"
+        },
+        {
+          "path": "https://www.bing.com/search?q=大同城墙+免费+公告+2026",
+          "sha256": null,
+          "note": "2026-10-08 检索 6 月公告官方原页与 6 月后更新公告：结果不相关、未定位到，如实标注（与 09-22 同口径）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261006-v14.md",
+          "sha256": "3d9e53e18ad341e5e9d6bc495b53f7745f462af90c49b5823e1bd1873fb01edb"
+        }
+      ],
+      "result": "v14 核验收尾（2026-10-06 启动、2026-10-08 落盘 checkpoint；会话跨日挂起，落盘前复核磁盘无并发变化）：①完整性核验——章节结构齐全（0.1+1.1/1.2/1.3+2.1/2.2+3.1/3.2+4.1/4.2+5.1/5.2 共 12 章，章节表/实用信息卡/断言对照表/缺口与禁区/处置记录一至九轮/发音备注/自评记录含 v14 扫描/Changelog 含 v14 条目俱全），结尾标记正常；②v13↔v14 全量 diff 105 行逐段过目，均在草稿声明修订范围内（稿头、动态复核注、章节表、0.1/1.1/1.2/1.3/2.1/3.1/3.2/5.1 正文句、断言表、缺口区、处置记录、自评、Changelog），无夹带改动，2.2/4.1/4.2/5.2 正文逐字未变；③六条父代理意见逐条对稿确认处置到位：W-P020 删四朝代因果解释、W-P018 改'明代的大同府城'口径、W-P013 全稿改对象枚举+自由点播（次序词随删，F013 一并处置）、W-P019 删四处检索过程口播（未知留台账/缺口区）、W-P021 删 185 米段结局补叙只并列各日期报告、W-P022 通报范围改原文写法不扩大；④动态票务两源本轮直开复核仍在线、口径未变，检索未定位更新公告（如实标注），v14 稿头'2026-10-06 复核'自述经本轮独立重验属实。状态 awaiting_parent_review；不自称正式验收。"
+    },
+    {
+      "unit": "datong-wall 东南角楼锚点拓扑重核与 proposal 20261008（父代理 20260923-v02 W-M001：3 号锚点与底图护城河/墙线转角不自洽；复算确认后东移锚点并出重核记录）",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v02.md",
+          "sha256": "a2b1368d398bd08c5532d2d761235c2e35132757ebb2e210bf1f69e9e68bae1c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/route-layout-proposal-20260922.json",
+          "sha256": "3907c3ff66044debe19098f23877bcfc19e0c219136ba43048ffdfe41a084bbd"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/map-source/datong-wall-geo-20260916.json",
+          "sha256": "4a95e892ab5b0d8c（旧记录沿用）",
+          "note": "只读复算：护城河拐点 (113.3061037, 40.0838959)；旧锚 (113.2996, 40.0836) 距拐点 554.3m、选点片段 way/1313852568 距角区 563–621m——W-M001 复算确认成立"
+        },
+        {
+          "path": "https://www.openstreetmap.org/api/0.6/way/866579420/full.json",
+          "sha256": null,
+          "note": "2026-10-08 本通道直开（HTTP 200）：未命名 tourism=attraction 多边形，中心 (40.0847343, 113.3052992)，距护城河拐点 115.7m；未命名不证明身份，仅作角区几何佐证"
+        },
+        {
+          "path": "https://nominatim.openstreetmap.org/search?q=大同+东南角楼 / 大同+雁塔",
+          "sha256": null,
+          "note": "2026-10-08 本通道直接检索：当前 OSM 无命名为东南角楼/角楼/雁塔的大同要素"
+        },
+        {
+          "path": "Overpass（overpass-api.de / kumi / private.coffee / nchc）",
+          "sha256": null,
+          "note": "2026-10-08 本通道实测：各端点 406/500/DNS 不可达（连 /api/status 亦 406），本网络无法 Overpass 全要素扫描，查询与错误页留档"
+        },
+        {
+          "path": "文本多源（S1–S6，见 topology-recheck 文档 §3）",
+          "sha256": null,
+          "note": "东南角楼拓扑互证：360百科四角角楼规制+大同日报'城墙内东南角楼出口'停靠点+游记东段→角楼→折向西→永泰门动线；雁塔位置：维基/平城区政府官网转载/360百科——南墙东段（东端）、雁塔街南端城墙之上，旧构件在府文庙。检索由本轮一次研究子代理执行（破例登记），各源经实际打开引用原文"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261006-v14.md",
+          "sha256": "3d9e53e18ad341e5e9d6bc495b53f7745f462af90c49b5823e1bd1873fb01edb",
+          "note": "mapNote 建议文案与 v14 对象枚举+自由点播口径同步"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/route-layout-proposal-20261008.json",
+          "sha256": "aed52e5c958f7447578e46797e8d6ba78dae045751b16daaae71624560e8ea75"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/build-proposal-20261008.mjs",
+          "sha256": "eb655eeae3556fd39b2b1bc6d62409d25c5da763080eae2db5597fae69b17f01"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/topology-recheck-wm001-20261008-v01.md",
+          "sha256": "427ef21950ae9323a3e8ae3cd17c6aa441bcd0e86a7f7b0f5cc408278361998e"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/osm-way-866579420.json",
+          "sha256": "a17380b806dedf3a5bf33d160b81e0bc989b78ac6bc802a6b50ebe9cab7e6f85"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/overpass-query-20261008.txt",
+          "sha256": "64b8cd42ee4c7b7ea0c679f7249bca14f36331e8398679c681a4b94df2776030"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/overpass-corner-20261008.error.html",
+          "sha256": "37b2ff87b09dfe5a169c16650a4d67451afa5e9b734b27c42379bfbdb024e542"
+        }
+      ],
+      "result": "W-M001 拓扑重核完成（2026-10-08）：①既有提取复算确认旧锚偏西 554.3m、选点片段不临转角，旧锚弃用；②osm.org API 验证转角区存在未命名 attraction 足迹（不证明身份）；Nominatim 复核当前 OSM 无角楼/雁塔命名要素；Overpass 本网络不可达如实留档；③文本多源互证'东南角楼在城墙东南转角'（规制+党媒命名节点+游记动线），雁塔补街道级位置描述（南墙东段、雁塔街南端城墙上）但坐标级来源仍缺；④proposal 20261008：第3站锚点东移至 (113.3053, 40.08473)、xy 同一投影复算 (815.4, 496.8)、approx/area_estimate 纪律维持，雁塔维持不设点（理由更新附来源），mapNote 建议与 v14 口径同步，features/geoFit/stopsXy/其余锚点机器校验逐字节不变；不虚构地物、不补步行线、不标全程里程。诚实登记：本轮为补检索缺口破例派一次研究子代理（通道惯例为不派），OSM 算术与单要素验证由主通道独立复核。渲染截图未重跑（列下一轮单元）；W-M002 维持 open。状态 awaiting_parent_review；不自称正式验收。"
+    },
+    {
+      "unit": "datong-wall v15 定点修订（text-eval 20261008-v05，对象 v14：决策 pass 95.0 文字评估意见；新增 minor F014 方向依赖残留——本轮处置 F014，评估其余条目复核登记无新增动作）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261006-v14.md",
+          "sha256": "3d9e53e18ad341e5e9d6bc495b53f7745f462af90c49b5823e1bd1873fb01edb"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20261008-v05.md",
+          "sha256": "27e3d8135207a86ea5d5eb96d17b9387fd696a67723067020ce06aecef9b8fa1",
+          "note": "2026-10-08 本轮实读全文（156 行）：v14 首轮复审 pass 95.0（文字评估意见，仅绑 v14 hash）；父代理 0923-v01 六条逐条对稿属实维持 fixed_pending_review；F001–F013 fixed_verified；新增 F014（2.1 '右手边'方向依赖残留，minor）"
+        },
+        {
+          "path": "codex-k3-runner/parallel-site-wall-prompt.txt",
+          "sha256": "d981f9f9d9b28c66ffa55b1ce9ba8152426b88bbffa56b7482c5f277c29a3ce4",
+          "note": "2026-10-08 本轮开始完整重读 727 行，hash 与 2026-10-06 记录逐字节一致"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+          "note": "2026-10-08 重读，hash 逐字节一致"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023",
+          "note": "经任务文件内嵌全文实读；本轮规则版本无升版"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746",
+          "note": "经任务文件内嵌全文实读"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261008-v15.md",
+          "sha256": "72598d5e37ed80274545cb4449cdd3e3eb5e9cc20e65a22486deae61a811daee"
+        }
+      ],
+      "result": "v15 完成（2026-10-08，123171 字节，447 行）：2.1 第四段垛口句'右手边城墙外沿'改'靠城外一侧'（评估给出的替代句，方向中立化；W-P013 处置同类残留、父代理定点口径未覆盖不属漏改）；稿头/章节表 2.1 行/断言表 W11 行/缺口区/十轮处置表/自评记录/Changelog 同步；v14↔v15 diff 26 行逐段过目均在声明范围内，正文其余各章与 v14 逐字相同；编辑过程曾误吞'## Changelog'标题一处，当场发现并补回（复核 diff 确认无残留）。评估 pass 95.0 为文字评估意见登记，不自称正式验收；route_unverified 与父代理未关闭项维持阻断音频/接入。状态 awaiting_parent_review。"
+    },
+    {
+      "unit": "datong-wall 地图 proposal 20261008-v02 + 重核文档 v02（visual-eval 20261008-v05 新增 VE-WA-06/VE-WA-07 处置：Overpass POST+UA 角区全要素扫描闭合、geometryUnchangedFrom 恢复字段级绑定、多边形均值口径注明）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20261008-v05.md",
+          "sha256": "a8c0ec2e851cfc210dbbd42fa3408488ca3f100ed2ee16ea3ae36492c3e7834e",
+          "note": "2026-10-08 本轮实读全文（59 行）：W-M001 关键算术独立复算成立、hash 绑定 8 项属实、diff 21 处在声明范围，建议 fixed_pending_parent；新增 VE-WA-06（Overpass POST+UA 可达、扫描缺口可闭合；geo_sha256 字段级绑定建议保留）与 VE-WA-07（均值口径差 ~1.2m 建议注明）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/route-layout-proposal-20261008.json",
+          "sha256": "aed52e5c958f7447578e46797e8d6ba78dae045751b16daaae71624560e8ea75",
+          "note": "v02 基线（diff 证实 proposal_sha256 字段实算一致）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/topology-recheck-wm001-20261008-v01.md",
+          "sha256": "427ef21950ae9323a3e8ae3cd17c6aa441bcd0e86a7f7b0f5cc408278361998e",
+          "note": "v02 修订基线，保留不覆盖"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/overpass-query-20261008.txt",
+          "sha256": "64b8cd42ee4c7b7ea0c679f7249bca14f36331e8398679c681a4b94df2776030",
+          "note": "留档查询原样复跑（POST+UA）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/osm-way-866579420.json",
+          "sha256": "a17380b806dedf3a5bf33d160b81e0bc989b78ac6bc802a6b50ebe9cab7e6f85",
+          "note": "VE-WA-07 均值口径复算：8 节点（含闭合重复点）均值 (40.0847343, 113.3052992) = 文档值；7 唯一节点均值 (40.0847252, 113.3053139)，间距 1.61m"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/map-source/datong-wall-geo-20260916.json",
+          "sha256": "4a95e892ab5b0d8c4bbdd8c0ec504dc568f76134a571de5476ad8b1d51856c4e",
+          "note": "本轮实算复核（旧记录'4a95e892…沿用'升级为实算一致）"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/map-source/map-geometry-check-20260916.json",
+          "sha256": "8f5229bc5d6d5d4b176738eef3197ba7b9dd08463f3f381287c93379cfb2939d",
+          "note": "本轮实算（geometryCheck_sha256 字段级绑定来源）"
+        },
+        {
+          "path": "https://overpass-api.de/api/interpreter",
+          "sha256": null,
+          "note": "2026-10-08 POST+显式UA：首轮 504（留档 retry1 错误页），重试 HTTP 200、264411 字节、osm_base 2026-10-08T14:44:57Z；kumi/private.coffee POST 500、nchc DNS 不可达维持；GET 默认头 406 复现一致"
+        },
+        {
+          "path": "codex-k3-runner/parallel-site-wall-prompt.txt",
+          "sha256": "d981f9f9d9b28c66ffa55b1ce9ba8152426b88bbffa56b7482c5f277c29a3ce4",
+          "note": "本轮开始完整读取 727 行，hash 与前轮记录逐字节一致"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+          "note": "本轮重读，hash 逐字节一致"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/route-layout-proposal-20261008-v02.json",
+          "sha256": "c131c39e2a643b27f2586bb77a777c89a98e241f851949dfc55b5367aa392701"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/build-proposal-20261008-v02.mjs",
+          "sha256": "7e9a0eb9bb3006dbb7d7e904ae834f2f84e64ed65ef97b5f677962cc9af4390e"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/topology-recheck-wm001-20261008-v02.md",
+          "sha256": "44a54cf58bf03dc84d0660d06a96ebdacba11265f57820aab28480d6a20cb181"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/overpass-corner-20261008-result.json",
+          "sha256": "61dcf2f062c874ef2218638c622fc1dd0b454a3c1826acb6610277e55955a092"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/overpass-corner-20261008-post-504-retry1.html",
+          "sha256": "9e8d149c02b9ab7719f9e6cfdf696730c39abead6f27e39eb13793b7d2adbb82"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/_analysis-overpass-20261008.txt",
+          "sha256": "f7f15136db5a448d9bee9ba7e8c64588816529863f516f977a7ee83194ce6e4f"
+        }
+      ],
+      "result": "VE-WA-06/07 处置完成（2026-10-08）：①Overpass POST+显式UA 复跑留档查询成功（HTTP 200，71 元素）——转角区 250m 内仅街道/住宅区、无命名为角楼/东南角楼/雁塔的要素，查询范围内 city_wall 仅南墙西段 3 段、man_made 0 个；'转角区无其他命名要素'自此有全要素扫描级支持（限查询范围与 osm_base 时点）；更正 v01'Overpass 本网络不可达'不准确表述（仅 GET 默认头 406）。②proposal v02：geometryUnchangedFrom 恢复 geo_sha256/geometryCheck_sha256 字段级绑定（实算自只读源文件）、recheck.method/雁塔 unplaced 理由/锚点 note 三处 Overpass 与均值口径修订、meta 增 VE-WA-06/07 处置登记；v01↔v02 叶子级 diff 13 处全部在声明区，几何与 proposedRouteText 零变化。③VE-WA-07：8 节点（含闭合重复点）均值口径注明，7 节点口径差 1.61m 不影响角区结论。v01 各产物保留不覆盖。状态 awaiting_parent_review；不自称正式验收。"
+    },
+    {
+      "unit": "datong-wall 地图 VE-WA-08 处置（visual-eval 20261008-v06 新增 info：250m 邻近表距离口径未注明——节点法口径注明+逐段法补列北都街 way/402042202）",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20261008-v06.md",
+          "sha256": "1c5a8900399748a2cdf91cce9c79d5c1e7062fc8aaa63508cc22ad6e23d0ea9f",
+          "note": "2026-10-09 本轮实读全文（63 行）：VE-WA-06/07 处置核验属实（fixed_pending_parent 建议）、W-M001 维持 fixed_pending_parent；唯一新增 VE-WA-08（info）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/_analysis-overpass-20261008.txt",
+          "sha256": "f7f15136db5a448d9bee9ba7e8c64588816529863f516f977a7ee83194ce6e4f",
+          "note": "v01 原始留档，保留不覆盖；邻近表 5 行数值本轮复算与节点法逐行一致"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/topology-recheck-wm001-20261008-v02.md",
+          "sha256": "44a54cf58bf03dc84d0660d06a96ebdacba11265f57820aab28480d6a20cb181",
+          "note": "v03 修订基线，保留不覆盖"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/overpass-corner-20261008-result.json",
+          "sha256": "61dcf2f062c874ef2218638c622fc1dd0b454a3c1826acb6610277e55955a092",
+          "note": "本轮对留档响应独立重算两口径：节点法 ≤250m 恰 5 要素（与 v01 表逐行一致）；逐段法新增北都街 way/402042202（235.9m，节点法 303.8m），次近 way/701864117 254.7m 仍出界；与 visual-eval v06 复算逐位一致"
+        },
+        {
+          "path": "codex-k3-runner/parallel-site-wall-prompt.txt",
+          "sha256": "d981f9f9d9b28c66ffa55b1ce9ba8152426b88bbffa56b7482c5f277c29a3ce4",
+          "note": "本轮开始完整读取 727 行，hash 实算与上轮一致"
+        },
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0",
+          "note": "本轮重读，hash 实算一致"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/_analysis-overpass-20261008-v02.txt",
+          "sha256": "ed48ee60f68c1ae730967513a0bb412e56c994a740c7843119e80dad4a2e1217"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/topology-recheck-wm001-20261008-v03.md",
+          "sha256": "c086e7fe8b3c68e82fdadcc41ad8c93018557a8c15a8080c7d7672e25bbf3c68"
+        }
+      ],
+      "result": "VE-WA-08 处置完成（2026-10-09）：①独立复算证实评估所指——v01 邻近表 5 行确为节点最近距离口径；逐段最近点口径下北都街 way/402042202（235.9m，节点口径 303.8m，东段伸向角区）亦 ≤250m，次近者 way/701864117（254.7m）仍出界，其余要素两口径均 >250m；该要素为 highway=primary 街道、已在 68 命名要素总表内，'转角区无命名建（构）筑物/无角楼雁塔'结论不受影响。②分析留档出 v02：表头注明节点口径、文末补逐段口径复算块；v01↔v02 diff 仅 3 处声明区（顶部注记/表头注记/文末补块），68+5 行原始数据逐字节一致（编辑过程两处转录误差当场发现并以磁盘原文为准修正，diff 复核无残留）。③拓扑重核文档出 v03：§2 注明口径并补列北都街、§5 增 VE-WA-08 行、§6 hash 绑定与 Changelog 同步；v02↔v03 diff 18 行均在声明区，几何与结论零变化。④proposal 20261008-v02 与文稿 v15 本轮未动（finding 不涉其内容）。状态 awaiting_parent_review；不自称正式验收。"
+    }
+  ],
+  "latest_complete": {
+    "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261008-v15.md",
+    "sha256": "72598d5e37ed80274545cb4449cdd3e3eb5e9cc20e65a22486deae61a811daee",
+    "note": "文稿当前最新完整候选；awaiting_parent_review"
+  },
+  "latest_map": {
+    "path": "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/topology-recheck-wm001-20261008-v03.md",
+    "sha256": "c086e7fe8b3c68e82fdadcc41ad8c93018557a8c15a8080c7d7672e25bbf3c68",
+    "note": "地图当前最新成果：W-M001 拓扑重核 v03（VE-WA-08 处置：250m 邻近表注明节点最近距离口径、逐段法补列北都街 way/402042202 235.9m，结论不变）+ route-layout-proposal-20261008-v02.json（sha256 c131c39e…，本轮未动）+ 分析留档 v02（sha256 ed48ee60…）。anchorOnly 维持、stopsXy null、approx 维持；渲染截图未随锚点重跑（20260922 八态仍绑旧锚点几何，列下一轮单元、待父代理对锚点口径决策）；W-M002 完整导览图维持 open；awaiting_parent_review"
+  },
+  "in_progress": null,
+  "next_action": "①父代理对文稿 v15（sha256 72598d5e…）复核意见到即定点修订出 v16（text-eval 20261008-v05 pass 95.0 为文字评估意见，待父代理审定）；②父代理对地图 proposal 20261008-v02（sha256 c131c39e…）与 W-M001 重核 v03（sha256 c086e7fe…）的决策：角区估计口径是否认可（或要求第3站移入 unplaced）、VE-WA-05/06/07/08 是否关闭；③下一轮地图单元（决策后）：按新锚点重跑渲染截图八态（debug 375/390 默认+zoom、page current/proposed）并复核碰撞；W-M002 完整导览图需雁塔坐标级来源、墙顶步行几何、下城口证据与接入方式决策，证据未到前不虚构地物；④routes.js proposedRouteText（v02 逐字节沿用 v14 口径提案）接入决策仍待父代理；⑤text-eval/visual-eval 可对 v15 与 20261008-v02/v03 新 hash 独立评估，本通道不重复自评已评输入；⑥以上反馈未到前无未阻塞制作单元，不编造工作。",
+  "waiting_inputs": [
+    {
+      "route": "datong-wall",
+      "dependency": "父代理对 v15 文稿的复核结论（W-P013/W-P018/W-P019/W-P020/W-P021/W-P022 与 F012/F013/F014 处置是否认可；text-eval 20261008-v05 pass 95.0 文字评估意见是否获审定；有无新 finding）",
+      "blocked_work": "按新意见定点修订出 v16；未批准前不制作正式音频、不接入"
+    },
+    {
+      "route": "datong-wall",
+      "dependency": "父代理对地图 proposal 20261008-v02 与重核文档 v03 的决策：角区估计身份充分性（或移入 unplaced）；proposedRouteText 是否接入共享 routes.js（K3 无权限改共享文件）；VE-WA-02/VE-WA-05/VE-WA-06/VE-WA-07/VE-WA-08 是否关闭",
+      "blocked_work": "生产页第5站标题与 mapNote/end 等字段的实际更正；接入后需重跑 L3 截图复核；新锚点渲染八态重跑"
+    },
+    {
+      "route": "datong-wall",
+      "dependency": "W-M002 与 geo 模式所需证据：雁塔坐标级权威来源、墙顶段步行几何、和阳门下城口/登城口开放信息（pendingGeo）；本通道不派子代理，如父代理要求补源则需研究通道或父代理提供来源",
+      "blocked_work": "W-M002 完整导览图、geo 模式成图与闭合步行线路验证；此前地图维持 anchorOnly 诚实空载"
+    }
+  ],
+  "rules_read": [
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+      "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023",
+      "note": "经任务文件内嵌全文实读；本轮规则版本无升版"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+      "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746",
+      "note": "经任务文件内嵌全文实读"
+    },
+    {
+      "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+    },
+    {
+      "path": "codex-k3-runner/parallel-site-wall-prompt.txt",
+      "sha256": "d981f9f9d9b28c66ffa55b1ce9ba8152426b88bbffa56b7482c5f277c29a3ce4",
+      "note": "2026-10-08 本轮开始完整读取（727 行，含任务说明与内嵌 v15 规则全文），hash 与 10-06/10-08 前轮记录逐字节一致"
+    }
+  ],
+  "feedback_ack": {
+    "note": "本地点全部父代理版本已实读（0916 v01–v04 + 0917 v01–v04 + 0923 v01–v02，hash 见 completed_units.inputs）；最新 20260923-v02 覆盖旧状态，本轮复核反馈目录确认无 v03+。text-eval 新出现 20261009-v06（d1d0ea4d…，前次 checkpoint 落盘后新增；对象 v15，F014 处置复审 pass 95.0 文字评估意见），本轮已实读全文：无新 finding，F014 fixed_verified、F001–F013 维持 fixed_verified（均关闭权在父代理）；text-eval 目录无 v07+。visual-eval 止 20261008-v06（1c5a8900…，上轮已处置 VE-WA-08 于重核 v03/分析留档 v02）。规则止 v15（经任务文件内嵌全文本轮两段式完整重读）；任务文件（d981f9f9…）与调度政策（f77b3f78…）本轮实算 hash 逐字节一致。",
+    "disposition": "W-P020/W-P021/W-P022 → v14 定点修订 fixed_pending_review；W-P013 → v14 对象枚举+自由点播 fixed_pending_review；W-P018 → v14 fixed_pending_review；W-P019 → v14 fixed_pending_review；eval-F013 → fixed_pending_review；W-M001 → 拓扑重核 v01+v02（扫描闭合、字段绑定恢复），fixed_pending_review（渲染证据待下一轮重跑）；W-M002 → 维持 open（pendingGeo）；VE-WA-01/VE-WA-04 → closed_by_parent；VE-WA-05 → fixed_pending_review；2026-10-08 新增 visual-eval 20261008-v05（a8c0ec2e…，对象 20261008 拓扑重核与 proposal，数据/文档层评估，无新图）：W-M001 算术与 hash 绑定独立核验属实（评估建议 fixed_pending_parent，关闭权在父代理）；VE-WA-06 → 已处置（Overpass POST+UA 扫描闭合+geometryUnchangedFrom 恢复 geo_sha256/geometryCheck_sha256 字段级绑定）fixed_pending_review（visual-eval 20261008-v06 独立核验属实）；VE-WA-07 → 已处置（8 节点含闭合重复点均值口径注明，7 节点口径差 1.61m 不影响结论）fixed_pending_review（visual-eval 20261008-v06 独立核验属实）；VE-WA-08（20261008-v06 新增 info，250m 邻近表口径）→ 2026-10-09 本轮处置（节点最近距离口径注明+逐段最近点口径补列北都街 way/402042202 235.9m，结论不变；分析留档 v02 ed48ee60…+重核文档 v03 c086e7fe…）fixed_pending_review；VE-WA-02/VE-WA-03/route_unverified 维持 open。评估意见仍待父代理审定，本通道不自称正式验收"
+  },
+  "open_findings": [
+    {
+      "id": "W-P001",
+      "status": "fixed_pending_review",
+      "note": "v06 起修复在稿，父代理未关闭"
+    },
+    {
+      "id": "W-P003",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "W-P004",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "W-P005",
+      "status": "fixed_pending_review",
+      "note": "v11：归属词改'市政府的古城介绍'（F001 承接）；text-eval v04 复核 fixed_verified；父代理 20260923-v01 确认归属修复；关闭权在父代理；该章正式音频待父代理关闭并批准"
+    },
+    {
+      "id": "W-P008",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "W-P009",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "W-P010",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "W-P011",
+      "status": "fixed_pending_review"
+    },
+    {
+      "id": "W-P012",
+      "status": "fixed_pending_review",
+      "note": "v11 维持'还没有核实到'批准口径；v14 起 3.1 该句随 W-P019 部分修复删除（父代理 20260923-v01 新要求取代旧批准口径，未知留断言表 C6 行与缺口区）"
+    },
+    {
+      "id": "W-P013",
+      "status": "fixed_pending_review",
+      "note": "v14（父代理 20260923-v01'仍未关闭'处置）：0.1/1.1 删行走顺序改对象枚举+自由点播，2.1 删'往东走/走到东南角楼停下来/等下到了东南角'，1.3/2.1 改'东南角楼那一章'；次序词随删（F013 一并处置）；稿头/章节表/断言表/缺口区同步；路径证据仍缺（pendingGeo），不宣布步行路线通过，route_unverified 维持"
+    },
+    {
+      "id": "W-P014",
+      "status": "fixed_pending_review",
+      "note": "v11：5.1 删'一层压一层/这一层/这些层位'；父代理 20260923-v01 确认指定错误修复；残留同类句已由 F012→v13 处置"
+    },
+    {
+      "id": "W-P015",
+      "status": "fixed_pending_review",
+      "note": "v11：过期封闭期删出口播，票务移实用信息卡并补'部分区域'、标查阅日期；v12：卡内口径随 F011 更新为 2026-06-12 公告；父代理 20260923-v01 确认对应旧句修复（实用卡新政策另核）；v14：2026-10-06 两源复核未变、检索未见更新公告，查阅日期同步"
+    },
+    {
+      "id": "W-P016",
+      "status": "fixed_pending_review",
+      "note": "v10：残墙米数出口播，数字留断言表注明页面未标统计时点；text-eval v04 复核维持"
+    },
+    {
+      "id": "W-P017",
+      "status": "fixed_pending_review",
+      "note": "v11：续写完成全稿并写入 checkpoint；父代理 20260923-v01 确认对 v13 输入关闭"
+    },
+    {
+      "id": "W-P018",
+      "status": "fixed_pending_review",
+      "note": "v11：0.1/1.3 两处墙段保证句均删；父代理 20260923-v01 列残留（1.2'今天看到的城墙，是 1372 年…增筑起来'可能指现存砖面）；v14：1.2 改'明代的大同府城…增筑——说的是明代那次增筑工程'，现存砖面年代指到角楼一章，5.1 回指句同步，断言表 W07 行登记"
+    },
+    {
+      "id": "W-P019",
+      "status": "fixed_pending_review",
+      "note": "v11：工作日志口吻四处处置；父代理 20260923-v01 列部分修复（仍多次口播'没有核实到/没有交代'、3.2 回指依赖）；v14：删 3.1/3.2 两处/2.1/3.2 整改句共四处检索过程口播（未知留台账与缺口区），3.2 开场改自足句'先看新砖里面的墙芯：哪些是明代原物？'；新旧墙体主题内容全部保留"
+    },
+    {
+      "id": "W-P020",
+      "status": "fixed_pending_review",
+      "note": "父代理 20260923-v01 新增必须修改：0.1 删'是因为历代城圈的范围，和今天这圈墙的位置大体重合'因果解释，改直述+预告（平面变迁叙述由 5.1 承担）；断言表 W32 行登记；v14 处置"
+    },
+    {
+      "id": "W-P021",
+      "status": "fixed_pending_review",
+      "note": "父代理 20260923-v01 新增必须核实：3.2 删'这一小段后来也补齐了'，只并列各日期工程报告（2016 合拢/2018 东南墙开放/省页一度记载除西墙 185 米外已修/2024 综述全面完工）；西墙 185 米段个案证据列入断言表 W15 行待核；v14 处置"
+    },
+    {
+      "id": "W-P022",
+      "status": "fixed_pending_review",
+      "note": "父代理 20260923-v01 新增需重核原文范围：3.2 改'通报点名的写法是古城或历史文化街区，没有单独点名城墙修复工程'，只作未单独点名的有限表述、不扩大为已证明不涉及城墙；断言表 W40 行登记；v14 处置"
+    },
+    {
+      "id": "eval-F001",
+      "status": "fixed_pending_review",
+      "note": "v11 归属词改'市政府的古城介绍'；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F002",
+      "status": "fixed_pending_review",
+      "note": "v11 改'2019 年媒体引述的大同资料说'；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F003",
+      "status": "fixed_pending_review",
+      "note": "v11 补'海外版'；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F004",
+      "status": "fixed_pending_review",
+      "note": "v11 3.1 开场自足；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F005",
+      "status": "fixed_pending_review",
+      "note": "v11 5.2 纯指令口径；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F006",
+      "status": "fixed_pending_review",
+      "note": "v11 元叙述框架四处均删；残留'要记一句'随 F012→v13 处置"
+    },
+    {
+      "id": "eval-F007",
+      "status": "fixed_pending_review",
+      "note": "v11 删[W16]混入角标；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F008",
+      "status": "fixed_pending_review",
+      "note": "v11 实用信息卡补'部分区域'；v12 三处口径一致；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F009",
+      "status": "fixed_pending_review",
+      "note": "v10 已分别表述两次亲征，v11/v12/v13/v14 维持逐字未变；text-eval v04 fixed_verified"
+    },
+    {
+      "id": "eval-F010",
+      "status": "fixed_pending_review",
+      "note": "八字直引：text-eval v04 于 2026-09-22 重开 W1 原页定位页末段证实，fixed_verified"
+    },
+    {
+      "id": "eval-F011",
+      "status": "fixed_pending_review",
+      "note": "v12：票务口径更新为 2026-06-12 公告，稿头/实用信息卡/断言表/缺口区四处一致；text-eval v04 fixed_verified；v14：2026-10-06 复核口径未变"
+    },
+    {
+      "id": "eval-F012",
+      "status": "fixed_pending_review",
+      "note": "v13：5.1 首句主语换城/城圈（'这道墙所在的这座城，来历比墙面老得多'），同章删'要记一句'框架；v14 维持；text-eval 20261008-v05 复核 fixed_verified"
+    },
+    {
+      "id": "eval-F013",
+      "status": "fixed_pending_review",
+      "note": "v14 随 W-P013 处置：0.1/1.1 行走顺序（含'经过东南角楼和雁塔'次序词）已删，全稿改对象枚举+自由点播，pendingGeo 未解除前不恢复顺序表述；text-eval 20261008-v05 复核 fixed_verified；待父代理一并复核"
+    },
+    {
+      "id": "eval-F014",
+      "status": "fixed_pending_review",
+      "note": "text-eval 20261008-v05 新增 minor（2.1 第4段）：'右手边城墙外沿'预设行走方向，全稿自由点播后成方向依赖残留（父代理定点口径未覆盖，不属漏改）；v15 按评估替代句改'靠城外一侧'，南墙东行/西行两走法复读均成立；text-eval 20261009-v06（d1d0ea4d…）复审 fixed_verified（播读区方向依赖词全文检索清零）；关闭权在父代理"
+    },
+    {
+      "id": "VE-WA-01",
+      "status": "closed_by_parent",
+      "note": "父代理 20260923-v02 有限关闭：debug 缩放标签不再覆盖 3 号盘"
+    },
+    {
+      "id": "VE-WA-02",
+      "status": "open",
+      "note": "zoom 态标签↔盘最小余量 2.0 CSS px 仍偏紧（visual-eval v03 补注、父代理 20260923-v02 认可保留）；L1/L4 未验证前不表述为通过；geo 接入前页面放置器需留正余量"
+    },
+    {
+      "id": "VE-WA-03",
+      "status": "open",
+      "note": "和阳门隧道中点锚与门楼/下城口对应未核实；父代理 20260923-v02 维持；待现场来源"
+    },
+    {
+      "id": "VE-WA-04",
+      "status": "closed_by_parent",
+      "note": "父代理 20260923-v02 有限关闭：proposed 去掉下城字样、两宽可读；current 仍旧标题，保留实际未接入状态；routes.js 接入与接入后 L3 重截图属既有决策项，待父代理安排"
+    },
+    {
+      "id": "VE-WA-05",
+      "status": "fixed_pending_review",
+      "note": "map-validation-20260922-v02 更正（sha256 3976ea39…）；visual-eval 20261006-v04 经全量 diff+capture 字段级复核确认更正属实精确、无夹带变更，建议 fixed_pending_parent；关闭权在父代理"
+    },
+    {
+      "id": "W-M001",
+      "status": "fixed_pending_review",
+      "note": "拓扑重核 v02 落盘（topology-recheck-wm001-20261008-v02.md，sha256 44a54cf5…）：旧锚偏西 554.3m 复算确认弃用；文本多源互证'东南角楼在城墙东南转角'；osm.org API 未命名 attraction 足迹佐证（不证明身份）；Overpass POST+UA 全要素扫描闭合（转角区无命名角楼/雁塔要素）；proposal 20261008-v02（sha256 c131c39e…）第3站锚点东移 (113.3053, 40.08473) 且恢复 geo/geometryCheck 字段级绑定，approx/area_estimate 维持；渲染截图未随新锚点重跑（列下一轮、待父代理锚点口径决策）；visual-eval 20261008-v05 建议 fixed_pending_parent，关闭权在父代理"
+    },
+    {
+      "id": "W-M002",
+      "status": "open",
+      "note": "父代理 20260923-v02 新增 major：page-proposed 仍 5 圆点+红箭头纯示意不符地形地图需求；debug 只显示 1/3/5 缺 2/4 不能代替完整导览图；改标题不等于接入完成；登记为下一地图单元"
+    },
+    {
+      "id": "route_unverified",
+      "status": "open",
+      "note": "路线可执行独立硬门槛：雁塔站位、墙顶连通、和阳门下城口未核；稿头与缺口区保留阻断说明；v14 改对象自由点播后文本不再安排行走顺序，外部阻断维持并继续阻断音频/接入"
+    },
+    {
+      "id": "W-P002",
+      "status": "closed_by_parent",
+      "note": "复核 20260917-v01"
+    },
+    {
+      "id": "W-P006",
+      "status": "closed_by_parent",
+      "note": "复核 20260917-v01（非材料真实性全面验收）"
+    },
+    {
+      "id": "W-P007",
+      "status": "closed_by_parent",
+      "note": "复核 v03（限文本关系）"
+    },
+    {
+      "id": "VE-WA-06",
+      "status": "fixed_pending_review",
+      "note": "visual-eval 20261008-v05 新增 info：Overpass POST+UA 通路可闭合角区全要素扫描；geo_sha256 字段级绑定建议保留。本轮处置：POST+UA 复跑 HTTP 200（结果留档 61dcf2f0…），转角区无命名角楼/雁塔要素；proposal v02 geometryUnchangedFrom 恢复 geo_sha256/geometryCheck_sha256（实算）。关闭权在父代理"
+    },
+    {
+      "id": "VE-WA-07",
+      "status": "fixed_pending_review",
+      "note": "visual-eval 20261008-v05 新增 info：多边形均值中心口径差 ~1.2m。本轮处置：复算确认文档值为含闭合重复点 8 节点均值 (40.0847343, 113.3052992)，7 唯一节点均值 (40.0847252, 113.3053139) 差 1.61m，→拐点 115.7/114.1m 不影响角区结论；重核文档 v02 与 proposal v02 锚点 note 均注明口径。关闭权在父代理"
+    },
+    {
+      "id": "VE-WA-08",
+      "status": "fixed_pending_review",
+      "note": "visual-eval 20261008-v06 新增 info：250m 邻近表未注距离口径。2026-10-09 处置：独立复算证实（节点法 5 行与 v01 逐行一致；逐段法北都街 way/402042202 235.9m/节点 303.8m 进入 250m，次近 way/701864117 254.7m 出界）；分析留档 v02（ed48ee60…）表头注口径+文末补块，重核文档 v03（c086e7fe…）§2/§5/§6/Changelog 同步；'转角区无命名建（构）筑物'结论不变。关闭权在父代理"
+    }
+  ],
+  "notes": "2026-10-06 前轮：v14 定点修订（父代理 20260923-v01 六条）由本通道写成完整草稿（433 行、116408 字节、2026-10-06 17:23），未及 checkpoint 即中断；2026-10-08 轮次一：按恢复规则核验收尾 v14 入 checkpoint（结构/diff105行/六条意见/动态两源复核）。2026-10-08 轮次二（本轮）：重读任务文件 727 行（sha256 d981f9f9…）与调度政策（f77b3f78…）均无变化；反馈目录复核——父代理最新仍止 20260923-v02、text-eval 止 20260922-v04、visual-eval 止 20261006-v04，无新反馈；本通道无中断草稿。执行 W-M001 有边界单元：①既有 OSM 提取复算——旧锚 (113.2996, 40.0836) 距底图护城河拐点 (113.3061037, 40.0838959) 554.3m，选点片段 way/1313852568 距角区 563–621m，W-M001 确认成立、旧锚弃用；②当前 OSM 状态——Overpass 各端点本网络 406/500 不可达（留档查询与错误页），Nominatim 名称检索无大同角楼/雁塔要素，osm.org API 验证转角区未命名 attraction 多边形 way/866579420（中心距拐点 115.7m，不证明身份）；③文本多源互证（360百科规制+大同日报'东南角楼出口'+游记动线→东南角楼在东南转角；维基/平城区政府官网转载/360百科→雁塔在南墙东段雁塔街南端城墙上，坐标级来源仍缺）；④出 proposal 20261008（锚点东移、雁塔维持不设点、mapNote 同步 v14、其余逐字节不变）与 topology-recheck-wm001-20261008-v01.md。诚实登记：本轮为补 Overpass 不可达后的检索缺口破例派一次研究子代理（通道惯例'无需再派子代理'，违反一次如实记录，后续不再派）；OSM 算术与单要素验证由主通道独立复核。渲染截图未随新锚点重跑（列下一轮单元）；W-M002/VE-WA-02/VE-WA-03/route_unverified 维持 open。本轮未重复自评已评 hash、未编造研究。未改调度器/凭证/控制文件/其他进程；未读密钥或会话日志；旧 longrun 文件、共享 miniprogram 源码与其他通道目录仅读未写。评估意见仍待父代理审定，本通道不自称正式验收。2026-10-08 轮次三（本轮）：重读任务文件 727 行（d981f9f9…）与调度政策（f77b3f78…）均无变化；反馈目录复核——父代理最新仍止 20260923-v02、visual-eval 止 20261006-v04，text-eval 新出现 20261008-v05（27e3d813…，前次 checkpoint 落盘后新增；对象 v14，pass 95.0 文字评估意见，唯一新增 minor F014）——按'读到新意见先处理'本轮优先处置：v15 定点修订 F014（2.1 第四段'右手边城墙外沿'改'靠城外一侧'，采用评估替代句），稿头/章节表/断言表 W11 行/缺口区/十轮处置表/自评/Changelog 同步，v14↔v15 diff 26 行逐段过目均在声明范围、正文其余各章逐字未变；v15（sha256 72598d5e…，123171 字节、447 行）写入 latest_complete。v05 其余内容登记：父代理 0923-v01 六条核验属实维持 fixed_pending_review、F001–F013 fixed_verified、硬门槛 G1–G6 pass、route_unverified 维持阻断音频/接入。编辑过程曾误吞'## Changelog'标题一处，当场发现并补回（diff 复核确认无残留）。本轮未重开外部来源（本单元不涉动态信息句；票务口径沿用 2026-10-06 本通道与 v05 评估方 2026-10-08 两轮复核记录）、未重复自评已评 hash、未编造研究、未派子代理。未改调度器/凭证/控制文件/其他进程；未读密钥或会话日志；旧 longrun 文件、共享 miniprogram 源码与其他通道目录仅读未写。评估意见仍待父代理审定，本通道不自称正式验收。2026-10-08 轮次四（本轮，验证轮）：任务文件 727 行（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；反馈目录复核——父代理最新仍止 20260923-v02、text-eval 止 20261008-v05（上轮已处置于 v15）、visual-eval 止 20261006-v04、规则止 v15，均无新意见；磁盘一致性复核——v15（72598d5e…）在盘且与 latest_complete 匹配，无中断草稿、无未登记文件。本轮无新反馈、无未阻塞单元：文稿 v16 待父代理对 v15 复核；地图重跑渲染待父代理对 proposal 20261008 决策；W-M002 待 pendingGeo 证据；routes.js 接入待父代理；v15/20261008 hash 的独立评估属 text-eval/visual-eval 职责，本通道不自评已评输入。按规则列具体依赖保存 waiting_inputs，不编造研究、不重复评估，本轮无新增完成单元。2026-10-08 轮次五（本轮，验证轮）：任务文件（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；父代理止 20260923-v02、text-eval 止 20261008-v05、visual-eval 止 20261006-v04、规则止 v15，均无新意见；v15（72598d5e…）在盘与 checkpoint 一致、无中断草稿。阻塞面不变（父代理复核 v15/地图 proposal 20261008 决策、pendingGeo 证据、routes.js 接入决策），waiting_inputs 维持，本轮无新增完成单元，不编造工作。2026-10-08 轮次六（本轮，验证轮）：任务文件（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；父代理止 20260923-v02、text-eval 止 20261008-v05、visual-eval 止 20261006-v04、规则止 v15，均无新意见；v15（72598d5e…）在盘与 checkpoint 一致、无中断草稿。阻塞面不变（父代理复核 v15/地图 proposal 20261008 决策、pendingGeo 证据、routes.js 接入决策），waiting_inputs 维持，本轮无新增完成单元，不编造工作。2026-10-08 轮次七（本轮，验证轮）：任务文件 727 行（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；父代理止 20260923-v02、text-eval 止 20261008-v05、visual-eval 止 20261006-v04、规则止 v15，均无新意见；v15（72598d5e…）在盘与 checkpoint latest_complete 一致、无中断草稿。阻塞面不变（父代理复核 v15/地图 proposal 20261008 决策、pendingGeo 证据、routes.js 接入决策），waiting_inputs 维持 3 项，本轮无新增完成单元，不编造工作。2026-10-08 轮次八（本轮，验证轮）：任务文件 727 行（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；父代理止 20260923-v02、text-eval 止 20261008-v05、visual-eval 止 20261006-v04、规则止 v15，均无新意见；v15（72598d5e…）在盘与 checkpoint latest_complete 一致、无中断草稿。阻塞面不变（父代理复核 v15/地图 proposal 20261008 决策、pendingGeo 证据、routes.js 接入决策），waiting_inputs 维持 3 项，本轮无新增完成单元，不编造工作。 2026-10-08 轮次九（本轮）：任务文件 727 行（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；反馈目录复核——父代理止 20260923-v02、text-eval 止 20261008-v05（已处置于 v15）、visual-eval 新出现 20261008-v05（a8c0ec2e…，前次 checkpoint 后新增）——按'读到新意见先处理'本轮处置：①VE-WA-06：Overpass POST+显式UA 复跑留档查询（首轮 504 留档、重试 HTTP 200，osm_base 2026-10-08T14:44:57Z，71 元素），转角区 250m 内仅街道/住宅区、无命名角楼/东南角楼/雁塔要素，查询范围内 city_wall 仅南墙西段 3 段（含旧锚片段 way/1313852568 几何顺带留档复核）、man_made 0 个；更正 v01'Overpass 本网络不可达'不准确表述（仅 GET 默认头 406，kumi/private.coffee POST 500、nchc DNS 不可达维持）；geometryUnchangedFrom 恢复 geo_sha256/geometryCheck_sha256 字段级绑定（从只读源文件本轮实算 4a95e892…/8f5229bc…，与 20260922 meta 记录一致）。②VE-WA-07：复算确认文档均值值为含闭合重复点 8 节点口径，7 节点口径差 1.61m，文档与锚点 note 注明。③产物：route-layout-proposal-20261008-v02.json（c131c39e…）+ build v02 + topology-recheck-wm001-20261008-v02.md（44a54cf5…）+ 扫描响应/首轮504/分析留档；v01↔v02 叶子级 diff 13 处全部在声明区，几何与 proposedRouteText 零变化；v01 产物全部保留不覆盖。④磁盘一致性：v15（72598d5e…）在盘与 latest_complete 匹配，无中断草稿。本轮未派子代理、未重开文本来源网页（v02 文档如实声明该边界）、未重复自评已评 hash；未改调度器/凭证/控制文件/其他进程；旧 longrun、共享 miniprogram、其他通道目录仅读未写。评估意见仍待父代理审定，本通道不自称正式验收。 追加登记：map-source-20261008/ 内发现未登记文件 overpass-corner-20261008-r2.json（mtime 2026-10-08 12:35 +0800，sha256 31ca99a0bb084bef450ccff5878928019c57da0f9c8836b14b1231b54883b75e，osm_base 2026-10-08T04:34:33Z），非本轮所建、前轮 checkpoint 未列；经本轮比对，其 71 元素与本轮 result（osm_base 14:44:57Z）逐元素深比较完全一致（仅抓取时点不同），为同一查询的更早成功响应（疑为今日更早并行运行所留，如实登记、不删除不归功）。该文件不改变本轮任何结论；本通道正式扫描留档以 overpass-corner-20261008-result.json 为准。 2026-10-08 轮次十（本轮，验证轮）：任务文件 727 行（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；反馈目录复核——父代理止 20260923-v02、text-eval 止 20261008-v05（27e3d813…）、visual-eval 止 20261008-v05（a8c0ec2e…）、规则止 v15，均无新意见（两 eval hash 本轮实算一致）；磁盘一致性——v15（72598d5e…）、topology-recheck v02（44a54cf5…）、proposal v02（c131c39e…）、proposal 20261008 v01（aed52e5c…）均在盘且 hash 匹配，in_progress 为空、无中断草稿；清理上轮遗留临时文件 datong-wall/_tmp-meta0922.txt（-r2.json 维持上轮追加登记）。阻塞面不变（父代理复核 v15 / 地图 proposal 20261008-v02 决策 / pendingGeo 证据 / routes.js 接入决策），waiting_inputs 维持 3 项，本轮无新增完成单元，不编造工作。 2026-10-08 轮次十一（本轮，验证轮）：任务文件 727 行（d981f9f9…）与调度政策（f77b3f78…）完整重读无变化；反馈目录复核——父代理止 20260923-v02、text-eval 止 20261008-v05（27e3d813…实算一致）、visual-eval 止 20261008-v05（a8c0ec2e…实算一致）、规则止 v15，均无新意见；磁盘一致性——v15（72598d5e…）、topology-recheck v02（44a54cf5…）、proposal v02（c131c39e…）均在盘且 hash 匹配，in_progress 为空、无中断草稿（guide 最新即 v15，无 v16 草稿）、无未登记新文件。阻塞面不变（父代理复核 v15 / 地图 proposal 20261008-v02 决策 / pendingGeo 证据 / routes.js 接入决策），waiting_inputs 维持 3 项，本轮无新增完成单元，不编造工作。 2026-10-08 轮次十二（本轮，验证轮）：任务文件 727 行（d981f9f9…本轮实算一致）与调度政策（f77b3f78…本轮实算一致）完整重读无变化；反馈目录复核——父代理止 20260923-v02、text-eval 止 20261008-v05（27e3d813…本轮实算一致）、visual-eval 止 20261008-v05（a8c0ec2e…本轮实算一致）、规则止 v15，均无新意见；磁盘一致性——v15（72598d5e…）、topology-recheck v02（44a54cf5…）、proposal v02（c131c39e…）均在盘且 hash 本轮实算匹配，in_progress 为空、无中断草稿（guide 最新即 v15，无 v16 草稿）、map-source-20261008 无未登记新文件（-r2.json 维持轮次九追加登记）、无临时文件遗留。阻塞面不变（父代理复核 v15 / 地图 proposal 20261008-v02 决策 / pendingGeo 证据 / routes.js 接入决策），waiting_inputs 维持 3 项，本轮无新增完成单元，不编造工作。 2026-10-09 轮次十三（本轮）：任务文件 727 行（d981f9f9…本轮实算一致）与调度政策（f77b3f78…本轮实算一致）完整重读无变化；反馈目录复核——父代理止 20260923-v02、text-eval 止 20261008-v05（27e3d813…）、规则止 v15，均无新意见；visual-eval 新出现 20261008-v06（1c5a8900…，前次 checkpoint 后新增）——按'读到新意见先处理'本轮处置其唯一新增 finding VE-WA-08（info）：独立复算留档响应证实 v01 邻近表为节点最近距离口径、逐段法补北都街 way/402042202（235.9m，'转角区无命名建（构）筑物'结论不受影响）；落盘 _analysis-overpass-20261008-v02.txt（ed48ee60…，v01↔v02 diff 仅 3 处声明区，68+5 行原始数据逐字节一致）与 topology-recheck-wm001-20261008-v03.md（c086e7fe…，v02↔v03 diff 18 行均在声明区）；v01/v02 各版保留不覆盖；proposal 20261008-v02 与文稿 v15 本轮未动（finding 不涉其内容）。编辑过程两处转录误差（en2 衍字、relation/18092012 坐标）当场发现并以磁盘原文为准修正，另纠正一次行尾误判（v03 一度转 CRLF 后改回 LF 与 v02 一致），最终 diff 复核无残留。磁盘一致性：v15（72598d5e…）、proposal v02（c131c39e…）、重核 v02（44a54cf5…）等在盘 hash 本轮实算匹配，in_progress 为空、无中断草稿、无未登记新文件。本轮未派子代理、未重开外部网页（复算全部基于本通道留档响应，本单元不涉动态信息句）；未改调度器/凭证/控制文件/其他进程；未读密钥或会话日志；旧 longrun、共享 miniprogram、其他通道目录仅读未写。评估意见仍待父代理审定，本通道不自称正式验收。阻塞面不变（父代理复核 v15 / 地图 proposal 20261008-v02+重核 v03 决策 / pendingGeo 证据 / routes.js 接入决策），waiting_inputs 维持 3 项。 2026-10-09 轮次十四（本轮，登记轮）：任务文件 727 行本轮分两段完整重读（1–400/401–727，d981f9f9…实算一致）与调度政策（f77b3f78…实算一致）均无变化；反馈目录复核——父代理止 20260923-v02、visual-eval 止 20261008-v06（1c5a8900…上轮已处置）、规则止 v15，均无新意见；text-eval 新出现 20261009-v06（d1d0ea4d…实算）：v15 定点复审 pass 95.0 文字评估意见、F014 fixed_verified、F001–F013 维持、无新 finding、无新增断言、无修订要求，其 submission_check 声明 v15 已进本通道 checkpoint 且 hash 匹配（本轮实算复核属实 72598d5e…）——按'同 hash 不重复自评、读到新意见先处理'，本轮无待处置项，仅登记。磁盘一致性：v15（72598d5e…）、重核 v03（c086e7fe…）、分析留档 v02（ed48ee60…）、proposal v02（c131c39e…）均在盘且 hash 本轮实算匹配；guide 最新即 v15 无 v16 草稿；map-source-20261008 无未登记新文件（-r2.json 维持轮次九追加登记）；in_progress 为空。阻塞面不变（父代理复核 v15 / 地图 proposal 20261008-v02+重核 v03 决策 / pendingGeo 证据 / routes.js 接入决策），waiting_inputs 维持 3 项；本通道不重复自评已评 hash、不编造工作，本轮无新增完成单元。未派子代理；未改调度器/凭证/控制文件/其他进程；未读密钥或会话日志；旧 longrun、共享 miniprogram、其他通道目录仅读未写。评估意见仍待父代理审定，本通道不自称正式验收。 2026-10-09 轮次十五（本轮，验证轮）：任务文件 727 行本轮分两段完整重读（d981f9f9…实算一致）与调度政策（f77b3f78…实算一致）均无变化；反馈目录复核——父代理止 20260923-v02、text-eval 止 20261009-v06（d1d0ea4d…本轮实算一致）、visual-eval 止 20261008-v06（1c5a8900…本轮实算一致）、规则止 v15，均无新意见；磁盘一致性——v15（72598d5e…）、重核 v03（c086e7fe…）、分析留档 v02（ed48ee60…）、proposal v02（c131c39e…）均在盘且 hash 本轮实算匹配，guide 最新即 v15 无 v16 草稿，map-source-20261008 无未登记新文件，in_progress 为空。阻塞面不变（父代理复核 v15 / 地图 proposal 20261008-v02+重核 v03 决策 / pendingGeo 证据 / routes.js 接入决策），waiting_inputs 维持 3 项，本轮无新增完成单元，不编造工作。未派子代理；未改调度器/凭证/控制文件/其他进程；未读密钥或会话日志；旧 longrun、共享 miniprogram、其他通道目录仅读未写。评估意见仍待父代理审定，本通道不自称正式验收。 2026-10-09 轮次十六（本轮，验证轮）：任务文件 727 行本轮分两段完整重读（d981f9f9…实算一致）与调度政策（f77b3f78…实算一致）均无变化；反馈目录复核——父代理止 20260923-v02、text-eval 止 20261009-v06（d1d0ea4d…本轮实算一致）、visual-eval 止 20261008-v06（1c5a8900…本轮实算一致）、规则止 v15，均无新意见；磁盘一致性——v15（72598d5e…）、重核 v03（c086e7fe…）、分析留档 v02（ed48ee60…）、proposal v02（c131c39e…）均在盘且 hash 本轮实算匹配，guide 最新即 v15 无 v16 草稿，map-source-20261008 无未登记新文件，in_progress 为空。阻塞面不变（父代理复核 v15 / 地图 proposal 20261008-v02+重核 v03 决策 / pendingGeo 证据 / routes.js 接入决策），waiting_inputs 维持 3 项，本轮无新增完成单元，不编造工作。未派子代理；未改调度器/凭证/控制文件/其他进程；未读密钥或会话日志；旧 longrun、共享 miniprogram、其他通道目录仅读未写。评估意见仍待父代理审定，本通道不自称正式验收。"
+}

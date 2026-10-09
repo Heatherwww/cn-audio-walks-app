@@ -1,0 +1,19 @@
+{
+ "state": {
+  "file": "page-harness.html",
+  "name": "page-390-schematic",
+  "query": "w=390&stop=0",
+  "cssW": 390,
+  "cssH": 250,
+  "note": "L3页面原代码：anchorOnly 示意图回退（现行支持行为，本proposal不引入回归）"
+ },
+ "qa": {
+  "cssW": 390,
+  "cssH": 250,
+  "dpr": 3,
+  "stopIndex": 0,
+  "mapSchematic": true,
+  "mapGeoFit": false,
+  "geoActive": false
+ }
+}

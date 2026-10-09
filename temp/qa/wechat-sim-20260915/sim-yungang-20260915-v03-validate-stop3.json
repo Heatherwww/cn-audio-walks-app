@@ -1,0 +1,76 @@
+{
+ "stopIndex": 2,
+ "introSelected": false,
+ "playing": true,
+ "playingMode": "stop",
+ "progressSec": 3,
+ "progressLabel": "0:03",
+ "durationSec": 653.856,
+ "durationLabel": "10:53",
+ "activeChapterSec": 0,
+ "title": "第 6 窟",
+ "nowBarDuration": "10:53",
+ "expectedSrc": "audio-assets/yungang/20260914-full-v02/stop-03.mp3",
+ "expectedDurationSec": 653.856,
+ "narrationSrc": "http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-03.mp3",
+ "currentPath": "audio-assets/yungang/20260914-full-v02/stop-03.mp3",
+ "sourceReady": true,
+ "mapView": {
+  "scale": 1,
+  "ox": 0,
+  "oy": 0
+ },
+ "mapZoomed": false,
+ "mapGeoFit": true,
+ "canvasCss": {
+  "w": 390.3999938964844,
+  "h": 230
+ },
+ "chapterSeconds": [
+  0,
+  70.704,
+  148.416,
+  307.56,
+  386.376,
+  491.616
+ ],
+ "stopPoints": [
+  {
+   "x": 275.15,
+   "y": 117.02
+  },
+  {
+   "x": 167.76,
+   "y": 74.05
+  },
+  {
+   "x": 177.26,
+   "y": 107.49
+  },
+  {
+   "x": 197.67,
+   "y": 76.44
+  },
+  {
+   "x": 115.18,
+   "y": 86.02
+  },
+  {
+   "x": 61.79,
+   "y": 136.44
+  }
+ ],
+ "scrollTop": 0,
+ "dom": {
+  "dockTitle": "第 6 窟",
+  "nowKicker": "第 3 站 / 6 · 本点语音 10:53",
+  "nowTitle": "第 6 窟",
+  "dockPlayLabel": "暂停",
+  "progressTexts": [
+   "0:03",
+   "10:53"
+  ]
+ },
+ "note": "站3 真实 onMapTap 选中校验（tapPos={\"x\":183.669898823236,\"y\":102.9831718320174}）",
+ "when": "2026-09-15T07:25:36.565Z"
+}

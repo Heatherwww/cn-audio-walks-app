@@ -1,0 +1,115 @@
+{
+ "capturedAt": "2026-09-22T08:23:22.118Z",
+ "renderer": "map canvas: miniprogram/miniprogram/pages/route/index.js verbatim (renderGeoLayoutMap/renderMapCanvas), Chromium Canvas2D, system CJK fonts, real ctx.measureText. Layout: route-layout-proposal-xuankong-20260922-v01.json embedded in harness.html (built by map-harness-xuankong-20260922-v01.mjs). Overlay v01 (终 end marker at last stop 寺下, screen-fixed compass/scale at zoom, legend strip with attribution + 约示 + 未画步行线说明): 20260922 proposal layer, NOT page code. Route data: INLINE proposal stops (金龙峡谷底/登临入口(待核)/悬空寺/寺下), NOT the shared routes.js old 5-stop entry.",
+ "evidenceLevel": "proposal preview: real page render code + clearly separated proposal overlay in desktop Chromium; NOT current page behavior, NOT the WeChat IDE simulator (IDE not running; GUI forbidden) — simulator layer remains pending",
+ "states": [
+  {
+   "name": "proposal-v01-390-default",
+   "png": "proposal-v01-390-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 4,
+   "labels": 4,
+   "endMarker": {
+    "x": 204.2689352360044,
+    "y": 199.36882546652032,
+    "trueX": 150.2689352360044,
+    "trueY": 199.36882546652032,
+    "displaced": true
+   },
+   "screenFixed": null,
+   "legendMaxX1": 226.3,
+   "legendRowOverflow": false,
+   "skipped": []
+  },
+  {
+   "name": "proposal-v01-375-default",
+   "png": "proposal-v01-375-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 375,
+   "cssH": 241.26059322033905,
+   "legendH": 58,
+   "discs": 4,
+   "labels": 4,
+   "endMarker": {
+    "x": 164.33262711864407,
+    "y": 227.0403805581572,
+    "trueX": 144.33262711864407,
+    "trueY": 192.39936440677968,
+    "displaced": true
+   },
+   "screenFixed": null,
+   "legendMaxX1": 226.3,
+   "legendRowOverflow": false,
+   "skipped": []
+  },
+  {
+   "name": "proposal-v01-390-zoom2-cluster",
+   "png": "proposal-v01-390-zoom2-cluster.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -116.1672155140871,
+    "oy": -266.83132089279184
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 4,
+   "labels": 3,
+   "endMarker": {
+    "x": 150.2689352360044,
+    "y": 219.36882546652032,
+    "trueX": 150.2689352360044,
+    "trueY": 199.36882546652032,
+    "displaced": true
+   },
+   "screenFixed": {
+    "compass": true,
+    "scaleBarMeters": 50,
+    "scaleBarPx": 85.8
+   },
+   "legendMaxX1": 226.3,
+   "legendRowOverflow": false,
+   "skipped": []
+  },
+  {
+   "name": "proposal-v01-375-zoom2-cluster",
+   "png": "proposal-v01-375-zoom2-cluster.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -111.42302259887009,
+    "oy": -257.50353107344637
+   },
+   "cssW": 375,
+   "cssH": 241.26059322033905,
+   "legendH": 58,
+   "discs": 4,
+   "labels": 3,
+   "endMarker": {
+    "x": 124.33262711864407,
+    "y": 192.39936440677968,
+    "trueX": 144.33262711864407,
+    "trueY": 192.39936440677968,
+    "displaced": true
+   },
+   "screenFixed": {
+    "compass": true,
+    "scaleBarMeters": 50,
+    "scaleBarPx": 82.8
+   },
+   "legendMaxX1": 226.3,
+   "legendRowOverflow": false,
+   "skipped": []
+  }
+ ]
+}

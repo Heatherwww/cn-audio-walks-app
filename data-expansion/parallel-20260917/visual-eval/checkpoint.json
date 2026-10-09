@@ -1,0 +1,875 @@
+{
+  "lane": "visual-eval",
+  "updated": "2026-10-08",
+  "completed_units": [
+    {
+      "unit": "datong-city 地图真实渲染图独立视觉评估 v01",
+      "inputs": {
+        "data-expansion/longrun-20260915/datong-city/map-source/real-render-20260916/real-375-default.png": "a5530c9ce7f0e7ddefe1695aebab1f576bd9d6a82b35da602171e63e9ca7db32",
+        "data-expansion/longrun-20260915/datong-city/map-source/real-render-20260916/real-390-default.png": "d0e9465ec9ebccb0f768ec22085c1086033101a6c6f663f5a07bd09cd84ae400",
+        "data-expansion/longrun-20260915/datong-city/map-source/real-render-20260916/real-375-zoom2-sel2.png": "3026fb347a84c8b90656df29c8eac09b289f116fe458f0801f68dcaaa6588fa4",
+        "data-expansion/longrun-20260915/datong-city/map-source/real-render-20260916/real-390-zoom2-sel2.png": "f66dff56540f8fc6fc10d22537b130d0b07b43f2b81ff56d4f95c73afa29e199",
+        "data-expansion/longrun-20260915/datong-city/map-source/map-real-render-20260916.md": "sha256前16=e4a1fd9209e21428",
+        "data-expansion/longrun-20260915/datong-city/map-source/map-validation-20260916-v03.md": "sha256前16=39996dcfbdec85e7",
+        "data-expansion/longrun-20260915/datong-city/map-source/datong-city-geo-20260916.json": "sha256前16=fea94a7db1cb83f7",
+        "data-expansion/longrun-20260915/datong-city/map-source/route-layout-proposal-20260916.json": "sha256前16=1cc59532bc10791e"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260917-v01.md": "37ccf0d25e071952e0519a5b94ea234d8322c3643fa951ae46ea034c5602c3f1"
+      },
+      "summary": "4张真实渲染图逐张查看+独立复算：地理/标签/比例尺(实测25vs24.04px)/缺段留白均属实；新增VE-CT-01..04共4条minor；确认P022用户说明、P023图例仍open；L4未验证。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-wall 地图渲染图（L2 debug+L3 page）独立视觉评估 v01",
+      "inputs": {
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/debug-375-default.png": "5e8908f85ee532848f6e35c8f834fb413017074faf02c1a1866a51f1aa31a991",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/debug-390-default.png": "7263da57efe67ab01b49913a7c69fd6924eff3248964c0418b14c56f7cb85460",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/debug-375-zoom2-yongtai.png": "03fd4285cc8a58b85cae08ee4ac29c9c91374f29a5a3043077260192c22fc7bf",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/debug-390-zoom2-yongtai.png": "299c76b03a648c19cc1e1fd3b34dc222a22395ba190c7b3a7afe910f7b70adc4",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/page-375-schematic.png": "6ba5a3f1da5ee95428e56e363b2fb0f5a4b3e612cc8ec117e5b615705cdf0a16",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/page-390-schematic.png": "12222aadcb80dc7387d05f12a4c91569bd161f00b6c5f83192c2da0bd6cebd51",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/render-capture-20260916.json": "sha256前16=793d7cd39e452401",
+        "data-expansion/longrun-20260915/datong-wall/map-source/map-validation-20260916-v01.md": "sha256前16=548b27745838886d",
+        "data-expansion/longrun-20260915/datong-wall/map-source/datong-wall-geo-20260916.json": "sha256前16=4a95e892ab5b0d8c"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260917-v01.md": "b17981a0715e10cf118c6f99491a7d62b7c64a915dc48182816f15d2d8f4f4c1"
+      },
+      "summary": "6图逐张查看+复算：锚点/距离(374/1068/1223m)/比例尺(14.5vs14.2px)属实，anchorOnly与诚实空载正确；新增VE-WA-01(报告§7'zoom无压叠'失实)/VE-WA-02(L1零余量)/VE-WA-03(和阳门锚待现场)；L4未验证。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-city 地图P022/P023提案叠加预览（overlay-preview-20260917）独立视觉评估 v02",
+      "inputs": {
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-375-default.png": "47fdf241d4624f0229c8379dd305ec81aee0b3f4d298fd4a99dd0297202fb81d",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-390-default.png": "c13897ccda402a4c985b71b4c5c149a72d5439872779da0bdd8e68dab48f1068",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-375-zoom2-sel2.png": "2e09100cf5be30cc19f912c54674d3e5d9f9c9af3374b5d732d99bc0cce08760",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-390-zoom2-sel2.png": "74d66af57c961d611c3383f15e384c278bcd2b93a6cd4e9ef3448ea3d09d5ac3",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/_crop-temple-default.png": "6513a5f59d1d8738cd6b376bd5ffb7a66cc9b21944639ad933823799e3868eac",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/_crop-gaplabel-zoom.png": "70c63e8791c58bec91f901cbd2c960b1146e7676fd41d1f234ef10756f70bc5a",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/proposal-390-default.json": "34aa4bfcc047d9e0d255a56dcd59ffd12fa3b9ece2d6790d50b8ec5fe9df36c9",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/overlay-capture-20260917.json": "e695f2f8e6d6ec15b865e6ed67bd702fa2f7de5199f0071053fe820de8e2f8da",
+        "data-expansion/parallel-20260917/visual/datong-city/overlay-preview-20260917/sha256-20260917.txt": "b64f1e91b3e573a5fdb7a619a79fc8ffe89b9bb475231d2165c7af5e2d4fd5eb",
+        "data-expansion/parallel-20260917/visual/datong-city/map-p022-p023-proposal-20260917-v01.md": "sha256前16=192e45c07db3d41c"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260921-v02.md": "3907d1963cb1a8385e61aacd2a2e3f014d5aa9651e7bcb579760caa078299a46"
+      },
+      "summary": "6图逐张目检+390-default JSON全量复算：独立确认父代理P026-P029全部属实（图例①站压叠有rect数据佐证；zoom指北针/比例尺消失；行3审核语言在场；断口刻度锚点距3/4号盘心9.4/7.6px<r12贴盘难读）；新增VE-CT-05(自报距离口径与复算不符)/VE-CT-06(默认态寺内无箭头)两条minor；VE-CT-01..04保持open；route_unverified与L4未验证保持；与v11一致：revise不接入不发布。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-city 地图提案v02（writing专线map-proposal-20260921，P026-P029修正版）独立视觉评估 v03",
+      "inputs": {
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-default.png": "c1965a384da0eaa3ec851d5750c64a007e164cf8b304f7899cb80dae77437243",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-default.png": "f01e5c594bf25a1a84b179ec1642507b1a61db210db46ebb252975bcedc249fe",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-zoom2-sel2.png": "869d637cff8dafb3d8e4a98dde073608508eb8040fae2bf2075f2b4c4a8ee69f",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-zoom2-sel2.png": "5b11f52e017d6df646694bdb6b5ec90c6bf3491017947df93d2057de6ea4b1a5",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-compass-zoom.png": "d7cfdc6622a49038ea16fe9e0a9589b37d6ab02a9fd63e2b8e5344607eda8af7",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-end-default.png": "3994ab30fe831cfa4184117df073bcbef9401dcb06593f14bcfba58fc4e50ddb",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-temple-default.png": "b7808863ff43a95703aca4a5e91024ddf1b6a6e67b3ead4aa3d8cce481b59ebf",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick0.png": "c84493f009a02bb36fa55871b6e388b2a58f26b4fbf847df51900a0ed19ebf84",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick1.png": "34ad02dfa286edef5f7bc25f55d9f8ad209eb4c6ab8340e48435e7c490f4883c",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick2.png": "db1eaabe87c1a1682f5c044d61786e2c88ce30cc1442e2c68798e220bb33b390",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/_crop-v02-tick3.png": "e42e5ece0babf818ee242b85d800baacd548386e5dd3fae8aebc1d3bd5e6f87a",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-default.json": "ce4f467e1bc8f604e72ba7a9590fc27d0594432a051ceeb98b05ab94c434766e",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-390-zoom2-sel2.json": "d303cdadc571313d31a3988e83edcfe9a5d68a1dbff29043932cc47c8a26191a",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-zoom2-sel2.json": "2c00f316d0e2869ab427abe5b696c9991b70682dabe8996cee22425ba076cf2a",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/proposal-v02-375-default.json": "6dcd5d9776fcb1ce6370991d0d05f6afcab2cd6062bbe8fc9d36734f734d5d48",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/overlay-capture-20260921.json": "d758dd0760725833abebb211140feec5bf010b5aae9b3e7a0cb891772b630ca0",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260921/sha256-20260921.txt": "665ddb8fd9de2d5621fff591f21c9ca46db9f18dfd173642a1db66907869add7",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-harness-20260921-v02.mjs": "sha256前16=85e71978789fa32e",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-shot-20260921-v02.mjs": "sha256前16=ad88407493c0b0f8"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260921-v03.md": "93ce0fd70958eb3944e21dfd9d7a077c4aa0a8002e036b299b433520cb50bfbf"
+      },
+      "summary": "11图逐张目检（四态+7特写）+3份JSON全字段复算：P026图例压叠/P027 zoom指北针+比例尺（48.1px=2×24.04精确重算）/P028用户口径/P029断口刻度外移+图例释义，四条修正图与数据均属实；VE-CT-03终点标记/VE-CT-05可审计坐标已修；双线反向箭头经tick3特写验证；新增VE-CT-07(zoom指北针压钟楼标签)/VE-CT-08(zoom山门标签压1号盘，既有)两条minor；route_unverified与L4未验证保持；意见：v02达父代理复核候选，不自称验收。"
+    },
+    {
+      "unit": "shuanglin-temple 地图资料包v01（数据层，未成图）独立评估 v01",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-20260921-v01.md": "b34894bc8186ea9e6a88243a284d43e335d841c3b947a4f405fb6430166207c3"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20260921-v01.md": "43e6a4a395770c2ec3bea28108909293f239cc65d5c7466a62b95307ba40fb38"
+      },
+      "summary": "数据层评估：6/6几何断言独立复算精确吻合（206/39/82m、5.7km、10m、17013m²）；P016-P020分级诚实完整，SL-P001/P005落实；新增VE-SL-01..03三条info（古城参考点估算值、成图时S0不得画实线、外部OSM未能重查）；route_unverified与L4未验证保持；意见：数据层可作成图输入，视觉验收待成图。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-wall 主审20260917-v01..v04处置与本通道v01意见更正+VE-WA-04登记 v02",
+      "inputs": {
+        "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v01.md": "0efbf9f4cb14eb0d6d7023e94ef1f9e92b33968506ad5fcefeca2ca1e90353db",
+        "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v02.md": "e9fc572b3fa3d07f7bcb20f00ed3f3ba948f402fdfd13bdb00158f67a25d3dd2",
+        "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v03.md": "ecd58f7536038f2f400f2208d325957cd4e774cb6eb5db9df8782311279bf9f3",
+        "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v04.md": "9d149cd8f1344a08019786586e487b0cd22694c0e247a4f843e49408cb8e380d",
+        "data-expansion/longrun-20260915/datong-axis/parent-review-20260917-v01.md": "c6c953435e9373fa7dddf63b61d568ad873b8e27f0dc4922b888b5f86b4c2957",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/page-375-schematic.png": "6ba5a3f1da5ee95428e56e363b2fb0f5a4b3e612cc8ec117e5b615705cdf0a16",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/page-390-schematic.png": "12222aadcb80dc7387d05f12a4c91569bd161f00b6c5f83192c2da0bd6cebd51",
+        "data-expansion/longrun-20260915/datong-wall/map-source/render-shots-20260916/ 其余5文件（debug×4+render-capture.json）": "2026-09-22重算sha256与v01绑定值逐字节一致：5e8908f8…/7263da57…/03fd4285…/299c76b0…/793d7cd3…（前8），输入未变不重复评分"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260922-v02.md": "ac049fdbd0a58ac5141032e433ee4f365855a00628a015e57995817a9143fb12"
+      },
+      "summary": "主审v01..v04首读处置：VE-WA-01获主审逐张确认（保持open待site-wall修）；接受指正并更正本通道两处超证据表述（v01§2.3站序与真实走向一致→示意图仅证排版；VE-WA-03'隧道中点作下城口合理'→仅几何锚点对应未核）；'南门偏东'几何估计被主审采纳否决'四分之一城圈'，注明非实测；重看page两态图登记VE-WA-04(major)：生产示意图第5站'和阳门下城'与正文W-P013撤销出口承诺不同步，须随新图一起改；全库扫描无新地图输入；route_unverified与L4未验证保持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-city 地图提案v03（writing专线overlay-preview-20260922，VE-CT-07指北针修正版）独立视觉评估 v04",
+      "inputs": {
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-default.png": "c1965a384da0eaa3ec851d5750c64a007e164cf8b304f7899cb80dae77437243",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-default.png": "f01e5c594bf25a1a84b179ec1642507b1a61db210db46ebb252975bcedc249fe",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-zoom2-sel2.png": "8aed4f4889889a46926411d0e4f3b1152f620ca91bc0298bf1aaec8dedb9302c",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-zoom2-sel2.png": "16ff67e52d70cae3ffe2c8365651da6933019f7655736b94786b6f0bddc0edcb",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-compass-375-zoom.png": "2b66d2363b472c870c21f25ede32a55244d25e8cda0d1ae568e99c79199c09de",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-compass-390-zoom.png": "fbd2a2365e3866030ad0daa8e7ccdfa721b36edb32b7915fe2ce87e216fec5af",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-end-default.png": "5374103555ddad4e938744cb5acc7c2cfdacdd1fdd56f91f1aec283cff960221",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick0.png": "43b7f8361ad57b3cf86e4ef3ffc3e3ae97ea965f76c07fe6fa7a4a065cb9a512",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick1.png": "3ba8d35167a39b3fd1dcd74452fc2d13d4312defbe1d4754cb0e1291c6135d88",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick2.png": "64ad146a069a2983d406824daf64c8e9d359c5470c0909f6e8546d2b8184835f",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/_crop-v03-tick3.png": "d49f3715d05c14b91e9cacf7356bc1511227d6efa19903e2413b6f05b5e853c0",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-zoom2-sel2.json": "02baa332c6c6d1b206a4abc3fa2b12f4e09d58abefce28194e0455078a529fc6",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-zoom2-sel2.json": "716136dac9813557c4cdf997a1aba39c58d7961b38d5d1b31c3069fac2fa0e08",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-390-default.json": "sha256前16=9ebb60e9b8f6d70e",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/proposal-v03-375-default.json": "sha256前16=66d9bd31d0295b1e",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/overlay-capture-20260922.json": "cff2a4dea5c77e58c1c6ac38e1a202463a2ecd6b22f30c6f43d224ed43bf82f1",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/sha256-20260922.txt": "内容17项已与实算逐一核对一致",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/overlay-preview-20260922/harness.html": "sha256前16=3947d8ef7795d417",
+        "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v03.md": "e7636d51408ce6b65d7ee8c3581e02c5f12017240d2dd235fbd1837ba5f779fe",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-harness-20260922-v03.mjs": "sha256前16=7ed3e3b7e4a2286d",
+        "data-expansion/parallel-20260917/writing/datong-city/map-proposal-20260921/map-overlay-shot-20260922-v03.mjs": "sha256前16=9beb444b0f4fd2ba",
+        "对照（同字节复用）": "两默认态PNG与v02绑定hash逐字节相同（f01e5c59…/c1965a38…），引用本通道v03评估目检结论；v01渲染real-390-zoom2-sel2.png（f66dff56…）重看用于VE-CT-08复核"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20260922-v04.md": "52b9d3eaaac23466fb8705fc54f0537411f48d54c0fd9fcab04095ae6068759c"
+      },
+      "summary": "8/11图目检（zoom两态+compass两特写+end/tick0-3五特写+390-zoom 1号盘区域原图放大）+390-zoom JSON全字段+v02↔v03双zoom/default JSON全键diff+PIL逐像素diff：VE-CT-07修正三层核实成立（指北针(280,30)/(265,30)displaced=true、与钟楼标签间隙32/40CSS px、差异7396px全落指北针条带、其余键值/像素全等），连带VE-CT-04解决，均fixed_pending_parent；默认同字节/回归声明全属实；VE-CT-08经JSON矩形余量3.0px+两渲染原图放大+v01重看实测推翻，本通道撤回（retracted_by_eval）；新增VE-CT-09(文档'压叠仍可见'与图不符，minor)；VE-CT-06维持、P029充分性待父代理、route_unverified与L4未验证保持；意见：v03可交父代理复核，不自称验收。"
+    },
+    {
+      "unit": "shuanglin-temple 成图（渲染层，overview/temple 两视图 375/390 四图）独立视觉评估 v02",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20260922-v01.md": "60e46238082fe8ff60990458a4bb0d80177cc26d0c6ad98b2442cf451cdf3b78",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-overview.png": "ea17c46c18864c2739d12d3b67ec1e1790bf3aafad381741b4cbe2bae618b0a8",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-temple.png": "05ef0934be9d2c438d0a21c67eaa7b80c900603eae8606733fb1faf2408d5ff6",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-overview.png": "fbeffcae05389220f9564d6591030684d79241efd7f2ddbd0fb38493b5c9061f",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-temple.png": "a646485df5f244e8431f59df90431429b8d58c9086a593142638b6adedc80fdf",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/map.html": "8ed8b03d3315a522c2209ea486b54ae5f49d5e3f16d5c23e31060eee2b1e2364",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/osm-base-20260922.json": "c82c5b686e83476fbc698a46fb6c1e32695563f9492a0cf355854f1b3fd990f5",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/osm-data.js": "2e7384f87f469648c0c09f7c4d67ab87bcf6a974c10bca96bd949d80bf123619",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-20260921-v01.md（基线对照，v01已评）": "b34894bc8186ea9e6a88243a284d43e335d841c3b947a4f405fb6430166207c3"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20260922-v02.md": "40ad126a151afba9f2f13e74bf51a9929e59d713af93a12563c56fc990995019"
+      },
+      "summary": "四图全目检+osm-data.js几何独立复算+map.html源码核对：几何4/4吻合（206/39/82m、质心差0.4m、面积17133m²与v01同量级）；VE-SL-01(无平遥古城参考点)/VE-SL-02(无任何站点间连线)验收通过转fixed_pending_parent；VE-SL-03保持open(本环境overpass GET/POST均406)；新增VE-SL-04(info,图例'现状未核实'验证状态入用户图例,建议用户口径)；375/390两宽度无压叠无裁切；route_unverified/微信L4/小程序250px真实容器未验证均保持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-wall 地图重出图20260922（VE-WA-01修复+VE-WA-04双态取证）独立视觉评估 v03",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-390-default.png": "87aa6216d1ec34e651b5918502be5e7a099e975c7cd0e4cecb89acf77d566a10",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-375-default.png": "3995f931e092aaba47ccf42d64b5da921f44093bb15c5c71bc5d9fdfa60d5018",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-390-zoom2-yongtai.png": "8965b08c7ee12ef7dabdbc2223626713a734dc7bab3ac713ecbed2f2149990be",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/debug-375-zoom2-yongtai.png": "95d3a3a2bf0043eb7847a4a8042310a1b1330bfc348bb8d693caaa33d9d0c65b",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-390-schematic-current.png": "12222aadcb80dc7387d05f12a4c91569bd161f00b6c5f83192c2da0bd6cebd51（与20260916生产截图逐字节相同，v01/v02已目检同字节内容）",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-375-schematic-current.png": "6ba5a3f1da5ee95428e56e363b2fb0f5a4b3e612cc8ec117e5b615705cdf0a16（同上）",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-390-schematic-proposed.png": "c4f9d67b5d26d7881e652439c28de5818ccd8a1cf52df186d150fc068910de77",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/page-375-schematic-proposed.png": "a50448ce10cfd10def70145efff728b6cf8d4989b4cc4b4d86ed20faeaa8ccb3",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/render-capture-20260922.json": "28b7225ff5e34624d4aa93212cf883f5719e02ead74b86de440339254d14e2c8",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/ 单态QA×8+debug.html+page-harness.html": "sha256前16=fa285be5…/44f65481…/4935d3be…/bac1a028…/071c283a…/5589f9b2…/6fb95347…/2924542e…/851a64b5…/0db2aeb0…",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-validation-20260922-v01.md": "87063b97048737d3498229a34d0548a63c3bac445986585c3a65a1b79e85aed7",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/route-layout-proposal-20260922.json": "3907c3ff66044debe19098f23877bcfc19e0c219136ba43048ffdfe41a084bbd",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/build-proposal-20260922.mjs": "sha256前16=964ae7d016bc61a7",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-render-shots-20260922.mjs": "sha256前16=b7d5b16712452f06",
+        "旧longrun render-shots-20260916 全7文件": "2026-09-22重算与v01绑定值逐字节一致：5e8908f8…/7263da57…/03fd4285…/299c76b0…/6ba5a3f1…/12222aad…/793d7cd3…（前8），旧目录只读属实"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260922-v03.md": "8e15e91945d342caf3ff7a8450115107957e7b79e06f7f0946f38e0bc31ee63e"
+      },
+      "summary": "6张新图目检（current两图同字节复用v01/v02结论）+capture全量复算+比例尺像素实测+地理haversine对照：13项产物hash全部属实；VE-WA-01修复成立（4态collisions=[]复算吻合，zoom态3号盘解脱余量2.0CSS px偏紧注记）；比例尺zoom两倍重算正确（实测30/59图像px，曾误认文字行已纠正）；VE-WA-04双态取证成立（第5站'和阳门'渲染干净，9项routes.js提案与v12口径一致，共享文件未动）；诚实空载/approx/缺段纪律保持；新增VE-WA-05(minor,验证文档§4'右侧'方位误述实为正上方)；VE-WA-01/04建议fixed_pending_parent；VE-WA-02/03、route_unverified、L4未验证维持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "jinci 地图资料包v01（数据层，未成图）独立评估 v01",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-data-jinci-20260922-v01.md": "538293a8a5aea1535aa8c95a0d865199c79d97e1f20ac5f5bc1034c9c6a3f307",
+        "data-expansion/parallel-20260917/site-jinci/jinci/jinci-geo-20260922-v01.json": "5bd000186c3525459454ae53c2b33816932f6e37b4573ce6703cd19f71b30a05",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/nominatim-jinci.json": "f4a1819db38299973077ddd70dbe035b4b5498754729ef01e29fff9eebc5178e",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/overpass-named.json": "c55337f9741ef4622beb7676b5a48d3065122911f189c624c0789b3618509c56",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/overpass-gates-transport.json": "90e1bdacf7b7aa6d4ee8fa85ced591b33b58f91171709aa6fdab4a7ce6736743",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/overpass-footways.json": "660b64913d68fc66ec1bc0cac59e7582bcf5925d0a3c29d232e28574bf9dfe36",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/overpass-core-geom.json": "67c18884a5ddff8f36bf31ffffd99a5d5e63d5f4b98976583f5939c139ede046",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/overpass-relations.json": "99ac787e6feb08ff0962c84e8799039ed7f47134c80412ab78cf9a5145e75321",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/overpass-bus.json + overpass-entrance-named.json（零结果）": "b253d0d42839f6ec39c087645d3086fdcd9cb5c31a6b45301653d00127f545e4（两文件同hash零结果体）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/named-decoded.txt": "7aaa20773c6764104f56d5d34438c0ac62599a45423c0f7a8a359f442e591c0c",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/footways-decoded.txt / graph-analysis.txt": "d4c2ebc7…/f45995a6…（前8）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/geo-20260922/overpass-bw1-main/bw1/bw2-main/buildings-water-geom/ways/try 六json": "2c8ef198…/b6fbcbd1…/b05536a5…/9eb55e2e…/9e8d149c…/829b4ff9…（前8）",
+        "data-expansion/longrun-20260915/jinci/parent-review-20260917-v01.md": "69b06f8092e5b2ab（前16，本轮实读全文：JC-P001..P004）",
+        "data-expansion/longrun-20260915/jinci/parent-review-20260917-v02.md": "19769f11173672e9（前16，本轮实读全文：JC-P005..P008）",
+        "对照文稿（引文抽查用，未评估）": "jinci-full-guide-20260921-v01.md 行55/63/217三处引文逐字命中（pairedManuscript hash 6b868e56…与site-jinci checkpoint一致）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v01.md": "3cdb7577e01a3a4408ea630b2a380d0d3639a75b30a9c58f68d9bf69b0f099a2",
+        "data-expansion/parallel-20260917/visual-eval/jinci/verify-geo-20260922.py（复算脚本存档）": "c68d935fcf530df79e4726ba9acac9b575752bf53004848ce31729c06fb12b39"
+      },
+      "summary": "数据层独立复算：12/12锚点坐标≤0.25m吻合、tags逐项命中；图论独立重建143way/446节点/376最大分量与13项snap距离0.1m级全吻合；12段直线距离≤0.5m吻合；入口/出口/惠远门locked/西南门4.2m/停车场303.5/390.4m吻合；bus与entrance-named零结果属实；bbox/分片/中轴单调/智伯渠6段/舍利生生塔1751+38m/唐叔祠alt_name/双向校验3引文全部属实；nominatim实时重查relation 18173329与快照一致；overpass本环境GET/POST均406未能对外重查。新增VE-JC-01(minor,命名要素88实为87疑似计表头)+VE-JC-02..04(info,'中心'实为bbox中心/东西435vs'约420'/500m查询圆心无留痕)+VE-JC-05(info,overpass 406外部未核)；诚实分级P016-P020/JC-P001/P008/v08-v09合规；route_unverified与真实容器渲染未验证维持；意见：数据层可作成图输入，仅意见待父代理审定。"
+    },
+    {
+      "unit": "jinci map-render-v01 成图提案（overlay-preview-20260922 四态）独立视觉评估 v02",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/map-proposal-jinci-20260922-v01.md": "34d8260f21ceba06ad30a52c2abad96b3386eabae0fa79789e90fbf38ee04c40",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/route-layout-proposal-jinci-20260922-v01.json": "47b4d6df17655eb3dc1457c05d9daebe52fb7249107123027043826807af8647",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/route-layout-proposal-jinci-20260922-v02.json": "e3e745894ccf53eddc9335d7ae37ca1e548b98f3f83e352dbd3254cf53d8aec8",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/build-layout-20260922-v01.py / map-harness-jinci-20260922-v01.mjs / map-shot-jinci-20260922-v01.mjs / map-shot-jinci-20260922-v02.mjs": "86883450ec85a1a7…/f5001ac1a71e1bac…/6adbf6c862a73c4a…/ba32fc2b78e2e5a1…（前16）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20260922/harness.html": "a2b7906a16cfeab790ac15a80b9bf26a1073a5ad9ad645e3fe2091000762d307",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20260922/overlay-capture-20260922.json": "d156f8347e86571c0f69625989a14cde6835126e07116b39b9b4db128dd036c4",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20260922/proposal-v02-390-default.png / proposal-v02-375-default.png": "7332733eb6d8fa62…/8a5aa2f3d5a5dfb2…（前16）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20260922/proposal-v02-390-zoom2-cluster.png / proposal-v02-375-zoom2-cluster.png": "0e3ebef3db86e171…/e1d40810f5a857e7…（前16）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20260922/ 四态QA json（390-default/375-default/390-zoom/375-zoom）": "cf92286c6091a642…/edbf3f2098b23dc2…/37af95153e5a099a…/101b60d6de6f82a2…（前16）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20260922/sha256-20260922.txt": "3164bf9d44729517…（前16；内容18项与本通道实算逐一一致）",
+        "基线对照（v01已评，未成图输入）：map-data-jinci-20260922-v01.md / jinci-geo-20260922-v01.json": "538293a8…/5bd00018…（前16）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v02.md": "cac151005aa1011c9caa6659070714b79367886f3af3518c058653d6c9ecacc7"
+      },
+      "summary": "四PNG逐张目检（含K1叠标区与zoom簇区两处裁剪放大）+四态QA/layout v01↔v02/capture独立复算+harness.html源码核对：18项产物hash全属实；投影逐位吻合（stop1/2/3/6抽验）、画布变换sx=sy=2.031各向同性、比例尺50m=126.97px=自报126.9、终标记默认28/zoom14CSS px+虚线引线属实；K1叠标交集26.0×9.5px自报值精确、裁剪放大复核两标签均可读（定夺权在父代理，本通道不重复立项）；disc4×5告警确认系误报（圆心距30.35>rOuter和24）；v01→v02窗口修正定量属实（只动视野不动点位）；routeLegs=[]诚实空载、skipped=[]四态、无裁切无新压叠、375/390仅-7.5px平移；PNG尺寸证实dsf=2；新增VE-JC-06(minor,开场/1号盘共点分离±15.76px位移§6未披露)+VE-JC-07(minor,§3表默认态'无指北针/比例尺'与图矛盾,根因页面自绘vs叠层screenFixed仅zoom)+VE-JC-08..10(info,终标记14px口径/qa.dpr=3与dsf=2/zoom discs=7模型计数口径)；route_unverified与微信L4未验证维持；意见：revise级,文档补记VE-JC-06/07/08后达父代理复核候选,不自称验收。"
+    },
+    {
+      "unit": "jinci 数据层v02勘误对账（map-data-v02 md + geo-v02 json，VE-JC-01..05处置复核）v03",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-data-jinci-20260922-v02.md": "ddc137093c392a20c1ac96d0138fdd30ecae605aa9914fe32e33436aa02f4000（注：16:23登记版前16=3ab40a45…，16:25再改为当前hash，本轮按当前字节评）",
+        "data-expansion/parallel-20260917/site-jinci/jinci/jinci-geo-20260922-v02.json": "142ac8e7266ab2f9d6fcc63b32777a49eda5ba67b56d08c96c9841eee2338301",
+        "对照v01 md/json（v01已评）": "538293a8a5aea1…/5bd000186c35…（前16）",
+        "复算快照：geo-20260922/overpass-named.json / named-decoded.txt": "c55337f9741e…/7aaa20773c67…（前16，与v01绑定一致）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v03.md": "38281f09cee1d117f5603493a8a740e750918cf2f4cbaf0125a07b439a2decf2"
+      },
+      "summary": "md全量diff仅5处+json递归diff仅6处全部 annotation/版本字段：'几何与锚点不变'独立核实成立；VE-JC-01(87要素,json elements=87+decoded 88行=1头+87要素精确核实)/VE-JC-02(bbox中心标注,nominatim偏移12.1m吻合)/VE-JC-03(537.0×434.8m haversine逐位吻合)/VE-JC-04(缺口如实登记)四项fixed_pending_parent；VE-JC-05(overpass 406)维持open；无夹带新断言；route_unverified与真实容器未验证维持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "xuankong-temple 首轮成图包（map-data v01数据层+map-proposal v01四态渲染）独立视觉评估 v01",
+      "inputs": {
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-proposal-xuankong-20260922-v01.md": "8445282fb8efde385613144a431e09b72268c1fb47130c86d8557c82909f508d",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/route-layout-proposal-xuankong-20260922-v01.json": "03ea877ea39665e23876387728a8676f97ecc0b740ab5462c794a30deee17f37",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20260922-v01.md": "fa6fee53fc97c9bf353821760f19bbc5716d2ee4934b71813a5bf8f2868c3b48",
+        "data-expansion/parallel-20260917/research/xuankong-temple/xuankong-geo-20260922-v01.json": "af28be0900016a62f46c47fb38b3e2e0ed8232dbca5062603e9e80a1d2774218",
+        "四态PNG+四态QA json+overlay-capture+harness.html+debug-crop+三脚本": "36cbf137…/8f4fa8c2…/fab293c6…/f62e7d57…（PNG前16）；159048af…/83c8b01d…/97de5a62…/514006ad…（QA前16）；64e56040f7fb…/1eb322891341…/f258e7e81047…/659c5bcf…/db6afb9b…/79f2a2b6…；随包sha256清单10项与本通道实算逐一吻合",
+        "复算快照：geo-20260922/footways-decoded.txt + graph-analysis.txt + core-400m/named-decoded.txt": "行级引用核对（minDistToTemple=12m、270节点1分量、8项snap、隧道两质心值）",
+        "主审：longrun xuankong-temple parent-review-20260917-v01/v02": "本轮实读全文（XK-P001..P009；v10复发规则适用）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/xuankong-temple/visual-eval-20260922-v01.md": "e498f0035d862b08092e027933c989127689d91443c81d1ee9f3dd05a1100c17"
+      },
+      "summary": "五图全部实看+四态QA全配对独立复算+数据层13项距离复算：hash全属实；投影/geoFit/比例尺(50m→85.8/82.8px精确)/盘间距四值/零碰撞/图例226.3/routeLegs空载/终标记双坐标全部核实成立；K1深色漂移线像素取样#5d564a精确吻合；新增VE-XK-01(minor,谷底footway'中心12m'实为最近节点12m,中心复算22.2m)/VE-XK-02(minor,隧道'约370m'与包内两质心336.8/366.5m均不符)/VE-XK-03(minor,K1漂移线段无标签恐误读为路径,修复属页面层接入)/VE-XK-04..06(info,'登临入口(待核)'用户标签口径/qa.dpr=3与dsf=2/zoom discs=4模型计数含视口外盘)；route_unverified与微信L4未验证维持；意见：revise级,三项文档/记录修订后达父代理复核候选,不自称验收。"
+    },
+    {
+      "unit": "jinci 成图提案文档v02（VE-JC-06..10补记版）独立复核 v04",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/map-proposal-jinci-20260922-v02.md": "10a7cf5a26491250f1f02d0aec19b1630450eecdb8d649c256a750b42bb521bb",
+        "对照v01文档": "34d8260f21ceba06…（前16，v02轮已评）",
+        "渲染产物11项（四PNG/四QA/capture/harness/layout v02）": "2026-09-22重算与v02评估绑定值逐一一致：7332733e…/8a5aa2f3…/0e3ebef3…/e1d40810…/cf92286c…/edbf3f20…/37af9515…/101b60d6…/d156f834…/a2b7906a…/e3e74589…（前16）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20260922-v04.md": "c9f815066e7c62a66c6721bcd0d975c3a456ae9d1a16fa80558b59bcff8b594e"
+      },
+      "summary": "v01↔v02全量diff仅6处纯文档变更；VE-JC-06(共点分离192.48/223.98/真位208.23/±15.75px与本通道实测一致)/07(§3页面自绘口径+注)/08(默认28/zoom14两态值)/09(dpr字段口径)/10(模型7/可见4)五条补记全部属实精确，建议fixed_pending_parent；渲染产物零变化声明经11项hash重算核实成立；新增VE-JC-11(minor,版本说明把VE-JC-06..10误引v01文件hash 3cdb7577,实出v02 cac15100)；K1定夺权仍在父代理；route_unverified与L4未验证维持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "shuanglin-temple 成图v02（图例VE-SL-04措辞修订版，四张v02图）独立视觉评估 v03【2026-09-22完成落盘，本轮补登记：输出在盘、输入hash 2026-10-06重算逐一吻合】",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20260922-v02.md": "d493a7288c86cfd909de85a629fef47248110eb18f33ea861f4d012063726f6e",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-overview-v02.png": "1fc50cc0c5bf68e5edb553bbe8ea26da761d11230e524f249bf88f562968896d",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-temple-v02.png": "f67a854cac86ab23cafee201c2efef56c285ad22bee667a4855d6f45a4998406",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-overview-v02.png": "ffdbc994dfa74b31b08b33d77a2336a6bd25ff1ee66d765b3566ad0709449b43",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-temple-v02.png": "4c3b1b5d1b91a38ca0883bd0201ed955efbffe0debf35668563cbe445218e3ae",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/map.html": "cdad0cbded815b87590f6d7fbbc5acd0606fa0bf85e0f1d87d5dce576b3cbaf4",
+        "数据层未变（v02单元已复算）：osm-data.js 2e7384f8… / osm-base-20260922.json c82c5b68…": "2026-10-06重算与v03评估文档§一绑定值一致"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20260922-v03.md": "9b6577caed53144069cfd6a2dd945438eb80a2a2dfa0f9397eb4b5491fb6e33f"
+      },
+      "summary": "四张v02图全目检+v01↔v02四组对照+PIL像素diff+map.html源码核对：VE-SL-04措辞已改'停车场与公交站（以现场为准）'用户口径且两宽度无溢出，建议fixed_pending_parent；VE-SL-01/02未破坏维持fixed_pending_parent；VE-SL-03保持open(overpass 406)；像素差异经核对仅为重渲染抗锯齿；route_unverified/微信L4/250px真实容器未验证保持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-wall map-validation-20260922-v02文档复核（VE-WA-05更正核验）+主审20260923-v01/v02处置登记 v04",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-validation-20260922-v02.md": "3976ea394e66a2b3ef64cd231f369dc400e89f2a6bccc8476e20d59ae82cdf86",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-validation-20260922-v01.md（diff对照）": "87063b97048737d3498229a34d0548a63c3bac445986585c3a65a1b79e85aed7",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/render-shots-20260922/render-capture-20260922.json（更正句字段级复核）": "28b7225ff5e34624d4aa93212cf883f5719e02ead74b86de440339254d14e2c8",
+        "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v01.md": "d116c11f7cb15693dbd3cf32914238c0dc9ecf1ac3a40cfb5ea6141d75f91b79",
+        "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v02.md": "a2b1368d398bd08c5532d2d761235c2e35132757ebb2e210bf1f69e9e68bae1c",
+        "文档自报产物11项hash": "2026-10-06重算全部吻合：debug×4 87aa6216…/3995f931…/8965b08c…/95d3a3a2…、page×4 12222aad…/6ba5a3f1…/c4f9d67b…/a50448ce…、capture 28b7225f…、longrun proposal-20260916 534aae2b…、geo-20260916 4a95e892…（八图v03已目检，同字节未重看）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20261006-v04.md": "326f307f7eb994f07239d82a367dac3c602f94a7f9a9af4ca69646eb29aea882"
+      },
+      "summary": "v01↔v02全量diff(43行)证实仅声明范围更正无夹带；VE-WA-05更正句经capture字段级复核全精确（nudge[0,-20]、中心298.8/291.3对齐、间隙2.0CSS px、默认态三nudge逐值吻合）→fixed_pending_parent；§1 hash表交叉核对一致(v03评估8e15e919…/文稿v13 079345db…与主审v01录入全值一致)；主审20260923-v01/v02实读：VE-WA-01/04转closed_by_parent(有限关闭)、VE-WA-02保留获认可维持open、VE-WA-03维持open；父代理major W-M001(3号盘锚与底图转角不自洽须重核拓扑)/W-M002(page-proposed纯示意缺2/4非完整导览图)登记跟踪，本通道此前锚点地理有效性接受按主审口径撤回；route_unverified与L4未验证保持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-city 地图提案文档v04（VE-CT-09更正版）独立复核+主审20260923-v01/v02处置登记 v05",
+      "inputs": {
+        "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v04.md": "6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf",
+        "data-expansion/parallel-20260917/writing/datong-city/map-ve-ct-07-proposal-20260922-v03.md（diff基线，v04轮已评）": "e7636d51408ce6b65d7ee8c3581e02c5f12017240d2dd235fbd1837ba5f779fe",
+        "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v01.md": "fa77d4321f25b849（前16，本轮首读全文：DT-C-P030/P031文本域）",
+        "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v02.md": "3e00d3e4762da3dc（前16，本轮首读全文：地图段+DT-C-P032..P037文本域）",
+        "v03批产物19项（四态PNG/JSON+局部图×7+脚本×2+harness+capture+sha256清单）": "2026-10-06重算与v04评估绑定值逐一吻合：f01e5c59…/c1965a38…/16ff67e5…/8aed4f48…/9ebb60e9…/66d9bd31…/02baa332…/716136da…/fbd2a236…/2b66d236…/53741035…/43b7f836…/3ba8d351…/64ad146a…/d49f3715…/cff2a4de…/3947d8ef…/7ed3e3b7…/9beb444b…；sha256-20260922.txt自身hash本轮记录b466ec0405cfcbd5（内容17项与实算吻合）；同hash不重复评分，图像结论沿用v03/v04轮目检"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-city/visual-eval-20261006-v05.md": "556189439eb16f62b1d71985c1f1e767ff939041e86cec1fb1957cdd1695d583"
+      },
+      "summary": "v03↔v04全量diff(31行)证实变更严格限于VE-CT-09范围：VE-CT-08条目更正为撤回+§6清单移出+§7修订记录，新增句全为对本通道v04结论的精确转述无夹带；产物零改动声明经19项hash重算属实→VE-CT-09建议fixed_pending_parent；主审20260923-v01/v02首读：VE-CT-08撤回获接受，'1像L'字形归因被部分指正，新增DT-C-MAP-P01(不透明盘底+绘制顺序)/P02(默认态密集简化,关联VE-CT-01)/P03(图例区分已核未核段+未核连接不得相同实线)三条父代理地图要求登记跟踪；文本域P030-P037归text-eval；route_unverified与L4未验证保持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "jinci map-render-v03（overlay-preview-20261008，JC-M001/JC-M002修复批）独立视觉评估 v05",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/map-proposal-jinci-20261008-v03.md": "3587fad3ee926850611b6f5b3657ae8af39e9611ace9fb000880ac34084e4523",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20261008/proposal-v03-390-default.png": "c9fc34282b145d2f0e18d57738ace2038a0703a07812ed0d22c215361622886b",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20261008/proposal-v03-375-default.png": "0243d185d9a6789688831d01f029f728813be9b1fbf298e2507f3586be03bbda",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20261008/proposal-v03-390-zoom2-cluster.png": "238499b369d0b09e94d5288b758e9560deada22ef0aa04497a64b5be67d6c340",
+        "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/overlay-preview-20261008/proposal-v03-375-zoom2-cluster.png": "a05a88a86fb7bcbdbb1a8659b7d76d62772fce3f00a5349984a9985b14535bc2",
+        "四态QA json + overlay-capture-20261008.json + harness.html": "f1c3b61b06eaa175…/a97581827508b60c…/dbcd8947996d12b9…/d7bdd7564a01ca41…/77bca96193711429…/106968e0e7fe6227…（前16；与sha256-20261008.txt清单10项逐一吻合，清单自身708ddf946a1730c9）",
+        "map-harness-jinci-20261008-v02.mjs / map-shot-jinci-20261008-v03.mjs / check-collisions-20261008-v01.mjs": "194822120c28e7c2…/c7301187f8d16f57…/6d3fec22c3dc4721…（前16）",
+        "route-layout-proposal-jinci-20260922-v02.json（沿用声明）": "e3e745894ccf53eddc9335d7ae37ca1e548b98f3f83e352dbd3254cf53d8aec8（与v02轮绑定逐字节一致）",
+        "map-proposal-jinci-20260922-v02.md（VE-JC-11勘误核验）": "5268a10a552e28dc809200550d30ca96eda9490a475d378fdadda40a906b60eb（勘误版在位，引用已更正）",
+        "对照：overlay-preview-20260922/ 四态QA+harness.html（v02/v04轮已评）": "diff基线",
+        "整稿v04章节表（映射核对用，未评估文稿）": "jinci-full-guide-20261008-v04.md 总章节表17行",
+        "主审：longrun jinci parent-review-20260923-v01": "57a2b5999b59277e…（2026-10-08实读：JC-M001/M002出处）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/jinci/visual-eval-20261008-v05.md": "86ba941e6ece490d52eb67ff90e639fa712d7263caa0dad1778f8451b0c2565e"
+      },
+      "summary": "hash绑定15项全属实；JC-M001四层核实（__PAGESRC__ diff仅2调用点中性化/'开场'2→0、生成器计数断言、QA默认8→7标签恰删开场、四图目检叠放消除）；JC-M002图例行1改口径+maxX1 361.1无溢出+§6映射表与整稿v04章节表17章/6站逐行一致；几何零变化经四态QA逐项全等diff证实；独立all-pairs复算四态零碰撞零裁切（zoom视口外0/1/2盘口径属实）；终标记28/14、共点分离31.5/13.5、比例尺50m=126.9px沿用成立；VE-JC-11勘误核实→fixed_pending_parent；JC-M001/M002建议fixed_pending_parent；新增finding无；route_unverified与微信L4未验证维持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "shuanglin-temple 成图v03（SL-M001/002/003处置批，四张v03图）+ VE-SL-03重查证据 独立视觉评估 v04",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-render-shuanglin-20261008-v03.md": "d3b3217b66ad622cef429f9f32db75f2d533287715446de95ae58dd12baed074",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/map.html": "787449ca0ed5a9decd6eb5bb13cb84982063d3a677d670f5dde9bcdea8948d14",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-overview-v03.png": "b686424aa53bfe76123036945924e02e9abb3c60a3f223741ebbbbbe3dcb5c01",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-390-temple-v03.png": "873cd782e93c7dce453ad63c43d6f34aa1a1cdaca4d6f66e760370a626e84a90",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-overview-v03.png": "7542aa3033eafdb4e317567ad1b07115f355834b2626489b1c969083c13377fd",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-preview/shot-375-temple-v03.png": "9695a2e287e994b289a721f1329ff850ef46caffa34cfc7f05a7dc8ae34f0629",
+        "数据未变声明核实：osm-data.js / osm-base-20260922.json": "2e7384f87f469648…/c82c5b686e83476f…（与v01/v02评估绑定逐字节一致）",
+        "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/map-data-shuanglin-recheck-20261008-v01.md": "36b20472e83df05862a9de428308f5dd8d35468749838f2355626422ffa52a57",
+        "tools/overpass-recheck-20261008.json / overpass-roads-20261008.json": "69a8b28e95103ff2…/97bff45c4bf5089a…（前16）",
+        "主审：longrun shuanglin-temple parent-review-20260923-v01/v02 + 20260924-v01": "本轮实读全文（v01文本域归text-eval；v02地图域SL-M001/002/003；v24图版域归text-eval）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/shuanglin-temple/visual-eval-20261008-v04.md": "ae3af4a927b0ce29e72995c44eabca83033270d5c6db8d93f123dc09b9b05eff"
+      },
+      "summary": "四张v03图全目检+map.html全文250行逐行核：SL-M001总览固定视窗/道路网+路名+到达要素/寺内明示'殿宇位置无公开测绘数据未绘'属实；SL-M002 S1-S5移出地理画布入独立不按比例示意面板（源码+画面双层）属实；SL-M003图例底部独立横带不遮图、制作说明与静态蓝圈清除（全文无'见底图数据/选中站点'）属实；比例尺四态独立复算吻合（50m=90.2/83.8px、100m=61.8/59.3px）；VE-SL-03重查证据核验：其重查JSON与9/22存档逐字段IDENTICAL、34道路无缺失变化、9条额外way经本通道逐条核实均在成图视窗外、时间戳吻合、GET406/POST+UA200本通道复现成功（406=方法/请求头问题属实；本通道实时全字段比对因限流未完成已如实注明）→VE-SL-03建议fixed_pending_parent；VE-SL-01/02/04维持落实未破坏；SL-M001/002/003建议fixed_pending_parent（'足够辨认现场'充分性定夺权在父代理）；route_unverified/微信L4/250px容器未验证维持。仅意见待父代理审定。"
+    },
+    {
+      "unit": "datong-wall W-M001拓扑重核与proposal-20261008（数据/文档层，无新图）独立评估 v05",
+      "inputs": {
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/topology-recheck-wm001-20261008-v01.md": "427ef21950ae9323a3e8ae3cd17c6aa441bcd0e86a7f7b0f5cc408278361998e",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/route-layout-proposal-20261008.json": "aed52e5c958f7447578e46797e8d6ba78dae045751b16daaae71624560e8ea75",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/build-proposal-20261008.mjs": "eb655eeae3556fd39b2b1bc6d62409d25c5da763080eae2db5597fae69b17f01",
+        "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20261008/osm-way-866579420.json": "a17380b806dedf3a5bf33d160b81e0bc989b78ac6bc802a6b50ebe9cab7e6f85",
+        "overpass-query-20261008.txt / overpass-corner-20261008.error.html": "64b8cd42ee4c7b7e…/37b2ff87b09dfe5a…（查询文本与500错误页留档属实）",
+        "对照：route-layout-proposal-20260922.json": "3907c3ff66044debe19098f23877bcfc19e0c219136ba43048ffdfe41a084bbd（diff基线）",
+        "只读复算输入：longrun datong-wall/map-source/datong-wall-geo-20260916.json": "4a95e892ab5b0d8c…（旧记录沿用）",
+        "主审：longrun datong-wall parent-review-20260923-v01/v02": "d116c11f7cb15693…/a2b1368d398bd08c…（2026-10-06实读，本轮复核W-M001处置）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20261008-v05.md": "a8c0ec2e851cfc210dbbd42fa3408488ca3f100ed2ee16ea3ae36492c3e7834e"
+      },
+      "summary": "数据层复算：护城河拐点逐字节存在于提取数据、旧锚偏西554.3m逐位吻合、角区563.7m(称563.4取点差0.3m)、way866579420载荷tags仅tourism=attraction无名称/bbox逐位/足迹39.2×20.7m吻合；新旧proposal递归diff仅21处全在声明范围（features/geoFit/其余锚点零变化证实）；投影仿射复算新锚(815.39,496.83)吻合、旧锚回代≤0.1px属实；way1313852568端点563-621m未能从工件复算（几何不在geo json）如实登记；文本互证链S1-S6来源分级合规（网页原文本通道未重开，列为核验边界）；新增VE-WA-06(info,Overpass POST+UA通路本通道实测200可闭合角区全要素扫描+geo_sha256字段级绑定建议保留)/VE-WA-07(info,多边形均值口径差~1.2m)；W-M001建议fixed_pending_parent（角区估计身份充分性与是否移入unplaced定夺权在父代理）；W-M002维持open；route_unverified维持；渲染八态未重跑，新图落盘后按新hash再评。仅意见待父代理审定。"
+    },
+    {
+      "unit": "悬空寺 map-revision-v02（XK-M001/002/003 + VE-XK-01..06 处置·四态重渲染）独立评估 v02",
+      "inputs": {
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/map-proposal-xuankong-20261008-v02.md": "53d1a89e5a2f6e4461c2b99e869641e133e902f6142a979e1331aae97530b8f1",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-data-xuankong-20261008-v02.md": "0d585e4ed29f1dc55a567c69977f12a4f431068122b59bb65f6ab50107efa222",
+        "data-expansion/parallel-20260917/research/xuankong-temple/map-20260922/route-layout-proposal-xuankong-20261008-v02.json": "b908d2ec6c50672196b576a5c0c66e31466d740774a1362ec6f9f51220f426ed",
+        "build-layout v02.py / map-harness v02.mjs / map-shot v02.mjs": "d88d149e346ef076…/1cfea1b8bcb90179…/0725398da661ff8c…（前16）",
+        "overlay-preview-20261008/harness.html": "bfd1fefb437f5384f1a7690f6f68864a35c22834327fbc572924351b2ad30031",
+        "overlay-preview-20261008/overlay-capture-20261008.json": "e8d15cf0f673db4c56b93679f725a3355b7d0375cea6d78b09ddb42a315eef28",
+        "proposal-v02-390-default.png/.json(QA)": "ec001d61cf22eb51…/ed79e86b8b9370c3…（前16）",
+        "proposal-v02-375-default.png/.json(QA)": "cc8b86a87afa6ec9…/8734cd546a75a90d…（前16）",
+        "proposal-v02-390-zoom2-cluster.png/.json(QA)": "36373c6c5a4f1a69…/44acd99ced27c444…（前16）",
+        "proposal-v02-375-zoom2-cluster.png/.json(QA)": "51bd34435397a017…/4ca0cbd5cd87f8bf…（前16）",
+        "claims-20261008-v11.md / gaps-20261008-v08.md / outline-20261008-v06.md": "041fa9fbf178a2a9…/60862497b54bcb71…/2e489c640dc54797…（前16）",
+        "主审：longrun xuankong parent-review-20260923-v01/v02 + 20260924-v01": "83c6be18f84ac824…/126bf91efc893e80…/a774b45bcbecaed4…（前16，本轮实读全文）",
+        "页面源码基线 miniprogram/miniprogram/pages/route/index.js": "6e011e99…（前16，与2026-09-21记录一致，未改动）"
+      },
+      "output": {
+        "data-expansion/parallel-20260917/visual-eval/xuankong-temple/visual-eval-20261008-v02.md": "99455508d2d1f32dd38c07e275e764bb1499725af9861cea3ca6c209058a2f6c",
+        "data-expansion/parallel-20260917/visual-eval/xuankong-temple/verify-xk-v02-20261008.py": "17135cb68c50eb63ee020c352635d64199507bc87eeb293fb66b6dc07a199059"
+      },
+      "summary": "输入hash全部实算核实（随包sha256-20261008.txt 10项+research checkpoint登记13项均吻合）；四PNG实际查看（390/375默认+zoom2-cluster，780/750宽证实dsf=2）；P1/P2补丁双层difflib核实仅2处注入差异、共享页面源码未动、harness内嵌__LAYOUT__与layout v02逐字节全等；独立复算：投影stopsXy≤0.005吻合、隧道平均质心336.8≈约337m（主审纠错口径落实、bbox-center 366.6m注明不并列）、崖线22.4m、footway中心22.2m、toll_booth/停车场①/寺东厕所/水库/Wikidata/维基条目/崖线质心7项距离断言全吻合、zoom2比例尺85.76/82.76px vs QA 85.8/82.8、四态碰撞（含引线重建+chrome区+视口裁切）复算0碰撞0裁切与QA pairsChecked 28/28/15/15一致、图例maxX1=332.6无溢出、'4站·12章'经outline v06核实12章成立；结论：XK-M001/002/003+VE-XK-01..06全部fixed_pending_parent（VE-XK-02按主审纠错框架关闭并记录本通道原舍入异议被指正），新增VE-XK-07(info，'最近点约12m'实为最近节点12.2m、逐段最近点9.1m)/VE-XK-08(info，引线端点止于文字中心+默认态登临入口注记余量约1px偏紧按真实字宽复测)；route_unverified与微信L4/真机维持未验证，证据层级=提案预览；达父代理复核候选，意见待父代理审定。"
+    }
+  ],
+  "rules_read": {
+    "codex-k3-runner/parallel-visual-eval-prompt.txt": "sha256前16=80e03fc26a8b4594（2026-10-08本轮全量重读，与10-06同hash未变）",
+    "codex-k3-runner/parallel-dispatch-policy-20260917.md": "sha256前16=f77b3f78682f0005（2026-10-08重读，未变）",
+    "data-expansion/editorial/narration-guidance-20260917-v11.md": "sha256前16=1fd4560b766df649",
+    "data-expansion/editorial/narration-evaluator-20260917-v11.md": "sha256前16=39dba551aaedb85f",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md": "sha256前16=a1892590210de811",
+    "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v01.md": "sha256前16=bfbb07f9222413f1",
+    "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v02.md": "sha256前16=aebdbed011be6c",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260915-v01.md": "sha256前16=c45a20cab06b317c",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v02.md": "sha256前16=53a8f0a46d01ef0f",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v03.md": "sha256前16=39ba2f7de8804cb2",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v04.md": "sha256前16=d5cbc42b8ce4c65d",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v05.md": "sha256前16=5eb50a4a84d967c3",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v06.md": "sha256前16=95e01415f29f36a0",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v07.md": "sha256前16=9b0bc284628e4485",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v08.md": "sha256前16=1cbf2b28440d18d1",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v09.md": "sha256前16=ebfb8d1896a9d869",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v10.md": "sha256前16=5e5ed0fecc85a11a",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v01.md": "sha256前16=eb3a51a457211724",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v02.md": "sha256前16=260e52b36212c967",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v03.md": "sha256前16=06a826a7544291a5",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v04.md": "sha256前16=b98b5cfa41ccf772",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v01.md": "sha256前16=0efbf9f4cb14eb0d（2026-09-22实读）",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v02.md": "sha256前16=e9fc572b3fa3d07f（2026-09-22实读）",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v03.md": "sha256前16=ecd58f7536038f2f（2026-09-22实读）",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v04.md": "sha256前16=9d149cd8f1344a08（2026-09-22实读）",
+    "data-expansion/longrun-20260915/datong-axis/parent-review-20260917-v01.md": "sha256前16=c6c953435e9373fa（2026-09-22实读：路线pendingGeo、无owner、禁止抢改）",
+    "data-expansion/parallel-20260917/site-wall/checkpoint.json": "2026-10-08本轮实读：W-M001拓扑重核+proposal-20261008已登记completed_units（recheck=427ef219…/proposal=aed52e5c…），渲染截图未重跑列下一轮，触发本通道v05数据层评估",
+    "data-expansion/longrun-20260915/jinci/parent-review-20260917-v01.md": "sha256前16=69b06f8092e5b2ab（2026-09-22实读：JC-P001..P004）",
+    "data-expansion/longrun-20260915/jinci/parent-review-20260917-v02.md": "sha256前16=19769f11173672e9（2026-09-22实读：JC-P005..P008）",
+    "data-expansion/parallel-20260917/site-jinci/checkpoint.json": "2026-10-08本轮实读：map-render-v03(JC-M001/M002修复)已登记completed_units（md=3587fad3…），触发本通道v05评估",
+    "data-expansion/parallel-20260917/site-jinci/jinci/map-data-jinci-20260922-v02.md + jinci-geo-20260922-v02.json": "sha256=ddc137093c39…/142ac8e7266a…（2026-09-22本轮已评，见jinci/visual-eval-20260922-v03.md；16:23登记版3ab40a45…于16:25被改写，按当前字节评估）",
+    "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v01.md": "本轮实读全文（XK-P001..P005：未核实不得转确定指认、先后年代需独立证据、宽年代不套同年都城、动线未核不承诺通行、行前章不预设视线）",
+    "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v02.md": "本轮实读全文（XK-P006..P009：来源等级不得以待核绕过、删'互证'、未核可停驻处不指定站位、排名不填深度）",
+    "data-expansion/parallel-20260917/research/checkpoint.json": "2026-09-22实读：map-proposal-render-v01-four-state-shots已completed，等待visual-eval评审；XK-22坐标冲突未决登记在案",
+    "data-expansion/parallel-20260917/site-jinci/jinci/map-20260922/map-proposal-jinci-20260922-v02.md": "sha256=10a7cf5a2649…（2026-09-22本轮已评，见jinci/visual-eval-20260922-v04.md）",
+    "data-expansion/editorial/narration-guidance-20260924-v15.md": "sha256前16=2d4b8ec70b3d8f3b（2026-10-06经任务提示内嵌全文实读：v12口播不朗读审稿过程/时长口径/推断桥梁；v13冲突判定/展品身份/跨章回归；v14地图最低内容门槛/两问复算/zoom碰撞/四证据分层；v15图版逐条匹配/遮挡不证/矛盾同步修订）",
+    "data-expansion/editorial/narration-evaluator-20260924-v15.md": "sha256前16=ba0aac90e063472d（2026-10-06经任务提示内嵌全文实读，同上增量）",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v01.md": "sha256前16=d116c11f7cb15693（2026-10-06实读：v13正文needs_revision，W-P013/018/019/020/021/022，route_unverified继续阻断）",
+    "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v02.md": "sha256前16=a2b1368d398bd08c（2026-10-06实读：W-M001/W-M002两major；VE-WA-01/04有限关闭；本通道2px保留获认可；底图/锚点地理有效性判断不获认可须重核）",
+    "data-expansion/parallel-20260917/site-wall/datong-wall/map-source-20260922/map-validation-20260922-v02.md": "sha256=3976ea394e66…（2026-10-06本轮已评，见datong-wall/visual-eval-20261006-v04.md）",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v01.md": "sha256前16=fa77d4321f25b849（2026-10-06实读：DT-C-P030元代僧会不证金代规模/P031碑两侧位置转来源待核，均文本域归text-eval；地图无新增）",
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v02.md": "sha256前16=3e00d3e4762da3dc（2026-10-06实读：图例重叠/指北针压钟楼提案层已消除确认；VE-CT-08撤回获接受但字形归因被部分指正；新增DT-C-MAP-P01/P02/P03地图要求；DT-C-P032..P037文本域归text-eval）",
+    "data-expansion/longrun-20260915/jinci/parent-review-20260923-v01.md": "sha256前16=57a2b5999b59277e（2026-10-08实读：JC-M001父代理不接受K1叠标须移动/省略并重交两宽截图，本通道v02“可读保留”判断被推翻；JC-M002图例改站点顺序+讲解终点口径；route_unverified继续）",
+    "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v01.md": "2026-10-08本轮首读全文：整稿主审needs_revision（SL-P009口播审稿说明/SL-P010半封闭替代分支/SL-P007残留/SL-P011柱础推断/SL-P012版本纪律），文本域归text-eval",
+    "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v02.md": "sha256=9a6c8048165fae33（2026-10-08本轮首读全文：地图域SL-M001寺内无地物+总览空白/SL-M002示意点与真实比例尺并置/SL-M003图例遮图+制作说明+静态蓝圈；接受VE-SL-04仅作图例行修改；VE-SL-01/02删除方向正确但空壳不等于完成；新增'信息是否足够辨认现场'门槛）",
+    "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260924-v01.md": "2026-10-08本轮首读全文：图版证据复审SL-PH001-007（姿态逐条匹配/遮挡不证/文件名不证身份/章节编号一致/距离删除），图版域归text-eval，本通道知悉不评",
+    "data-expansion/parallel-20260917/site-shuanglin/checkpoint.json": "2026-10-08本轮实读：map-render-v03(d3b3217b…)/map-data-recheck-v01(36b20472…,VE-SL-03证据)/integrity-audit-v01三单元已登记，触发本通道v04评估",
+    "site-pingyao与research/xuankong-temple目录扫描": "2026-10-08本轮：pingyao仍仅文本无地图产物；xuankong为文本域更新（manuscript v03/outline v06/claims v10等），map-20260922目录无新图片输入；writing/datong-city新增source-recheck与整稿v09（文本域），无新地图提案",
+    "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v01.md": "sha256前16=83c6be18f84ac824（2026-10-08实读，文本域XK-P006/P010-013等）",
+    "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v02.md": "sha256前16=126bf91efc893e80（2026-10-08实读，地图域XK-M001/002/003+对VE-XK-02/06核验口径的评估纠错）",
+    "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260924-v01.md": "sha256前16=a774b45bcbecaed4（2026-10-08实读，照片域XK-PH001..004）"
+  },
+  "open_findings": [
+    {
+      "id": "VE-CT-01",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "open",
+      "note": "开场/山门标签引线拥挤；v02提案页面层未改仍存在（P021族）；接入页面层时一并处理；与已撤回的VE-CT-08不同区域（默认态引线与标签间）【2026-10-06登记：父代理20260923-v02 DT-C-MAP-P02同区同向——默认态起点/开场/华严寺山门密集需简化，接入页面层时一并处置】"
+    },
+    {
+      "id": "VE-CT-02",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "zoom态指北针/比例尺消失（即P027）：map-proposal-20260921已修为屏幕固定+比例尺按2×24.04=48.1px精确重算，本通道v03图+数据核实，待父代理复核关闭"
+    },
+    {
+      "id": "VE-CT-03",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "终点标记：v02提案新增'终'于路线终点（displaced=true东移28px透明记录）+图例起/终条目，本通道v03核实，待父代理复核关闭"
+    },
+    {
+      "id": "VE-CT-04",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "375 zoom钟楼标签余量：v03提案指北针碰撞搜索位移至(265,30)，与钟楼标签间隙约40CSS px，同区问题解决；本通道v04图+数据+像素diff核实，待父代理复核关闭"
+    },
+    {
+      "id": "VE-CT-05",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "刻度距离可审计性：v02数据输出true/drawn双坐标与displaced标志，机器可核，本通道v03核实，待父代理复核关闭"
+    },
+    {
+      "id": "VE-CT-06",
+      "route": "datong-city",
+      "severity": "info",
+      "status": "open",
+      "note": "默认态寺内leg1/leg2无方向箭头（宁缺不压，v03提案维持，skipped清单一致）；若接受现状文案勿暗示全程有箭头"
+    },
+    {
+      "id": "VE-CT-07",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "zoom态屏定指北针压'钟楼'标签：v03提案已修（碰撞搜索位移(280,30)/(265,30)displaced=true forced=false，chrome矩形纳入避让）；本通道v04经图+JSON+逐像素diff三层核实（间隙32/40CSS px、差异7396px全落指北针条带、无新压叠），待父代理复核关闭"
+    },
+    {
+      "id": "VE-CT-08",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "retracted_by_eval",
+      "note": "2026-09-22本通道v04撤回：实测无压叠——JSON标签矩形与1号盘缘余量3.0图坐标px(≈6CSS px)、v03/v02 zoom原图放大间隙约10-12图像px、v01渲染重看同样无接触；'1形似L'系字形小尺寸渲染观感非遮挡；原finding系误读缩略图，页面层接入按常规碰撞复测即可【2026-10-06登记：父代理20260923-v02接受撤回（'标签与1盘不接触'）；但'1像L'不可全归因字形——细引线/底图透过盘内同为可读性因素且默认态3/4号盘内也有杂线（见DT-C-MAP-P01），本通道接受该指正，页面层接入时按不透明盘底+绘制顺序复测】"
+    },
+    {
+      "id": "VE-CT-09",
+      "route": "datong-city",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "writing提案v04(6dc8e3cb…)已更正：VE-CT-08条目改为撤回(retracted_by_eval)并附四层复测定位、§6待判清单移出、§7新增修订记录；本通道v05(visual-eval-20261006-v05.md)全量diff31行逐处核验+19项产物hash重算零改动属实，新增句均为对本通道v04结论的精确转述无夹带，待父代理复核关闭"
+    },
+    {
+      "id": "VE-WA-01",
+      "route": "datong-wall",
+      "severity": "minor",
+      "status": "closed_by_parent",
+      "note": "site-wall 20260922渲染器标签避让修复经本通道v03双重核实：4调试态labelPlateCollisions/labelLabelOverlaps复算均为空，zoom态东南角楼(区域)标签上移至3号盘正上方（间隙2.0CSS px）、盘编号可读；旧报告§7失实表述更正在map-validation-20260922-v01 §2.3登记；L4未验证不表述为通过；关闭权在父代理【2026-10-06登记：父代理20260923-v02有限关闭'debug缩放标签不再覆盖3号盘'】"
+    },
+    {
+      "id": "VE-WA-02",
+      "route": "datong-wall",
+      "severity": "minor",
+      "status": "open",
+      "note": "L1全配对minPairMargin=0px零余量；20260922新图zoom态标签↔盘最小余量2.0CSS px（由0改善仍偏紧），geo/L4接入时页面放置器需留正余量；L4前不得表述为通过【2026-10-06登记：父代理20260923-v02明确本通道2px偏紧保留合理，维持open】"
+    },
+    {
+      "id": "VE-WA-03",
+      "route": "datong-wall",
+      "severity": "info",
+      "status": "open",
+      "note": "和阳门锚为layer=-1隧道footway(way/1357732442)中点：仅几何锚点，与门楼/下城口对应未核实（2026-09-22按父代理v04删去原'作为下城口锚点合理'判断；v11规则：隧道中点不能自动当登城口/下城口）；approx:true与note维持，待现场来源【2026-10-06登记：父代理20260923-v02'路线、雁塔位置、出口继续未核'；同份主审W-M001进一步要求重核东南角楼(区域)3号盘锚与底图转角拓扑，本通道此前几何对应接受层级撤回，重核产物按新hash再评】"
+    },
+    {
+      "id": "VE-WA-04",
+      "route": "datong-wall",
+      "severity": "major",
+      "status": "closed_by_parent",
+      "note": "site-wall 20260922双态取证经本通道v03目检核实：proposed 375/390第5站'和阳门'渲染干净、选中环无压叠；current与生产hash相同如实记录现状；proposedRouteText 9项与文稿v12(84eef290…)W-P013口径一致；共享routes.js未改，接入与关闭权在父代理；接入后需重跑L3截图复核【2026-10-06登记：父代理20260923-v02有限关闭'proposed去掉下城字样两宽均可读'；current仍旧标题保留未接入状态，routes.js接入与接入后L3重截图属既有决策项】"
+    },
+    {
+      "id": "VE-SL-01",
+      "route": "shuanglin-temple",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "平遥古城中心参考点(37.2028,112.1747)为包内估算值；2026-09-22成图四图+map.html源码核实：未画古城参照（按包§7.4处置，选择不画），本通道v02验收通过，待父代理复核关闭"
+    },
+    {
+      "id": "VE-SL-02",
+      "route": "shuanglin-temple",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "S0公交站/停车场→大门仅直线参考值(206/39m)；2026-09-22成图四图+源码核实：全图无站点间实线步行连接，仅编号顺序+用户口径声明（包§4.4），本通道v02验收通过，待父代理复核关闭"
+    },
+    {
+      "id": "VE-SL-03",
+      "route": "shuanglin-temple",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "本环境无法访问OSM API（2026-09-22再试overpass GET/POST均HTTP 406），way 337531647等ID未能独立重查；已给复算基线值【2026-10-08本通道v04核验site-shuanglin map-data-recheck-v01(36b20472…)：其POST+UA重查JSON与9/22存档逐字段IDENTICAL（寺域+三节点+34道路），9条额外way经本通道逐条核实均在成图视窗外；GET406/POST+UA200本通道复现成功，406=方法/请求头问题属实；本通道实时全字段比对因限流未完成已如实注明——外部重查缺口已闭合，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-SL-04",
+      "route": "shuanglin-temple",
+      "severity": "info",
+      "status": "open",
+      "note": "2026-09-22新增：图例第4行'停车场/公交站（现状未核实）'把验证状态写进用户图例；按v11精神（图例用户口径、验证状态留审核区）建议改如'停车场与公交站以现场为准'；底部声明行已承担提示，不阻断"
+    },
+    {
+      "id": "VE-WA-05",
+      "route": "datong-wall",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "map-validation-20260922-v01 §4称zoom态'东南角楼(区域)标签在3盘右侧'与实测不符：标签nudge[0,-20]上移至3号盘正上方（x中心298.8与盘心对齐，垂直间隙2.0CSS px）；建议下一版验证文档或父代理ack更正该方位误述；不影响VE-WA-01修复成立【2026-10-06本通道v04复核：v02文档diff仅声明范围、更正句capture字段级精确吻合，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-JC-01",
+      "route": "jinci",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "map-data §1表'命名要素88项'与site-jinci checkpoint同写88，实际87：overpass-named.json elements=87（全含name），named-decoded.txt为1行timestamp头+87要素行，疑似计表头；不影响锚点与结论；v02已改87并注明根因，本通道v03独立重数核实（json 87/87含name、decoded精确88行无尾换行），待父代理复核关闭"
+    },
+    {
+      "id": "VE-JC-02",
+      "route": "jinci",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "md§2/json areaGeometries两relation'中心'实为bbox中心（与bbox中值逐位吻合；nominatim中心37.7081513,112.4351337偏12m）；626m距离用bbox中心复算626.5m吻合，结论不受影响；v02 md两处+json centerKind=bbox_center已标注，本通道v03复算偏移12.1m吻合，待父代理复核关闭"
+    },
+    {
+      "id": "VE-JC-03",
+      "route": "jinci",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "md§2'约530m南北×420m东西'：复算537×435m，东西435与'约420'差15m(3.6%)；v02已改约537×435并在json补heritageBBoxSizeMeters{ns:537.0,ew:434.8}，本通道v03 haversine复算537.0×434.8逐位吻合，待父代理复核关闭"
+    },
+    {
+      "id": "VE-JC-04",
+      "route": "jinci",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "'周边500m命名要素'查询圆心/半径无留痕无法反查；最东要素智伯渠drain距bbox中心约573m、距东入口约477m，暗示圆心偏东入口区域；要素存在性不受影响；v02 §1已注明参数未留痕、下轮重拉时记录，缺口如实登记合规，本通道v03核实，待父代理复核关闭"
+    },
+    {
+      "id": "VE-JC-05",
+      "route": "jinci",
+      "severity": "info",
+      "status": "open",
+      "note": "本环境overpass GET/POST均HTTP 406（2026-09-22复测，同VE-SL-03），overpass快照未能对外重查；nominatim可达并已实时复核relation 18173329坐标与快照一致；有网环境可抽查way 1324672837等ID"
+    },
+    {
+      "id": "VE-JC-06",
+      "route": "jinci",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "成图提案§6未披露开场(起)与1号盘共用东入口锚点的共点分离位移：QA intro y=192.48/stop1 y=223.98 vs 投影真位y=208.24（±15.76CSS px），其余5盘双向2.031拟合无位移；harness.html __PAGESRC__内有intro偏移放置逻辑([first+(-dy/len)*70, first+(dx/len)*70]模型单位)但与观测纯垂直31.5px分裂对不上，机制未完全定位；建议§6按终标记同口径补记displaced=true+true/drawn双坐标；验收：提案新hash后§6与QA坐标一致【2026-09-22 v04复核：提案文档v02补记属实精确，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-JC-07",
+      "route": "jinci",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "提案§3表称默认态'屏定指北针/比例尺：无（未缩放不显示）'与§5目检及四张PNG实际矛盾（默认态有指北针+100m比例尺）；根因已查实：叠层仅在mv.scale>1.05画screenFixed（harness.html行93-94），默认态指北针/比例尺由页面代码renderGeoLayoutMap无条件自绘，capture的screenFixed=null仅指叠层；渲染正确，属文档口径问题；验收：文档新hash后语句与capture字段口径一致【2026-09-22 v04复核：提案文档v02补记属实精确，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-JC-08",
+      "route": "jinci",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "提案§6'终标记东移约14px'只覆盖zoom态；capture两态数据为默认28/zoom14 CSS px；建议§6写'默认28/zoom14'；验收：文档与capture两态值一致【2026-09-22 v04复核：提案文档v02补记属实精确，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-JC-09",
+      "route": "jinci",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "四态QA qa.dpr=3与dsf=2声明不一致；PNG实际尺寸780/750×616=cssW×2×(250+58)×2证实dsf=2，dpr疑为另一口径字段；建议提案或QA注明dpr字段口径；验收：字段含义有文可循【2026-09-22 v04复核：提案文档v02补记属实精确，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-JC-10",
+      "route": "jinci",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "提案§3表zoom行discs=7为模型计数（含视口外入口/开场/水镜台3盘，渲染坐标复算出界），非可见计数（可见4盘+终标记），§3表未区分易误读；建议注明'模型7盘/可见4盘'；验收：文档新hash后口径行存在【2026-09-22 v04复核：提案文档v02补记属实精确，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-XK-01",
+      "route": "xuankong-temple",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "v02文档§3/§4.3已分清'中心约22m／步道最近点约12m'两口径，复算22.2m吻合（visual-eval-20261008-v02 §3）；'最近点'措辞残留精度问题另立VE-XK-07不阻断本条；待父代理复核关闭"
+    },
+    {
+      "id": "VE-XK-02",
+      "route": "xuankong-temple",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "按主审20260923-v02纠错框架关闭：本通道原'366.5≠约370'舍入异议经指正不成立，问题本质为同一way1316287390两套质心取法差约30m需统一口径而非强制改337；v02采平均质心336.8≈约337m（复算逐位吻合）、bbox-center 366.6m注明另一算法不并列；待父代理复核关闭"
+    },
+    {
+      "id": "VE-XK-03",
+      "route": "xuankong-temple",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "P1补丁compass块scale≤1.02守卫，zoom两态实测左下漂移深色横线已消除（v02四PNG实际查看）；待父代理复核关闭"
+    },
+    {
+      "id": "VE-XK-04",
+      "route": "xuankong-temple",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "用户可见措辞改'登临入口（以现场为准）'/'寺下·终点（以现场为准）'（QA pendingAnnotations实录），验证状态词不再进用户标签、留文档层；待父代理复核关闭"
+    },
+    {
+      "id": "VE-XK-05",
+      "route": "xuankong-temple",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "QA改dpr=2并附dprNote口径说明（canvas backing scale=CDP deviceScaleFactor=2，PNG=cssW×2），与PNG实测780/750宽一致；待父代理复核关闭"
+    },
+    {
+      "id": "VE-XK-06",
+      "route": "xuankong-temple",
+      "severity": "info",
+      "status": "fixed_pending_parent",
+      "note": "按主审确立的核验标准执行（未变换模型值的零碰撞不算数，须渲染后坐标含引线）：v02 QA以渲染后坐标输出并含引线检查，本通道独立复算（引线重建+chrome区+视口裁切）四态0碰撞0裁切与QA pairsChecked 28/28/15/15一致；待父代理复核关闭"
+    },
+    {
+      "id": "VE-JC-11",
+      "route": "jinci",
+      "severity": "minor",
+      "status": "fixed_pending_parent",
+      "note": "提案v02文档头部版本说明把VE-JC-06..10误引visual-eval-20260922-v01.md(hash 3cdb7577…)；五条实出visual-eval-20260922-v02.md(cac151005aa1…)；§9结尾写v02正确，前后不一致【2026-10-08本通道v05核实：勘误版在位（5268a10a…与site-jinci登记一致），版本说明已改引v02(cac151005aa1…acc7)，全文无残留v01误引，v03文档头部引用一致——修复成立，待父代理复核关闭】"
+    },
+    {
+      "id": "W-M001",
+      "route": "datong-wall",
+      "severity": "major",
+      "status": "open",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（非本通道finding，登记跟踪）：debug图'东南角楼(区域)'3号点落在永泰门东侧较近处、底图南边水平段附近，而护城河/墙线转向北方的角在更东处，图面锚点与底图转角不自洽；须核真实角楼/城墙/护城河拓扑，haversine只能验算术不能验选点；主审明确本通道此前底图/锚点地理有效性判断不获认可。site-wall重核产物落盘后按新hash评估。"
+    },
+    {
+      "id": "W-M002",
+      "route": "datong-wall",
+      "severity": "major",
+      "status": "open",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（登记跟踪）：page-proposed仍是5圆点+红箭头纯示意，与用户地形地图需求不符；改'和阳门下城'为'和阳门'只修标题不能当地图接入完成；debug只显示1/3/5缺2/4，不能代替完整导览图。"
+    },
+    {
+      "id": "DT-C-MAP-P01",
+      "route": "datong-city",
+      "severity": "major",
+      "status": "open",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理地图要求（登记跟踪，非本通道finding）：细引线/底图透过编号盘内致'1'像L，默认态3/4号盘内也有杂线；应加不透明盘底并检查绘制顺序；可读性问题不得完全归因于字形。writing下轮地图迭代或页面层接入时处置，产物按新hash再评。"
+    },
+    {
+      "id": "DT-C-MAP-P02",
+      "route": "datong-city",
+      "severity": "major",
+      "status": "open",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理地图要求（登记跟踪）：默认态起点/开场/华严寺山门标记密集，仍需简化。与本通道VE-CT-01(open)同区同向，合并跟踪。"
+    },
+    {
+      "id": "DT-C-MAP-P03",
+      "route": "datong-city",
+      "severity": "major",
+      "status": "open",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理地图要求（登记跟踪）：红色实线与行走箭头明显表达可走路径，route_unverified下仅底部'现场为准'不足；用户图例须区分已核可走段与未核参考，未核连接不得用相同实线。与v11 route_unverified硬门槛、v14比例尺不背书未定位站点规则联动。"
+    },
+    {
+      "id": "JC-M001",
+      "route": "jinci",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v01",
+      "note": "父代理major（登记跟踪）：默认态'开场×晋祠胜境'标签叠放须移动/省略并重交两宽截图【2026-10-08本通道v05核实：注入副本两处geoStationLabel intro调用点中性化（__PAGESRC__ diff仅2行、'开场'2→0、计数断言）、QA默认8→7标签恰删开场、四图目检叠放消除、独立all-pairs四态零碰撞——修复成立，待父代理复核关闭；正式页面侧修改待父代理批准+源码owner实施】"
+    },
+    {
+      "id": "JC-M002",
+      "route": "jinci",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v01",
+      "note": "父代理major（登记跟踪）：图例'站点编号=章节顺序'混用单位、终点未明确讲解终点【2026-10-08本通道v05核实：图例行1改'编号=站点顺序/开场(入口)/讲解终点(难老泉)·非出口'，maxX1 361.1两宽无溢出；§6章节↔站点映射表与整稿v04总章节表17章/6站逐行一致；终标记displaced两态值口径保持——修复成立，待父代理复核关闭】"
+    },
+    {
+      "id": "SL-M001",
+      "route": "shuanglin-temple",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（登记跟踪）：寺内放大只剩倾斜多边形+编号、总览空白过大【2026-10-08本通道v04核实：总览固定视窗+道路网+双林寺路名+公交/停车/大门可见；寺内按主审允许路径明示'殿宇位置无公开测绘数据，未绘'不虚构——处置属实；'信息是否足够辨认现场'新门槛的充分性定夺权在父代理】"
+    },
+    {
+      "id": "SL-M002",
+      "route": "shuanglin-temple",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（登记跟踪）：文献顺序布点与真实比例尺并置【2026-10-08本通道v04核实：S1-S5移出地理画布入底部独立'章节顺序示意（非地理位置·不按比例）'面板，比例尺限地图区，面板底部'间距不代表真实距离'在场，源码+画面双层属实，待父代理复核关闭】"
+    },
+    {
+      "id": "SL-M003",
+      "route": "shuanglin-temple",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（登记跟踪）：左上大图例遮寺区北部+制作说明文字+静态蓝圈样例【2026-10-08本通道v04核实：图例改底部独立横带不遮图；map.html全文无'见底图数据/选中站点'字样；蓝圈样例已移除——修复成立，待父代理复核关闭】"
+    },
+    {
+      "id": "VE-WA-06",
+      "route": "datong-wall",
+      "severity": "info",
+      "status": "open",
+      "note": "2026-10-08新增：site-wall重核文档称Overpass本网络不可达（三端点406/500、nchc DNS不可解析）属实留档，但本通道今日实测overpass-api.de POST+显式User-Agent得HTTP 200（GET默认头406复现一致；site-shuanglin同法成功）——'转角区无其他命名要素'的全要素扫描缺口无需新凭证即可闭合（查询文本已留档可直接复跑）；建议下一轮补该扫描。附记录项：proposal-20261008 meta.geometryUnchangedFrom的geo_sha256/geometryCheck_sha256两机器可核字段被移除改prose，建议保留字段级绑定"
+    },
+    {
+      "id": "VE-WA-07",
+      "route": "datong-wall",
+      "severity": "info",
+      "status": "open",
+      "note": "2026-10-08新增：way866579420均值中心口径差~1.2m——本通道按7唯一节点复算(40.0847252,113.3053139)，文档值(40.0847343,113.3052992)疑为含闭合重复点的8点均值；连带中心→拐点114.1m(称115.7)、→旧锚502.0m(称501.0)，差≤1.6m不影响角区结论；建议注明均值口径"
+    },
+    {
+      "id": "XK-M001",
+      "route": "xuankong-temple",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（非本通道finding，登记跟踪）：删世界坐标比例尺只留屏定。v02经P1补丁（compass块scale≤1.02守卫）实现：默认态页内指北针+100m比例尺在位，zoom两态仅屏定指北针+50m比例尺唯一一对，漂移横线消除；补丁仅注入harness未落共享源码（difflib核实仅2处差异）；待父代理复核关闭"
+    },
+    {
+      "id": "XK-M002",
+      "route": "xuankong-temple",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（登记跟踪）：图例'站点编号=章节顺序'错（4站12章）+红虚线穿4号盘须删。v02图例改'4站·12章'并经outline-20261008-v06章节表核实12章成立，四态无红虚线、无红终标记；待父代理复核关闭"
+    },
+    {
+      "id": "XK-M003",
+      "route": "xuankong-temple",
+      "severity": "major",
+      "status": "fixed_pending_parent",
+      "origin": "parent-review-20260923-v02",
+      "note": "父代理major（登记跟踪）：待核点移出可导航层+补崖壁关系。v02经P2 filter+pendingStopIndices=[1,3]移出编号层，改灰虚线圈+中性注记'（以现场为准）'，崖壁标注已在图；充分性定夺权在父代理"
+    },
+    {
+      "id": "VE-XK-07",
+      "route": "xuankong-temple",
+      "severity": "info",
+      "status": "open",
+      "note": "map-data v02三处'（步道）最近点约12m'实为步道最近节点距离（decoded minDistToTemple=12.2m）；逐段最近点（点到线段）复算9.1m，严格几何口径应为9m级。建议措辞改'最近节点约12m'或数值改约9m；验收：口径与节点/逐段算法对应一致"
+    },
+    {
+      "id": "VE-XK-08",
+      "route": "xuankong-temple",
+      "severity": "info",
+      "status": "open",
+      "note": "四态注记引线端点止于文字中心（晕圈遮盖、均可读，记录备查）；默认态登临入口注记与虚线圈余量按10px/全角字估算约1px偏紧，真实字宽下可能相触。建议接入页面层按真实字宽复测、必要时注记外移2-4px"
+    }
+  ],
+  "waiting_inputs": [
+    {
+      "route": "datong-city",
+      "need": "2026-10-08扫描：v05地图批（overlay-preview-20261008：proposal-v05四态+15特写+harness/capture/sha256清单）在盘但未入writing checkpoint completed_units、无提案文档v05，按v11视为在写草稿不绑定评估；登记（或提案文档v05落盘）后即按新hash全量评：DT-C-MAP-P01不透明盘底+绘制顺序/P02默认态密集简化/P03图例区分已核未核段+VE-CT-01/06为硬核对项",
+      "status": "ready_pending_registration"
+    },
+    {
+      "route": "datong-wall",
+      "need": "2026-10-08扫描：overpass-corner-20261008-r2.json（12:35，sha256前16=31ca99a0…）与overpass-corner-20261008-result.json（22:46，695字节）未登记，site-wall转角区全要素扫描进行中（即VE-WA-06建议的补查）；登记后核VE-WA-06（POST+UA通路实测与角区全要素闭合）/VE-WA-07，W-M001处置随重出图按新hash再评",
+      "status": "monitoring"
+    },
+    {
+      "route": "shuanglin-temple",
+      "need": "2026-10-08扫描：site-shuanglin新增tools/plates-meta-verify-20261008（图版metadata核验，v15图版证据属text-eval域、非地图图片，本通道不评）；成图v02已评；等父代理对VE-SL-01/02/04审定或250px真实容器/微信L4新图",
+      "status": "monitoring"
+    },
+    {
+      "route": "jinci",
+      "need": "v03成图批(overlay-preview-20261008,10项hash已预核OK)已在盘但未入site-jinci checkpoint、无提案文档v03，按v11视为草稿待登记；登记后即评：JC-M001默认态K1叠标是否消除(父代理不接受可读保留)、JC-M002图例站点顺序与讲解终点口径、四态回归无新压叠、VE-JC-11文档修订一并核",
+      "status": "ready_pending_registration"
+    },
+    {
+      "route": "xuankong-temple",
+      "need": "2026-10-08晚轮：v02地图修订批已评（visual-eval-20261008-v02+复算脚本verify-xk-v02-20261008.py），XK-M001/002/003+VE-XK-01..06全部fixed_pending_parent（VE-XK-02按主审纠错关闭），新增VE-XK-07/08(info)，达父代理复核候选；等父代理审定结论，或v03批落盘按新hash再评；route_unverified与微信L4真机维持外部未验证",
+      "status": "monitoring"
+    },
+    {
+      "route": "datong-axis",
+      "need": "地图渲染图片未提交：map-source/仍仅osm-raw json；主审v01确认pendingGeo、六制作专线无owner、待分配返工、禁止抢改；等制图产出后再评（届时实读该线全部主审版本）",
+      "status": "waiting"
+    },
+    {
+      "route": "pingyao",
+      "need": "2026-10-08扫描：site-pingyao仍仅文本（s5/s6站稿v02、research v04），无地图产物；出图时先读pingyao parent-review-20260917-v01/v02+20260923-v01再评",
+      "status": "waiting"
+    },
+    {
+      "route": "其他93条pending路线",
+      "need": "均无地图产物目录/图片，无输入可评",
+      "status": "waiting"
+    }
+  ],
+  "next_action": "2026-10-08晚轮：完成悬空寺v02地图修订批评估（visual-eval-20261008-v02.md+verify-xk-v02-20261008.py），XK-M001/002/003与VE-XK-01..06全部fixed_pending_parent（VE-XK-02按主审纠错框架关闭并记录原异议被指正），新增VE-XK-07（'最近点约12m'实为最近节点12.2m、逐段9.1m）/VE-XK-08（默认态注记余量约1px偏紧按真实字宽复测）两条info，达父代理复核候选。下一轮：①datong-city v05批一经writing checkpoint登记（或提案文档v05落盘）即按新hash全量评（DT-C-MAP-P01/P02/P03+VE-CT-01/06硬核对项）；②jinci v03批同待登记（JC-M001/M002硬核对项）；③datong-wall转角区全要素扫描结果（overpass-corner-r2/result）登记后核VE-WA-06/07；④xuankong转monitoring等父代理审定。",
+  "boundaries": "仅写visual-eval目录与本checkpoint及本通道activity文件；被评图片、共享小程序源码、调度器、其他通道均未改动；未发布/提交/推送；未开GUI；未动云冈（冻结）。评估意见待父代理审定，不自称正式验收。"
+}

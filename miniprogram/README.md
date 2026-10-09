@@ -11,7 +11,7 @@
 
 - `pages/cities` 城市选择（16 城）
 - `pages/routes` 城市路线列表（每城 6 条）
-- `pages/route` 路线导览：canvas 手绘地图（编号点 + 「起」开场点 + 你在这里）、点击站点直接播放、整线导览、进度条拖动、章节跳转、倍速（0.75x-1.5x）、背景氛围音开关、文字稿按需展开
+- `pages/route` 路线导览：canvas 地图（真实坐标 layout 或示意图，编号点可点；示意图不设指北针与开场点，路线开场用图外「听路线开场」文字按钮进入）、点击站点直接播放、整线导览、进度条拖动、章节跳转、倍速（0.75x-1.5x）、背景氛围音开关、文字稿按需展开；云冈为示意底图（路线示意 · 以现场标识为准，暂无定位）。
 
 音频使用 `wx.createInnerAudioContext`，从 jsDelivr CDN（镜像仓库直读，国内可访问）在线播放 MP3，支持 seek 与 playbackRate。
 
@@ -20,11 +20,28 @@
 1. 在 [mp.weixin.qq.com](https://mp.weixin.qq.com) 注册一个小程序（个人主体即可，不需要 web-view 权限）。
 2. 安装微信开发者工具，导入本目录（`miniprogram/` 为项目根）。
 3. 把 `project.config.json` 里的 `appid` 换成你的小程序 AppID（测试可先用测试号）。
-4. 在 mp 管理后台「开发管理 → 开发设置 → 服务器域名」把以下三个镜像域名**全部**加进 **request 合法域名**（拉取每路线详情 JSON）和 **downloadFile 合法域名**（在线播放音频）两个白名单：`https://cdn.jsdelivr.net`、`https://fastly.jsdelivr.net`、`https://testingcf.jsdelivr.net`。cdn.jsdelivr.net 在部分国内运营商网络下不可达，小程序会自动轮换到可用镜像，但前提是每个域名都在白名单里——少加一个，轮到它时就静默失败（开发者工具里勾选「不校验合法域名」会先跳过这一步调试，但体验版用户严格校验）。点位配图走 `<image>` 组件加载，不占白名单名额。
+4. 在 mp 管理后台「开发管理 → 开发设置 → 服务器域名」把以下四个域名**全部**加进 **request 合法域名**（拉取每路线详情 JSON）和 **downloadFile 合法域名**（在线播放音频）两个白名单：`https://cdn.jsdelivr.net`、`https://fastly.jsdelivr.net`、`https://testingcf.jsdelivr.net`、`https://raw.githubusercontent.com`。cdn.jsdelivr.net 在部分国内运营商网络下不可达，且 jsDelivr 对超过 50 MB 的仓库在缓存未命中时会间歇性 403（本仓库音频已约 2.2 GB），小程序会自动轮换到可用镜像，但前提是每个域名都在白名单里——少加一个，轮到它时就静默失败（开发者工具里勾选「不校验合法域名」会先跳过这一步调试，但体验版用户严格校验）。点位配图走 `<image>` 组件加载，不占白名单名额。
 5. 内容更新后，在项目根目录运行 `node scripts/build-miniprogram-data.mjs` 重新生成数据；包内数据直接生效，详情 JSON 需把 `miniprogram-data/` push 到镜像仓库 `main` 分支。
+
+## 本地预览版本化音频（dev）
+
+小程序 release/体验版固定从 jsDelivr `@main` 拉音频与详情 JSON。云冈完整导览 `20260910-full-v01` 已在本地生成并接入，**远程尚未发布**；本地验收方式：
+
+1. 项目根目录运行 `node scripts/dev-local-server.mjs`（127.0.0.1:8777，仅环回，支持 Range）。
+2. 开发者工具（develop 环境）打开本项目：`miniprogram/app.js` 通过 `wx.getAccountInfoSync().miniProgram.envVersion === "develop"` 自动把 `devBaseUrl` 切到 `http://127.0.0.1:8777/`，`cdnUrl()` 全部走本地——云冈加载 `audio-assets/yungang/20260910-full-v01/` 的 MP3 与匹配的详情 JSON，不会出现新元数据配旧远程音频。release/trial 构建不受影响，始终走 CDN。
+3. 开发者工具勾选「不校验合法域名」。
+4. 注意：127.0.0.1 只对桌面模拟器有效，**手机真机预览不可达**；真机验收需等远程发布。
 
 ## 已知限制
 
-- 地图为 canvas 绘制的手绘风：优先渲染 OSM 真实地理底图（水系/道路/绿地，来自 `data/route-layout.json`，打进详情 JSON 的 `layout` 字段），缺失时回退到简化的地形装饰底图。
+- 地图为 canvas 绘制：优先渲染 OSM 真实地理底图（水系/道路/绿地，来自 `data/route-layout.json`，打进详情 JSON 的 `layout` 字段）；`stopsXy` 缺失或为 anchorOnly 时回退到干净的路线示意图（浅纸白底 + 编号点 + 方向连线），不绘制地理要素，不宣称精确位置。
 - 个人主体小程序不能内嵌 web-view，因此本工程是原生重写而非套壳。
 - 上架审核需要小程序账号完成备案与类目选择（旅游/文化类），届时音频域名需在合法域名清单内。
+
+## Changelog
+
+- 2026-09-11：云冈完整导览接入 `20260910-full-v01`：30 章、3086.232 秒、实测 `m:ss` 章节目录；文字稿仍默认折叠，章节目录独立可点选播放。构建时校验路线指针、稿件 hash、章节文本 hash、章节数量与时间轴；本地回归通过，尚未发布远程资源。
+
+- 2026-09-09：云冈 editorial 音频 `20260909-v02` 本地完成：intro 2 段 + 每站 paragraphs+next 逐段 edge-tts 合成，ffprobe 实测 startSec/durationSec 写入 `miniprogram-data/yungang.json`（按文本 sha256 绑定，构建时不匹配即失败）；`audio-assets/yungang/current.json` 指向不可变版本目录；全局 manifest 云冈条目已指向 v02。路线列表卡使用封面 JPEG 衍生品（署名在路线详情资料来源末行）。示意图无指北针/无开场点，开场改图外「听路线开场」按钮；未核实站位描述不再展示。远程 @main 未发布，本地验收见上文 dev 配置。
+
+- 2026-09-08：路线详情增加有限 CDN 重试、明确加载失败态与手动重试；音频失败有边界提示，暂停时可拖动 seek，章节跳转等待新音频 ready；路线与站点时长改用音频 manifest 实际时长，章节时间显示为可读的 `m:ss`。云冈新版详情已接入本地数据；对应新版 MP3 仍需音频产物完成后再做端到端验收。

@@ -1,0 +1,122 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-22T05:53:23Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1946786157,
+  "lat": 39.6596954,
+  "lon": 113.7079908,
+  "tags": {
+    "alt_name": "玄空阁;Hanging Monastery;Xuankong Temple",
+    "amenity": "place_of_worship",
+    "heritage": "2",
+    "heritage:operator": "ncha",
+    "heritage:operator:wikidata": "Q7603002",
+    "heritage:operator:wikipedia": "zh:国家文物局",
+    "heritage:since": "1957",
+    "historic": "heritage",
+    "historic:civilization": "imperial_chinese",
+    "historic:period": "ming",
+    "name": "悬空寺",
+    "name:ar": "المعبد المعلق",
+    "name:de": "Xuankong Si",
+    "name:en": "Hanging Temple",
+    "name:es": "Templos Colgantes",
+    "name:fr": "Xuankongsi",
+    "name:hi": "हवा में खड़ा मंदिर",
+    "name:it": "Tempio sospeso",
+    "name:ja": "懸空寺",
+    "name:ka": "სიუანკუნ-სი",
+    "name:ko": "현공사",
+    "name:nan": "Kuân-khang-sī",
+    "name:pl": "Wisząca Świątynia",
+    "name:ro": "Templul Xuankong",
+    "name:ru": "Сюанькун-сы",
+    "name:sv": "Xuankongsi",
+    "name:th": "อารามลอยฟ้า",
+    "name:tt": "Эленмә кәшишханә",
+    "name:uk": "Сюанькун-си",
+    "name:zh": "悬空寺",
+    "name:zh-Hans": "悬空寺",
+    "name:zh-Hant": "懸空寺",
+    "ncha:inscription_date": "1982-02-23",
+    "ncha:type": "古建筑",
+    "protection_title": "全国重点文物保护单位",
+    "ref:heritage:CN": "2-0030-3-015",
+    "religion": "taoist;buddhist",
+    "tourism": "attraction",
+    "wikidata": "Q1276887",
+    "wikipedia": "zh:悬空寺"
+  }
+},
+{
+  "type": "node",
+  "id": 5611409439,
+  "lat": 39.6612764,
+  "lon": 113.7092257,
+  "tags": {
+    "barrier": "toll_booth"
+  }
+},
+{
+  "type": "node",
+  "id": 11043966735,
+  "lat": 39.6629327,
+  "lon": 113.7076031,
+  "tags": {
+    "amenity": "toilets",
+    "check_date:wheelchair": "2023-07-29",
+    "fee": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11755091069,
+  "lat": 39.6600542,
+  "lon": 113.7096102,
+  "tags": {
+    "amenity": "toilets",
+    "fee": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1316287390,
+  "bounds": {
+    "minlat": 39.6570161,
+    "minlon": 113.7107910,
+    "maxlat": 39.6612764,
+    "maxlon": 113.7136350
+  },
+  "nodes": [
+    12183164996,
+    12183164997,
+    12183164998,
+    12183164999,
+    12183164996
+  ],
+  "geometry": [
+    { "lat": 39.6612189, "lon": 113.7107910 },
+    { "lat": 39.6570161, "lon": 113.7134669 },
+    { "lat": 39.6570844, "lon": 113.7136350 },
+    { "lat": 39.6612764, "lon": 113.7109222 },
+    { "lat": 39.6612189, "lon": 113.7107910 }
+  ],
+  "tags": {
+    "layer": "-1",
+    "man_made": "tunnel",
+    "name": "恒山隧道",
+    "tunnel": "culvert"
+  }
+}
+
+  ]
+}

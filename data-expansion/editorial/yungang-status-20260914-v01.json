@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "route_id": "yungang",
+  "date": "2026-09-14",
+  "scope": "yungang only; no other routes touched; no publish/commit/merge",
+  "phases": {
+    "manuscript_v04": {
+      "status": "ready_for_parent_review",
+      "path": "data-expansion/yungang-full-guide-20260914-v04.md",
+      "sha256": "2e3756d2ee3c6755959f999db9b8b874e8188f0f30c6952d19eba61423406ed0",
+      "chapters": {"intro": 1, "body": 27, "total_spoken_units": 28},
+      "stable_id_merges": {"2.6": "2.5", "5.2": "5.1"},
+      "frozen_untouched": [
+        "data-expansion/yungang-full-guide-20260910-v02.md",
+        "data-expansion/yungang-full-guide-20260911-v03.md",
+        "audio-assets/yungang/20260910-full-v01/"
+      ]
+    },
+    "evaluation": {
+      "status": "pass",
+      "total_score": 92.5,
+      "score_arithmetic": "A4/4*25 + B3/4*20 + C4/4*20 + D4/4*15 + E4/4*10 + F3/4*5 + H3/4*5 = 92.5",
+      "hard_gates": {"G1": "pass", "G2": "pass", "G3": "pass", "G4": "pass", "G5": "pass", "G6": "pass"},
+      "claims": {"key_claims_total": 25, "verified_this_round": 24, "unverified": ["C18"]},
+      "round2": {"F009": "retained_minor", "F010": "closed", "F011": "closed", "F012": "closed"},
+      "artifacts": [
+        "data-expansion/editorial/yungang-evaluation-20260914-v02.md",
+        "data-expansion/editorial/yungang-evaluation-20260914-v02.json"
+      ],
+      "audio_reviewed": false,
+      "field_verified": false
+    },
+    "audio_20260914_full_v02": {
+      "status": "staged_not_wired",
+      "dir": "audio-assets/yungang/20260914-full-v02/",
+      "manifest": "audio-assets/yungang/20260914-full-v02/manifest.json",
+      "total_duration_sec": 2791.418,
+      "total_duration_hms": "46:31",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pieces": 28,
+      "reused_from_20260910_full_v01": ["intro", "2.9", "4.2", "5.5"],
+      "regenerated": 24,
+      "pipeline_script": "scripts/export-yungang-full-v02.mjs",
+      "review_artifacts": [
+        "temp/qa/yungang-full-guide-20260914-full-v02-review.json",
+        "temp/qa/yungang-full-guide-20260914-full-v02-transcript.txt",
+        "temp/qa/yungang-full-guide-20260914-full-v02-reuse-diff.json",
+        "temp/yungang-route-data-20260914-full-v02.preview.json"
+      ],
+      "human_listening_test": false
+    },
+    "playback_and_builder": {
+      "status": "done_tests_green",
+      "files_changed": [
+        "miniprogram/miniprogram/pages/route/index.js",
+        "scripts/build-miniprogram-data.mjs"
+      ],
+      "files_added": [
+        "miniprogram/tests/route-source-readiness-regression.mjs",
+        "scripts/verify-versioned-audio.mjs",
+        "scripts/verify-versioned-audio.test.mjs"
+      ],
+      "regenerated": ["temp/qa/route-preview-20260911-v02.html"],
+      "tests_passed": [
+        "node temp/qa/parent-loading-chapter-audit-20260911.mjs",
+        "node miniprogram/tests/route-runtime-regression.mjs",
+        "node miniprogram/tests/route-source-readiness-regression.mjs",
+        "node miniprogram/tests/app-runtime-regression.mjs",
+        "node scripts/verify-versioned-audio.test.mjs",
+        "node scripts/dev-local-server-range.test.mjs",
+        "node temp/qa/parent-build-guard-20260909.mjs",
+        "node temp/qa/parent-runtime-audit-20260909.mjs",
+        "node scripts/build-miniprogram-data.mjs (16 cities, 96 routes, 482 stops; outputs restored)"
+      ]
+    },
+    "screenshot_qa": {
+      "status": "done",
+      "script": "temp/qa/qa-route-20260914.mjs",
+      "report": "temp/qa/route-20260914-qa-report.json",
+      "screenshots": [
+        "temp/qa/route-20260914-375x812-collapsed.png",
+        "temp/qa/route-20260914-375x812-open-full.png",
+        "temp/qa/route-20260914-375x812-open-scrolled.png",
+        "temp/qa/route-20260914-375x812-settings.png",
+        "temp/qa/route-20260914-375x812-error.png",
+        "temp/qa/route-20260914-375x812-active-chapter.png",
+        "temp/qa/route-20260914-390x844-collapsed.png",
+        "temp/qa/route-20260914-390x844-open-full.png",
+        "temp/qa/route-20260914-390x844-open-scrolled.png",
+        "temp/qa/route-20260914-390x844-settings.png",
+        "temp/qa/route-20260914-390x844-error.png",
+        "temp/qa/route-20260914-390x844-active-chapter.png"
+      ],
+      "open_vs_collapsed_md5_all_distinct": true,
+      "open_issue": "header meta shows 时长+站数 only, no 景点 item (gen-route-preview-20260911-v02.mjs:103); decision left to parent",
+      "approximation": "headless Chromium, not real WeChat webview; preview data is current v02 data, not v04"
+    }
+  },
+  "source_gaps": {
+    "unverified_claims": ["C18 (Getty S10 dead link, archived PDF unparseable)"],
+    "dead_links": ["S10", "S15 (Getty 404)", "S13 direct (replaced by The Paper source)"],
+    "not_reverified_this_round": ["S2", "S3", "S8", "S11", "S12", "S14", "S16"]
+  },
+  "not_done": [
+    "parent final review of v04",
+    "switch current.json / root manifest / miniprogram-data / live app prose to v04",
+    "human audio listening test",
+    "field route verification",
+    "real WeChat device test",
+    "user approval; expansion to other routes"
+  ],
+  "background_tasks": {"running": 0, "cron_jobs": 0, "note": "all subagents completed normally; no lingering servers"},
+  "handoff_doc": "data-expansion/editorial/yungang-handoff-20260914-v01.md"
+}

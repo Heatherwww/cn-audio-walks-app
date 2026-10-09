@@ -1,0 +1,91 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-22T02:47:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2594682295,
+  "lat": 37.7059385,
+  "lon": 112.4343049,
+  "tags": {
+    "barrier": "gate",
+    "locked": "yes",
+    "name": "惠远门"
+  }
+},
+{
+  "type": "node",
+  "id": 10692043038,
+  "lat": 37.7089358,
+  "lon": 112.4348280,
+  "tags": {
+    "denotation": "natural_monument",
+    "leaf_type": "needleleaved",
+    "name": "周柏",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 12258318017,
+  "lat": 37.7091800,
+  "lon": 112.4347781,
+  "tags": {
+    "name": "云陶洞",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12258694277,
+  "lat": 37.7086914,
+  "lon": 112.4358590,
+  "tags": {
+    "denotation": "natural_monument",
+    "leaf_type": "needleleaved",
+    "name": "长龄柏",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 12258694278,
+  "lat": 37.7088755,
+  "lon": 112.4347640,
+  "tags": {
+    "denotation": "natural_monument",
+    "leaf_type": "needleleaved",
+    "name": "撑天柏",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 12261097300,
+  "lat": 37.7082768,
+  "lon": 112.4344689,
+  "tags": {
+    "man_made": "tower",
+    "name": "张郎塔",
+    "tower:type": "pagoda"
+  }
+},
+{
+  "type": "node",
+  "id": 12273406757,
+  "lat": 37.7080635,
+  "lon": 112.4349847,
+  "tags": {
+    "leaf_type": "broadleaved",
+    "name": "鹊巢槐",
+    "natural": "tree"
+  }
+}
+
+  ]
+}

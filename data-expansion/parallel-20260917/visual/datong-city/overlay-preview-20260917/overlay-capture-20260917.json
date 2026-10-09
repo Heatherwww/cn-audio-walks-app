@@ -1,0 +1,93 @@
+{
+ "capturedAt": "2026-09-16T18:21:17.605Z",
+ "renderer": "map canvas: miniprogram/miniprogram/pages/route/index.js verbatim (renderGeoLayoutMap/renderMapCanvas), Chromium Canvas2D, system CJK fonts, real ctx.measureText. Overlay (direction chevrons, gap ticks, gap label) and legend strip: 20260917 proposal layer, NOT page code.",
+ "evidenceLevel": "proposal preview: real page render + clearly separated proposal overlay in desktop Chromium; NOT current page behavior, NOT the WeChat IDE simulator (IDE not running; GUI forbidden) — simulator layer remains pending",
+ "states": [
+  {
+   "name": "proposal-390-default",
+   "png": "proposal-390-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "arrows": 6,
+   "gapTicks": 4,
+   "gapLabels": 0,
+   "skipped": [
+    {
+     "kind": "arrow",
+     "leg": 1,
+     "frac": 0.55
+    },
+    {
+     "kind": "arrow",
+     "leg": 2,
+     "frac": 0.55
+    }
+   ]
+  },
+  {
+   "name": "proposal-375-default",
+   "png": "proposal-375-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "legendH": 58,
+   "arrows": 6,
+   "gapTicks": 4,
+   "gapLabels": 0,
+   "skipped": [
+    {
+     "kind": "arrow",
+     "leg": 1,
+     "frac": 0.55
+    },
+    {
+     "kind": "arrow",
+     "leg": 2,
+     "frac": 0.55
+    }
+   ]
+  },
+  {
+   "name": "proposal-390-zoom2-sel2",
+   "png": "proposal-390-zoom2-sel2.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -45.87179487179492,
+    "oy": 18.6153846153846
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "arrows": 8,
+   "gapTicks": 4,
+   "gapLabels": 1,
+   "skipped": []
+  },
+  {
+   "name": "proposal-375-zoom2-sel2",
+   "png": "proposal-375-zoom2-sel2.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -38.37179487179492,
+    "oy": 18.6153846153846
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "legendH": 58,
+   "arrows": 8,
+   "gapTicks": 4,
+   "gapLabels": 1,
+   "skipped": []
+  }
+ ]
+}

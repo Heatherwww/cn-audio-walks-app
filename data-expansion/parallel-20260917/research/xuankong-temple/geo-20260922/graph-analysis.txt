@@ -1,0 +1,9 @@
+graph nodes 270, components 1, largest sizes [270]
+temple_node_1946786157: snap=12.2m to (39.6597991, 113.7080368) in_main_component=True
+toll_booth_NE_5611409439: snap=0.0m to (39.6612764, 113.7092257) in_main_component=True
+parking_way_454348989: snap=46.0m to (39.6625348, 113.7071022) in_main_component=True
+parking_way_587459632: snap=16.6m to (39.6641644, 113.7069486) in_main_component=True
+toilets_11043966735: snap=16.2m to (39.6628302, 113.707738) in_main_component=True
+toilets_11755091069: snap=63.9m to (39.6603872, 113.7090025) in_main_component=True
+attraction_6786941386: snap=8.6m to (39.6567129, 113.7138303) in_main_component=True
+cliff_at_temple_587459639: snap=12.3m to (39.6597653, 113.7083213) in_main_component=True

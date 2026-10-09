@@ -1,0 +1,299 @@
+{
+  "note": "STAGED PREVIEW ONLY — not wired into miniprogram-data, current.json, or any live manifest. Candidate route-audio timeline for yungang full guide, version 20260914-full-v02.",
+  "routeId": "yungang",
+  "version": "20260914-full-v02",
+  "manuscript": "data-expansion/yungang-full-guide-20260914-v04.md",
+  "manuscriptSha256": "2e3756d2ee3c6755959f999db9b8b874e8188f0f30c6952d19eba61423406ed0",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-5%",
+  "totalDurationSec": 2791.418,
+  "assets": [
+    {
+      "file": "audio-assets/yungang/20260914-full-v02/intro.mp3",
+      "kind": "intro",
+      "stopIndex": null,
+      "durationSec": 59.472,
+      "sha256": "c9f2426d06768b8385db84e2e6544a07af37989dcd5c28fe982ed0323340495a",
+      "chapters": [
+        {
+          "id": "0.0",
+          "title": "开场｜先到石窟前",
+          "startSec": 0,
+          "durationSec": 59.472,
+          "textSha256": "5b8e4ed516778d81de0803c49cbb6ae1dcd3b1fb6e9296ba973d7413125f45e3",
+          "audioSource": "reused-20260910-full-v01"
+        }
+      ]
+    },
+    {
+      "file": "audio-assets/yungang/20260914-full-v02/stop-01.mp3",
+      "kind": "stop",
+      "stopIndex": 0,
+      "durationSec": 320.4,
+      "sha256": "9f4186f65b1a263f039a3dc352758ca107c27094e685cd3fcf8f6d7d44b01d81",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "1.1 先看洞口",
+          "startSec": 0,
+          "durationSec": 87,
+          "textSha256": "d79f5ece95892d79c83b69cd8c1523768b2e1942d6dc5a66cec987d6bc9605c0",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "1.2",
+          "title": "1.2 为什么是大同",
+          "startSec": 87,
+          "durationSec": 78.888,
+          "textSha256": "71a83f2d7dd96c2e02b8cb1d699b92483a95255d319de61e843ab280249d14a0",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "1.3",
+          "title": "1.3 僧人和经书怎样到达平城",
+          "startSec": 165.888,
+          "durationSec": 154.512,
+          "textSha256": "dd6233300885d1cf5c9941515e55dc4c769663da06e3d9a4fb23e33aa8eef7fc",
+          "audioSource": "regenerated"
+        }
+      ]
+    },
+    {
+      "file": "audio-assets/yungang/20260914-full-v02/stop-02.mp3",
+      "kind": "stop",
+      "stopIndex": 1,
+      "durationSec": 153.648,
+      "sha256": "fc61c896daa4c3f8d4f98d731db54eca9f4680c2d356e7c82106bd07277746df",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "2.1 跨过洞口以后",
+          "startSec": 0,
+          "durationSec": 86.376,
+          "textSha256": "0c08d5344083a425b67e1284721b84a128c5c387738a5ccf10b088a7d3d10550",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "2.2",
+          "title": "2.2 石头表面也有历史",
+          "startSec": 86.376,
+          "durationSec": 67.272,
+          "textSha256": "3c0018cdbc93324d92432030420ec221a7d8aa80dc3e376e861e71f30c94a57d",
+          "audioSource": "regenerated"
+        }
+      ]
+    },
+    {
+      "file": "audio-assets/yungang/20260914-full-v02/stop-03.mp3",
+      "kind": "stop",
+      "stopIndex": 2,
+      "durationSec": 653.856,
+      "sha256": "1d4fdc4dd19b48fdcbfe0dbf7934e6342cfaf64d13d979bef0886a7ccb43d229",
+      "chapters": [
+        {
+          "id": "2.3",
+          "title": "2.3 先找到中间的塔柱",
+          "startSec": 0,
+          "durationSec": 70.704,
+          "textSha256": "6f8c3859f8ff108879ef990d69de61cf7817c584531b65bc46996fe28d5dad22",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "2.4",
+          "title": "2.4 一个孩子为什么被画得不同寻常",
+          "startSec": 70.704,
+          "durationSec": 77.712,
+          "textSha256": "798bcab01ee13459ddebb2e2711a606d72a3c05d86883568d5378c27c634efbd",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "2.5",
+          "title": "2.5 太子三次出城，看见了什么",
+          "startSec": 148.416,
+          "durationSec": 159.144,
+          "textSha256": "c134b2bce5dc34ce078c0ccf6b2ee445a0296f816b56fcd7d3bad923fff0e067",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "2.7",
+          "title": "2.7 父亲给不出的四个保证",
+          "startSec": 307.56,
+          "durationSec": 78.816,
+          "textSha256": "16e034cd6a36e91f45a3420908ae92604ecf2be6d7264c02a85b5b833f2d3ea4",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "2.8",
+          "title": "2.8 离开并不等于已经找到答案",
+          "startSec": 386.376,
+          "durationSec": 105.24,
+          "textSha256": "3ae2a626ddf05bd0b62e200c56b4063307c1a4e1880a18505ffc09614362e9fe",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "2.9",
+          "title": "2.9 为什么两尊佛坐在一起",
+          "startSec": 491.616,
+          "durationSec": 162.24,
+          "textSha256": "d13be53b5885346ae116400c94139fdfff4c76f495820fb9c87f404e211bf4b8",
+          "audioSource": "reused-20260910-full-v01"
+        }
+      ]
+    },
+    {
+      "file": "audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3",
+      "kind": "stop",
+      "stopIndex": 3,
+      "durationSec": 605.16,
+      "sha256": "593f741886b57b2635eb7819a0aaebc4caacd33a89c46ba86762bb7133ecca61",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "3.1 第9、10窟：石头里为什么还有屋檐",
+          "startSec": 0,
+          "durationSec": 136.224,
+          "textSha256": "520f900609a003681313f4c5f181d4f827d6d455ec4624b5cfebdf0eb549c92f",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "3.2",
+          "title": "3.2 第11窟：五十四个人留下的名字",
+          "startSec": 136.224,
+          "durationSec": 111.24,
+          "textSha256": "c45f6ef8d341616b1b050e96a44a60300cf39cc3404207e347e232f8530c4a87",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "3.3",
+          "title": "3.3 第12窟：先看手，再认乐器",
+          "startSec": 247.464,
+          "durationSec": 150.624,
+          "textSha256": "ffaa333ce758f4f4c01b7901e81c52757441e36fe4267af4fb74d0e1bf09c7b9",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "3.4",
+          "title": "3.4 彩色是后来才出现的吗",
+          "startSec": 398.088,
+          "durationSec": 78.48,
+          "textSha256": "3fd8175718805e593fbb91281ecee5e11928e8ae5c6c3c4a920c3d6f57e4aa9a",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "3.5",
+          "title": "3.5 第13窟：大像手臂下面的小人物",
+          "startSec": 476.568,
+          "durationSec": 128.592,
+          "textSha256": "7441f1e2a0dde1423422c6d3bf507605d9042c2483b91ddc72ac19c07ebcccb8",
+          "audioSource": "regenerated"
+        }
+      ]
+    },
+    {
+      "file": "audio-assets/yungang/20260914-full-v02/stop-05.mp3",
+      "kind": "stop",
+      "stopIndex": 4,
+      "durationSec": 669.338,
+      "sha256": "a63af984ab3cb0154272573d2bf5d86614ec8040194934ac0a385a0d4851f90f",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "4.1 它原来并不在露天",
+          "startSec": 0,
+          "durationSec": 86.784,
+          "textSha256": "cf45b5a7dfd5adba6b6ce44171317ac00e73435274b2f99a50484dde22d1f661",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "4.2",
+          "title": "4.2 昙曜是谁",
+          "startSec": 86.784,
+          "durationSec": 106.008,
+          "textSha256": "83be49d2b0e76e546d1d99651803b06fba5854375688dfc861db1e24fad3a2d7",
+          "audioSource": "reused-20260910-full-v01"
+        },
+        {
+          "id": "4.3",
+          "title": "4.3 朝廷改变了怎样的决定",
+          "startSec": 192.792,
+          "durationSec": 121.944,
+          "textSha256": "ad0855aae7f80fe939c910474292fb6b1c17d1cd4f4992cc96d947f62468cebd",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "4.4",
+          "title": "4.4 谁让寺院持续运转",
+          "startSec": 314.736,
+          "durationSec": 117.792,
+          "textSha256": "0513375575a3262085dc841ebfd0bef22605c3731913f20557c775f42d9ab4f8",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "4.5",
+          "title": "4.5 大佛是不是皇帝的肖像",
+          "startSec": 432.528,
+          "durationSec": 81.024,
+          "textSha256": "db8aa8c647a487855ec3206760a35068120dea4e677de3f0b90bffea9896c201",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "4.6",
+          "title": "4.6 不见的造像，怎样重新被认识",
+          "startSec": 513.552,
+          "durationSec": 98.952,
+          "textSha256": "439f9be2cc81e11222323e6c6d93854441f02c5af450feba12ca1eb04c06dfd0",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "4.7",
+          "title": "4.7 拍照前，再看一次",
+          "startSec": 612.504,
+          "durationSec": 56.832,
+          "textSha256": "a4dcb687dfe55439a24b81d148fa74d31e91a6d2144032e4ca0011cd8eac4add",
+          "audioSource": "regenerated"
+        }
+      ]
+    },
+    {
+      "file": "audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3",
+      "kind": "stop",
+      "stopIndex": 5,
+      "durationSec": 329.544,
+      "sha256": "ac4e38c6ec0a445575d7cad412bdd24d36872421b31deab56af36f8a4edb8770",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "5.1 展签、残件与复制展示：用云冈的实物核对",
+          "startSec": 0,
+          "durationSec": 132.864,
+          "textSha256": "b7e2008f1617c56ba7e26b69e31c0f46837ff5ba3a3b668a4743e30b9a1a4381",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "5.3",
+          "title": "5.3 水怎样进入一尊石佛",
+          "startSec": 132.864,
+          "durationSec": 95.688,
+          "textSha256": "8530b18873d4979038d17fd5c7cf4555c86b4b07d2f575ad0e2eb7ce36e4c8b0",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "5.4",
+          "title": "5.4 数字洞窟保住了什么",
+          "startSec": 228.552,
+          "durationSec": 60.312,
+          "textSha256": "1622669a7ed54f6f23c5e4fb6028ec01270ae404322ab0df3a8e22ebd2144b4f",
+          "audioSource": "regenerated"
+        },
+        {
+          "id": "5.5",
+          "title": "5.5 从这里离开",
+          "startSec": 288.864,
+          "durationSec": 40.68,
+          "textSha256": "da00a1659d896369b3e45f2c5950f6c538b1c06e6346cb1a71fbea1a53a88e04",
+          "audioSource": "reused-20260910-full-v01"
+        }
+      ]
+    }
+  ]
+}

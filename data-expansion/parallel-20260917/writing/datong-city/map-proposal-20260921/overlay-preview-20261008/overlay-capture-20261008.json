@@ -1,0 +1,521 @@
+{
+ "capturedAt": "2026-10-08T04:24:47.947Z",
+ "renderer": "map canvas: miniprogram/miniprogram/pages/route/index.js verbatim (renderGeoLayoutMap/renderMapCanvas), Chromium Canvas2D, system CJK fonts, real ctx.measureText. Overlay v05 (reference legs dashed per evidence split, direction chevrons, gap ticks with disc-avoidance pullback ladder, gap labels both gaps, 终 end marker, default-state 开场-label cover with road restore, opaque disc repaint to rOuter, screen-fixed compass/scale at zoom with collision-searched compass position, 4-row legend strip with street/reference split): 20261008 proposal layer, NOT page code.",
+ "evidenceLevel": "proposal preview: real page render + clearly separated proposal overlay in desktop Chromium; NOT current page behavior, NOT the WeChat IDE simulator (IDE not running; GUI forbidden) — simulator layer remains pending",
+ "states": [
+  {
+   "name": "proposal-v05-390-default",
+   "png": "proposal-v05-390-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 74,
+   "refLegs": [
+    {
+     "leg": 1,
+     "pts": 6
+    },
+    {
+     "leg": 2,
+     "pts": 6
+    }
+   ],
+   "arrows": 6,
+   "gapTicks": [
+    {
+     "gap": "gap2_jiulongbi_return",
+     "side": "b",
+     "x": 266.7108019050442,
+     "y": 25.353105036777457,
+     "pull": 4,
+     "trueX": 270.1923076923077,
+     "trueY": 24.653846153846153
+    }
+   ],
+   "gapLabels": 0,
+   "endMarker": {
+    "x": 254.6923076923077,
+    "y": 203.11538461538464,
+    "trueX": 226.6923076923077,
+    "trueY": 203.11538461538464,
+    "displaced": true
+   },
+   "discRepaint": [
+    {
+     "x": 157.1204414091471,
+     "y": 31.048743466791255,
+     "numeral": "起",
+     "sel": false,
+     "intro": true
+    },
+    {
+     "x": 154.0334047446991,
+     "y": 62.412794994747216,
+     "numeral": "1",
+     "sel": true,
+     "intro": false
+    },
+    {
+     "x": 95.92307692307695,
+     "y": 44.807692307692314,
+     "numeral": "2",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 119.92307692307696,
+     "y": 68.46153846153847,
+     "numeral": "3",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 291.53846153846155,
+     "y": 36.53846153846154,
+     "numeral": "4",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 220.3076923076923,
+     "y": 198.26923076923077,
+     "numeral": "5",
+     "sel": false,
+     "intro": false
+    }
+   ],
+   "simplification": {
+    "coveredLabel": "开场",
+    "rect": {
+     "x0": 144.1204414091471,
+     "y0": 87.04874346679125,
+     "x1": 170.1204414091471,
+     "y1": 103.04874346679125
+    },
+    "roadsRestored": 1
+   },
+   "screenFixed": null,
+   "legendMaxX1": 303.1,
+   "legendRowOverflow": false,
+   "skipped": [
+    {
+     "kind": "arrow",
+     "leg": 1,
+     "frac": 0.55
+    },
+    {
+     "kind": "arrow",
+     "leg": 2,
+     "frac": 0.55
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "b"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap2_jiulongbi_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapLabel",
+     "gap": "gap1_temple_return"
+    },
+    {
+     "kind": "gapLabel",
+     "gap": "gap2_jiulongbi_return"
+    }
+   ]
+  },
+  {
+   "name": "proposal-v05-375-default",
+   "png": "proposal-v05-375-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "legendH": 74,
+   "refLegs": [
+    {
+     "leg": 1,
+     "pts": 6
+    },
+    {
+     "leg": 2,
+     "pts": 6
+    }
+   ],
+   "arrows": 6,
+   "gapTicks": [
+    {
+     "gap": "gap2_jiulongbi_return",
+     "side": "b",
+     "x": 259.2108019050442,
+     "y": 25.353105036777457,
+     "pull": 4,
+     "trueX": 262.6923076923077,
+     "trueY": 24.653846153846153
+    }
+   ],
+   "gapLabels": 0,
+   "endMarker": {
+    "x": 247.1923076923077,
+    "y": 203.11538461538464,
+    "trueX": 219.1923076923077,
+    "trueY": 203.11538461538464,
+    "displaced": true
+   },
+   "discRepaint": [
+    {
+     "x": 149.6204414091471,
+     "y": 31.048743466791255,
+     "numeral": "起",
+     "sel": false,
+     "intro": true
+    },
+    {
+     "x": 146.5334047446991,
+     "y": 62.412794994747216,
+     "numeral": "1",
+     "sel": true,
+     "intro": false
+    },
+    {
+     "x": 88.42307692307693,
+     "y": 44.807692307692314,
+     "numeral": "2",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 112.42307692307696,
+     "y": 68.46153846153847,
+     "numeral": "3",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 284.03846153846155,
+     "y": 36.53846153846154,
+     "numeral": "4",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 212.8076923076923,
+     "y": 198.26923076923077,
+     "numeral": "5",
+     "sel": false,
+     "intro": false
+    }
+   ],
+   "simplification": {
+    "coveredLabel": "开场",
+    "rect": {
+     "x0": 136.6204414091471,
+     "y0": 87.04874346679125,
+     "x1": 162.6204414091471,
+     "y1": 103.04874346679125
+    },
+    "roadsRestored": 1
+   },
+   "screenFixed": null,
+   "legendMaxX1": 303.1,
+   "legendRowOverflow": false,
+   "skipped": [
+    {
+     "kind": "arrow",
+     "leg": 1,
+     "frac": 0.55
+    },
+    {
+     "kind": "arrow",
+     "leg": 2,
+     "frac": 0.55
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "b"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap2_jiulongbi_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapLabel",
+     "gap": "gap1_temple_return"
+    },
+    {
+     "kind": "gapLabel",
+     "gap": "gap2_jiulongbi_return"
+    }
+   ]
+  },
+  {
+   "name": "proposal-v05-390-zoom2-sel2",
+   "png": "proposal-v05-390-zoom2-sel2.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -45.87179487179492,
+    "oy": 18.6153846153846
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 74,
+   "refLegs": [
+    {
+     "leg": 1,
+     "pts": 6
+    },
+    {
+     "leg": 2,
+     "pts": 6
+    }
+   ],
+   "arrows": 8,
+   "gapTicks": [
+    {
+     "gap": "gap2_jiulongbi_return",
+     "side": "b",
+     "x": 268.1923076923077,
+     "y": 24.653846153846153,
+     "pull": 4,
+     "trueX": 270.1923076923077,
+     "trueY": 24.653846153846153
+    }
+   ],
+   "gapLabels": 1,
+   "endMarker": null,
+   "discRepaint": [
+    {
+     "x": 165.69230769230774,
+     "y": 47.15384615384615,
+     "numeral": "起",
+     "sel": false,
+     "intro": true
+    },
+    {
+     "x": 145.46153846153848,
+     "y": 46.307692307692314,
+     "numeral": "1",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 95.92307692307695,
+     "y": 44.807692307692314,
+     "numeral": "2",
+     "sel": true,
+     "intro": false
+    },
+    {
+     "x": 119.92307692307696,
+     "y": 68.46153846153848,
+     "numeral": "3",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 291.53846153846155,
+     "y": 36.53846153846154,
+     "numeral": "4",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 220.3076923076923,
+     "y": 198.26923076923077,
+     "numeral": "5",
+     "sel": false,
+     "intro": false
+    }
+   ],
+   "simplification": null,
+   "screenFixed": {
+    "compass": {
+     "x": 280,
+     "y": 30,
+     "displaced": true,
+     "forced": false
+    },
+    "scaleBarMeters": 100,
+    "scaleBarPx": 48.1
+   },
+   "legendMaxX1": 303.1,
+   "legendRowOverflow": false,
+   "skipped": [
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "b"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap2_jiulongbi_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapLabel",
+     "gap": "gap2_jiulongbi_return"
+    }
+   ]
+  },
+  {
+   "name": "proposal-v05-375-zoom2-sel2",
+   "png": "proposal-v05-375-zoom2-sel2.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -38.37179487179492,
+    "oy": 18.6153846153846
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "legendH": 74,
+   "refLegs": [
+    {
+     "leg": 1,
+     "pts": 6
+    },
+    {
+     "leg": 2,
+     "pts": 6
+    }
+   ],
+   "arrows": 8,
+   "gapTicks": [
+    {
+     "gap": "gap2_jiulongbi_return",
+     "side": "b",
+     "x": 260.6923076923077,
+     "y": 24.653846153846153,
+     "pull": 4,
+     "trueX": 262.6923076923077,
+     "trueY": 24.653846153846153
+    }
+   ],
+   "gapLabels": 1,
+   "endMarker": null,
+   "discRepaint": [
+    {
+     "x": 158.19230769230774,
+     "y": 47.15384615384615,
+     "numeral": "起",
+     "sel": false,
+     "intro": true
+    },
+    {
+     "x": 137.96153846153848,
+     "y": 46.307692307692314,
+     "numeral": "1",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 88.42307692307693,
+     "y": 44.807692307692314,
+     "numeral": "2",
+     "sel": true,
+     "intro": false
+    },
+    {
+     "x": 112.42307692307696,
+     "y": 68.46153846153848,
+     "numeral": "3",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 284.03846153846155,
+     "y": 36.53846153846154,
+     "numeral": "4",
+     "sel": false,
+     "intro": false
+    },
+    {
+     "x": 212.8076923076923,
+     "y": 198.26923076923077,
+     "numeral": "5",
+     "sel": false,
+     "intro": false
+    }
+   ],
+   "simplification": null,
+   "screenFixed": {
+    "compass": {
+     "x": 265,
+     "y": 30,
+     "displaced": true,
+     "forced": false
+    },
+    "scaleBarMeters": 100,
+    "scaleBarPx": 48.1
+   },
+   "legendMaxX1": 303.1,
+   "legendRowOverflow": false,
+   "skipped": [
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap1_temple_return",
+     "side": "b"
+    },
+    {
+     "kind": "gapTick",
+     "gap": "gap2_jiulongbi_return",
+     "side": "a"
+    },
+    {
+     "kind": "gapLabel",
+     "gap": "gap2_jiulongbi_return"
+    }
+   ]
+  }
+ ],
+ "crops": [
+  "_crop-v05-disc1-390-default.png",
+  "_crop-v05-disc3-390-default.png",
+  "_crop-v05-disc4-390-default.png",
+  "_crop-v05-cluster-390-default.png",
+  "_crop-v05-legend-390-default.png",
+  "_crop-v05-end-default.png",
+  "_crop-v05-tick0.png",
+  "_crop-v05-disc1-375-default.png",
+  "_crop-v05-disc3-375-default.png",
+  "_crop-v05-disc4-375-default.png",
+  "_crop-v05-cluster-375-default.png",
+  "_crop-v05-legend-375-default.png",
+  "_crop-v05-temple-legs-390-zoom.png",
+  "_crop-v05-legend-390-zoom.png",
+  "_crop-v05-compass-390-zoom.png",
+  "_crop-v05-compass-375-zoom.png"
+ ]
+}

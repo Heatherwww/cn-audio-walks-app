@@ -1,0 +1,27 @@
+{
+ "state": {
+  "file": "page-harness.html",
+  "name": "page-375-schematic-current",
+  "query": "w=375&stop=2&v=current",
+  "cssW": 375,
+  "cssH": 250,
+  "note": "L3页面原代码+现行数据：375 选中第3站"
+ },
+ "qa": {
+  "cssW": 375,
+  "cssH": 250,
+  "dpr": 3,
+  "stopIndex": 2,
+  "variant": "current",
+  "stopTitles": [
+   "永泰门瓮城",
+   "城墙顶步道南段",
+   "东南角楼",
+   "雁塔（文峰塔）",
+   "和阳门下城"
+  ],
+  "mapSchematic": true,
+  "mapGeoFit": false,
+  "geoActive": false
+ }
+}

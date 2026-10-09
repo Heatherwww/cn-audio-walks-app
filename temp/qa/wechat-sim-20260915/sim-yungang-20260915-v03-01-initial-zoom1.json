@@ -1,0 +1,73 @@
+{
+ "stopIndex": 0,
+ "introSelected": false,
+ "playing": false,
+ "playingMode": "stop",
+ "progressSec": 0,
+ "progressLabel": "0:00",
+ "durationSec": 0,
+ "durationLabel": "",
+ "activeChapterSec": null,
+ "title": "入口山崖",
+ "nowBarDuration": "5:20",
+ "expectedSrc": "audio-assets/yungang/20260914-full-v02/stop-01.mp3",
+ "expectedDurationSec": 320.4,
+ "narrationSrc": "",
+ "currentPath": null,
+ "sourceReady": false,
+ "mapView": {
+  "scale": 1,
+  "ox": 0,
+  "oy": 0
+ },
+ "mapZoomed": false,
+ "mapGeoFit": true,
+ "canvasCss": {
+  "w": 390.3999938964844,
+  "h": 230
+ },
+ "chapterSeconds": [
+  0,
+  87,
+  165.888
+ ],
+ "stopPoints": [
+  {
+   "x": 269.4,
+   "y": 114.64
+  },
+  {
+   "x": 164.26,
+   "y": 80.09
+  },
+  {
+   "x": 183.67,
+   "y": 102.98
+  },
+  {
+   "x": 194.75,
+   "y": 74.91
+  },
+  {
+   "x": 115.18,
+   "y": 86.02
+  },
+  {
+   "x": 61.79,
+   "y": 136.44
+  }
+ ],
+ "scrollTop": 0,
+ "dom": {
+  "dockTitle": "入口山崖",
+  "nowKicker": "第 1 站 / 6 · 本点语音 5:20",
+  "nowTitle": "入口山崖",
+  "dockPlayLabel": "播放",
+  "progressTexts": [
+   "0:00",
+   ""
+  ]
+ },
+ "note": "真实初始态：reLaunch 后未经任何选择/播放；已做滚动往返合成器重同步并回顶；无 mapView 改写（新鲜页面即 zoom1）",
+ "when": "2026-09-15T07:24:50.298Z"
+}

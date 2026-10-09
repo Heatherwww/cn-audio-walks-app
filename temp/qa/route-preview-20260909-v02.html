@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #faf9f6; color: #1d2420; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; line-height: 1.65; }
+.route-hero { padding: 8px 20px 0; }
+.eyebrow { color: #6b726d; font-size: 11px; font-weight: 600; letter-spacing: 0.5px; }
+.route-title { font-family: "Songti SC", "SimSun", serif; font-size: 21px; font-weight: 600; margin: 3px 0; }
+.route-path { color: #5f6760; font-size: 12px; }
+.map-hint { color: #8a918c; font-size: 11px; padding: 7px 20px 6px; }
+.route-map { width: 100%; display: block; }
+.now-bar { margin: 9px 20px 0; padding: 9px 0 8px; border-top: 1px solid rgba(24,32,29,0.12); }
+.now-kicker { color: #6b726d; font-size: 11px; }
+.now-title { font-family: "Songti SC", "SimSun", serif; font-size: 19px; font-weight: 600; margin-top: 2px; }
+.now-cue { color: #3f4743; font-size: 14px; margin-top: 3px; }
+.sheet { margin: 4px 20px 0; padding-bottom: 150px; display: grid; gap: 11px; }
+.notice { color: #6b726d; font-size: 13px; padding: 8px 0; }
+.notice-error { color: #a83d31; }
+.fact { background: rgba(24,32,29,0.045); border-left: 1.5px solid rgba(24,32,29,0.25); padding: 6px 9px; }
+.fact-label { color: #6b726d; font-size: 11px; }
+.fact-value { font-weight: 600; font-size: 14px; }
+.next-step { padding: 8px 9px; font-size: 14px; line-height: 1.6; color: #27332e; background: rgba(24,32,29,0.045); border-left: 1.5px solid #a83d31; }
+.btn-ghost { display: flex; align-items: center; justify-content: center; min-height: 38px; border-radius: 4px; border: 1px solid rgba(24,32,29,0.22); color: #27332e; font-weight: 600; font-size: 14px; }
+.sheet-toggle { min-height: 38px; font-size: 13px; }
+.transcript-line { padding: 6px 0; font-size: 15px; line-height: 1.8; color: #3f4743; }
+.transcript-mark { color: #27332e; font-weight: 600; }
+.sources { border-top: 1px solid rgba(24,32,29,0.12); margin-top: 8px; padding-top: 7px; }
+.sources-label { color: #6b726d; font-size: 11px; font-weight: 600; }
+.sources-item { color: #8a918c; font-size: 11px; line-height: 1.6; margin-top: 3px; overflow-wrap: anywhere; }
+.player-dock { position: fixed; left: 0; right: 0; bottom: 0; background: #faf9f6; border-top: 1px solid rgba(24,32,29,0.14); padding: 6px 20px 8px; }
+.dock-main { display: flex; align-items: center; gap: 11px; }
+.dock-play { flex: none; min-width: 64px; height: 38px; border-radius: 4px; background: #a83d31; color: #fff; font-size: 14px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+.dock-info { flex: 1; min-width: 0; }
+.dock-title { font-size: 12px; font-weight: 600; color: #27332e; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.seek-track { height: 4px; background: rgba(24,32,29,0.12); border-radius: 2px; margin: 8px 0 2px; position: relative; }
+.seek-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 12%; background: #a83d31; border-radius: 2px; }
+.seek-dot { position: absolute; left: 12%; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; background: #a83d31; border-radius: 50%; }
+.progress-row { display: flex; justify-content: space-between; color: #6b726d; font-size: 10px; }
+.dock-settings { flex: none; padding: 6px 3px; color: #5f6760; font-size: 12px; }
+.dock-settings-open { color: #a83d31; }
+.dock-panel { border-bottom: 1px solid rgba(24,32,29,0.1); padding: 3px 0 8px; margin-bottom: 6px; display: grid; gap: 7px; }
+.panel-row { display: flex; align-items: center; gap: 10px; }
+.panel-label { flex: none; width: 48px; color: #6b726d; font-size: 12px; }
+.panel-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { padding: 4px 12px; border-radius: 4px; border: 1px solid rgba(24,32,29,0.22); color: #27332e; font-size: 12px; }
+.chip-active { background: #a83d31; border-color: #a83d31; color: #fff; }
+.dock-error { color: #a83d31; font-size: 12px; padding: 2px 0 5px; }
+</style></head><body>
+<div class="route-hero">
+  <div class="eyebrow">北魏石窟与佛像表情</div>
+  <div class="route-title">云冈石窟半日线</div>
+  <div class="route-path">景区入口 → 博物馆出口 · 约 2.4 公里 · 5 个听点 · 语音约 5 分钟</div>
+</div>
+<div class="map-hint">路线示意 · 以现场标识为准（暂无定位）。点编号听这一站，点「起」听路线开场。</div>
+<canvas id="routeMap" class="route-map"></canvas>
+<div class="now-bar">
+  <div class="now-kicker">第 2 站 / 5 · 本点语音 0:54</div>
+  <div class="now-title">第 5-6 窟</div>
+  <div class="now-cue">比较大佛与中心塔柱</div>
+</div>
+<div class="sheet">
+  <div id="errBlock" style="display:none">
+    <div class="notice notice-error">内容服务返回 500</div>
+    <div class="btn-ghost">重新加载内容</div>
+  </div>
+  <div id="normalBlock">
+    <div class="fact"><div class="fact-label">现在站位</div><div class="fact-value">在窟前广场中央，留出回望距离</div></div>
+    <div class="next-step">下一步：按现场指示前往第9至13窟，在开放洞窟的入口处停下。</div>
+    <div class="btn-ghost next-btn">到达下一站：第 9-13 窟</div>
+    <div class="btn-ghost sheet-toggle" id="toggleLabel">收起文字稿</div>
+    <div id="transcript">
+      <div class="transcript-line"><span class="transcript-mark">0:00 讲解。</span>在窟前看一看木构窟檐与石壁的关系。楼阁罩在洞口前，里面才是凿进山体的石窟。进入开放的洞窟后，先让眼睛适应光线。</div><div class="transcript-line"><span class="transcript-mark">0:13 讲解。</span>第5窟的主佛高约17米。可以从身体和衣纹的线条往上看，体会这尊大像占据了多少空间。第6窟的重点则是中心塔柱，以及塔柱和壁面上的佛传故事。佛传讲的是释迦牟尼的生平，这些情节被分成一幅幅画面，刻在石头上。</div><div class="transcript-line"><span class="transcript-mark">0:37 讲解。</span>在第6窟不用急着把所有图像都看完。选一幅看得清的画面，看看人物怎样站立、朝向哪里，再找相邻的一幅。看大像时注意尺度，看故事时把目光放慢，两窟会留下不同的印象。</div><div class="transcript-line"><span class="transcript-mark">0:56 下一步。</span>按现场指示前往第9至13窟，在开放洞窟的入口处停下。</div>
+      <div class="sources"><div class="sources-label">资料来源（供核对，文本展示不跳转）</div><div class="sources-item">五至六世纪、皇室支持、遗产保护与日常监测 · https://whc.unesco.org/en/list/1039</div><div class="sources-item">第5窟约17米、第6窟中心塔柱与佛传故事 · https://www.pingcheng.gov.cn/pcqrmzfz/pingcheng1/202210/0a080041104d4d5a8d6116799cba55ee.shtml</div><div class="sources-item">五华洞与清代彩绘、第20窟约13.7米、数字化和复制展示 · https://m.ccdi.gov.cn/content/40/5c/60777.html</div><div class="sources-item">早期昙曜五窟与露天大佛；平城为北魏都城 · https://whc.unesco.org/uploads/nominations/1039.pdf</div></div>
+    </div>
+  </div>
+</div>
+<div class="player-dock">
+  <div class="dock-panel" id="panel" style="display:none">
+    <div class="panel-row"><span class="panel-label">倍速</span><span class="panel-chips"><span class="chip">0.75x</span><span class="chip chip-active">1x</span><span class="chip">1.25x</span><span class="chip">1.5x</span></span></div>
+    <div class="panel-row"><span class="panel-label">背景音</span><span class="panel-chips"><span class="chip chip-active">开</span></span></div>
+    <div class="panel-row"><span class="panel-label">整线</span><span class="panel-chips"><span class="chip">开始整线</span></span></div>
+  </div>
+  <div class="dock-error" id="dockErr" style="display:none">音频加载失败，请点击播放重试</div>
+  <div class="dock-main">
+    <div class="dock-play">播放</div>
+    <div class="dock-info">
+      <div class="dock-title">第 5-6 窟</div>
+      <div class="seek-track"><div class="seek-fill"></div><div class="seek-dot"></div></div>
+      <div class="progress-row"><span>0:06</span><span>0:54</span></div>
+    </div>
+    <div class="dock-settings" id="settings">设置</div>
+  </div>
+</div>
+<pre id="debug" style="color:#a83d31;font-size:12px;padding:4px 20px"></pre><script>try{
+const STORE_DATA = {"routes":[{"cityId":"datong","cityName":"大同","id":"yungang","title":"云冈石窟半日线","theme":"北魏石窟与佛像表情","terrain":"hill","duration":"60 分钟","distance":"约 2.4 公里","bestTime":"上午光线","start":"景区入口","end":"博物馆出口","mapNote":"沿石窟群由东向西走，重点停在第 5-6 窟、第 9-13 窟和第 20 窟。","audioMinutes":60,"audio":{"stops":{"0":{"src":"audio-assets/yungang/stop-01.mp3","durationSeconds":56,"label":"大同 · 云冈石窟半日线 · 第 1 站 · 入口广场","voice":"zh-CN-YunxiNeural"},"1":{"src":"audio-assets/yungang/stop-02.mp3","durationSeconds":54,"label":"大同 · 云冈石窟半日线 · 第 2 站 · 第 5-6 窟","voice":"zh-CN-YunxiNeural"},"2":{"src":"audio-assets/yungang/stop-03-009-013-caves.mp3","durationSeconds":52,"label":"大同 · 云冈石窟半日线 · 第 3 站 · 第 9-13 窟","voice":"zh-CN-YunxiNeural"},"3":{"src":"audio-assets/yungang/stop-04.mp3","durationSeconds":52,"label":"大同 · 云冈石窟半日线 · 第 4 站 · 第 20 窟","voice":"zh-CN-YunxiNeural"},"4":{"src":"audio-assets/yungang/stop-05.mp3","durationSeconds":48,"label":"大同 · 云冈石窟半日线 · 第 5 站 · 云冈博物馆","voice":"zh-CN-YunxiNeural"}},"intro":{"src":"audio-assets/yungang/intro.mp3","durationSeconds":56,"label":"大同 · 云冈石窟半日线 · 路线开场","voice":"zh-CN-YunxiNeural"}},"stops":[{"title":"入口广场","cue":"沿崖面找洞窟的开口","location":"站在主步道起点，面向石窟山崖","duration":"0:56","xy":[108,520],"next":"按现场指示前往第5、6窟，在窟前允许停留的位置停下。"},{"title":"第 5-6 窟","cue":"比较大佛与中心塔柱","location":"在窟前广场中央，留出回望距离","duration":"0:54","xy":[230,430],"next":"按现场指示前往第9至13窟，在开放洞窟的入口处停下。"},{"title":"第 9-13 窟","cue":"留意色彩和伎乐图像","location":"站在窟门外，先看立面再进窟","duration":"0:52","xy":[390,330],"next":"沿现场参观路线前往第20窟，在露天大佛前的参观区停下。"},{"title":"第 20 窟","cue":"看大佛与崖面的关系","location":"站在大佛正前方，保持几米距离","duration":"0:52","xy":[580,320],"next":"按现场指示前往云冈博物馆；如当天未开放，可在这里结束导览。"},{"title":"云冈博物馆","cue":"对照展品与刚才看到的石窟","location":"进入展厅后先看时代序列","duration":"0:48","xy":[760,440],"next":"导览到这里结束。请按现场出口标识离开。"}]}],"cities":[{"id":"datong","ambientTrack":1}]};
+const DETAIL = {"routeId":"yungang","sourceNote":"UNESCO World Heritage Centre（1039号名录及申报文件）、大同市平城区政府、中央纪委国家监委网站云冈资料、山西省文物局","sources":[{"url":"https://whc.unesco.org/en/list/1039","supports":"五至六世纪、皇室支持、遗产保护与日常监测"},{"url":"https://www.pingcheng.gov.cn/pcqrmzfz/pingcheng1/202210/0a080041104d4d5a8d6116799cba55ee.shtml","supports":"第5窟约17米、第6窟中心塔柱与佛传故事"},{"url":"https://m.ccdi.gov.cn/content/40/5c/60777.html","supports":"五华洞与清代彩绘、第20窟约13.7米、数字化和复制展示"},{"url":"https://whc.unesco.org/uploads/nominations/1039.pdf","supports":"早期昙曜五窟与露天大佛；平城为北魏都城"}],"layout":{"stopsXy":null,"features":{"water":[[[452,335],[448,338],[445,343],[443,349],[443,360],[439,379],[436,383],[430,388],[424,389],[410,386],[405,387],[400,385]],[[300,328],[314,331],[336,340],[342,345],[350,351],[376,351],[388,357],[397,364],[398,376],[400,385]],[[400,385],[395,390],[392,396],[395,407],[393,412],[394,436],[396,442],[401,449],[408,452],[416,453],[432,460],[438,459],[482,459],[509,456],[519,459],[561,455],[568,457]],[[466,462],[439,460],[441,454],[450,454],[506,450],[506,461],[466,462]],[[564,463],[567,453],[565,452],[506,450],[506,461],[518,465],[549,463],[558,461],[564,463]],[[488,435],[488,444],[497,447],[505,445],[517,447],[520,445],[521,434],[519,432],[517,431],[507,431],[495,433],[489,432],[488,435]],[[494,438],[495,442],[510,443],[512,440],[510,436],[495,435],[494,438]]],"roads":[[[459,419],[459,425]],[[522,440],[521,440]],[[417,390],[413,397],[411,396]],[[300,291],[333,307]],[[554,482],[560,464]],[[419,385],[417,390]],[[422,386],[427,376],[428,365],[441,332],[442,325],[442,304],[441,302],[428,293],[424,286]],[[511,440],[493,438]],[[473,432],[471,428]],[[423,421],[425,419]],[[464,426],[465,419]],[[521,440],[511,440]],[[471,436],[468,435],[466,432],[467,427]],[[477,429],[473,432],[471,436],[472,445]],[[466,432],[464,433],[448,432],[448,419]],[[412,441],[413,435],[412,428],[413,424],[423,421],[430,428]],[[492,425],[467,419],[434,419]],[[493,438],[491,432]],[[525,430],[526,435],[528,438],[532,438],[534,436],[540,434],[540,431]],[[414,286],[393,305],[383,308],[333,307]],[[348,379],[341,369],[338,367],[334,368],[335,374],[333,379],[328,398],[331,413],[331,423],[335,431],[333,435],[331,437],[313,446],[303,457],[300,463]],[[335,309],[361,320],[417,351],[420,355],[424,365],[423,372],[419,385]],[[335,309],[338,308],[383,309],[393,306],[415,286]],[[534,286],[541,286]],[[485,447],[485,445],[486,438],[484,434],[485,430]],[[444,437],[440,436],[438,433],[435,433]],[[448,432],[445,434],[444,437],[444,442]],[[544,438],[544,434],[548,435],[548,429]],[[405,413],[411,418],[414,424]],[[469,411],[466,413],[465,419]],[[457,487],[457,493]],[[454,489],[453,488],[454,488],[458,486],[459,496],[462,497],[468,495],[468,499]],[[509,484],[505,478],[502,478],[501,484]],[[455,496],[457,496]],[[447,485],[459,484],[463,491],[469,493]],[[534,485],[533,488],[541,488],[542,487]],[[454,494],[454,489],[458,486]],[[455,496],[456,493]],[[460,499],[455,501],[453,499],[455,496],[454,494],[459,492]],[[502,481],[508,483]],[[468,495],[466,498],[460,499],[458,498],[457,493]],[[458,498],[458,500]],[[522,445],[523,446],[542,448],[544,448],[544,446],[548,446]],[[419,423],[419,425]],[[424,422],[421,426]],[[436,422],[426,424],[424,425],[424,427],[422,428]],[[412,429],[422,429]],[[416,429],[417,426],[419,425],[421,426],[422,429]],[[448,448],[445,446]],[[467,444],[468,445]],[[467,444],[467,443]],[[541,554],[568,533]],[[568,502],[551,492],[554,482]],[[491,432],[492,425]],[[403,343],[394,360]],[[394,360],[392,363]],[[392,363],[390,366],[376,368],[364,376],[352,379]],[[352,379],[348,379]],[[476,506],[488,506]],[[483,506],[483,490]],[[483,495],[490,495]],[[489,493],[488,509]],[[488,509],[492,508],[502,498],[505,497],[509,500]],[[497,503],[498,489]],[[509,500],[510,484]],[[470,491],[470,485]],[[469,489],[473,487]],[[469,489],[474,490]],[[472,490],[472,486]],[[458,500],[459,502],[468,500],[468,499]],[[468,484],[471,488]],[[465,482],[465,479],[468,481],[475,479]],[[469,477],[472,483]],[[438,446],[445,446]],[[445,446],[445,453]],[[445,442],[447,439],[448,432]],[[444,437],[448,439],[451,439],[456,432]],[[452,438],[458,439]],[[453,438],[457,445]],[[542,448],[542,446],[544,446]],[[416,441],[416,448]],[[422,441],[422,450]],[[472,433],[480,439]],[[480,439],[472,443]],[[478,440],[477,446]],[[480,439],[485,434]],[[480,439],[485,444]],[[480,439],[486,438]],[[486,525],[492,525],[494,526],[498,527],[500,522],[504,520]],[[491,528],[494,526]],[[333,307],[335,309]],[[524,440],[525,440],[525,441],[524,441],[524,440]],[[524,440],[522,440]],[[554,444],[551,440],[550,433],[552,432]],[[556,447],[554,444]],[[559,448],[556,447]],[[552,432],[551,430],[549,430]],[[549,430],[548,431]],[[548,446],[549,449]],[[549,449],[550,450]],[[550,450],[562,451]],[[526,440],[539,441]],[[539,441],[544,442],[544,439]],[[544,438],[544,439]],[[425,419],[416,418],[411,417],[411,418]],[[433,419],[434,419]],[[432,419],[431,419]],[[430,419],[434,419]],[[431,419],[425,419]]],"rail":[[[553,483],[546,478],[544,473],[542,465]],[[542,465],[543,460],[546,452],[552,447],[560,444]],[[552,486],[532,481],[497,469],[443,468],[397,459],[385,455],[379,451],[374,446],[366,435],[362,423],[360,403],[357,390],[345,371],[335,360],[300,341]],[[568,489],[554,486]],[[554,486],[552,486]],[[568,489],[554,484]],[[554,484],[553,483]]],"green":[[[420,462],[432,461],[467,463],[507,463],[517,465],[541,465],[542,473],[549,483],[549,484],[527,478],[500,468],[446,467],[431,465],[420,462]],[[493,470],[503,472],[518,479],[542,486],[543,492],[530,502],[522,504],[519,521],[515,529],[500,543],[479,551],[479,527],[474,512],[468,511],[463,503],[458,503],[452,509],[447,508],[438,501],[440,494],[446,486],[443,481],[445,471],[477,470],[493,470]]]}},"intro":[{"minute":0,"label":"路线概览","text":"这条导览有五站：入口广场、第5至6窟、第9至13窟、第20窟，最后到云冈博物馆。先在入口看山体和洞窟的排列，再走近几处不同的造像。","isPause":false},{"minute":0.27749999999999997,"label":"听前提示","text":"地图上的编号用来找到讲解，不代表实时位置。各窟的开放安排以现场为准；遇到暂未开放的洞窟，可以跳过这一站。走到合适的参观位置，再点播放。","isPause":false}],"stops":[{"script":"面向石窟山崖，沿着崖面看一遍。留意洞窟的开口：有的被木构窟檐遮护，有的直接露在崖面上。接下来要走进的石窟，就分布在这道山崖里。云冈主要开凿于公元五至六世纪。当时的大同叫平城，曾是北魏都城，石窟营造得到了皇室的支持。洞窟里的大像、壁面上的小龛，以及不同的雕刻方式，都留下了那个时代的痕迹。先记住山崖和洞窟的关系。到了下一站，再看工匠怎样把一座山体内部变成容纳大佛和故事的空间。","notes":[],"anchor":"","image":"images/stops/yungang/0.webp","imageCredit":"61292-Yungang-Grottoes_(28498548881).jpg","segments":[{"minute":0,"label":"讲解","text":"面向石窟山崖，沿着崖面看一遍。留意洞窟的开口：有的被木构窟檐遮护，有的直接露在崖面上。接下来要走进的石窟，就分布在这道山崖里。","isPause":false},{"minute":0.25333333333333335,"label":"讲解","text":"云冈主要开凿于公元五至六世纪。当时的大同叫平城，曾是北魏都城，石窟营造得到了皇室的支持。洞窟里的大像、壁面上的小龛，以及不同的雕刻方式，都留下了那个时代的痕迹。","isPause":false},{"minute":0.5733333333333334,"label":"讲解","text":"先记住山崖和洞窟的关系。到了下一站，再看工匠怎样把一座山体内部变成容纳大佛和故事的空间。","isPause":false},{"minute":0.7641666666666667,"label":"下一步","text":"按现场指示前往第5、6窟，在窟前允许停留的位置停下。","isPause":false}]},{"script":"在窟前看一看木构窟檐与石壁的关系。楼阁罩在洞口前，里面才是凿进山体的石窟。进入开放的洞窟后，先让眼睛适应光线。第5窟的主佛高约17米。可以从身体和衣纹的线条往上看，体会这尊大像占据了多少空间。第6窟的重点则是中心塔柱，以及塔柱和壁面上的佛传故事。佛传讲的是释迦牟尼的生平，这些情节被分成一幅幅画面，刻在石头上。在第6窟不用急着把所有图像都看完。选一幅看得清的画面，看看人物怎样站立、朝向哪里，再找相邻的一幅。看大像时注意尺度，看故事时把目光放慢，两窟会留下不同的印象。","notes":[],"anchor":"","image":"images/stops/yungang/1.webp","imageCredit":"Datong Yungang Shiku 2013.08.29 14-47-44.jpg","segments":[{"minute":0,"label":"讲解","text":"在窟前看一看木构窟檐与石壁的关系。楼阁罩在洞口前，里面才是凿进山体的石窟。进入开放的洞窟后，先让眼睛适应光线。","isPause":false},{"minute":0.22833333333333333,"label":"讲解","text":"第5窟的主佛高约17米。可以从身体和衣纹的线条往上看，体会这尊大像占据了多少空间。第6窟的重点则是中心塔柱，以及塔柱和壁面上的佛传故事。佛传讲的是释迦牟尼的生平，这些情节被分成一幅幅画面，刻在石头上。","isPause":false},{"minute":0.6316666666666667,"label":"讲解","text":"在第6窟不用急着把所有图像都看完。选一幅看得清的画面，看看人物怎样站立、朝向哪里，再找相邻的一幅。看大像时注意尺度，看故事时把目光放慢，两窟会留下不同的印象。","isPause":false},{"minute":0.9475,"label":"下一步","text":"按现场指示前往第9至13窟，在开放洞窟的入口处停下。","isPause":false}]},{"script":"第9至13窟常被称作五华洞，这个名字与清代重新施加的彩绘有关。看颜色时要记住，眼前的石雕与彩绘不一定来自同一个年代。先看造像的形，再留意色彩怎样覆盖在线条上。如果第12窟开放，可以留意前室北壁上部的伎乐图像。伎乐是演奏音乐的人物。挑一位看得清的，看看他手里拿着什么、手臂是什么姿势，再与旁边的人物比较。即使认不出乐器名称，也能从这些动作看出不同的演奏方式。这组洞窟的细节很多，不必逐个辨认。找一处让你愿意停下来的雕刻，多看一会儿，再继续走。","notes":[],"anchor":"","image":"images/stops/yungang/2.webp","imageCredit":"61292-Yungang-Grottoes_(28498548881).jpg","segments":[{"minute":0,"label":"讲解","text":"第9至13窟常被称作五华洞，这个名字与清代重新施加的彩绘有关。看颜色时要记住，眼前的石雕与彩绘不一定来自同一个年代。先看造像的形，再留意色彩怎样覆盖在线条上。","isPause":false},{"minute":0.32416666666666666,"label":"讲解","text":"如果第12窟开放，可以留意前室北壁上部的伎乐图像。伎乐是演奏音乐的人物。挑一位看得清的，看看他手里拿着什么、手臂是什么姿势，再与旁边的人物比较。即使认不出乐器名称，也能从这些动作看出不同的演奏方式。","isPause":false},{"minute":0.7191666666666667,"label":"讲解","text":"这组洞窟的细节很多，不必逐个辨认。找一处让你愿意停下来的雕刻，多看一会儿，再继续走。","isPause":false},{"minute":0.8933333333333334,"label":"下一步","text":"沿现场参观路线前往第20窟，在露天大佛前的参观区停下。","isPause":false}]},{"script":"在参观区找一个能看清大佛全貌的位置。第20窟的主佛高约13.7米，属于云冈早期开凿的昙曜五窟。它原本也在洞窟里，前壁坍塌后，才形成今天的露天面貌。先看双肩和身体的轮廓，再看头部与身后崖壁的关系。与刚才进入洞窟观看的体验相比，在这里能更直接地把佛像和山体放在一起看。然后把视线移到面部，留意眉眼、鼻梁和嘴角的线条。远处看体量，近处能看清哪些细节，取决于现场允许的参观位置；在能站稳、不挡住他人的地方慢慢看就好。","notes":[],"anchor":"","image":"images/stops/yungang/3.webp","imageCredit":"云冈石窟第20窟正面.jpg","segments":[{"minute":0,"label":"讲解","text":"在参观区找一个能看清大佛全貌的位置。第20窟的主佛高约13.7米，属于云冈早期开凿的昙曜五窟。它原本也在洞窟里，前壁坍塌后，才形成今天的露天面貌。","isPause":false},{"minute":0.29500000000000004,"label":"讲解","text":"先看双肩和身体的轮廓，再看头部与身后崖壁的关系。与刚才进入洞窟观看的体验相比，在这里能更直接地把佛像和山体放在一起看。","isPause":false},{"minute":0.5441666666666667,"label":"讲解","text":"然后把视线移到面部，留意眉眼、鼻梁和嘴角的线条。远处看体量，近处能看清哪些细节，取决于现场允许的参观位置；在能站稳、不挡住他人的地方慢慢看就好。","isPause":false},{"minute":0.8308333333333333,"label":"下一步","text":"按现场指示前往云冈博物馆；如当天未开放，可在这里结束导览。","isPause":false}]},{"script":"进入展厅后，先看展览说明，再挑与你刚才参观的洞窟有关的内容。留意展签上的年代、出土位置，以及原件或复制件的说明，这些信息能帮你把展品与崖面上的石窟联系起来。如果看到测绘、旧照片或数字化展示，可以对照刚才在现场没看清的部位。复制和数字记录能让一些细节更容易观察，但它们与仍在山体上的原作有不同的用途。云冈的保护工作一直在进行，包括监测渗水、风化等问题，以及日常维护。看完造像，再看看这些记录，也能了解石窟是怎样被保存下来的。","notes":[],"anchor":"","image":"images/stops/yungang/4.webp","imageCredit":"61292-Yungang-Grottoes_(28498548881).jpg","segments":[{"minute":0,"label":"讲解","text":"进入展厅后，先看展览说明，再挑与你刚才参观的洞窟有关的内容。留意展签上的年代、出土位置，以及原件或复制件的说明，这些信息能帮你把展品与崖面上的石窟联系起来。","isPause":false},{"minute":0.31583333333333335,"label":"讲解","text":"如果看到测绘、旧照片或数字化展示，可以对照刚才在现场没看清的部位。复制和数字记录能让一些细节更容易观察，但它们与仍在山体上的原作有不同的用途。","isPause":false},{"minute":0.6108333333333333,"label":"讲解","text":"云冈的保护工作一直在进行，包括监测渗水、风化等问题，以及日常维护。看完造像，再看看这些记录，也能了解石窟是怎样被保存下来的。","isPause":false},{"minute":0.86,"label":"下一步","text":"导览到这里结束。请按现场出口标识离开。","isPause":false}]}]};
+const canvas = document.getElementById("routeMap");
+const audioStub = { src: "", currentTime: 0, stop() {}, pause() {}, play() {}, destroy() {}, seek() {}, onTimeUpdate() {}, onEnded() {}, onError() {}, onCanplay() {}, playbackRate: 1 };
+const wx = {
+  createInnerAudioContext: () => Object.assign({}, audioStub),
+  createSelectorQuery: () => ({ in: () => ({ select: () => ({ fields: () => ({ exec: (cb) => cb([{ node: canvas, width: canvas.clientWidth || window.innerWidth }]) }) }) }) }),
+  getWindowInfo: () => ({ pixelRatio: 2 }),
+  setNavigationBarTitle() {},
+  showToast() {},
+  request: (opts) => opts.success({ statusCode: 200, data: JSON.parse(JSON.stringify(DETAIL)) })
+};
+const getApp = () => ({ globalData: { cdnBases: [""], cdnIndex: 0 }, cdnUrl: (p) => p, rotateCdn: () => false });
+const require = (name) => name.includes("routes.js") ? STORE_DATA : {};
+let pageDef;
+const Page = (d) => { pageDef = d; };
+const store = require("../../data/routes.js");
+const app = getApp();
+
+const MAP_W = 960;
+const MAP_H = 680;
+
+Page({
+  data: {
+    route: null,
+    stopIndex: 0,
+    introSelected: false,
+    playing: false,
+    playingMode: "stop",
+    tourMode: false,
+    tourCompleted: false,
+    transcriptOpen: false,
+    settingsOpen: false,
+    mapZoomed: false,
+    rate: 1,
+    musicOn: true,
+    progressSec: 0,
+    durationSec: 0,
+    progressPct: 0,
+    progressLabel: "0:00",
+    durationLabel: "",
+    audioError: "",
+    introDurationLabel: "",
+    rates: [0.75, 1, 1.25, 1.5],
+    detailReady: false,
+    detailStatus: "loading",
+    detailError: "",
+    detail: null,
+    mapHeight: 260
+  },
+
+  onLoad(options) {
+    const sourceRoute = store.routes.find((item) => item.id === options.route) || store.routes[0];
+    const route = {
+      ...sourceRoute,
+      audioMinutes: this.audioMinutes(sourceRoute),
+      stops: sourceRoute.stops.map((stop, index) => {
+        const asset = sourceRoute.audio && sourceRoute.audio.stops && sourceRoute.audio.stops[String(index)];
+        const seconds = asset && Number(asset.durationSeconds);
+        return seconds > 0 ? { ...stop, durationSeconds: seconds, duration: this.formatClock(seconds) } : stop;
+      })
+    };
+    wx.setNavigationBarTitle({ title: route.title });
+    this.setData({ route, introDurationLabel: this.audioDurationLabel(sourceRoute.audio && sourceRoute.audio.intro), detailReady: false, detailStatus: "loading", detailError: "" });
+    app.globalData.cdnIndex = 0;
+    this.mapView = { scale: 1, ox: 0, oy: 0 };
+    this.narration = wx.createInnerAudioContext();
+    this.narration.onTimeUpdate(() => this.onTick());
+    this.narration.onEnded(() => this.onEnded());
+    this.narration.onError((res) => this.onNarrationError(res));
+    this.narration.onCanplay(() => this.onNarrationCanplay());
+    this.music = wx.createInnerAudioContext();
+    const city = store.cities.find((c) => c.id === route.cityId);
+    const track = (city && city.ambientTrack) || 1;
+    this.music.src = app.cdnUrl(`audio-assets/ambient/${track}.mp3`);
+    this.music.loop = true;
+    this.music.volume = 0.12;
+    this.drawMap();
+    this.loadDetail(route.id, 0);
+  },
+
+  loadDetail(routeId, attempt = 0) {
+    if (this.detailRetryTimer) clearTimeout(this.detailRetryTimer);
+    this.setData({ detailStatus: attempt === 0 ? "loading" : "retrying", detailError: "" });
+    wx.request({
+      url: app.cdnUrl(`miniprogram-data/${routeId}.json`),
+      success: (res) => {
+        if (res.statusCode === 200 && res.data && res.data.stops) {
+          const withTime = (segment) => {
+            const seconds = Number.isFinite(Number(segment.seconds)) ? Number(segment.seconds) : Number(segment.minute || 0) * 60;
+            return { ...segment, seconds, timeLabel: this.formatClock(seconds) };
+          };
+          res.data.stops.forEach((s) => {
+            s.imageUrl = s.image ? app.cdnUrl(s.image) : "";
+            s.segments = (s.segments || []).map(withTime);
+          });
+          res.data.intro = (res.data.intro || []).map(withTime);
+          this.setData({ detail: res.data, detailReady: true, detailStatus: "ready", detailError: "" });
+          // Layout data (real geography) changes point coordinates, so the
+          // canvas must be re-measured and redrawn once detail arrives.
+          if (res.data.layout) this.drawMap();
+        } else {
+          this.retryDetailRequest(routeId, attempt, `内容服务返回 ${res.statusCode}`);
+        }
+      },
+      fail: (err) => {
+        this.retryDetailRequest(routeId, attempt, (err && err.errMsg) || "网络连接失败");
+      }
+    });
+  },
+
+  retryDetailRequest(routeId, attempt, message) {
+    const maxAttempts = (app.globalData.cdnBases || []).length || 1;
+    if (attempt + 1 < maxAttempts && app.rotateCdn()) {
+      this.detailRetryTimer = setTimeout(() => this.loadDetail(routeId, attempt + 1), 350);
+      return;
+    }
+    this.setData({ detailReady: false, detailStatus: "error", detailError: message || "内容加载失败" });
+  },
+
+  retryDetail() {
+    if (!this.data.route) return;
+    app.globalData.cdnIndex = 0;
+    this.loadDetail(this.data.route.id, 0);
+  },
+
+  audioDurationLabel(asset) {
+    return asset && Number(asset.durationSeconds) > 0 ? `约 ${this.formatClock(asset.durationSeconds)}` : "约 3 分钟";
+  },
+
+  audioMinutes(route) {
+    const audio = route && route.audio;
+    if (!audio) return route && route.audioMinutes;
+    const stopSeconds = Object.values(audio.stops || {}).reduce((sum, asset) => sum + (Number(asset.durationSeconds) || 0), 0);
+    const totalSeconds = stopSeconds + (Number(audio.intro && audio.intro.durationSeconds) || 0);
+    return totalSeconds > 0 ? Math.round(totalSeconds / 60) : route.audioMinutes;
+  },
+
+  onUnload() {
+    if (this.detailRetryTimer) clearTimeout(this.detailRetryTimer);
+    this.narration && this.narration.destroy();
+    this.music && this.music.destroy();
+  },
+
+  pointAt(index) {
+    const layout = this.data.detail && this.data.detail.layout;
+    if (layout && layout.stopsXy && layout.stopsXy[index]) return layout.stopsXy[index];
+    return this.data.route.stops[index].xy;
+  },
+
+  mapTransform() {
+    const stops = this.data.route.stops;
+    const xs = stops.map((s, i) => this.pointAt(i)[0]);
+    const ys = stops.map((s, i) => this.pointAt(i)[1] - 170);
+    const minX = Math.max(10, Math.min(...xs) - 170);
+    const maxX = Math.min(950, Math.max(...xs) + 170);
+    const minY = Math.max(0, Math.min(...ys) - 170);
+    const maxY = Math.min(680, Math.max(...ys) + 110);
+    const scale = this.canvasCssWidth / (maxX - minX);
+    return { minX, minY, maxX, maxY, scale };
+  },
+
+  toCanvas(x, y) {
+    const t = this.mapTransform();
+    return [(x - t.minX) * t.scale, (y - 170 - t.minY) * t.scale];
+  },
+
+  async drawMap() {
+    const query = wx.createSelectorQuery().in(this);
+    query.select("#routeMap").fields({ node: true, size: true }).exec((res) => {
+      if (!res || !res[0] || !res[0].node) return;
+      const canvas = res[0].node;
+      const ctx = canvas.getContext("2d");
+      const dpr = wx.getWindowInfo ? wx.getWindowInfo().pixelRatio : 1;
+      this.canvasCssWidth = res[0].width;
+      const rawHeight = this.canvasCssWidth * ((this.mapTransform().maxY - this.mapTransform().minY) / (this.mapTransform().maxX - this.mapTransform().minX));
+      const heightCss = Math.max(230, Math.min(250, rawHeight));
+      canvas.width = res[0].width * dpr;
+      canvas.height = heightCss * dpr;
+      this.canvasCssHeight = heightCss;
+      // Bind the element's CSS height to the bitmap's logical height so circles
+      // stay round (wxss min-height alone stretches the canvas bitmap).
+      if (Math.abs((this.data.mapHeight || 0) - heightCss) > 1) {
+        this.setData({ mapHeight: Math.round(heightCss) });
+      }
+      this.canvasCtx = ctx;
+      this.canvasDpr = dpr;
+      this.renderMapCanvas();
+    });
+  },
+
+  drawSchematicScene(ctx) {
+    // Clean schematic backdrop: flat paper, no invented geography. Used whenever
+    // the route has no verified real-coordinate layout (stopsXy missing or
+    // anchorOnly), so geographic features never collide with schematic points.
+    const w = this.canvasCssWidth;
+    const h = this.canvasCssHeight;
+    const grad = ctx.createLinearGradient(0, 0, 0, h);
+    grad.addColorStop(0, "#f8f5ee");
+    grad.addColorStop(1, "#f0ede4");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+    this.drawCompass(ctx);
+  },
+
+  drawCompass(ctx) {
+    const w = this.canvasCssWidth;
+    ctx.beginPath();
+    ctx.arc(w - 34, 34, 20, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(255,250,238,0.6)";
+    ctx.fill();
+    ctx.strokeStyle = "rgba(22,33,31,0.3)";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(w - 34, 20); ctx.lineTo(w - 27, 40); ctx.lineTo(w - 34, 36); ctx.lineTo(w - 41, 40);
+    ctx.closePath();
+    ctx.fillStyle = "#16211f";
+    ctx.fill();
+    ctx.font = "bold 11px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("N", w - 34, 52);
+  },
+
+  drawLayoutScene(ctx, layout) {
+    // Real-geography backdrop from OSM features (already in canvas xy space).
+    const w = this.canvasCssWidth;
+    const h = this.canvasCssHeight;
+    const grad = ctx.createLinearGradient(0, 0, 0, h);
+    grad.addColorStop(0, "#f8f5ee");
+    grad.addColorStop(1, "#f0ede4");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+
+    const isClosed = (points) => {
+      if (!points || points.length < 4) return false;
+      const a = points[0];
+      const b = points[points.length - 1];
+      return Math.hypot(b[0] - a[0], b[1] - a[1]) < 4;
+    };
+    const trace = (points) => {
+      ctx.beginPath();
+      points.forEach((p, i) => {
+        const [x, y] = this.toCanvas(p[0], p[1]);
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      });
+    };
+    const drawGroup = (list, fill, stroke, width, dash) => {
+      (list || []).forEach((points) => {
+        if (!points || points.length < 2) return;
+        trace(points);
+        if (isClosed(points) && fill) {
+          ctx.closePath();
+          ctx.fillStyle = fill;
+          ctx.fill();
+          if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 1.5; ctx.stroke(); }
+        } else {
+          ctx.strokeStyle = stroke || fill;
+          ctx.lineWidth = width;
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.setLineDash(dash || []);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        }
+      });
+    };
+    const f = layout.features || {};
+    drawGroup(f.green, "rgba(119,151,87,0.22)", "rgba(119,151,87,0.4)", 12);
+    drawGroup(f.water, "rgba(78,140,155,0.25)", "rgba(78,140,155,0.5)", 9);
+    drawGroup(f.roads, null, "rgba(116,78,54,0.28)", 3.5);
+    drawGroup(f.rail, null, "rgba(22,33,31,0.3)", 2.5, [7, 6]);
+
+    // compass
+    ctx.beginPath();
+    ctx.arc(w - 34, 34, 20, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(255,250,238,0.6)";
+    ctx.fill();
+    ctx.strokeStyle = "rgba(22,33,31,0.3)";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(w - 34, 20); ctx.lineTo(w - 27, 40); ctx.lineTo(w - 34, 36); ctx.lineTo(w - 41, 40);
+    ctx.closePath();
+    ctx.fillStyle = "#16211f";
+    ctx.fill();
+    ctx.font = "bold 11px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("N", w - 34, 52);
+  },
+
+  renderMapCanvas() {
+    const ctx = this.canvasCtx;
+    if (!ctx) return;
+    const { route, stopIndex, introSelected } = this.data;
+    const dpr = this.canvasDpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, this.canvasCssWidth, this.canvasCssHeight);
+    const mv = this.mapView || { scale: 1, ox: 0, oy: 0 };
+    ctx.translate(mv.ox, mv.oy);
+    ctx.scale(mv.scale, mv.scale);
+
+    const layout = this.data.detail && this.data.detail.layout;
+    // Real geography is only trustworthy when verified per-stop coordinates
+    // exist. anchorOnly layouts (stopsXy: null) get a clean schematic map so
+    // geographic features never collide with schematic route points.
+    if (layout && layout.stopsXy && layout.features) this.drawLayoutScene(ctx, layout);
+    else this.drawSchematicScene(ctx);
+
+    // route line: stable schematic geometry, without decorative jitter
+    ctx.strokeStyle = "#a83d31";
+    ctx.lineWidth = 5;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    const linePts = route.stops.map((stop, i) => {
+      const pt = this.pointAt(i);
+      const [x, y] = this.toCanvas(pt[0], pt[1]);
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      return [x, y];
+    });
+    ctx.stroke();
+
+    // walking direction chevrons at the midpoint of each leg
+    ctx.fillStyle = "#a83d31";
+    for (let i = 0; i < linePts.length - 1; i += 1) {
+      const [x0, y0] = linePts[i];
+      const [x1, y1] = linePts[i + 1];
+      const mx = x0 + (x1 - x0) * 0.55;
+      const my = y0 + (y1 - y0) * 0.55;
+      const angle = Math.atan2(y1 - y0, x1 - x0);
+      ctx.save();
+      ctx.translate(mx, my);
+      ctx.rotate(angle);
+      ctx.beginPath();
+      ctx.moveTo(9, 0); ctx.lineTo(-5, 7); ctx.lineTo(-5, -7);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // collision registries for label placement (intro point + stop markers)
+    const labelRects = [];
+    const markers = [];
+
+    // intro point beside stop 1 (perpendicular to the first leg, like the web
+    // map) so it never sits on top of point 1
+    const first = this.pointAt(0);
+    const second = route.stops[1] ? this.pointAt(1) : [first[0], first[1] + 1];
+    const dx = first[0] - second[0];
+    const dy = first[1] - second[1];
+    const len = Math.hypot(dx, dy) || 1;
+    let intro = [first[0] + (-dy / len) * 70, first[1] + (dx / len) * 70];
+    let [ix, iy] = this.toCanvas(intro[0], intro[1]);
+    if (ix < 30 || ix > this.canvasCssWidth - 30 || iy < 30 || iy > this.canvasCssHeight - 30) {
+      intro = [first[0] - (-dy / len) * 70, first[1] - (dx / len) * 70];
+      [ix, iy] = this.toCanvas(intro[0], intro[1]);
+    }
+    this.introPoint = { x: ix, y: iy };
+    ctx.beginPath();
+    ctx.arc(ix, iy, 18, 0, Math.PI * 2);
+    ctx.fillStyle = introSelected ? "#a83d31" : "#27332e";
+    ctx.fill();
+    ctx.fillStyle = "#fff";
+    ctx.font = "bold 15px sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("起", ix, iy);
+    markers.push({ x: ix, y: iy, r: 22 });
+
+    // stop points; labels alternate rows (above/below first, then sides) so
+    // names never cover the numbered markers
+    const hitsAny = (rect) =>
+      labelRects.some((p) => !(rect.x1 < p.x0 || rect.x0 > p.x1 || rect.y1 < p.y0 || rect.y0 > p.y1)) ||
+      markers.some((m) => !(rect.x1 < m.x - m.r || rect.x0 > m.x + m.r || rect.y1 < m.y - m.r || rect.y0 > m.y + m.r));
+    const placeLabel = (x, y, title, index) => {
+      ctx.font = "12px sans-serif";
+      const w = ctx.measureText(title).width;
+      const rows = [
+        { x, y: y - 30, align: "center", rect: { x0: x - w / 2, y0: y - 44, x1: x + w / 2, y1: y - 28 } },
+        { x, y: y + 42, align: "center", rect: { x0: x - w / 2, y0: y + 30, x1: x + w / 2, y1: y + 46 } },
+        { x: x + 28, y: y + 4, align: "left", rect: { x0: x + 26, y0: y - 8, x1: x + 26 + w, y1: y + 8 } },
+        { x: x - 28, y: y + 4, align: "right", rect: { x0: x - 26 - w, y0: y - 8, x1: x - 26, y1: y + 8 } }
+      ];
+      const candidates = index % 2 === 0 ? rows : [rows[1], rows[0], rows[2], rows[3]];
+      for (const c of candidates) {
+        if (!hitsAny(c.rect) && c.rect.x0 >= 4 && c.rect.x1 <= this.canvasCssWidth - 4 && c.rect.y0 >= 4 && c.rect.y1 <= this.canvasCssHeight - 4) {
+          labelRects.push(c.rect);
+          ctx.textAlign = c.align;
+          ctx.textBaseline = "alphabetic";
+          ctx.lineWidth = 3;
+          ctx.strokeStyle = "rgba(255,250,238,0.92)";
+          ctx.lineJoin = "round";
+          ctx.strokeText(title, c.x, c.y);
+          ctx.fillStyle = "#33413d";
+          ctx.fillText(title, c.x, c.y);
+          return;
+        }
+      }
+    };
+    this.stopPoints = route.stops.map((stop, i) => {
+      const pt = this.pointAt(i);
+      const [x, y] = this.toCanvas(pt[0], pt[1]);
+      const active = i === stopIndex && !introSelected;
+      if (active) {
+        // selected stop: outer ring + filled marker, so emphasis does not rely
+        // on color alone; the name itself stays below the map, not on it
+        ctx.beginPath();
+        ctx.arc(x, y, 27, 0, Math.PI * 2);
+        ctx.strokeStyle = "#a83d31";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+      }
+      ctx.beginPath();
+      ctx.arc(x, y, active ? 22 : 20, 0, Math.PI * 2);
+      ctx.fillStyle = active ? "#a83d31" : "#fff";
+      ctx.strokeStyle = "#16211f";
+      ctx.lineWidth = 3;
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = active ? "#fff" : "#16211f";
+      ctx.font = "bold 16px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(String(i + 1), x, y);
+      markers.push({ x, y, r: 24 });
+      placeLabel(x, y, stop.title, i);
+      return { x, y };
+    });
+  },
+
+  onMapTap(event) {
+    const touch = event.touches ? event.touches[0] : event.detail;
+    let x = touch.x != null ? touch.x : touch.clientX;
+    let y = touch.y != null ? touch.y : touch.clientY;
+    if (x == null) return;
+    const mv = this.mapView || { scale: 1, ox: 0, oy: 0 };
+    x = (x - mv.ox) / mv.scale;
+    y = (y - mv.oy) / mv.scale;
+    const hit = (p, r) => Math.hypot(p.x - x, p.y - y) <= r;
+    if (this.introPoint && hit(this.introPoint, 30)) {
+      this.playIntro();
+      return;
+    }
+    const index = (this.stopPoints || []).findIndex((p) => hit(p, 32));
+    if (index >= 0) this.selectStopAndPlay(index);
+  },
+
+  clampMapView() {
+    const mv = this.mapView;
+    const w = this.canvasCssWidth || 1;
+    const h = this.canvasCssHeight || 1;
+    mv.scale = Math.max(1, Math.min(5, mv.scale));
+    mv.ox = Math.min(0, Math.max(w * (1 - mv.scale), mv.ox));
+    mv.oy = Math.min(0, Math.max(h * (1 - mv.scale), mv.oy));
+    if (mv.scale === 1) { mv.ox = 0; mv.oy = 0; }
+    const zoomed = mv.scale > 1.02;
+    if (zoomed !== this.data.mapZoomed) this.setData({ mapZoomed: zoomed });
+  },
+
+  resetMapView() {
+    this.mapView = { scale: 1, ox: 0, oy: 0 };
+    this.setData({ mapZoomed: false });
+    this.renderMapCanvas();
+  },
+
+  onMapTouchStart(event) {
+    const ts = event.touches.map((t) => ({ x: t.x, y: t.y }));
+    this._mapTouches = ts;
+    if (ts.length === 2) {
+      this._pinchDist = Math.hypot(ts[0].x - ts[1].x, ts[0].y - ts[1].y);
+      this._pinchScale = this.mapView.scale;
+    }
+  },
+
+  onMapTouchMove(event) {
+    const mv = this.mapView;
+    const ts = event.touches;
+    if (ts.length === 2 && this._pinchDist) {
+      const d = Math.hypot(ts[0].x - ts[1].x, ts[0].y - ts[1].y);
+      if (d > 0) {
+        mv.scale = this._pinchScale * (d / this._pinchDist);
+        this.clampMapView();
+        this.renderMapCanvas();
+      }
+      return;
+    }
+    if (ts.length === 1 && mv.scale > 1 && this._mapTouches && this._mapTouches.length === 1) {
+      mv.ox += ts[0].x - this._mapTouches[0].x;
+      mv.oy += ts[0].y - this._mapTouches[0].y;
+      this.clampMapView();
+      this.renderMapCanvas();
+      this._mapTouches = [{ x: ts[0].x, y: ts[0].y }];
+    }
+  },
+
+  onMapTouchEnd() {
+    this._mapTouches = null;
+    this._pinchDist = null;
+  },
+
+  audioUrl(asset) {
+    return app.cdnUrl(asset.src);
+  },
+
+  onNarrationError(res) {
+    // CDN host unreachable on this network: rotate to the next jsDelivr mirror
+    // host and retry the same file once per host.
+    const maxAttempts = (app.globalData.cdnBases || []).length || 1;
+    if (this.currentPath && (this.audioCdnAttempt || 0) + 1 < maxAttempts && app.rotateCdn()) {
+      this.audioCdnAttempt = (this.audioCdnAttempt || 0) + 1;
+      this.narration.src = app.cdnUrl(this.currentPath);
+      if (this.data.playing) this.narration.play();
+      return;
+    }
+    const code = res && (res.errCode || res.errMsg) ? ` (${res.errCode || res.errMsg})` : "";
+    wx.showToast({ title: `音频加载失败，请切换网络重试${code}`, icon: "none" });
+    this.setData({ playing: false, audioError: "音频加载失败，请点击播放重试" });
+    this.syncMusic();
+  },
+
+  onNarrationCanplay() {
+    if (this.pendingSeekSec == null) return;
+    const seconds = this.pendingSeekSec;
+    this.pendingSeekSec = null;
+    this.narration.seek(seconds);
+    this.setProgress(seconds);
+  },
+
+  currentAsset() {
+    const audio = this.data.route.audio;
+    if (!audio) return null;
+    if (this.data.playingMode === "intro") return audio.intro || null;
+    return (audio.stops || {})[String(this.data.stopIndex)] || null;
+  },
+
+  playAsset(asset, mode) {
+    if (!asset) return;
+    this.pendingSeekSec = null;
+    this.narration.stop();
+    this.currentPath = asset.src;
+    this.audioCdnAttempt = 0;
+    this.narration.src = this.audioUrl(asset);
+    this.narration.playbackRate = this.data.rate;
+    this.narration.play();
+    this.setData({
+      playing: true,
+      playingMode: mode,
+      durationSec: asset.durationSeconds || 0,
+      progressSec: 0,
+      progressPct: 0,
+      progressLabel: "0:00",
+      durationLabel: this.formatClock(asset.durationSeconds || 0),
+      audioError: "",
+      tourCompleted: false
+    });
+    this.syncMusic();
+  },
+
+  syncMusic() {
+    if (!this.music) return;
+    if (this.data.playing && this.data.musicOn) {
+      this.music.play();
+    } else {
+      this.music.pause();
+    }
+  },
+
+  togglePlay() {
+    if (this.data.playing) {
+      this.narration.pause();
+      this.setData({ playing: false });
+      this.syncMusic();
+      return;
+    }
+    const asset = this.currentAsset();
+    if (asset) {
+      this.playAsset(asset, this.data.playingMode);
+    }
+  },
+
+  selectStopAndPlay(index) {
+    this.setData({ stopIndex: index, introSelected: false, playingMode: "stop" });
+    this.renderMapCanvas();
+    const audio = this.data.route.audio;
+    const asset = audio && audio.stops ? audio.stops[String(index)] : null;
+    if (asset) this.playAsset(asset, "stop");
+  },
+
+  skipToFirstStop() {
+    this.selectStopAndPlay(0);
+  },
+
+  playIntro() {
+    const audio = this.data.route.audio;
+    this.setData({ introSelected: true, playingMode: "intro" });
+    this.renderMapCanvas();
+    if (audio && audio.intro) this.playAsset(audio.intro, "intro");
+  },
+
+  toggleIntroSelect() {
+    this.setData({ introSelected: !this.data.introSelected });
+    this.renderMapCanvas();
+  },
+
+  nextStop() {
+    const { route, stopIndex, tourMode } = this.data;
+    if (stopIndex >= route.stops.length - 1) {
+      this.setData({ tourCompleted: true, tourMode: false, playing: false });
+      this.narration.stop();
+      this.syncMusic();
+      return;
+    }
+    const next = stopIndex + 1;
+    this.setData({ stopIndex: next, introSelected: false, playingMode: "stop" });
+    this.renderMapCanvas();
+    const audio = route.audio;
+    const asset = audio && audio.stops ? audio.stops[String(next)] : null;
+    if (tourMode && asset) this.playAsset(asset, "stop");
+  },
+
+  onEnded() {
+    if (this.data.playingMode === "intro") {
+      const { route, stopIndex } = this.data;
+      const audio = route.audio;
+      const asset = audio && audio.stops ? audio.stops[String(stopIndex)] : null;
+      this.setData({ introSelected: false, playingMode: "stop" });
+      this.renderMapCanvas();
+      if (this.data.tourMode && asset) this.playAsset(asset, "stop");
+      else this.setData({ playing: false });
+      this.syncMusic();
+      return;
+    }
+    if (this.data.tourMode) {
+      this.nextStop();
+      return;
+    }
+    this.setData({ playing: false });
+    this.syncMusic();
+  },
+
+  toggleTour() {
+    if (this.data.tourMode) {
+      this.setData({ tourMode: false, playing: false });
+      this.narration.stop();
+      this.syncMusic();
+      return;
+    }
+    this.setData({ tourMode: true, tourCompleted: false });
+    this.playIntro();
+  },
+
+  onTick() {
+    const current = Math.floor(this.narration.currentTime || 0);
+    if (current === this.data.progressSec) return;
+    const duration = this.data.durationSec || 1;
+    this.setData({
+      progressSec: current,
+      progressPct: Math.min(100, (current / duration) * 100),
+      progressLabel: this.formatClock(current)
+    });
+  },
+
+  onSeek(event) {
+    this.seekTo(Number(event.detail.value));
+  },
+
+  seekToSegment(event) {
+    const { minute, seconds: rawSeconds } = event.currentTarget.dataset;
+    const seconds = rawSeconds != null ? Number(rawSeconds) : Number(minute) * 60;
+    if (!this.data.playing) {
+      const asset = this.currentAsset();
+      if (asset) {
+        this.playAsset(asset, this.data.playingMode);
+        this.pendingSeekSec = seconds;
+        return;
+      }
+    }
+    this.seekTo(seconds);
+  },
+
+  seekTo(seconds) {
+    const duration = Number(this.data.durationSec) || 0;
+    if (!this.narration || duration <= 0) return;
+    const target = Math.max(0, Math.min(duration, Number(seconds) || 0));
+    if (this.narration.src) this.narration.seek(target);
+    else this.pendingSeekSec = target;
+    this.setProgress(target);
+  },
+
+  setProgress(seconds) {
+    const duration = Number(this.data.durationSec) || 1;
+    this.setData({
+      progressSec: seconds,
+      progressPct: Math.min(100, (seconds / duration) * 100),
+      progressLabel: this.formatClock(seconds)
+    });
+  },
+
+  setRate(event) {
+    const rate = Number(event.currentTarget.dataset.rate);
+    this.narration.playbackRate = rate;
+    this.setData({ rate });
+  },
+
+  toggleMusic() {
+    this.setData({ musicOn: !this.data.musicOn });
+    this.syncMusic();
+  },
+
+  toggleTranscript() {
+    this.setData({ transcriptOpen: !this.data.transcriptOpen });
+  },
+
+  toggleSettings() {
+    this.setData({ settingsOpen: !this.data.settingsOpen });
+  },
+
+  formatClock(seconds) {
+    const s = Math.max(0, Math.floor(seconds || 0));
+    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  }
+});
+
+const page = Object.assign({}, pageDef);
+page.data = JSON.parse(JSON.stringify(pageDef.data));
+page.setData = (next) => { Object.assign(page.data, next); };
+page.onLoad({ route: "yungang" });
+page.setData({ stopIndex: 1, introSelected: false });
+canvas.style.height = page.data.mapHeight + "px";
+page.renderMapCanvas();
+const hash = location.hash;
+if (hash === "#collapsed") { document.getElementById("transcript").style.display = "none"; document.getElementById("toggleLabel").textContent = "查看文字稿"; }
+if (hash === "#settings") { document.getElementById("panel").style.display = "grid"; document.getElementById("settings").classList.add("dock-settings-open"); }
+if (hash === "#error") {
+  document.getElementById("errBlock").style.display = "block";
+  document.getElementById("normalBlock").style.display = "none";
+  document.getElementById("dockErr").style.display = "block";
+}
+}catch(e){document.getElementById("debug").textContent="HARNESS: "+(e&&e.stack||e);}</script></body></html>

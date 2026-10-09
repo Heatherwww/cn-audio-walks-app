@@ -1,0 +1,72 @@
+{
+  "route_id": "xuankong-temple",
+  "version": "xuankong-geo-20260922-v01",
+  "producer": "K3 research lane",
+  "produced": "2026-09-22",
+  "nature": "站点锚点与步行衔接证据分级的数据层；未成图、无渲染证据",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0；志愿者测绘众包数据，非本团队实测，不标 unconditional surveyed",
+  "osm_base_timestamps": {
+    "node_fetch": "node 1946786157 version 13, edited 2025-11-04T02:16:57Z",
+    "named_1500m": "2026-09-22T05:44:17Z",
+    "amenity_tourism_2000m": "2026-09-22T05:46:20Z",
+    "footways_800m": "2026-09-22T05:48:21Z",
+    "vc_search_10km": "2026-09-22T05:50:20Z",
+    "core_400m": "2026-09-22T05:53:23Z",
+    "tollbooth_ways": "2026-09-22T05:54:27Z"
+  },
+  "wikidata_note": "OSM 节点带 wikidata=Q1276887；S6（中文维基百科）坐标 39°39′57″N 113°42′18″E 与 OSM 节点直线约 729 m，冲突未决，见 claims v08 XK-22",
+  "anchors": [
+    {"id": "temple", "station": "ch05-09 寺内各章", "object": "悬空寺（点要素）", "lat": 39.6596954, "lon": 113.7079908, "osm": "node 1946786157", "anchor_kind": "osm_named", "precision": "approx_point", "visitor_access": "未现场核实", "note": "OSM 仅有寺整体点要素；南楼/北楼/三教殿/栈道/山门均无单体要素，寺内章锚点全部落在同一寺点"},
+    {"id": "cliff_at_temple", "station": "ch01-02 现场对象的地理参照", "object": "寺旁崖壁（OSM 崖线要素）", "lat": 39.6598386, "lon": 113.7082142, "osm": "way 587459639 natural=cliff", "anchor_kind": "osm_feature", "precision": "approx_centroid", "visitor_access": "不适用（地理要素）", "note": "崖线质心在寺点东约 25 m，方向级支持'寺贴崖壁'；非站位"},
+    {"id": "valley_view_candidate", "station": "ch01-03 金龙峡谷底", "object": "谷底远观区域（候选）", "lat": 39.659804, "lon": 113.708208, "osm": "way 587459638 highway=footway（中心，距寺点 12 m）", "anchor_kind": "osm_feature", "precision": "approx_centroid", "visitor_access": "未现场核实", "note": "OSM 无'金龙峡'命名要素、无观景平台要素；谷底具体可站位置未核实，仅知步道几何存在"},
+    {"id": "entrance_candidate", "station": "ch04 登临入口", "object": "登临检票口（候选）", "lat": 39.6612764, "lon": 113.7092257, "osm": "node 5611409439 barrier=toll_booth，在 footway 587459645 上，寺点东北直线约 205 m", "anchor_kind": "osm_feature", "precision": "approx_point", "visitor_access": "未现场核实", "note": "OSM 仅有 toll_booth 通用标签；是否即当前登临检票口未核实，不能写成入口"},
+    {"id": "visitor_center", "station": "ch00 开场（购票/停车/摆渡车）", "object": "恒山游客中心", "lat": null, "lon": null, "osm": "10 km 名称检索零结果；Nominatim 检索无匹配", "anchor_kind": "literature_only", "precision": "no_coordinate", "visitor_access": "未核实", "note": "OSM 无要素不等于不存在；ch00 正文只讲规则不讲位置，本包不提供其坐标"},
+    {"id": "parking_north1", "station": "周边底图", "object": "寺北停车场①", "lat": 39.6621222, "lon": 113.7070714, "osm": "way 454348989 amenity=parking", "anchor_kind": "osm_feature", "precision": "approx_centroid", "visitor_access": "未核实", "note": "寺点北直线约 281 m；是否游客使用、是否受 2025 起游客中心统一停车安排影响，均未核实"},
+    {"id": "parking_north2", "station": "周边底图", "object": "寺北停车场②", "lat": 39.6641609, "lon": 113.706755, "osm": "way 587459632 amenity=parking", "anchor_kind": "osm_feature", "precision": "approx_centroid", "visitor_access": "未核实", "note": "寺点北直线约 508 m；同上"},
+    {"id": "toilets_east", "station": "周边底图", "object": "寺东厕所", "lat": 39.6600542, "lon": 113.7096102, "osm": "node 11755091069 amenity=toilets fee=no", "anchor_kind": "osm_feature", "precision": "approx_point", "visitor_access": "未核实", "note": "寺点东直线约 144 m"},
+    {"id": "toilets_north", "station": "周边底图", "object": "寺北厕所", "lat": 39.6629327, "lon": 113.7076031, "osm": "node 11043966735 amenity=toilets fee=no", "anchor_kind": "osm_feature", "precision": "approx_point", "visitor_access": "未核实", "note": "寺点北直线约 360 m"},
+    {"id": "reservoir", "station": "ch02 延伸地理背景/底图", "object": "恒山水库", "lat": 39.6522149, "lon": 113.711834, "osm": "way 85054681 natural=water", "anchor_kind": "osm_named", "precision": "approx_centroid", "visitor_access": "不适用", "note": "寺点在水库质心以北直线约 894 m，方向级支持 XK-29'寺在恒山水库以北'"},
+    {"id": "tunnel_g336", "station": "底图", "object": "恒山隧道（天神线 G336/G239）", "lat": 39.65956294, "lon": 113.71192122, "osm": "way 1316287390 man_made=tunnel layer=-1", "anchor_kind": "osm_named", "precision": "approx_centroid", "visitor_access": "不适用", "note": "公路隧道在寺点东直线约 370 m 处穿山；隧道与游客步行无关，仅底图要素"}
+  ],
+  "other_named_features_in_area": [
+    {"name": "三元宫", "osm": "way 518544844", "lat": 39.650892, "lon": 113.71753, "note": "寺点东南直线约 1.4 km"},
+    {"name": "恒山庙群（关帝庙/山神庙/龙王庙/九天宫/贞元殿/疮神庙/寝宫/会仙府）", "osm": "nodes 5060038060/5060038075/5060038120/5060038282/5608317702/5608317704/5611354600/5611354604", "lat": 39.668, "lon": 113.725, "note": "寺点东北直线约 1.5–2 km，方向级支持 XK-29'寺与恒山庙群分两片区'"},
+    {"name": "恒山风景名胜区", "osm": "way 825114599 leisure=nature_reserve", "lat": 39.6595435, "lon": 113.7219362, "note": "风景名胜区面要素（范围几何未拉取）"},
+    {"name": "恒山南路", "osm": "way 518544854 highway=secondary", "lat": 39.6828483, "lon": 113.6880838, "note": "寺点北约 3 km"},
+    {"name": "viewpoint（无名）", "osm": "node 7704429620 tourism=viewpoint", "lat": 39.6659605, "lon": 113.7262498, "note": "寺点东北直线约 1.7 km，在恒山庙群方向，与本线关系未核"}
+  ],
+  "walk_evidence": {
+    "known_segments": [],
+    "osm_graph": {
+      "source_query": "way(around:800)[highway] out geom",
+      "ways_total": 23,
+      "highway_classes": {"footway": 9, "service": 10, "path": 2, "trunk": 2},
+      "graph_nodes": 270,
+      "components": 1,
+      "snap_distance_m": {"temple": 12.2, "entrance_candidate_tollbooth": 0.0, "parking_north1": 46.0, "parking_north2": 16.6, "toilets_north": 16.2, "toilets_east": 63.9, "cliff_at_temple": 12.3},
+      "caveat": "仅志愿者测绘几何的图论连通，不证明当前开放、无围挡、检票边界或单行安排（P017）；way 587459627 标 access=no（志愿者标注，不等于官方当前规定，仅记录）"
+    },
+    "straight_line_reference_m": {
+      "寺点→崖壁质心": 25, "寺点→寺东厕所": 144, "寺点→toll_booth 候选": 205, "寺点→停车场①": 281, "寺点→恒山隧道西口": 366, "寺点→停车场②": 508, "寺点→水库质心": 894, "wiki 坐标→最近 OSM 路点": 67, "wiki 坐标→寺点": 729
+    },
+    "missing_segments": [
+      "恒山游客中心→摆渡车→景区下车点：游客中心无 OSM 要素，摆渡车线路 OSM 无要素，全程未核实",
+      "景区下车点→谷底远观区域：步道几何有（footway 链），通行状态与当日开放未核实",
+      "谷底→登临检票口（toll_booth 候选）→寺内：几何有，检票边界与单行安排未核实",
+      "寺内动线（南楼/北楼/三教殿/栈道）：OSM 无要素，完全未核实",
+      "寺下李白题刻观景点：OSM 无要素，未核实"
+    ],
+    "route_status": "route_unverified（全路线步行层）"
+  },
+  "raw_files": {
+    "osm-node-1946786157-full.json": "寺节点全量（坐标+标签）",
+    "overpass-named.json / named-decoded.txt": "1500 m 命名要素",
+    "overpass-amenity-tourism-2km.json / amenity-tourism-decoded.txt": "2 km amenity/tourism/barrier/cliff",
+    "overpass-footways-800m.json / footways-decoded.txt": "800 m 全部 highway 几何",
+    "overpass-vc-10km.json": "10 km 游客中心类名称检索（零结果）",
+    "overpass-core-400m.json / core-400m-decoded.txt": "400 m 建筑/设施（仅 5 要素）",
+    "overpass-tollbooth-ways.json": "两个 toll_booth 所在 way",
+    "nominatim-hengshan-vc.json": "恒山游客中心检索（无匹配）",
+    "graph-analysis.txt": "图论连通与 snap 距离"
+  }
+}

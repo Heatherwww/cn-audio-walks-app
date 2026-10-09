@@ -1,0 +1,36 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-22T05:54:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 80217620,
+  "center": {
+    "lat": 39.6653095,
+    "lon": 113.7266500
+  },
+  "tags": {
+    "highway": "footway",
+    "source": "GPS",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 587459645,
+  "center": {
+    "lat": 39.6611520,
+    "lon": 113.7091568
+  },
+  "tags": {
+    "highway": "footway"
+  }
+}
+
+  ]
+}

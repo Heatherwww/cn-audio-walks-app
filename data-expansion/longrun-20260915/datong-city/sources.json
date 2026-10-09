@@ -1,0 +1,1305 @@
+{
+  "routeId": "datong-city",
+  "routeName": "大同古城：华严寺—九龙壁—善化寺",
+  "phase": "all-sites-longrun-20260915",
+  "version": "20260915-v01",
+  "compiledAt": "2026-09-15",
+  "compiledBy": "k3-runner session (all-sites-longrun-20260915)",
+  "method": "所有标注 opened 的来源均经 FetchURL 实际打开并阅读正文全文；搜索引擎结果摘要仅用于发现 URL，不作引用依据；维基百科/百度百科仅作线索源。证据类别沿用云冈台账口径：可观察描述 / 史料记载 / 宗教传说叙事 / 现代研究判断 / 未证实推断。",
+  "sources": [
+    {
+      "id": "H1",
+      "title": "华严寺（第一批国保）",
+      "publisher": "山西省文物局",
+      "url": "http://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/dypgb/202109/t20210908_1981173.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（文物业务系统）",
+      "note": "本轮由主会话再次打开全文（2026-09-15），补录：寺史沿革（辽金别都云中巨刹/明初没为官产/宣德景泰重修/清代修缮）、总面积1.67万㎡、上寺两院配置、除两座主殿外余皆清代重建、月台凸字平面与明代六角钟鼓亭、板门门牙子、出檐3.6米黄绿琉璃剪边、外檐补间45°/60°斜栱、彻上露明造+明增平棊+清彩画、乾楼模型2.5米、薄伽教藏殿檐柱升起唐风、壁藏斗栱18种"
+    },
+    {
+      "id": "H2",
+      "title": "华严寺 - 景点景区",
+      "publisher": "大同市平城区人民政府",
+      "url": "http://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202009/123563f2543c4a559af4a9190169eda5.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（区政府）"
+    },
+    {
+      "id": "H3",
+      "title": "华严寺（大同）",
+      "publisher": "山西省人民政府",
+      "url": "https://www.shanxi.gov.cn/zjsx/sxfg/cysx/202007/t20200724_6046884.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（省政府）"
+    },
+    {
+      "id": "H4",
+      "title": "览胜华严寺，发现经典古建的宝藏（2024-08）",
+      "publisher": "大同市人民政府门户网站",
+      "url": "https://www.dt.gov.cn/dtszf/bmdt/202408/91c6116b84944a6f8622e463fb9fbcc6.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（市政府）",
+      "note": "补录（2026-09-15 主会话再开）：天宫楼阁因保护措施所限殿内无法看到，华严广场有原样放大呈现的壁藏制作；寺内辽金铁铸香炉底座铸八个力士、宋人装束"
+    },
+    {
+      "id": "H5",
+      "title": "国务院关于公布第一批全国重点文物保护单位名单的通知（1961-03-04）",
+      "publisher": "中国政府网（经 archive.org 存档打开；现行 gov.cn 原链接 404）",
+      "url": "https://web.archive.org/web/2024/https://www.gov.cn/guoqing/2014-07/21/content_2721152.htm",
+      "accessDate": "2026-09-15",
+      "status": "opened_archive",
+      "tier": "官方（国务院通知原文存档）"
+    },
+    {
+      "id": "H6",
+      "title": "关于大同华严寺执行淡季门票政策的通知（2025-11-01）",
+      "publisher": "大同市人民政府门户网站（发布机构：大同市文物局）",
+      "url": "https://www.dt.gov.cn/dtszf/bumdtku/202510/db297e6c63f14b21ab39e223e398ffa9.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（市文物局）"
+    },
+    {
+      "id": "H7",
+      "title": "【发现大同·航拍华严寺】渡过时间的海…",
+      "publisher": "澎湃新闻转载（出品：大同日报社融媒体中心）",
+      "url": "https://m.thepaper.cn/baijiahao_12141276",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "党媒（转载）"
+    },
+    {
+      "id": "H8",
+      "title": "大同华严寺合掌露齿菩萨 难忘的'东方维纳斯'",
+      "publisher": "网易新闻转载（原载媒体页内未标明）",
+      "url": "https://www.163.com/news/article/C7GI46A7000187VE.html",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "媒体转载（较弱）"
+    },
+    {
+      "id": "H9",
+      "title": "Huayan Temple - Places to Visit",
+      "publisher": "大同市政府英文门户（中英对照）",
+      "url": "https://www.dt.gov.cn/english/placestovisit/202501/ed041cbc2944459891140a2e12429c7d.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（市政府）"
+    },
+    {
+      "id": "H10",
+      "title": "华严寺（大同）",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/华严寺_(大同)",
+      "accessDate": "2026-09-15",
+      "status": "lead_only",
+      "tier": "线索源（不作引用）"
+    },
+    {
+      "id": "S1",
+      "title": "善化寺 - 景点景区",
+      "publisher": "大同市平城区人民政府",
+      "url": "http://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202009/914428d5ff3544d5b089166caa96ffd7.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（区政府）"
+    },
+    {
+      "id": "S2",
+      "title": "善化寺（大同）",
+      "publisher": "山西省人民政府",
+      "url": "https://www.shanxi.gov.cn/zjsx/sxfg/cysx/202007/t20200724_6046885.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（省政府，页面较旧）"
+    },
+    {
+      "id": "S3",
+      "title": "善化寺（第一批国保）",
+      "publisher": "山西省文物局",
+      "url": "http://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/dypgb/202109/t20210908_1981165.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（文物业务系统）"
+    },
+    {
+      "id": "S4",
+      "title": "千年善化寺，梁思成盛赞的辽金古建筑",
+      "publisher": "山西省文物局网站转载《山西青年报》（2022-08）",
+      "url": "http://wwj.shanxi.gov.cn/gzdt/sxxx/202208/t20220816_6950460.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方转载（纸媒原文）"
+    },
+    {
+      "id": "S5",
+      "title": "关于善化寺恢复门票收费制度的公告（2025-07-08，大同市古建筑保护研究院）",
+      "publisher": "大同市人民政府门户网站·大同12345（来源：大同日报）",
+      "url": "https://www.dt.gov.cn/dt12345/rxdt1/202507/cec54133a269439abe000f2f57e1842b.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（公告原文）"
+    },
+    {
+      "id": "S6",
+      "title": "我市多家景区延长开放时间（2025-06）",
+      "publisher": "大同市人民政府门户网站",
+      "url": "https://www.dt.gov.cn/dtszf/tzggnr/202506/6397b7ea53884f55b1779d576c907a6f.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（市政府）"
+    },
+    {
+      "id": "S7",
+      "title": "《中国建筑史》第六章（五代宋辽金）连载 56：善化寺三圣殿及山门",
+      "publisher": "搜狐号转载梁思成著作原文",
+      "url": "https://www.sohu.com/a/789929257_121124776",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "著作原文转载（非官网，文字与通行版本一致，作现代研究判断用）"
+    },
+    {
+      "id": "J1",
+      "title": "九龙壁 - 景点景区",
+      "publisher": "大同市平城区人民政府",
+      "url": "http://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202007/8ead98266a404295ad1541e523d1a2d1.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（区政府）"
+    },
+    {
+      "id": "J2",
+      "title": "'国宝中国'重点文物保护单位——大同九龙壁",
+      "publisher": "中国网（中国国情栏目）",
+      "url": "http://guoqing.china.com.cn/2019-12/09/content_75493022_0.htm",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "国家重点新闻网站"
+    },
+    {
+      "id": "J3",
+      "title": "大同九龙壁（第五批国保）",
+      "publisher": "山西省文物局",
+      "url": "http://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/dwpgb/202109/t20210908_1981200.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（文物业务系统）"
+    },
+    {
+      "id": "J4",
+      "title": "文物寻龙——中国现存最大600年前山西大同九龙壁（2024-02-22）",
+      "publisher": "大同市人民政府门户网站（发布机构：大同市文化和旅游局）",
+      "url": "https://www.dt.gov.cn/dtszf/bumdtq/202402/c1e83cd66d484af69540c8cb52c957e6.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（市文旅局）"
+    },
+    {
+      "id": "J5",
+      "title": "'九龙壁'北海的最精彩",
+      "publisher": "北京市园林绿化局（首都绿化委员会办公室）",
+      "url": "https://yllhj.beijing.gov.cn/ztxx/lhysh/sh/202106/t20210615_2412808.shtml",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方（北京市政府部门，用于北海/故宫九龙壁年代对照）"
+    },
+    {
+      "id": "P1",
+      "title": "《宋史》卷373 朱弁传",
+      "publisher": "中文维基文库（史料原文）",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷373",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "正史原文"
+    },
+    {
+      "id": "P2",
+      "title": "《明史》卷117 诸王传·代简王桂",
+      "publisher": "中文维基文库（史料原文）",
+      "url": "https://zh.wikisource.org/wiki/明史/卷117",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "正史原文"
+    },
+    {
+      "id": "P3",
+      "title": "《辽史》卷41 地理志五·西京道",
+      "publisher": "中文维基文库（史料原文）",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷41",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "正史原文"
+    },
+    {
+      "id": "L1",
+      "title": "善化寺 / 大同九龙壁（维基百科）等",
+      "publisher": "维基百科、百度百科（403 未打开）、各类自媒体",
+      "url": "—",
+      "accessDate": "2026-09-15",
+      "status": "lead_only",
+      "tier": "线索源（一律不作引用）"
+    },
+    {
+      "id": "H11",
+      "title": "大同华严寺大雄宝殿井口天花述略（2026-07-28，作者单位：大同市辽金文化艺术博物院）",
+      "publisher": "中国文物报",
+      "url": "http://www.zhongguowenwubao.com/portal/DigitPager/paperDetail/publishdate/2026-07-28/paperId/22772/id/112407",
+      "accessDate": "2026-09-15",
+      "status": "opened",
+      "tier": "官方行业报（文博机构作者）"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "chapter": "开场",
+      "claim": "辽金两代大同为王朝陪都西京：辽重熙十三年（1044）升西京，府曰大同",
+      "sourceIds": [
+        "P3"
+      ],
+      "locator": "《辽史·地理志》：'初为大同军节度，重熙十三年升为西京，府曰大同。'",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C02",
+      "chapter": "开场",
+      "claim": "辽以大同（西京）为重地，'非亲王不得主之'；清宁八年建华严寺，奉安诸帝石像、铜像",
+      "sourceIds": [
+        "P3",
+        "H1"
+      ],
+      "locator": "《辽史·地理志》原文；H1 引同条",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C03",
+      "chapter": "开场",
+      "claim": "金代大同仍称西京；善化寺在金代名大普恩寺（金碑题《大金西京大普恩寺重修大殿记》）",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "S3 述金大定十六年（1176）碑名及寺史",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C04",
+      "chapter": "开场/串场",
+      "claim": "三处均在今大同古城内：华严寺在古城西南隅，九龙壁在和阳街南侧，善化寺在南寺街9号（永泰门内街西段北侧）",
+      "sourceIds": [
+        "H3",
+        "J1",
+        "S1",
+        "S2"
+      ],
+      "locator": "各官方景点页地址表述",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C05",
+      "chapter": "串场",
+      "claim": "九龙壁向西第一个路口左转，步行十几分钟即到善化寺",
+      "sourceIds": [
+        "S2"
+      ],
+      "locator": "S2 交通信息",
+      "category": "可观察描述",
+      "status": "verified",
+      "note": "具体步行距离待地图阶段以 OSM 坐标复算"
+    },
+    {
+      "id": "C10",
+      "chapter": "华严寺",
+      "claim": "华严寺始建于辽重熙七年（1038），依佛教经典《华严经》命名",
+      "sourceIds": [
+        "H3",
+        "H2"
+      ],
+      "locator": "H3：'始建于辽重熙七年（公元1038年），依据佛教经典《华严经》而命名'",
+      "category": "史料记载",
+      "status": "verified",
+      "note": "通行口径；1038 的实物依据为薄伽教藏殿梁上题记（见 C24）"
+    },
+    {
+      "id": "C11",
+      "chapter": "华严寺",
+      "claim": "《辽史·地理志》另记'清宁八年（1062）建华严寺，奉安诸帝石像、铜像'，与 1038 说并存",
+      "sourceIds": [
+        "P3",
+        "H1"
+      ],
+      "locator": "P3 原文；H1 引同条",
+      "category": "史料记载",
+      "status": "verified",
+      "note": "正文需区分'寺始建'与'殿始建/奉安'两条记录"
+    },
+    {
+      "id": "C12",
+      "chapter": "华严寺",
+      "claim": "寺院坐西朝东",
+      "sourceIds": [
+        "H2",
+        "H3",
+        "H7"
+      ],
+      "locator": "多源一致",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C13",
+      "chapter": "华严寺",
+      "claim": "'依契丹崇日（拜日）习俗故坐西朝东'为流传解释，政府页面采用但未给出史料出处",
+      "sourceIds": [
+        "H2",
+        "H7"
+      ],
+      "locator": "H2：'依契丹族崇日习俗，寺址坐西朝东'",
+      "category": "未证实推断",
+      "status": "flagged",
+      "note": "正文以'一种常见的解释是……'措辞处理"
+    },
+    {
+      "id": "C14",
+      "chapter": "华严寺",
+      "claim": "明成化、万历年间（1465–1620）寺院分为上、下两寺，各开山门，自成格局",
+      "sourceIds": [
+        "H1",
+        "H2"
+      ],
+      "locator": "H1/H2 原文",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C15",
+      "chapter": "华严寺",
+      "claim": "上寺以大雄宝殿为中心，下寺以薄伽教藏殿为中心",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C16",
+      "chapter": "大雄宝殿",
+      "claim": "大雄宝殿始建于辽清宁八年（1062），保大二年（1122）寺因兵火受损，金天眷三年（1140）依旧址重建，保留辽代风格",
+      "sourceIds": [
+        "H3",
+        "H1",
+        "H2"
+      ],
+      "locator": "H3：'始建于辽清宁八年（公元1062年），金天眷三年（公元1140年）依旧址重修'；H2 载 1122 兵火",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C17",
+      "chapter": "大雄宝殿",
+      "claim": "大殿建在 4 米高青砖台基上，月台宽 33 米、深 19 米",
+      "sourceIds": [
+        "H1",
+        "H7"
+      ],
+      "locator": "H1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C18",
+      "chapter": "大雄宝殿",
+      "claim": "面阔九间（53.75 米）、进深五间（27 米），单檐庑殿顶",
+      "sourceIds": [
+        "H1",
+        "H7"
+      ],
+      "locator": "H7 给米数，H1 给间数",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C19",
+      "chapter": "大雄宝殿",
+      "claim": "建筑面积：1559 ㎡（省政府/市政府/大同日报）与 1443.5 ㎡（省文物局）两种官方口径并存",
+      "sourceIds": [
+        "H3",
+        "H4",
+        "H7",
+        "H1"
+      ],
+      "locator": "各源原文",
+      "category": "可观察描述",
+      "status": "conflict_noted",
+      "note": "正文写'一千五百多平方米'并可在核对记录注明两数"
+    },
+    {
+      "id": "C20",
+      "chapter": "大雄宝殿",
+      "claim": "为现存辽金时期最大的佛殿之一",
+      "sourceIds": [
+        "H7",
+        "H9"
+      ],
+      "locator": "H7：'现存最大的辽金佛殿之一'；H9：'我国现存两座最大的佛殿之一'（H1/H3 作'最大'，从严取'之一'）",
+      "category": "现代研究判断",
+      "status": "verified"
+    },
+    {
+      "id": "C21",
+      "chapter": "大雄宝殿",
+      "claim": "正脊两端琉璃鸱吻高 4.5 米，由八块琉璃构件组成；北端鸱吻为金代原物；系我国古建筑中最大的琉璃吻兽",
+      "sourceIds": [
+        "H1",
+        "H4",
+        "H7"
+      ],
+      "locator": "H1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C22",
+      "chapter": "大雄宝殿",
+      "claim": "南端鸱吻年代：省文物局作'清代补制'，大同日报作'明代补做'",
+      "sourceIds": [
+        "H1",
+        "H7"
+      ],
+      "locator": "两源原文",
+      "category": "现代研究判断",
+      "status": "conflict_noted",
+      "note": "正文写'南端一只是后来明清时期补配的'"
+    },
+    {
+      "id": "C23",
+      "chapter": "大雄宝殿",
+      "claim": "殿内用减柱法；佛坛上塑五方佛，两侧塑二十诸天，均系明代佳作；四周满绘清代壁画，画面高 6.4 米、面积 887.25 ㎡",
+      "sourceIds": [
+        "H1",
+        "H7"
+      ],
+      "locator": "H1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C24",
+      "chapter": "薄伽教藏殿",
+      "claim": "薄伽教藏殿是下华严寺的藏经殿，据梁上题记建于辽重熙七年（1038）",
+      "sourceIds": [
+        "H1",
+        "H3"
+      ],
+      "locator": "H1 原文",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C25",
+      "chapter": "薄伽教藏殿",
+      "claim": "殿身面阔五间、进深八椽，单檐歇山顶",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C26",
+      "chapter": "薄伽教藏殿",
+      "claim": "殿内保存辽代彩塑 29 尊（省政府/市政府英文页/媒体）或 31 尊（省文物局）",
+      "sourceIds": [
+        "H3",
+        "H9",
+        "H8",
+        "H1",
+        "H4"
+      ],
+      "locator": "各源原文",
+      "category": "可观察描述",
+      "status": "conflict_noted",
+      "note": "正文写'二十九尊（一说三十一尊）'"
+    },
+    {
+      "id": "C27",
+      "chapter": "薄伽教藏殿",
+      "claim": "合掌露齿菩萨：殿内南侧佛坛右（前）方一尊胁侍菩萨，合掌露齿、面带微笑、体态丰满、跣足立于莲台",
+      "sourceIds": [
+        "H8",
+        "H3",
+        "H4"
+      ],
+      "locator": "H8 细节描写",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C28",
+      "chapter": "薄伽教藏殿",
+      "claim": "郑振铎赞合掌露齿菩萨为'东方维纳斯'",
+      "sourceIds": [
+        "H3",
+        "H4"
+      ],
+      "locator": "H3：'史学家郑振铎先生赞其为东方维纳斯'",
+      "category": "现代研究判断",
+      "status": "verified",
+      "note": "一手著作出处未核；不采用网络流传的郭沫若说"
+    },
+    {
+      "id": "C29",
+      "chapter": "薄伽教藏殿",
+      "claim": "殿内环墙排列重楼式木构壁藏 38 间，下层束腰须弥座、上置经橱，内存明清藏经 1700 余函、18000 多册",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C30",
+      "chapter": "薄伽教藏殿",
+      "claim": "后檐明间门楣之上制成拱桥与天宫楼阁，与两侧壁藏浑然一体；系全国唯一保存完好的辽代壁藏（天宫楼阁五间）",
+      "sourceIds": [
+        "H1",
+        "H3"
+      ],
+      "locator": "H1/H3 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C31",
+      "chapter": "薄伽教藏殿",
+      "claim": "梁思成称壁藏（天宫楼阁）为'海内孤品'",
+      "sourceIds": [
+        "H3",
+        "H4"
+      ],
+      "locator": "H3/H4 原文",
+      "category": "现代研究判断",
+      "status": "verified",
+      "note": "官方页只给归属未给著作名；维基脚注指向《中国建筑史》第六章，未逐字核"
+    },
+    {
+      "id": "C32",
+      "chapter": "华严寺",
+      "claim": "1961 年 3 月 4 日公布为第一批全国重点文物保护单位（名单编号 91，时代：辽、金、清）",
+      "sourceIds": [
+        "H5",
+        "H2",
+        "H3"
+      ],
+      "locator": "H5 国务院通知原文名单（三）编号91/分类号44",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C33",
+      "chapter": "华严寺",
+      "claim": "2014 年被评为国家 AAAA 级旅游景区",
+      "sourceIds": [
+        "H3"
+      ],
+      "locator": "H3 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C34",
+      "chapter": "实用信息",
+      "claim": "华严寺淡季（2025-11-01 至 2026-03-31）开放 8:30–17:00（停止售票），门票 40 元/半价 20 元；官方发布渠道为'大同华严寺景区'官方平台",
+      "sourceIds": [
+        "H6"
+      ],
+      "locator": "H6 通知原文",
+      "category": "可观察描述",
+      "status": "verified",
+      "note": "旺季票价官方原文未打开；正文统一以'以景区公告为准'措辞"
+    },
+    {
+      "id": "C35",
+      "chapter": "薄伽教藏殿",
+      "claim": "1982 年中国人民邮政发行 T74《辽代彩塑》特种邮票，图案取材本殿辽塑",
+      "sourceIds": [
+        "H8"
+      ],
+      "locator": "H8 原文",
+      "category": "现代研究判断",
+      "status": "verified",
+      "note": "转载源，强度一般；作趣闻一笔带过"
+    },
+    {
+      "id": "C40",
+      "chapter": "善化寺",
+      "claim": "善化寺俗称南寺，位于南寺街9号，坐北朝南，南北长 209 米、东西宽 251.4 米，占地 52543 ㎡",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "S1 原文",
+      "category": "可观察描述",
+      "status": "conflict_noted",
+      "note": "S2 作'约20000平方米'，与 S1 长宽数据（209×251.4≈52543）不符；取 S1"
+    },
+    {
+      "id": "C41",
+      "chapter": "善化寺",
+      "claim": "据寺内金大定十六年（1176）《大金西京大普恩寺重修大殿记》碑载：寺始建于唐开元年间，原名开元寺，五代后晋初易名大普恩寺",
+      "sourceIds": [
+        "S3",
+        "S1"
+      ],
+      "locator": "S3 原文",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C42",
+      "chapter": "善化寺",
+      "claim": "辽末保大二年（1122）大部分毁于兵火；金天会六年（1128）由圆满和尚主持重建；梁思成《中国建筑史》定三圣殿、山门为'金天会六年至皇统三年间（1128—1143）重修时所建'",
+      "sourceIds": [
+        "S3",
+        "S1",
+        "S7"
+      ],
+      "locator": "S3 原文；S7 载梁思成原文'均金天会六年至皇统三年间（公元1128—1143年）重修时所建也'",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C43",
+      "chapter": "善化寺",
+      "claim": "明正统十年（1445）明英宗赐名'善化寺'，沿用至今",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "locator": "三源一致",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C44",
+      "chapter": "善化寺",
+      "claim": "中轴线依次天王殿（山门）、三圣殿、大雄宝殿，层层叠高；西为普贤阁，东为文殊阁（原阁已毁，民国时烧毁，今为后人仿制）；其余配殿、钟鼓楼为明清建筑",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "locator": "S3：'东有文殊阁(已毁)'；S4：'文殊阁则在民国时被烧毁，后人重新仿制一座'",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C45",
+      "chapter": "善化寺",
+      "claim": "天王殿（山门）为金代建筑，面阔五间、进深两间、单檐庑殿顶，是我国现存金代最大的山门；左右次间有明代所塑四大天王像",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "S3 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C46",
+      "chapter": "善化寺",
+      "claim": "山门、三圣殿、大雄宝殿三座均为单檐庑殿顶，'一以贯之三个单檐庑殿顶十分罕见'；庑殿顶为高等級形制",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "S4 原文",
+      "category": "现代研究判断",
+      "status": "verified"
+    },
+    {
+      "id": "C47",
+      "chapter": "善化寺",
+      "claim": "三圣殿建于约 1.5 米砖砌台基上，面阔五间、进深四间，斗栱六铺作、单杪双下昂、重栱计心造；殿内减柱法，四根金代巨柱拓展内部空间",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S7"
+      ],
+      "locator": "S3 原文；S7 载梁思成测稿'内柱共八，四为主柱，四为辅柱'",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C48",
+      "chapter": "善化寺",
+      "claim": "三圣殿檐下斜栱（与梁枋成 45° 或 60° 斜出）形如怒放花朵；此类斜栱不见于宋《营造法式》，辽金以后基本绝迹；有学者推测其源于北方游牧民族住居中成角度的支撑构件",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "S4 原文",
+      "category": "现代研究判断",
+      "status": "verified",
+      "note": "'游牧起源'明写'有学者推测'；梁思成《中国建筑史》原文另有'复杂笨拙之组合'的技术性批评（S7），可并引以见学者视角"
+    },
+    {
+      "id": "C49",
+      "chapter": "善化寺",
+      "claim": "梁思成以'伟大之斗栱，深远之檐出'盛赞善化寺斗栱；《大同古建筑调查报告》记'其大殿、普贤阁、三圣殿、山门四处均为辽金二代遗构，不意一寺之内，获若许多珍贵文物，非始所料'",
+      "sourceIds": [
+        "S4",
+        "S7"
+      ],
+      "locator": "S4 引两段；S7 注[8]标明《大同古建筑调查报告》刊于《中国营造学社汇刊》第四卷第三、四期",
+      "category": "现代研究判断",
+      "status": "verified",
+      "note": "'伟大之斗栱'句 S4 行文置于大雄宝殿段而所形容者为斜栱；正文引用时系于三圣殿斜栱需保留此归属说明，或直接系于'善化寺的斗栱'"
+    },
+    {
+      "id": "C50",
+      "chapter": "善化寺",
+      "claim": "三圣殿佛坛华严三圣为金代原塑，后人予以重妆",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "S3 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C51",
+      "chapter": "善化寺",
+      "claim": "三圣殿内保存金碑二通，其中金大定十六年（1176）《大金西京大普恩寺重修大殿记》为南宋使金通问副使朱弁所撰，'文字优美，书法苍劲古朴'",
+      "sourceIds": [
+        "S3",
+        "S1"
+      ],
+      "locator": "S3 原文（S1：金碑2通）",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C52",
+      "chapter": "善化寺",
+      "claim": "朱弁（字少章，徽州婺源人）建炎初为通问副使至云中被扣，拒仕刘豫（'忍饥待尽，誓不为屈'），绍兴十三年（1143）和议成得归，'有司校其考十七年'，绍兴十四年（1144）卒",
+      "sourceIds": [
+        "P1"
+      ],
+      "locator": "《宋史》卷373 原文",
+      "category": "史料记载",
+      "status": "verified",
+      "note": "1176 立碑时朱弁已卒 32 年；碑文当撰于被扣西京期间"
+    },
+    {
+      "id": "C53",
+      "chapter": "善化寺",
+      "claim": "据《元史》，元世祖忽必烈曾'集诸路僧四万于西京普恩寺作资戒会七日夜'，可见大普恩寺规模",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "S4 转引《元史》",
+      "category": "史料记载",
+      "status": "verified",
+      "note": "经 S4 转引，《元史》卷次未核；正文以'据《元史》记载'转述"
+    },
+    {
+      "id": "C54",
+      "chapter": "善化寺",
+      "claim": "大雄宝殿（善化寺）为辽代遗构，建于 3 米有余的台基上，前有东西长 31 米、南北宽 21 米的大月台；面阔七间、进深五间、单檐庑殿顶；月台前左右为明万历增建钟鼓二楼；殿内彻上露明造，正中平棊藻井两间",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ],
+      "locator": "S3 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C55",
+      "chapter": "善化寺",
+      "claim": "殿内金代彩塑：省文物局名录作 33 尊（'皆金代遗物'），平城区政府与山西青年报作 34 尊",
+      "sourceIds": [
+        "S3",
+        "S1",
+        "S4"
+      ],
+      "locator": "各源原文",
+      "category": "可观察描述",
+      "status": "conflict_noted",
+      "note": "正文写'三十四尊（一说三十三尊）'"
+    },
+    {
+      "id": "C56",
+      "chapter": "善化寺",
+      "claim": "大雄宝殿单体面积 1200 余㎡，作为辽代建筑体量排名全国第三",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "S4 原文",
+      "category": "现代研究判断",
+      "status": "verified"
+    },
+    {
+      "id": "C57",
+      "chapter": "善化寺",
+      "claim": "殿内二十四诸天像有男有女、有老有少、有美有丑、有文有武，或坦膊赤足披纱衣，或身着铠甲衬皮毛，生活气息浓郁",
+      "sourceIds": [
+        "S2"
+      ],
+      "locator": "S2 原文（作'二十四天王'）",
+      "category": "可观察描述",
+      "status": "verified",
+      "note": "正名'诸天'，S2 原文作'天王'系俗称"
+    },
+    {
+      "id": "C58",
+      "chapter": "善化寺",
+      "claim": "寺内保存清代壁画 190 ㎡、明代塑像 9 尊、金碑 2 通、明清重修碑 3 通",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "S1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C59",
+      "chapter": "善化寺",
+      "claim": "善化寺在大同古城内处于低洼处，保留了唐代时的地基高度，比寺外马路低近 3 米",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "S4 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C60",
+      "chapter": "善化寺",
+      "claim": "1961 年（3 月 4 日）公布为第一批全国重点文物保护单位",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "locator": "S1：'１９６１年３月４日公布为全国重点文物保护单位'",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C61",
+      "chapter": "实用信息",
+      "claim": "善化寺 2025-07-15 起恢复门票收费：旺季（4.1–10.31）50 元/半价 25 元，淡季（11.1–3.31）40 元/20 元；60 周岁以上老人等多类群体免票",
+      "sourceIds": [
+        "S5"
+      ],
+      "locator": "S5 公告原文（大同市古建筑保护研究院，2025-07-07）",
+      "category": "可观察描述",
+      "status": "verified",
+      "note": "正文以'以现场公告为准'兜底"
+    },
+    {
+      "id": "C70",
+      "chapter": "九龙壁",
+      "claim": "九龙壁位于和阳街南侧，坐南朝北，院落南北长 38.6 米、东西宽 64.5 米，占地 2490 ㎡",
+      "sourceIds": [
+        "J1"
+      ],
+      "locator": "J1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C71",
+      "chapter": "九龙壁",
+      "claim": "据方志记载建于明洪武二十五年（1392），为明太祖第十三子代王朱桂府邸照壁",
+      "sourceIds": [
+        "J1",
+        "J3"
+      ],
+      "locator": "J1 引《大同县志》，J3 引《大同府志》",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C72",
+      "chapter": "九龙壁",
+      "claim": "朱桂为明太祖第十三子，洪武十一年封豫王、二十五年改封代王、是年就藩大同；性暴，建文时以罪废为庶人，成祖即位复爵；永乐间被敕列三十二罪、革三护卫",
+      "sourceIds": [
+        "P2"
+      ],
+      "locator": "《明史》卷117 原文",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C73",
+      "chapter": "九龙壁",
+      "claim": "代王府于明崇祯末年毁于兵火，唯九龙壁幸存；崇祯十七年（1644）李自成入大同，末代代王阖门遇害",
+      "sourceIds": [
+        "J1",
+        "P2"
+      ],
+      "locator": "J1：'府邸于明崇祯末年毁于兵火，唯九龙壁幸存'；P2：'崇祯十七年三月，李自成入大同，阖门遇害'",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C74",
+      "chapter": "九龙壁",
+      "claim": "壁长 45.5 米、高 8 米、厚 2.02 米（J1 作厚 2 米）",
+      "sourceIds": [
+        "J2",
+        "J3",
+        "J4",
+        "J1"
+      ],
+      "locator": "多源一致",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C75",
+      "chapter": "九龙壁",
+      "claim": "全部壁面用 426 块黄、绿、白、赭、紫、蓝等色琉璃构件拼砌而成",
+      "sourceIds": [
+        "J1",
+        "J2",
+        "J4"
+      ],
+      "locator": "J1/J4 原文（J3 作'黄绿兰紫黑白'）",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C76",
+      "chapter": "九龙壁",
+      "claim": "大同九龙壁与北京故宫皇极殿（宁寿宫）、北海公园九龙壁合称'中国三大九龙壁'，其中大同者建筑年代最早、体积最大",
+      "sourceIds": [
+        "J4"
+      ],
+      "locator": "J4 原文",
+      "category": "现代研究判断",
+      "status": "verified"
+    },
+    {
+      "id": "C77",
+      "chapter": "九龙壁",
+      "claim": "北海公园九龙壁建于乾隆二十一年（1756），故宫宁寿宫九龙壁亦为乾隆年间所建，二者比大同九龙壁晚三百多年",
+      "sourceIds": [
+        "J5"
+      ],
+      "locator": "J5 原文：'这俩跟山西大同明代九龙壁比起来还是小了很多，也晚了300多年'",
+      "category": "史料记载",
+      "status": "verified",
+      "note": "J5 括号内'1776'换算存疑（乾隆三十七年=1772），正文只说'乾隆年间'"
+    },
+    {
+      "id": "C78",
+      "chapter": "九龙壁",
+      "claim": "须弥座高 2.09 米，上雕 41 组二龙戏珠；束腰镶两层琉璃神兽（麒麟、狮子、猛虎、梅鹿、飞马等，上层行龙）；腰部由 75 块琉璃砖组成动物浮雕",
+      "sourceIds": [
+        "J2",
+        "J3"
+      ],
+      "locator": "J2/J3 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C79",
+      "chapter": "九龙壁",
+      "claim": "壁顶为仿木构庑殿顶（单檐五脊），琉璃斗栱六十二组承托琉璃瓦顶，勾滴、瓦垄、脊兽、戗兽俱全",
+      "sourceIds": [
+        "J1",
+        "J3"
+      ],
+      "locator": "J1/J3 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C80",
+      "chapter": "九龙壁",
+      "claim": "九条巨龙均为高浮雕，以中间正黄色龙为中心、颜色两两对称；壁身下部兰绿色海水波涛，上部以兰黄两色流云为衬，龙间以云雾、浪花、山崖相隔相联",
+      "sourceIds": [
+        "J3",
+        "J4"
+      ],
+      "locator": "J3/J4 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C81",
+      "chapter": "九龙壁",
+      "claim": "壁前倒影池（影池）：J1 作长 35 米、宽 4.75 米、中有双孔石桥；J3 作长 34 米、深 0.8 米",
+      "sourceIds": [
+        "J1",
+        "J3"
+      ],
+      "locator": "两源原文",
+      "category": "可观察描述",
+      "status": "conflict_noted",
+      "note": "正文写'长约三十五米'"
+    },
+    {
+      "id": "C82",
+      "chapter": "九龙壁",
+      "claim": "1954 年因城市建设，依原状向南迁移 28 米",
+      "sourceIds": [
+        "J1"
+      ],
+      "locator": "J1 原文",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C83",
+      "chapter": "九龙壁",
+      "claim": "现存历代重修碑 5 通",
+      "sourceIds": [
+        "J1"
+      ],
+      "locator": "J1 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C84",
+      "chapter": "九龙壁",
+      "claim": "2001 年 6 月 25 日列入第五批全国重点文物保护单位（明代古建筑）",
+      "sourceIds": [
+        "J2",
+        "J1"
+      ],
+      "locator": "J2 原文（J1 作'2001年7月公布'，从 J2 精确到日）",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C85",
+      "chapter": "九龙壁",
+      "claim": "壁上九条龙均为四爪（现场可数）；'五爪为龙、四爪为蟒，藩王用四爪'是流传甚广的解释性说法，官方介绍页面未采用",
+      "sourceIds": [],
+      "locator": "—",
+      "category": "未证实推断",
+      "status": "flagged",
+      "note": "四爪作可观察描述写入；'蟒/规制'解释明写为民间流传说法，不作定论"
+    },
+    {
+      "id": "C86",
+      "chapter": "1.3/2.3",
+      "claim": "寺史沿革：辽金两代平城定为别都，寺受皇室重视，数百年间为云中巨刹；明初没为官产，宣德、景泰年间重修；清代几经修缮，始成今日规模",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 沿革段原文",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C87",
+      "chapter": "1.3",
+      "claim": "华严寺总面积1.67万平方米；上寺以大雄宝殿为中心分两院，有山门、过殿、观音阁、地藏阁及两厢廊庑；下寺以薄伽教藏殿为中心；除两座主殿为辽金建筑外，余皆清代重建",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 布局段原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C88",
+      "chapter": "2.1",
+      "claim": "大雄宝殿月台与石级、勾栏构成凸字平面，两侧为明代增建的六角钟鼓亭；殿顶举折平缓，出檐3.6米，筒板布瓦覆盖，黄绿色琉璃剪边；前檐当心间与稍间装板门、外施门牙子",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 大殿段原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C89",
+      "chapter": "2.4",
+      "claim": "大雄宝殿外檐斗栱五铺作双抄，补间分施45度、60度斜栱",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 大殿段原文（页面缺字处作斗/斜，即斗栱/斜栱）",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C90",
+      "chapter": "2.5",
+      "claim": "殿内梁架原为彻上露明造，明代增补平棊（天花），清代施以彩画",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1：梁架原为彻上露明造，明宣德至景泰年间(1426-1454)增补平[棊]，清代施以彩画",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C91",
+      "chapter": "2.5",
+      "claim": "殿内天花为井口天花，共1001块；据明成化元年（1465）《重修大华严禅寺感应碑记》，始装于明宣德四年至景泰五年（1429—1454）；题材含龙纹124块、凤纹58块、伎乐天10块、迦陵频伽19块、文字20块（主佛上方释迦牟尼尊佛）、花果566块、动物203块",
+      "sourceIds": [
+        "H11"
+      ],
+      "locator": "H11 原文各节",
+      "category": "现代研究判断",
+      "status": "verified",
+      "note": "H1 作1426-1454，H11 据碑记作1429-1454；正文写宣德到景泰年间"
+    },
+    {
+      "id": "C92",
+      "chapter": "2.5",
+      "claim": "殿内有一座仿明代大同城乾楼制作的木构模型，高2.5米，是研究大同城明代古楼建筑的重要实物资料",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 殿内段原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C93",
+      "chapter": "3.1",
+      "claim": "薄伽教藏殿台基高阔、月台敞朗，殿顶举折平缓、出檐深远，檐柱升起显著，犹存唐代遗风",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 薄伽教藏殿段原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C94",
+      "chapter": "3.4",
+      "claim": "壁藏经橱之上为腰檐，其上置佛龛、外设勾栏、上覆屋顶，使用斗栱18种之多；钩栏栏板剔透雕刻",
+      "sourceIds": [
+        "H1"
+      ],
+      "locator": "H1 壁藏段原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C95",
+      "chapter": "3.5",
+      "claim": "因保护措施所限，人们在殿内无法看到天宫楼阁的风貌；华严广场上有原样放大呈现的壁藏制作",
+      "sourceIds": [
+        "H4"
+      ],
+      "locator": "H4 原文（2024-08）",
+      "category": "可观察描述",
+      "status": "verified",
+      "note": "3.5 章观察指令须按此改写，不再引导在殿内寻找"
+    },
+    {
+      "id": "C96",
+      "chapter": "3.2",
+      "claim": "寺内有一座辽金时期的铁铸香炉，底座上铸有八个力士，均是宋人装束模样",
+      "sourceIds": [
+        "H4"
+      ],
+      "locator": "H4 原文（旅游达人在寺内发现）",
+      "category": "可观察描述",
+      "status": "verified",
+      "note": "报道中经达人引述，作现场趣闻级细节"
+    },
+    {
+      "id": "C97",
+      "chapter": "4.2",
+      "claim": "大同九龙壁为单面照壁；北海九龙壁为三大九龙壁中唯一的双面壁",
+      "sourceIds": [
+        "J3",
+        "J5"
+      ],
+      "locator": "J3：单面五彩琉璃照壁；J5：唯独这座是双面壁",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C98",
+      "chapter": "4.4",
+      "claim": "壁面两侧为日月图案",
+      "sourceIds": [
+        "J2"
+      ],
+      "locator": "J2 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    },
+    {
+      "id": "C99",
+      "chapter": "4.3",
+      "claim": "朱桂王妃为徐达之女；正统十一年（1446）薨",
+      "sourceIds": [
+        "P2"
+      ],
+      "locator": "《明史》卷117",
+      "category": "史料记载",
+      "status": "verified"
+    },
+    {
+      "id": "C100",
+      "chapter": "5.4",
+      "claim": "辽金工匠常以减柱法与移柱法减少柱列对视线的遮挡，三圣殿用的是减柱法",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "S4 原文",
+      "category": "现代研究判断",
+      "status": "verified"
+    },
+    {
+      "id": "C101",
+      "chapter": "5.3",
+      "claim": "善化寺中轴线上，琉璃照壁、山门、三圣殿、大雄宝殿渐次展开、层层叠高",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "S4 原文",
+      "category": "可观察描述",
+      "status": "verified"
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "九龙壁'洗龙祈雨'民俗（黑龙从右数第二条）",
+      "reason": "仅见维基等线索源，无已打开可靠来源，舍弃"
+    },
+    {
+      "claim": "华严宝塔 2008 年重建、高 43.5 米",
+      "reason": "仅线索源；路线站点不含宝塔，正文不写具体年代高度"
+    },
+    {
+      "claim": "海会殿（辽悬山）被小学拆毁惊动政务院",
+      "reason": "仅线索源，未获官方页证实，舍弃"
+    },
+    {
+      "claim": "善化寺《释迦如来成道记》碑（金明昌元年1190，王勃撰）",
+      "reason": "仅线索源，归属存疑（唐王勃/金刻），舍弃；正文只说'金碑两通'并聚焦朱弁碑"
+    },
+    {
+      "claim": "2011 年大同启动代王府复建",
+      "reason": "未打开可靠来源；正文只以'马路对面复建的代王府建筑群'作可观察描述，不涉年代"
+    }
+  ],
+  "pendingGeo": [
+    "华严寺→九龙壁、九龙壁→善化寺的步行距离与街巷走向，待地图阶段以 OSM/Overpass 坐标复算后写入（对应章节只写经复算的数字）",
+    "三处站点精确经纬度、古城墙/四门位置，同待地图阶段"
+  ]
+}

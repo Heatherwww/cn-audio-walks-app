@@ -1,39 +1,41 @@
 page {
-  background: #f4f1e9;
-  color: #16211f;
+  background: #faf9f6;
+  color: #1d2420;
   font-family: "PingFang SC", "Noto Sans SC", sans-serif;
   font-size: 30rpx;
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 20rpx;
-  padding: 30rpx 30rpx 10rpx;
+  gap: 18rpx;
+  padding: 34rpx 40rpx 12rpx;
 }
 
 .brand-title {
-  font-size: 42rpx;
-  font-weight: 700;
+  font-family: "Songti SC", "Noto Serif SC", serif;
+  font-size: 44rpx;
+  font-weight: 600;
+  letter-spacing: 2rpx;
 }
 
 .brand-sub {
-  color: #33413d;
+  color: #5f6760;
   font-size: 24rpx;
 }
 
 .section-label {
-  color: #1f6f64;
+  color: #6b726d;
   font-size: 24rpx;
-  font-weight: 700;
-  padding: 20rpx 30rpx 10rpx;
+  font-weight: 600;
+  padding: 24rpx 40rpx 12rpx;
 }
 
 .card {
-  background: #f9faf7;
-  border: 1rpx solid rgba(22, 33, 31, 0.16);
-  border-radius: 16rpx;
+  background: #ffffff;
+  border: 1rpx solid rgba(24, 32, 29, 0.1);
+  border-radius: 10rpx;
   padding: 26rpx;
 }
 
@@ -41,21 +43,23 @@ page {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 88rpx;
-  border-radius: 999rpx;
-  background: #b94434;
+  min-height: 84rpx;
+  border-radius: 8rpx;
+  background: #a83d31;
   color: #fff;
-  font-weight: 700;
+  font-weight: 600;
+  font-family: "PingFang SC", "Noto Sans SC", sans-serif;
 }
 
 .btn-ghost {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 88rpx;
-  border-radius: 999rpx;
-  border: 2rpx solid #1f6f64;
-  color: #1f6f64;
+  min-height: 76rpx;
+  border-radius: 8rpx;
+  border: 1rpx solid rgba(24, 32, 29, 0.22);
+  color: #27332e;
   background: transparent;
-  font-weight: 700;
+  font-weight: 600;
+  font-family: "PingFang SC", "Noto Sans SC", sans-serif;
 }

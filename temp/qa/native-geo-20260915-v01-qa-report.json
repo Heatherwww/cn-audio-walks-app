@@ -1,0 +1,706 @@
+{
+  "harness": "http://127.0.0.1:8777/temp/qa/native-approx-20260915-v01.html",
+  "asserts": [
+    {
+      "name": "20260915-v01-375x812 harness loaded page clean",
+      "pass": true,
+      "detail": "{\"err\":\"\",\"ready\":true}"
+    },
+    {
+      "name": "20260915-v01-375x812 geoFit path active (no schematic)",
+      "pass": true,
+      "detail": "geoFit=true schematic=false"
+    },
+    {
+      "name": "20260915-v01-375x812 six numbered discs + opening marker",
+      "pass": true,
+      "detail": "stops=6 intro=true discs=7"
+    },
+    {
+      "name": "20260915-v01-375x812 all discs on screen at fitted default view",
+      "pass": true,
+      "detail": "onScreen=6 mv=1,0,0"
+    },
+    {
+      "name": "20260915-v01-375x812 canvas height from geoFit aspect (230 css)",
+      "pass": true,
+      "detail": "375x230 mapHeight=230"
+    },
+    {
+      "name": "20260915-v01-375x812 no label rectangle covers any disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 discs keep a visible gap (spread markers)",
+      "pass": true,
+      "detail": "minDist=30"
+    },
+    {
+      "name": "20260915-v01-375x812 default place labels only (cave groups gated)",
+      "pass": true,
+      "detail": "labels=10"
+    },
+    {
+      "name": "20260915-v01-375x812 OSM layers drawn (route/water/cliff/green on ivory)",
+      "pass": true,
+      "detail": "{\"cinnabar\":975,\"water\":9438,\"cliff\":147,\"ivory\":4511,\"green\":2465,\"building\":574,\"w\":750,\"h\":460}"
+    },
+    {
+      "name": "20260915-v01-375x812 stop1 tap selects stop",
+      "pass": true,
+      "detail": "stopIndex=0"
+    },
+    {
+      "name": "20260915-v01-375x812 stop1 tap loads matching audio + plays",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-01.mp3 paused=false"
+    },
+    {
+      "name": "20260915-v01-375x812 stop1 disc shows selected fill",
+      "pass": true,
+      "detail": "cin=692 white=0"
+    },
+    {
+      "name": "20260915-v01-375x812 stop1 other disc (stop3) stays unselected",
+      "pass": true,
+      "detail": "cin=0 white=692"
+    },
+    {
+      "name": "20260915-v01-375x812 stop3 tap selects stop",
+      "pass": true,
+      "detail": "stopIndex=2"
+    },
+    {
+      "name": "20260915-v01-375x812 stop3 tap loads matching audio + plays",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-03.mp3 paused=false"
+    },
+    {
+      "name": "20260915-v01-375x812 stop3 disc shows selected fill",
+      "pass": true,
+      "detail": "cin=692 white=0"
+    },
+    {
+      "name": "20260915-v01-375x812 stop3 other disc (stop1) stays unselected",
+      "pass": true,
+      "detail": "cin=0 white=692"
+    },
+    {
+      "name": "20260915-v01-375x812 stop6 tap selects stop",
+      "pass": true,
+      "detail": "stopIndex=5"
+    },
+    {
+      "name": "20260915-v01-375x812 stop6 tap loads matching audio + plays",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3 paused=false"
+    },
+    {
+      "name": "20260915-v01-375x812 stop6 disc shows selected fill",
+      "pass": true,
+      "detail": "cin=692 white=0"
+    },
+    {
+      "name": "20260915-v01-375x812 stop6 other disc (stop1) stays unselected",
+      "pass": true,
+      "detail": "cin=0 white=692"
+    },
+    {
+      "name": "20260915-v01-375x812 opening marker plays intro",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/intro.mp3"
+    },
+    {
+      "name": "20260915-v01-375x812 chapter seek lands at measured position",
+      "pass": true,
+      "detail": "t=70.704 progress=70.704 label=1:10"
+    },
+    {
+      "name": "20260915-v01-375x812 chapter seek marks active chapter",
+      "pass": true,
+      "detail": "active=70.704"
+    },
+    {
+      "name": "20260915-v01-375x812 pinch doubles scale, zoom flag set",
+      "pass": true,
+      "detail": "scale=2 zoomed=true"
+    },
+    {
+      "name": "20260915-v01-375x812 zoom reveals gated cave-group labels",
+      "pass": true,
+      "detail": "default=[开场,入口山崖,第 5 窟,第 6 窟,第 9-13 窟,第 20 窟,云冈博物馆,十里河,灵岩寺湖,莲花大道] zoomed=[第 5 窟,第 6 窟,第 9-13 窟,第 20 窟,云冈堡,西 16-20窟,17,33]"
+    },
+    {
+      "name": "20260915-v01-375x812 touch drag pans the view",
+      "pass": true,
+      "detail": "ox 0 -> -60, oy 0 -> -40"
+    },
+    {
+      "name": "20260915-v01-375x812 after zoom+pan tap still selects stop1",
+      "pass": true,
+      "detail": "stopIndex=0 scale=2 src=/audio-assets/yungang/20260914-full-v02/stop-01.mp3"
+    },
+    {
+      "name": "20260915-v01-375x812 after zoom+pan tap still selects stop3",
+      "pass": true,
+      "detail": "stopIndex=2 scale=2 src=/audio-assets/yungang/20260914-full-v02/stop-03.mp3"
+    },
+    {
+      "name": "20260915-v01-375x812 after zoom+pan tap still selects stop6",
+      "pass": true,
+      "detail": "stopIndex=5 scale=2 src=/audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom1: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom1: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom1.6: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1.6"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom1.6: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom2: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=2"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom2: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom3: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=3"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom3: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel2 zoom3 panned-to-disc: discs distinct incl ring",
+      "pass": true,
+      "detail": "clear=6px ox=-367.39 oy=-133.62"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom1: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom1: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom1.6: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1.6"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom1.6: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom2: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=2"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom2: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom3: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=3"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom3: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel3 zoom3 panned-to-disc: discs distinct incl ring",
+      "pass": true,
+      "detail": "clear=6px ox=-343.75 oy=-158.75"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom1: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom1: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom1.6: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1.6"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom1.6: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom2: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=2"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom2: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom3: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6.01px scale=3"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom3: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-375x812 sel4 zoom3 panned-to-disc: discs distinct incl ring",
+      "pass": true,
+      "detail": "clear=6.01px ox=-290.19 oy=-146.87"
+    },
+    {
+      "name": "20260915-v01-375x812 after zoom3 panzoom tap selects stop2",
+      "pass": true,
+      "detail": "stopIndex=1 scale=3 src=/audio-assets/yungang/20260914-full-v02/stop-02.mp3"
+    },
+    {
+      "name": "20260915-v01-375x812 after zoom3 panzoom tap selects stop4",
+      "pass": true,
+      "detail": "stopIndex=3 scale=3 src=/audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3"
+    },
+    {
+      "name": "20260915-v01-375x812 reset refits view",
+      "pass": true,
+      "detail": "mv=1,0,0"
+    },
+    {
+      "name": "20260915-v01-375x812 labels/discs sane after reset",
+      "pass": true,
+      "detail": "cover=false onScreen=6"
+    },
+    {
+      "name": "20260915-v01-375x812 refresh: geoFit active, clean selection",
+      "pass": true,
+      "detail": "err= stopIndex=0"
+    },
+    {
+      "name": "20260915-v01-375x812 fallback datong-city: old real-geography path (no geoFit)",
+      "pass": true,
+      "detail": "geoFit=false schematic=false err="
+    },
+    {
+      "name": "20260915-v01-375x812 fallback datong-city: 5 stops + opening marker",
+      "pass": true,
+      "detail": "stops=5 intro=true"
+    },
+    {
+      "name": "20260915-v01-375x812 fallback datong-city: tap stop 1 plays audio",
+      "pass": true,
+      "detail": "/audio-assets/datong-city/stop-01.mp3"
+    },
+    {
+      "name": "20260915-v01-375x812 fallback xuankong-temple: schematic path kept",
+      "pass": true,
+      "detail": "schematic=true geoFit=false err="
+    },
+    {
+      "name": "20260915-v01-375x812 fallback xuankong-temple: no opening marker, 5 stops",
+      "pass": true,
+      "detail": "intro=false stops=5"
+    },
+    {
+      "name": "20260915-v01-375x812 fallback xuankong-temple: tap stop 1 plays audio",
+      "pass": true,
+      "detail": "/audio-assets/xuankong-temple/stop-01.mp3"
+    },
+    {
+      "name": "20260915-v01-390x844 harness loaded page clean",
+      "pass": true,
+      "detail": "{\"err\":\"\",\"ready\":true}"
+    },
+    {
+      "name": "20260915-v01-390x844 geoFit path active (no schematic)",
+      "pass": true,
+      "detail": "geoFit=true schematic=false"
+    },
+    {
+      "name": "20260915-v01-390x844 six numbered discs + opening marker",
+      "pass": true,
+      "detail": "stops=6 intro=true discs=7"
+    },
+    {
+      "name": "20260915-v01-390x844 all discs on screen at fitted default view",
+      "pass": true,
+      "detail": "onScreen=6 mv=1,0,0"
+    },
+    {
+      "name": "20260915-v01-390x844 canvas height from geoFit aspect (230 css)",
+      "pass": true,
+      "detail": "390x230 mapHeight=230"
+    },
+    {
+      "name": "20260915-v01-390x844 no label rectangle covers any disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 discs keep a visible gap (spread markers)",
+      "pass": true,
+      "detail": "minDist=30"
+    },
+    {
+      "name": "20260915-v01-390x844 default place labels only (cave groups gated)",
+      "pass": true,
+      "detail": "labels=10"
+    },
+    {
+      "name": "20260915-v01-390x844 OSM layers drawn (route/water/cliff/green on ivory)",
+      "pass": true,
+      "detail": "{\"cinnabar\":951,\"water\":10256,\"cliff\":183,\"ivory\":4434,\"green\":1471,\"building\":629,\"w\":780,\"h\":460}"
+    },
+    {
+      "name": "20260915-v01-390x844 stop1 tap selects stop",
+      "pass": true,
+      "detail": "stopIndex=0"
+    },
+    {
+      "name": "20260915-v01-390x844 stop1 tap loads matching audio + plays",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-01.mp3 paused=false"
+    },
+    {
+      "name": "20260915-v01-390x844 stop1 disc shows selected fill",
+      "pass": true,
+      "detail": "cin=692 white=0"
+    },
+    {
+      "name": "20260915-v01-390x844 stop1 other disc (stop3) stays unselected",
+      "pass": true,
+      "detail": "cin=0 white=692"
+    },
+    {
+      "name": "20260915-v01-390x844 stop3 tap selects stop",
+      "pass": true,
+      "detail": "stopIndex=2"
+    },
+    {
+      "name": "20260915-v01-390x844 stop3 tap loads matching audio + plays",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-03.mp3 paused=false"
+    },
+    {
+      "name": "20260915-v01-390x844 stop3 disc shows selected fill",
+      "pass": true,
+      "detail": "cin=692 white=0"
+    },
+    {
+      "name": "20260915-v01-390x844 stop3 other disc (stop1) stays unselected",
+      "pass": true,
+      "detail": "cin=0 white=692"
+    },
+    {
+      "name": "20260915-v01-390x844 stop6 tap selects stop",
+      "pass": true,
+      "detail": "stopIndex=5"
+    },
+    {
+      "name": "20260915-v01-390x844 stop6 tap loads matching audio + plays",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3 paused=false"
+    },
+    {
+      "name": "20260915-v01-390x844 stop6 disc shows selected fill",
+      "pass": true,
+      "detail": "cin=692 white=0"
+    },
+    {
+      "name": "20260915-v01-390x844 stop6 other disc (stop1) stays unselected",
+      "pass": true,
+      "detail": "cin=0 white=692"
+    },
+    {
+      "name": "20260915-v01-390x844 opening marker plays intro",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/intro.mp3"
+    },
+    {
+      "name": "20260915-v01-390x844 chapter seek lands at measured position",
+      "pass": true,
+      "detail": "t=70.704 progress=70.704 label=1:10"
+    },
+    {
+      "name": "20260915-v01-390x844 chapter seek marks active chapter",
+      "pass": true,
+      "detail": "active=70.704"
+    },
+    {
+      "name": "20260915-v01-390x844 pinch doubles scale, zoom flag set",
+      "pass": true,
+      "detail": "scale=2 zoomed=true"
+    },
+    {
+      "name": "20260915-v01-390x844 zoom reveals gated cave-group labels",
+      "pass": true,
+      "detail": "default=[开场,入口山崖,第 5 窟,第 6 窟,第 9-13 窟,第 20 窟,云冈博物馆,十里河,灵岩寺湖,莲花大道] zoomed=[第 5 窟,第 6 窟,第 9-13 窟,第 20 窟,云冈堡,西 16-20窟,16,33]"
+    },
+    {
+      "name": "20260915-v01-390x844 touch drag pans the view",
+      "pass": true,
+      "detail": "ox 0 -> -60, oy 0 -> -40"
+    },
+    {
+      "name": "20260915-v01-390x844 after zoom+pan tap still selects stop1",
+      "pass": true,
+      "detail": "stopIndex=0 scale=2 src=/audio-assets/yungang/20260914-full-v02/stop-01.mp3"
+    },
+    {
+      "name": "20260915-v01-390x844 after zoom+pan tap still selects stop3",
+      "pass": true,
+      "detail": "stopIndex=2 scale=2 src=/audio-assets/yungang/20260914-full-v02/stop-03.mp3"
+    },
+    {
+      "name": "20260915-v01-390x844 after zoom+pan tap still selects stop6",
+      "pass": true,
+      "detail": "stopIndex=5 scale=2 src=/audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom1: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom1: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom1.6: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6.01px scale=1.6"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom1.6: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom2: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=2"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom2: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom3: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=3"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom3: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel2 zoom3 panned-to-disc: discs distinct incl ring",
+      "pass": true,
+      "detail": "clear=6px ox=-381.59 oy=-130.25"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom1: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom1: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom1.6: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1.6"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom1.6: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom2: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=2"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom2: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom3: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=3"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom3: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel3 zoom3 panned-to-disc: discs distinct incl ring",
+      "pass": true,
+      "detail": "clear=6px ox=-357.99 oy=-155.42"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom1: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=1"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom1: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom1.6: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6.01px scale=1.6"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom1.6: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom2: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6px scale=2"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom2: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom3: discs distinct incl selected ring",
+      "pass": true,
+      "detail": "clear=6.01px scale=3"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom3: no label covers a disc",
+      "pass": true,
+      "detail": "cover=false"
+    },
+    {
+      "name": "20260915-v01-390x844 sel4 zoom3 panned-to-disc: discs distinct incl ring",
+      "pass": true,
+      "detail": "clear=6.01px ox=-301.8 oy=-143.54"
+    },
+    {
+      "name": "20260915-v01-390x844 after zoom3 panzoom tap selects stop2",
+      "pass": true,
+      "detail": "stopIndex=1 scale=3 src=/audio-assets/yungang/20260914-full-v02/stop-02.mp3"
+    },
+    {
+      "name": "20260915-v01-390x844 after zoom3 panzoom tap selects stop4",
+      "pass": true,
+      "detail": "stopIndex=3 scale=3 src=/audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3"
+    },
+    {
+      "name": "20260915-v01-390x844 reset refits view",
+      "pass": true,
+      "detail": "mv=1,0,0"
+    },
+    {
+      "name": "20260915-v01-390x844 labels/discs sane after reset",
+      "pass": true,
+      "detail": "cover=false onScreen=6"
+    },
+    {
+      "name": "20260915-v01-390x844 refresh: geoFit active, clean selection",
+      "pass": true,
+      "detail": "err= stopIndex=0"
+    },
+    {
+      "name": "frozen manuscript/detail/routes/audio-pointer files unchanged (101-file baseline)",
+      "pass": true,
+      "detail": "100/101 unchanged (yungang.json layout edit present)"
+    },
+    {
+      "name": "yungang.json differs at most by authorized layout field (non-layout deep-equal)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "v02 audio objects present + hashed",
+      "pass": true,
+      "detail": "8 files"
+    }
+  ],
+  "screenshots": [
+    "native-approx-20260915-v01-375x812-default.png",
+    "native-approx-20260915-v01-375x812-stop3.png",
+    "native-approx-20260915-v01-375x812-panzoom-stop3.png",
+    "native-approx-20260915-v01-375x812-zoom3-stop2.png",
+    "native-approx-20260915-v01-375x812-zoom3-stop3.png",
+    "native-approx-20260915-v01-375x812-zoom3-stop4.png",
+    "native-approx-20260915-v01-375x812-fallback-datong-city.png",
+    "native-approx-20260915-v01-375x812-fallback-xuankong-temple.png",
+    "native-approx-20260915-v01-390x844-default.png",
+    "native-approx-20260915-v01-390x844-stop3.png",
+    "native-approx-20260915-v01-390x844-panzoom-stop3.png",
+    "native-approx-20260915-v01-390x844-zoom3-stop2.png",
+    "native-approx-20260915-v01-390x844-zoom3-stop3.png",
+    "native-approx-20260915-v01-390x844-zoom3-stop4.png"
+  ],
+  "hashes": {
+    "baselineFiles": 101,
+    "unchanged": 100,
+    "changed": [
+      "miniprogram-data/yungang.json"
+    ],
+    "yungangNonLayoutDiff": [],
+    "yungangLayoutShape": true,
+    "yungangLayoutOnly": true,
+    "audio": {
+      "intro.mp3": "c9f2426d06768b8385db84e2e6544a07af37989dcd5c28fe982ed0323340495a",
+      "stop-01.mp3": "9f4186f65b1a263f039a3dc352758ca107c27094e685cd3fcf8f6d7d44b01d81",
+      "stop-02.mp3": "fc61c896daa4c3f8d4f98d731db54eca9f4680c2d356e7c82106bd07277746df",
+      "stop-03.mp3": "1d4fdc4dd19b48fdcbfe0dbf7934e6342cfaf64d13d979bef0886a7ccb43d229",
+      "stop-04-009-013-caves.mp3": "593f741886b57b2635eb7819a0aaebc4caacd33a89c46ba86762bb7133ecca61",
+      "stop-05.mp3": "a63af984ab3cb0154272573d2bf5d86614ec8040194934ac0a385a0d4851f90f",
+      "stop-06-museum.mp3": "ac4e38c6ec0a445575d7cad412bdd24d36872421b31deab56af36f8a4edb8770",
+      "manifest.json": "f272a1d9ca25a37ff34bddb1c61c2273b95a10277f28d193b19c408df57b3923"
+    }
+  }
+}

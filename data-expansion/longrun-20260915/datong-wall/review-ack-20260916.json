@@ -1,0 +1,212 @@
+{
+  "schema": "all-sites-review-ack/1.0",
+  "routeId": "datong-wall",
+  "ackDate": "2026-09-16",
+  "actor": "K3 (all-sites-longrun-20260915)",
+  "packetSha256": "e31a9ea8851d3c8c6a01363d577a540f69ee96c408f84c43795e77268721549c",
+  "rulesRead": [
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260916-v07.md",
+      "sha256": "ad8066b62fac7ba03c91675ae78eb9741a6d38e95ca84784db6b4d7245563946",
+      "via": "controller_packet_fulltext + sha256_verified_on_disk"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260916-v07.md",
+      "sha256": "2e0a5170acfe90b4fc60cd489707fdb246522d84278a4045af77ae7ceb9603d6",
+      "via": "controller_packet_fulltext + sha256_verified_on_disk"
+    }
+  ],
+  "reviewsRead": [
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v01.md",
+      "sha256": "eb3a51a457211724a5781b93c58819c2e38293dd6fa1f0a0176418719617056a",
+      "via": "read_tool + controller_packet_fulltext"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v02.md",
+      "sha256": "260e52b36212c967715ca73a4dce6df72e3a80d0ce6b2fad06e99c2209111426",
+      "via": "read_tool + controller_packet_fulltext"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v03.md",
+      "sha256": "06a826a7544291a5e33257f2ef19c1070c15e8d5c1c2643ac00bed2e1981b28c",
+      "via": "controller_packet_fulltext + sha256_verified_on_disk"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v04.md",
+      "sha256": "b98b5cfa41ccf772c8d1f28e7f44012d29b9fd1c426ac408eb3e974cb5bf2bdd",
+      "via": "controller_packet_fulltext"
+    }
+  ],
+  "manuscript": {
+    "previous": {
+      "path": "data-expansion/longrun-20260915/datong-wall/datong-wall-full-guide-20260916-v08.md",
+      "sha256": "6fafb7bacb488d969ead6e70fa1817d8dafc66c3a516a2c9be7d4e2dc0840536",
+      "note": "保留不覆盖；v01–v07 同保留"
+    },
+    "current": {
+      "path": "data-expansion/longrun-20260915/datong-wall/datong-wall-full-guide-20260916-v09.md",
+      "sha256": "f446d58fe6a179df1b77d984705f9efb6d82a6733fe5248bbc7b2b30f54c357b",
+      "status": "awaiting_parent_review"
+    }
+  },
+  "dispositions": [
+    {
+      "findingId": "W-P001",
+      "severity": "major",
+      "chapter": "1.1/1.2",
+      "originalSummary": "稿头承认瓮城封闭未确认，正文却预设游客站在瓮城里",
+      "fix": "1.1 开场改两种听法（瓮城开着进院子听/封闭在城门外对城楼听）；1.2 改'在永泰门附近抬头看'，不再预设进入",
+      "newTextLocation": "v05 1.1 首段、1.2 首段",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P002",
+      "severity": "major",
+      "chapter": "1.1",
+      "originalSummary": "用 2025 灯会方案地名推导'空间今天还在原样使用'",
+      "fix": "只保留'这些名字今天还在用'与灯会方案所写位置，删除原样/功能不变推论；断言表 W19 行同步收窄",
+      "newTextLocation": "v05 1.1 第三段",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P003",
+      "severity": "major",
+      "chapter": "2.1",
+      "originalSummary": "'这一章讲完之前你只管往前走'以音频长度当路线边界",
+      "fix": "按父代理给定的替换口径改为'沿着开放的墙顶步道往东走，这一站走到东南角楼停下来；遇上临时封闭以现场标识为准，不要翻越'",
+      "newTextLocation": "v05 2.1 开场",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P004",
+      "severity": "editorial",
+      "chapter": "1.2/1.3",
+      "originalSummary": "'口径问题''还没核对《清史稿》'等编辑工作日志进口播；'九边之首'排名辩解",
+      "fix": "1.2 整段删除口径/排名段，'明朝人自己说'过度归属改为'山西省文物局的名录里用……概括'；1.3 删工作日志只留总起归属句",
+      "newTextLocation": "v05 1.2 第二段、1.3 两段",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P005",
+      "severity": "pending_evidence",
+      "chapter": "1.3",
+      "originalSummary": "降叛时序、围城九月、多尔衮亲征、杨振威等细节仅单一转引来源",
+      "fix": "正文保留 W13 总起归属、删展开承诺；细节列入 pendingFacts 与'缺口与禁区'，逐条核原始/可靠研究来源前不制作该章正式音频",
+      "newTextLocation": "v05 1.3、缺口与禁区新增条目",
+      "status": "fixed_pending_review（核源待办，不自行关闭）"
+    },
+    {
+      "findingId": "W-P006",
+      "severity": "major",
+      "chapter": "3.2",
+      "originalSummary": "前段声明具体墙段未知，结尾又把 1372/1649 整体历史投射为脚下墙段事实",
+      "fix": "结尾采用父代理建议句改写：'眼前砖面的修复年代，和大同城墙的历史不是一回事……'，随后一句过渡，不重复年月",
+      "newTextLocation": "v05 3.2 结尾",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P007",
+      "severity": "major",
+      "chapter": "3.2",
+      "originalSummary": "把工程方'考证严谨、修复有据'组织成对 2019 通报的'自辩'",
+      "fix": "官方自述前移并入工程口径段（W14），通报与整改各自陈述，删除争论双方框架",
+      "newTextLocation": "v05 3.2 工程口径段/通报段/回应段",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P008",
+      "severity": "major",
+      "chapter": "3.2",
+      "originalSummary": "2024 报道称谓被用来断言 2026 现状与整改验收",
+      "fix": "改日期限定'2024 年人民日报的报道仍称大同为首批……'；明确整改最终验收结论公开渠道未查到；断言表 W41/W10 行同步",
+      "newTextLocation": "v05 3.2 回应段",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P009",
+      "severity": "editorial",
+      "chapter": "4.1",
+      "originalSummary": "'注意这八个字'实为十三字",
+      "fix": "改'这句话'；全文核查计数类修辞无其他残留（审计记录见 v05 自评）",
+      "newTextLocation": "v05 4.1",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P010",
+      "severity": "major",
+      "chapter": "4.2",
+      "originalSummary": "'新塔坦坦荡荡'人格化/道德评价且与'不替你下结论'矛盾",
+      "fix": "删除人格化与通报对照，只留'原塔移到府文庙院子；城墙上这座 2011 年新建、体量更大。一新一旧各在各的位置，这样安排好不好留给你自己看'",
+      "newTextLocation": "v05 4.2 结尾",
+      "status": "fixed_pending_review"
+    },
+    {
+      "findingId": "W-P011",
+      "severity": "pending_evidence",
+      "chapter": "4.1",
+      "originalSummary": "'青砖、砖雕斗拱、风铃都是那时候新做的'由建成年推构件年",
+      "fix": "该句删除，只保留'2011 年建成'级事实；不断言单个构件年代",
+      "newTextLocation": "v05 4.1",
+      "status": "fixed_pending_review"
+    }
+  ],
+  "listeningNotesDisposition": "复核 v02 听感意见已执行：3.1 清单细节移入断言表 C6 行、3.2 物料账简化为一句转引归属；v01 肯定的 2.2 马市区别与 v02 肯定的 4.2 两塔对照结构保留。",
+  "fullTextAudit": "广播区'上一章/刚才/前面说过'类跨章指代无残留；计数修辞仅'这八个字'一处已修；新增/改写句无来源外断言。",
+  "audioStatus": "datong-wall 无本轮音频；既有 audio-assets/datong-wall/ 为旧代际版本，全部待改写重制，旧版保留不动。1.3 章在 W-P005 核源完成前不制作正式音频。",
+  "nextAction": "wall v09（W-P005 三轮处置）已交，待父代理复核；其后音频仍待文本批准。队列其他独立工作：地图待决策 4 项维持，下一新地点 datong-axis 研究待启动。",
+  "selfEvaluation": "本 ack 不含自评分；处置是否关闭由父代理复核决定。",
+  "dispositionsRound2": {
+    "reviewObject": "parent-review-20260916-v03.md（对象 v05，范围 1.1/2.1/3.2 与台账，非全文批准）",
+    "items": [
+      {
+        "findingId": "W-P001",
+        "round1Status": "partial_per_parent",
+        "fix": "封闭替代听法改为‘先在允许停留的开放区域听这一章，院内的细节等开放时再进去看’，删视野等价承诺",
+        "location": "v06 1.1 首段",
+        "status": "fixed_pending_review"
+      },
+      {
+        "findingId": "W-P002",
+        "round1Status": "partial_per_parent",
+        "fix": "删‘这些名字今天还在用’，直写‘2025 年大同古都灯会的实施方案里……仍然使用这些名称’",
+        "location": "v06 1.1 第三段",
+        "status": "fixed_pending_review"
+      },
+      {
+        "findingId": "W-P006",
+        "round1Status": "kept_open_by_parent",
+        "fix": "2.1 删‘今天你看到的这层砖面是修复时新砌的/墙芯才是老墙的底子’，改总体修复做法（2008 起对残存夯土墙芯重新包砖，与 3.2 W14/W12 同源）；相邻垛口望楼句同步去‘你看到的’指向",
+        "location": "v06 2.1 墙体段/配置段",
+        "status": "fixed_pending_review"
+      },
+      {
+        "findingId": "W-P007",
+        "round1Status": "closed_by_parent",
+        "note": "父代理 v03：原缺陷关闭，限此次文本关系；不代表通报全部史实已核验",
+        "status": "closed_by_parent"
+      },
+      {
+        "findingId": "W-P008",
+        "round1Status": "partial_per_parent",
+        "fix": "删‘名城的称号此后一直在使用’，仅留‘2024 年人民日报的报道仍称大同为首批国家历史文化名城’",
+        "location": "v06 3.2 回应段",
+        "status": "fixed_pending_review"
+      }
+    ],
+    "fullTextSweep": "按 v03 要求扫描全文同类断言，另清理 3 处：4.2 结尾转场去‘你脚底下这段墙’、4.2 原塔现状句去‘今天还立在/能看到它’（报道时点只到 2016 通知）、5.1 章节表暂名去‘你脚下’；保留 2.2 父代理肯定句与 3.2 明示未知句"
+  },
+  "dispositionsRound3": {
+    "reviewObject": "parent-review-20260916-v04.md（对象 wp005-sourcecheck-20260916-v01.md；核源记录自身逻辑复核，未独立重开原文）",
+    "items": [
+      {
+        "findingId": "W-P005",
+        "round2Status": "open_per_parent（须正文新版与证据逐条对应）",
+        "fix": "①核源记录升 v02：历法含混修正（结局用\"顺治六年八月\"纪年原貌，不转公历月）、围城时长降为月粒度估算（正文\"好几个月\"）、否定范围限\"本次查阅两卷未见\"不播读、删\"清代官修\"冠称；②稿 v09 定点修订 1.3 正文三句：降清1644（顺治元年六月）/反清1649年初（顺治五年十二月）拆开、多尔衮两度亲征半途折返+阿济格部围城、屠城削城降地方文献转述归属；异文与历法过程仅入台账；③章节表/断言表/缺口禁区/发音备注/自评/Changelog 同步；④sources.json v04 claim W13 文本与 v09 同步",
+        "location": "wp005-sourcecheck-20260916-v02.md；v09 1.3 正文及配套各区",
+        "status": "fixed_pending_review"
+      }
+    ],
+    "unchangedChapters": "0.1、1.1–1.2、2.1–5.2 正文逐字未变（diff v08↔v09 仅 12 处预期块）"
+  }
+}

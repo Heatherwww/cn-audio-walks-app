@@ -5,42 +5,63 @@
     "yungang": {
       "stops": {
         "0": {
-          "src": "audio-assets/yungang/stop-01.mp3",
-          "durationSeconds": 377,
-          "label": "大同 · 云冈石窟半日线 · 第 1 站 · 入口广场",
-          "voice": "zh-CN-YunxiNeural"
+          "src": "audio-assets/yungang/20260914-full-v02/stop-01.mp3",
+          "durationSeconds": 320.4,
+          "label": "大同 · 云冈石窟半日线 · 第 1 站",
+          "voice": "zh-CN-YunxiNeural",
+          "assetVersion": "20260914-full-v02",
+          "sha256": "9f4186f65b1a263f039a3dc352758ca107c27094e685cd3fcf8f6d7d44b01d81"
         },
         "1": {
-          "src": "audio-assets/yungang/stop-02.mp3",
-          "durationSeconds": 370,
-          "label": "大同 · 云冈石窟半日线 · 第 2 站 · 第 5-6 窟",
-          "voice": "zh-CN-YunxiNeural"
+          "src": "audio-assets/yungang/20260914-full-v02/stop-02.mp3",
+          "durationSeconds": 153.648,
+          "label": "大同 · 云冈石窟半日线 · 第 2 站",
+          "voice": "zh-CN-YunxiNeural",
+          "assetVersion": "20260914-full-v02",
+          "sha256": "fc61c896daa4c3f8d4f98d731db54eca9f4680c2d356e7c82106bd07277746df"
         },
         "2": {
-          "src": "audio-assets/yungang/stop-03-009-013-caves.mp3",
-          "durationSeconds": 379,
-          "label": "大同 · 云冈石窟半日线 · 第 3 站 · 第 9-13 窟",
-          "voice": "zh-CN-YunxiNeural"
+          "src": "audio-assets/yungang/20260914-full-v02/stop-03.mp3",
+          "durationSeconds": 653.856,
+          "label": "大同 · 云冈石窟半日线 · 第 3 站",
+          "voice": "zh-CN-YunxiNeural",
+          "assetVersion": "20260914-full-v02",
+          "sha256": "1d4fdc4dd19b48fdcbfe0dbf7934e6342cfaf64d13d979bef0886a7ccb43d229"
         },
         "3": {
-          "src": "audio-assets/yungang/stop-04.mp3",
-          "durationSeconds": 380,
-          "label": "大同 · 云冈石窟半日线 · 第 4 站 · 第 20 窟",
-          "voice": "zh-CN-YunxiNeural"
+          "src": "audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3",
+          "durationSeconds": 605.16,
+          "label": "大同 · 云冈石窟半日线 · 第 4 站",
+          "voice": "zh-CN-YunxiNeural",
+          "assetVersion": "20260914-full-v02",
+          "sha256": "593f741886b57b2635eb7819a0aaebc4caacd33a89c46ba86762bb7133ecca61"
         },
         "4": {
-          "src": "audio-assets/yungang/stop-05.mp3",
-          "durationSeconds": 365,
-          "label": "大同 · 云冈石窟半日线 · 第 5 站 · 云冈博物馆",
-          "voice": "zh-CN-YunxiNeural"
+          "src": "audio-assets/yungang/20260914-full-v02/stop-05.mp3",
+          "durationSeconds": 669.338,
+          "label": "大同 · 云冈石窟半日线 · 第 5 站",
+          "voice": "zh-CN-YunxiNeural",
+          "assetVersion": "20260914-full-v02",
+          "sha256": "a63af984ab3cb0154272573d2bf5d86614ec8040194934ac0a385a0d4851f90f"
+        },
+        "5": {
+          "src": "audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3",
+          "durationSeconds": 329.544,
+          "label": "大同 · 云冈石窟半日线 · 第 6 站",
+          "voice": "zh-CN-YunxiNeural",
+          "assetVersion": "20260914-full-v02",
+          "sha256": "ac4e38c6ec0a445575d7cad412bdd24d36872421b31deab56af36f8a4edb8770"
         }
       },
       "intro": {
-        "src": "audio-assets/yungang/intro.mp3",
-        "durationSeconds": 66,
+        "src": "audio-assets/yungang/20260914-full-v02/intro.mp3",
+        "durationSeconds": 59.472,
         "label": "大同 · 云冈石窟半日线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
-      }
+        "voice": "zh-CN-YunxiNeural",
+        "assetVersion": "20260914-full-v02",
+        "sha256": "c9f2426d06768b8385db84e2e6544a07af37989dcd5c28fe982ed0323340495a"
+      },
+      "audioVersion": "20260914-full-v02"
     },
     "datong-city": {
       "stops": {
@@ -3855,5 +3876,5 @@
       }
     }
   },
-  "updatedAt": "2026-09-07T07:01:08.682Z"
+  "updatedAt": "2026-09-09T05:17:15.850Z"
 }

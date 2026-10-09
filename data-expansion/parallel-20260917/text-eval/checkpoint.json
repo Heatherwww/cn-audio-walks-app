@@ -1,0 +1,1287 @@
+{
+  "lane": "text-eval",
+  "updatedAt": "2026-10-09",
+  "latest_complete": "datong-city v09（30b9fb6d）定点复审 → evaluation-20261009-v04：decision pass 指示性 95.0；DT-C-P030–P037 八条全部处置（F010/F012/F013/F014/F015/F016/F017 fixed_verified，F011 维持 fixed_pending_review）；v08↔v09 全量 diff 69 行账户化；无新 finding；route_unverified 收窄维持；关闭权在父代理",
+  "in_progress": null,
+  "completed_units": [
+    {
+      "unit": "datong-wall v09 全稿独立评估（首轮）",
+      "route_id": "datong-wall",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/datong-wall-full-guide-20260916-v09.md",
+          "sha256": "f446d58fe6a179df1b77d984705f9efb6d82a6733fe5248bbc7b2b30f54c357b"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/sources.json",
+          "sha256": "017169ab42b7aa2417d620e6028c9bab1fcbe344dbbccc0eebbdc47e2c047a9b"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/wp005-sourcecheck-20260916-v02.md",
+          "sha256": "a37d5f26cf224b4747d6ec6dd3b8c3a69687f3cc6f8030c372b3d94f4637fba5"
+        },
+        {
+          "path": "https://zh.wikisource.org/wiki/清史稿/卷4",
+          "note": "2026-09-17 首轮重开全文，核验 1.3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260917-v01.md",
+          "sha256": "d7448b85c291ee6016e6294347de0a5b323c633a79cb935aa1d40b60cd8c6264"
+        }
+      ],
+      "decision": "revise",
+      "total_score": 83.8,
+      "evaluated_input_sha256": "f446d58fe6a179df1b77d984705f9efb6d82a6733fe5248bbc7b2b30f54c357b"
+    },
+    {
+      "unit": "datong-wall v09 增量补评（新父代理反馈 W-P012–P016 + 规则 v08/v09 差异；应 parent-review-20260917-v03 要求）",
+      "route_id": "datong-wall",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/datong-wall-full-guide-20260916-v09.md",
+          "sha256": "f446d58fe6a179df1b77d984705f9efb6d82a6733fe5248bbc7b2b30f54c357b",
+          "note": "同一输入 hash 未变；补评范围为新增反馈与规则差异，非重复评估"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v01.md",
+          "sha256": "0efbf9f4cb14eb0d6d7023e94ef1f9e92b33968506ad5fcefeca2ca1e90353db"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v02.md",
+          "sha256": "e9fc572b3fa3d07f7bcb20f00ed3f3ba948f402fdfd13bdb00158f67a25d3dd2"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v03.md",
+          "sha256": "ecd58f7536038f2f400f2208d325957cd4e774cb6eb5db9df8782311279bf9f3"
+        },
+        {
+          "path": "https://www.dt.gov.cn/dtszf/stdt/201811/cbe3380bd8014f1cb4979371687dee29.shtml",
+          "note": "W2 市政府页 2026-09-17 本轮重开，核屠城句'入城后'原文"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260917-v02.md",
+          "sha256": "d0995341ff92a4aaf54a14dae4e7e41b47184ab75b85d5d0af82af2c91214e0a"
+        }
+      ],
+      "decision": "revise（维持，强化；不给新总分，B 维指示性 3→2）",
+      "evaluated_input_sha256": "f446d58fe6a179df1b77d984705f9efb6d82a6733fe5248bbc7b2b30f54c357b"
+    },
+    {
+      "unit": "datong-wall v10 新 hash 复审（F001–F010 逐项复核 + 父代理 v04 八项对稿 + v10/v11 规则回归 + 票务动态当前核查）",
+      "route_id": "datong-wall",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260917-v10.md",
+          "sha256": "dd829d479435209e41d9be4e3e03e53d8d2c4200c5a560e979abdc95d5a3c865",
+          "note": "已进 site-wall checkpoint completed_units 且 hash 匹配，确认为送评稿；同目录 v11 残稿 b692323e… 未进 checkpoint，按 W-P017 排除"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v04.md",
+          "sha256": "9d149cd8f1344a08019786586e487b0cd22694c0e247a4f843e49408cb8e380d"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/visual-eval/datong-wall/visual-eval-20260917-v01.md",
+          "sha256": "b17981a0715e10cf118c6f99491a7d62b7c64a915dc48182816f15d2d8f4f4c1"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260917-v01.md",
+          "sha256": "d7448b85c291ee6016e6294347de0a5b323c633a79cb935aa1d40b60cd8c6264"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260917-v02.md",
+          "sha256": "d0995341ff92a4aaf54a14dae4e7e41b47184ab75b85d5d0af82af2c91214e0a"
+        },
+        {
+          "path": "https://news.qq.com/rain/a/20260510A031WC00 + https://www.sohu.com/a/1020745805_121123766",
+          "note": "2026-05-10 公告全文双源逐字核验（2026-09-21），'部分区域'限定词确认"
+        },
+        {
+          "path": "https://www.10100.com/article/147962717 + https://www.sohu.com/a/1036335243_121123747",
+          "note": "2026-06-12 公告全文+大同广播电视台报道（2026-09-21 查阅）：6-13 起全域全时段免费，取代 5 月口径；黄河新闻网原页未直开"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260921-v03.md",
+          "sha256": "28fd3b855a552ae6ff9836b69774cbafb3194b67850edf1da47a82059f4198bf"
+        }
+      ],
+      "decision": "reject（G2 fail＝route_unverified；附加 major F011 动态票务失效；父代理 v04 自判 revise，门槛归类差异交父代理裁定）",
+      "total_score": "75.1（指示性，不作验收依据）",
+      "evaluated_input_sha256": "dd829d479435209e41d9be4e3e03e53d8d2c4200c5a560e979abdc95d5a3c865"
+    },
+    {
+      "unit": "datong-city v06 全稿独立评估（首轮即全量：28 播读单元逐章 + 7 来源重开 + 16 处年代换算复核 + v10/v11 回归八项）",
+      "route_id": "datong-city",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260917-v06.md",
+          "sha256": "f12617443a99f15893b9b5655f2e8936835f7d5135162cc1b7c0ab40760777e9",
+          "note": "writing checkpoint latest_complete 且 hash 匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-city/sources.json",
+          "sha256": "40f4b4b1e91952b1a1a31e7131972c847275790e47066fdf14463de566dcfff7",
+          "note": "旧队列台账；本轮核对存在与 hash，未逐条重读"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+          "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "https://zh.wikisource.org/wiki/宋史/卷373 + 明史/卷117 + 遼史/卷41",
+          "note": "2026-09-22 重开：P1/P2/P3 直接引语逐字相符"
+        },
+        {
+          "path": "http://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/dypgb/202109/t20210908_1981173.shtml + …_1981165.shtml",
+          "note": "2026-09-22 重开 H1/S3：28 个关键断言簇相符；新发现金碑 2 通 vs 4 通口径冲突（F002）"
+        },
+        {
+          "path": "https://www.dt.gov.cn/dtszf/bmdt/202408/91c6116b84944a6f8622e463fb9fbcc6.shtml + https://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202007/8ead98266a404295ad1541e523d1a2d1.shtml",
+          "note": "2026-09-22 重开 H4/J1：3.5 现场可见性与 4.2/4.5 九龙壁数据相符"
+        },
+        {
+          "path": "https://zh.wikisource.org/w/index.php?search=资戒会 / 普恩寺",
+          "note": "2026-09-22 检索：另见释氏编年文献'至元二十二年集诸路僧四万于西京普恩寺'条；《元史》原文未定位（F003）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20260922-v01.md",
+          "sha256": "c85c24d8b4132ee7325d608c40a050e3cf9db60ccd9dfbca688ee72c8e0689e8"
+        }
+      ],
+      "decision": "pass（88.75；8 条 minor：F001 标题计数/F002 金碑口径/F003 元史转引/F004 开场年代/F005 单章自足/F006 标签范围/F007 相对路径/F008 章表问题；评估意见待父代理审定，不自称正式验收）",
+      "total_score": 88.75,
+      "evaluated_input_sha256": "f12617443a99f15893b9b5655f2e8936835f7d5135162cc1b7c0ab40760777e9"
+    },
+    {
+      "unit": "datong-wall v12 新 hash 复审（v11 内容首轮全量评估：12 章逐章重读＋v11↔v12 diff 复核＋F001–F011 逐条对稿＋W-P013/014/015/018/019 定点复核＋W1 原页重开核验）",
+      "route_id": "datong-wall",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260921-v12.md",
+          "sha256": "84eef2907049c5c8828df1680e4f314178a1aac3e57cef701a7f5455f2855f90",
+          "note": "已进 site-wall checkpoint latest_complete 且 hash 匹配，确认送评稿；v11(f8cea1fb…)正文经 diff 复核与 v12 逐字相同，v11 内容系本通道首次评估"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260917-v11.md",
+          "sha256": "f8cea1fb1d82bcb41a5bca16433467bc6f69455a78ae229b6407a6d4742a1d6b",
+          "note": "diff 比对用"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v04.md",
+          "sha256": "9d149cd8f1344a08019786586e487b0cd22694c0e247a4f843e49408cb8e380d",
+          "note": "评估截止时本地点最新父代理版本（无 v05+）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260921-v03.md",
+          "sha256": "28fd3b855a552ae6ff9836b69774cbafb3194b67850edf1da47a82059f4198bf"
+        },
+        {
+          "path": "http://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/sjzdwwbhdw/dwpsb/202109/t20210908_1994156.shtml",
+          "note": "W1 省文物局名录页 2026-09-22 本轮重开全文：'考证严谨、修复有据'定位页末段（F010 fixed_verified）；0.1/1.2/3.2/5.1 约 13 断言簇逐句相符"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/sources.json",
+          "sha256": "017169ab42b7aa2417d620e6028c9bab1fcbe344dbbccc0eebbdc47e2c047a9b",
+          "note": "只读查 W1/W2 URL 用"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20260922-v04.md",
+          "sha256": "d1a70226d058eae8a0b2e01a4f2cefe8f61b628a2b30b76893b916681706474e"
+        }
+      ],
+      "decision": "pass（91.3；新增 minor F012 5.1'墙的年纪'主语/F013 0.1·1.1 讲解顺序次序词 pendingGeo；F001–F011 全部 fixed_verified，关闭权在父代理；route_unverified 外部阻断与未关闭父代理 major 仍阻断音频/接入，本 pass 仅文字评估意见）",
+      "total_score": 91.3,
+      "evaluated_input_sha256": "84eef2907049c5c8828df1680e4f314178a1aac3e57cef701a7f5455f2855f90"
+    },
+    {
+      "unit": "xuankong-temple 全稿首轮独立评估（ch00–ch11 五站稿+outline v04 全读；S1/S2/S3/S4/S7/S8 六源 2026-09-22 重开逐字核验；XK-P001–P009 逐条对新稿；v10/v11 回归七项执行）",
+      "route_id": "xuankong-temple",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20260921-v04.md",
+          "sha256": "c0dc8527a07252c0422bc9d99d3ac7117addd38280701c0f7a38a4c9c81758e6",
+          "note": "ch00–ch03；research checkpoint completed_units 登记且 hash 匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20260921-v02.md",
+          "sha256": "034e6ea7375a1454d9da194618d5faaa94648190a5b8063ffa0a22755dff530a",
+          "note": "ch04–ch05"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station3-20260921-v01.md",
+          "sha256": "7c11d8ff0c75c37476567f37d05122e614a3d830db227bba916ba63afed27f96",
+          "note": "ch06–ch07"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station4-20260922-v01.md",
+          "sha256": "1ba80d74aa73186cf060c2ae2141ecd6326f05187edf38e23b3fca101369871e",
+          "note": "ch08–ch09"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station5-20260922-v01.md",
+          "sha256": "c88f20d8f4eb3dff9aacfacffda2f8e7c478eed4b106573bd79d5dfffb709098",
+          "note": "ch10–ch11"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20260921-v04.md",
+          "sha256": "5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v01.md",
+          "sha256": "6c2db577c07478f57ba658407331f21c3bf71f729c8a205e42a4586426ac51f9"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v02.md",
+          "sha256": "bbc6819add526eb6fcc5a5a9cfdd20187173b72c13fd28557dc39d33712a6240",
+          "note": "评估截止时本地点最新父代理版本（无 v03）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "https://zh.wikisource.org/wiki/徐霞客遊記/遊恒山日記",
+          "note": "S8 2026-09-22 本轮重开全文：四处直接引语簇逐字相符"
+        },
+        {
+          "path": "https://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/depgb/202109/t20210908_1981236.shtml",
+          "note": "S1 2026-09-22 重开：约13断言簇相符；无'金'代重修记载（F001）"
+        },
+        {
+          "path": "https://www.hunyuan.gov.cn/hyxrmzfz/sqgllssy/202307/c225082439fa4738b9b0d9e645b96483.shtml",
+          "note": "S2 2026-09-22 重开：约12断言簇相符；造像80与S1之78冲突，稿内不计数处置正确"
+        },
+        {
+          "path": "http://www.byhs.net.cn/culture_detial/204.html + /264.html + /Travel_Guide/1.html",
+          "note": "S3/S4/S7 2026-09-22 重开：票务与健康提示句全部相符；S4确认'7日内可约'仍成立；S7含禁宠物与限购规则"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/xuankong-temple/xuankong-temple-evaluation-20260922-v01.md",
+          "sha256": "b8d6ccfebc7a13209169b2b2ed91b54fadaeebc3c7fa0706360c5fffde2faca9"
+        }
+      ],
+      "decision": "revise（指示性 88.75；A/B/C 均≥3；硬门槛文本层全过、G4 audio_pending；major F001/F002 未决故不 pass；评估意见待父代理审定）",
+      "total_score": "88.75（指示性，不作验收依据）",
+      "evaluated_input_sha256": "c0dc8527a07252c0422bc9d99d3ac7117addd38280701c0f7a38a4c9c81758e6 / 034e6ea7375a1454d9da194618d5faaa94648190a5b8063ffa0a22755dff530a / 7c11d8ff0c75c37476567f37d05122e614a3d830db227bba916ba63afed27f96 / 1ba80d74aa73186cf060c2ae2141ecd6326f05187edf38e23b3fca101369871e / c88f20d8f4eb3dff9aacfacffda2f8e7c478eed4b106573bd79d5dfffb709098"
+    },
+    {
+      "unit": "datong-city v07 新hash复审（v06↔v07 全量diff 20 hunk核对＋改动4单元及前后两段全文重读＋F001–F008逐项对稿＋P4《元史》卷13与S1平城区页2026-09-22重开核验＋v08新增句/一致性回归）",
+      "route_id": "datong-city",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v07.md",
+          "sha256": "81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586",
+          "note": "writing checkpoint latest_complete 且 hash 匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260917-v06.md",
+          "sha256": "f12617443a99f15893b9b5655f2e8936835f7d5135162cc1b7c0ab40760777e9",
+          "note": "diff 比对用"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20260922-v01.md",
+          "sha256": "c85c24d8b4132ee7325d608c40a050e3cf9db60ccd9dfbca688ee72c8e0689e8"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+          "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099",
+          "note": "评估截止时本地点最新父代理版本（无 v12+）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "https://zh.wikisource.org/wiki/元史/卷013",
+          "note": "P4 2026-09-22 本轮重开全文：至元二十二年'是歲'条'集諸路僧四萬於西京普恩寺，作資戒會七日夜'逐字相符；至元二十二=1285换算无误（F003/FR-01 fixed_verified）"
+        },
+        {
+          "path": "https://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202009/914428d5ff3544d5b089166caa96ffd7.shtml",
+          "note": "S1 2026-09-22 本轮重开：'明英宗賜名善化寺'支持赐名年份；不含'取教化向善'取义（新 minor F009）；'金碑２通'为全寺清点口径，与S3殿内4通冲突成立（F002处置正确）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/sources-ledger-reference-20260921-v01.md + data-expansion/longrun-20260915/datong-city/sources.json + audio/20260915-full-v01/",
+          "note": "F007 路径存在性核验：三处均实际存在"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20260922-v02.md",
+          "sha256": "765c9c82c706fa4f5f5157f4a04f821fbefc6940481afbfbf7a20f5de50e24f9"
+        }
+      ],
+      "decision": "pass（93.75 指示性；F001–F008 中 7 条 fixed_verified，F006 部分落实转 F009(minor)；无未决 major；评估意见待父代理审定，关闭权在父代理）",
+      "total_score": "93.75（指示性，不作验收依据）",
+      "evaluated_input_sha256": "81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586"
+    },
+    {
+      "unit": "jinci full-guide-20260921-v01 全稿首轮独立评估（17 章逐章全读＋18 源 2026-09-22 本轮重开逐字核验＋12 组纪年/干支换算独立复核＋JC-P001–P008 逐条对新稿＋v06/v08/v10/v11 回归七项执行）",
+      "route_id": "jinci",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-full-guide-20260921-v01.md",
+          "sha256": "6b868e56984d805af505fbaaf690b0bf075fbbad50ef0b900af693263b2a4b08",
+          "note": "已进 site-jinci checkpoint completed_units 且 hash 匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/sources-20260921-v03.json",
+          "sha256": "2415eea696fa79edce0e8a95b8aa84509b7ecd7cf133ad323c97dbd9e457bebe",
+          "note": "整稿绑定台账（claims JC01–JC30）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/sources-20260922-v05.json",
+          "sha256": "8296600210fd809d03d6d526705febfcda30ba8ac45aa476be45fb97e8f6dd77",
+          "note": "写稿后研究进展（A24–A29/C6/C7/JC35/JC36/JC42/JC43），仅作外部进展参照不作评分依据；确认整稿保守处置与新证据兼容"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-station1~6-20260921-v01.md claims 区",
+          "note": "S1–S6 claims 映射与编辑判断标注核对（S1-C06/S2-C05/C09/C11/S3-C10/C18/S4-C09/S5-C12/C17/C18/S6-C14）"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v01.md",
+          "sha256": "69b06f8092e5b2abc2c7cf44d6aec31269a27665f466ec69cb00fba6d769adac"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v02.md",
+          "sha256": "19769f11173672e9d2b8c340eaf47d6410c61ff263ecd71b0dbba588b7789a16",
+          "note": "评估截止时本地点最新父代理版本（无 v03+）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        },
+        {
+          "path": "18 源 2026-09-22 本轮重开：A1 jinci.com.cn/p/jincizongshu.html（25公里/姬虞/1961/2024两级牌子相符）；A2 a/5010.html（圣母殿全句相符，无前廊进深句→F001）；A3 a/5009.html；A5 taiyuan.gov.cn/wwxs/20210429/1127804.html（献殿年代/梁架/斗拱/替木/梁思成转引/脊饰题记全相符）；A6 a/5003.html；A7 a/5039.html；A8 a/5007.html；A9 a/5051.html；A10 a/5040.html；A12 a/5016.html；A13 a/5006.html；A14 a/5005.html；A15 a/5083.html；A16 a/7572.html（43尊/元祐二年前/六尚制逐字相符）；A20 ent.people.com.cn/n1/2025/0508/c1012-40475208.html（断流复涌全事实簇相符）；A21 archive.org 首批国保名单（编号85分类38'晋祠 宋'）；A22 维基文库水经注四库本卷06（晋水段四引文逐字相符，确认今本无三泉伪托文句）；A23 维基文库李白诗多版本检索（微波龙鳞传本一致）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/jinci/jinci-evaluation-20260922-v01.md",
+          "sha256": "0c522dd1c1ca5cb32b5fcc6ffc4b60c680f804c32e434d1a1160e11b3da9d068"
+        }
+      ],
+      "decision": "pass（93.75 指示性，不作验收依据；A/B/C 均 4 档、D/E 3 档；硬门槛 G1/G2/G3/G5/G6 pass、G4 audio_pending；5 条 minor：F001/F002/F003/F004/F005；无未决 major；评估意见待父代理审定，findings 关闭权在父代理）",
+      "total_score": "93.75（指示性，不作验收依据）",
+      "evaluated_input_sha256": "6b868e56984d805af505fbaaf690b0bf075fbbad50ef0b900af693263b2a4b08"
+    },
+    {
+      "unit": "shuanglin-temple v05 全稿首轮独立评估（C00–C13 逐章全读＋台账/发音表/修订记录＋outline v01 对照＋SL1/SL2/SL4/SL8/SL13/SL22 六源 2026-10-06 重开逐字核验＋时长口径与纪年算术复算＋SL-P001–P012/SL-PH001–007 逐条对稿＋v08–v15 回归八项）",
+      "route_id": "shuanglin-temple",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/full-guide-shuanglin-20260922-v05.md",
+          "sha256": "7fb64e18e54ef5f02f2fc77386875103783e6fc536a3a6ae01f0609c979b91e4",
+          "note": "site-shuanglin checkpoint 登记最新送评稿；v06 文件与本稿逐字节相同（同 hash），按 SL-P012/v12 记副本别名，不重复评估"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/outline-shuanglin-20260917-v01.md",
+          "sha256": "8de7c480afaf2780e6a5c7441adf70ecf69f5c083e86409dd72a7049c475a684"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/sources.json",
+          "sha256": "aaaf1b2fcf915301cc5fe1abfdf6b48355c3b823a49115bb3e9fb66a5db12c60",
+          "note": "v03，SL1–SL26"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-shuanglin/shuanglin-temple/plates-ledger-shuanglin-20260922-v02.md",
+          "sha256": "a1c3feef00030942fe02237eff01d7307853a6ee0b411e9f6826f538c8909c3a",
+          "note": "仅核章号一致性与正文复用检索（SL-PH006/F014/F015）；图版逐张审属 visual-eval/父代理"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v01.md",
+          "sha256": "bfbb07f9222413f19cce5dc4172687b21d29323c208aa7c5e05cc0eb59cdbfae"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v02.md",
+          "sha256": "aebdbed011be6c2d38c4feb6e3af536f1bfbe5a66f06c0e7dd06638b34c11dbc"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v01.md",
+          "sha256": "d832357771a42698a8a020e3dba7d2e01e84a7b466f3a075fbf862bf54b30c6d"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v02.md",
+          "sha256": "9a6c8048165fae3319ecfc09f9a005ecbb50101500888da178fdef48ea6d2f00",
+          "note": "地图域（SL-M001–003），本通道不评地图"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260924-v01.md",
+          "sha256": "f7e4c8b94a04217677522fb3251a99df58223329de7c27b2eb4274d52b460ef0",
+          "note": "SL-PH001–007 图版复审；本轮执行正文复用检索"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        },
+        {
+          "path": "SL1 wwj.shanxi.gov.cn/.../t20210908_1984630.shtml",
+          "note": "2026-10-06 重开：位置/寺堡/中轴序列/十座殿宇/2052尊完好1500余/宝库赞誉/创建待考/姑姑碑1011载571/宋代更名 逐字相符"
+        },
+        {
+          "path": "SL4 wlj.sxjz.gov.cn/lyfw/y/content_527238",
+          "note": "2026-10-06 重开：金刚表情/黑琉璃/自在观音坐姿面容/韦驮动势威而不怒 逐字相符"
+        },
+        {
+          "path": "SL8 pingyao.gov.cn/.../content_101478",
+          "note": "2026-10-06 重开全文：3米金刚/每走四步观察法/天冠弥勒/八大菩萨/倒坐天王风调雨顺/清代关羽丹凤眼卧蚕眉/罗汉分组/灵鹫遗风/48故事二百余尊/三身佛接引佛/小力士约20公分（原文为'好像扛起'）/七层楼阁景泰重修柱础90cm/清初彩妆/礼佛图1982/工艺《画塑记》对照 逐字相符；注意 SL8 无黑琉璃表述（F011）"
+        },
+        {
+          "path": "SL2 shanxi.gov.cn/.../t20200724_6046943.shtml",
+          "note": "2026-10-06 重开：箭垛城堡/娘娘殿贞义祠列名/全国韦驮之冠/前倾10-20度 逐字相符"
+        },
+        {
+          "path": "SL13 sohu.com/a/822830269_121123789",
+          "note": "2026-10-06 重开：渡海观音/千手千眼结跏居中/悬塑400余脚蹬彩云/七层楼阁景泰同语系/工艺流程 逐字相符"
+        },
+        {
+          "path": "SL22 wwj.shanxi.gov.cn/.../t20230726_9007755.shtml",
+          "note": "2026-10-06 重开：重修于北齐武平二年/三进院落十一座堂/二千余尊木胎泥塑 逐字相符"
+        },
+        {
+          "path": "SL9 whc.unesco.org/en/list/812/",
+          "note": "本轮 403 未开；沿台账 2026-09-17 阅读记录"
+        },
+        {
+          "path": "SL5 pingyao.gov.cn/.../content_36704",
+          "note": "本轮 JS 墙未开；1988年/1997-12-03 经 SL8 本轮核到年与日期，1月13日沿台账此前阅读记录"
+        },
+        {
+          "path": "SL18 ccgp.gov.cn 候选页",
+          "note": "本轮 403，维持 snapshot_read 层级"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/shuanglin-temple/shuanglin-temple-evaluation-20261006-v01.md",
+          "sha256": "56ca888dfc3fa6edcb1ece32a10887d3d0a11ffc5c335d5ca03243287cf5835b"
+        }
+      ],
+      "decision": "revise（指示性 67.5，不作验收依据；硬门槛文本层 G1/G2/G3/G5/G6 pass、G4 audio_pending；major F001–F009，minor F010–F015；评估意见待父代理审定）",
+      "total_score": "67.5（指示性）",
+      "evaluated_input_sha256": "7fb64e18e54ef5f02f2fc77386875103783e6fc536a3a6ae01f0609c979b91e4"
+    },
+    {
+      "unit": "datong-city v08 新hash第三轮复审（28 单元全读＋v07↔v08 diff 18 行全量核对＋F009 定点复核＋DT-C-P030–P037 逐条对稿＋S3/P1 两源 2026-10-08 重开逐字核验＋纪年换算 6 组复算＋v12–v15 回归八项）",
+      "route_id": "datong-city",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v08.md",
+          "sha256": "2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b",
+          "note": "writing checkpoint latest_complete 且 hash 匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v07.md",
+          "sha256": "81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586",
+          "note": "diff 比对用"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v01.md",
+          "sha256": "fa77d4321f25b849d1a6086446ad7e07f20461cc26a220a4651bad5128b9162b"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v02.md",
+          "sha256": "3e00d3e4762da3dcf5d6e8525c6cc04aa3a352b09b0e6f50de59d072f0d6c07d",
+          "note": "评估截止时本地点最新父代理版本；含对 text-eval v02 的方法反馈（差异通过与整稿通过分离），本轮已执行"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        },
+        {
+          "path": "http://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/dypgb/202109/t20210908_1981165.shtml",
+          "note": "S3 2026-10-08 本轮重开全文：'（三圣殿）殿内两侧有金牌[碑]4通'直接支持 F011 位置/年代（P031 来源层落实）；'明正统十年（1445年）始更今名'再证不含取义（F009）；5.2/5.3/5.4/5.6/5.7 断言簇与此前核验一致"
+        },
+        {
+          "path": "https://zh.wikisource.org/wiki/宋史/卷373",
+          "note": "P1 2026-10-08 本轮重开全文：朱弁传'十三年，和議成，弁得歸'为稿句直接来源（史文自身压缩）；同卷洪皓传'十二年七月'入见、张邵传系十三年，内部互异——转写公元系年须分开（F017）；'豫乃國賊'引语与'有司校其考十七年'等簇仍逐字相符"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20261008-v03.md",
+          "sha256": "654c1e53f0c3d3b3788144e2a7a1c5e7c890d26718109bc76371ac194ae192a0"
+        }
+      ],
+      "decision": "revise（指示性 66.25，不作验收依据；硬门槛文本层 G1/G2/G3/G5/G6 pass、G4 audio_pending；F009 fixed_verified；F010–F017 open＝父代理 0923 各项原文仍在；分数下降源于新规则/新反馈覆盖此前未触条款，非 v08 退步；评估意见待父代理审定，findings 关闭权在父代理）",
+      "total_score": "66.25（指示性）",
+      "evaluated_input_sha256": "2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b"
+    },
+    {
+      "unit": "datong-wall v14 首轮复审（12 章全读＋v13↔v14 全量 diff 105 行核对＋父代理 0923-v01 六条定点核验＋0923-v02 地图条登记＋F012/F013 复核＋W45 票务双源 2026-10-08 重开＋v10–v15 回归十一项）",
+      "route_id": "datong-wall",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261006-v14.md",
+          "sha256": "3d9e53e18ad341e5e9d6bc495b53f7745f462af90c49b5823e1bd1873fb01edb",
+          "note": "site-wall checkpoint latest_complete 且 hash 匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20260922-v13.md",
+          "sha256": "079345dbb6af9da9fba60f865bb65d76e0e1421660e1855a7e1f97740e154170",
+          "note": "diff 比对用；被取代稿，本通道从未评估，不补评"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v01.md",
+          "sha256": "d116c11f7cb15693dbd3cf32914238c0dc9ecf1ac3a40cfb5ea6141d75f91b79",
+          "note": "v13 全文复审 needs_revision：W-P020/W-P021/W-P022 新增，W-P013/W-P018/W-P019 未关闭项；本轮实读"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v02.md",
+          "sha256": "a2b1368d398bd08c5532d2d761235c2e35132757ebb2e210bf1f69e9e68bae1c",
+          "note": "地图八态复审 needs_revision：W-M001/W-M002，属 visual-eval/制作通道，本通道仅登记；本轮实读"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        },
+        {
+          "path": "https://www.10100.com/article/147962717",
+          "note": "W45 大数跨境转载 2026-06-12 公告全文（落款大同古城文化旅游发展有限公司，来源标注'大同古城墙景区'），2026-10-08 本轮重开：6-13 起全区域全时段 7:00—22:00 免费、灯组拆除/亮化分期分批，与台账一致"
+        },
+        {
+          "path": "搜狐转载大同广播电视台 2026-06-14 报道",
+          "note": "W45 交叉源，2026-10-08 本轮重开：'6 月 13 日起 7 时至 22 时全时段全域免费'与分段施工排期口径未变"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20261008-v05.md",
+          "sha256": "27e3d8135207a86ea5d5eb96d17b9387fd696a67723067020ce06aecef9b8fa1"
+        }
+      ],
+      "decision": "pass（指示性 95.0，文字评估意见不作验收依据；硬门槛文本层 G1/G2/G3/G5/G6 pass、G4 audio_pending；父代理 0923-v01 六条处置属实 fixed_pending_review；F012/F013 fixed_verified；新 minor F014 open；评估意见待父代理审定，findings 关闭权在父代理）",
+      "total_score": "95.0（指示性）",
+      "evaluated_input_sha256": "3d9e53e18ad341e5e9d6bc495b53f7745f462af90c49b5823e1bd1873fb01edb"
+    },
+    {
+      "unit": "jinci v04 新hash第二轮复审（17 章全读＋v03↔v04 全量 diff 逐行核对＋v01↔v04 diff 链账户化＋station↔整稿逐字一致性独立复算＋字数两口径逐章复算＋F001–F005 逐项复核＋JC-P006/P008/P009/P010/P011 逐条对稿＋A24/A26/A30 三源 2026-10-08 重开逐字核验＋v08–v15 回归九项）",
+      "route_id": "jinci",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-full-guide-20261008-v04.md",
+          "sha256": "7e8c4f409df844fee4279b01ed0265c4a64ce0320db33f9d664b005c0b8225c4",
+          "note": "site-jinci checkpoint completed_units 登记且 hash 匹配，其 waiting_inputs 明示待评，确认送评稿；v02（eb06fa78）/v03（b1e98799）被取代，本通道从未单独评估，按先例不补评"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-full-guide-20260922-v03.md",
+          "sha256": "b1e9879919081df16c9d5d330f82cb68dc2cada1f9554fca8e30b8dd63ca1322",
+          "note": "diff 比对用（v03↔v04 全量）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-full-guide-20260921-v01.md",
+          "sha256": "6b868e56984d805af505fbaaf690b0bf075fbbad50ef0b900af693263b2a4b08",
+          "note": "diff 链比对用（v01↔v04，226 行，全部变化账户化）"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/jinci/parent-review-20260923-v01.md",
+          "sha256": "57a2b5999b59277edfc9806449c5fcac3f95662cec0aa60674743b23831f3cf8",
+          "note": "本轮实读；评估截止时本地点最新父代理版本（needs_revision：JC-P006续修/P008/P009/P010/P011＋JC-M001/M002 地图域）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/sources-20260922-v06.json",
+          "sha256": "591334d16bf587058dfe78747585c6be42b1c618ecdc5921a4e91f055f4aadf8",
+          "note": "整稿绑定台账；本轮核 A24/A26/A30 URL 与注释"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-station3/4/5-20261006-v03.md claims 区与更新记录",
+          "note": "S3-C04/S3-C19、S4-C03/S4-C10 与 4.1 资料卡、S5-C02/S5-C03/S5-C07/S5-C10/S5-C12 实读核对"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/count-broadcast-20261006-v01.py",
+          "sha256": "10893baaa0f4aaeccd90ce5032a2c4c6152a83b09ede593a55ea705248cdf58d",
+          "note": "本轮实际运行：含标题口径 6826 字；稿内 6637 字按不含标题口径复算逐章全符（F006）"
+        },
+        {
+          "path": "https://www.taiyuan.gov.cn/fjms2/20251015/30084591.html",
+          "note": "A24 2026-10-08 本轮重开：天圣年间1023-1032/前廊深两间廊下异常宽阔/43尊除2明塑41宋塑/盘龙6条1087+2条1102 逐字相符（F001/F005 fixed_verified 佐证）"
+        },
+        {
+          "path": "https://wwj.shanxi.gov.cn/wwzy/wwlb/bkydww/qgzdwwbhdw/dypgb/202109/t20210908_1984152.shtml",
+          "note": "A26 2026-10-08 本轮重开：西南隅铁人胸前'北宋绍圣四年(1097年)铸'铭文逐字相符（3.1 新增断言直持）；页内'崇宁元年(1023)'排印错误稿未采用，处置正确"
+        },
+        {
+          "path": "https://www.taiyuan.gov.cn/wwxs/20210621/1127805.html",
+          "note": "A30 2026-10-08 本轮重开：34小八角石柱/桥面19.6×5与18.55×4.91/高1.3米/柱高276.5/250/189cm/覆盆莲瓣柱础/1953翻修唇齿密接/北宋同期专栏断代/'架虚为桥若飞也' 逐字相符"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/jinci/jinci-evaluation-20261008-v02.md",
+          "sha256": "fae697532f63bdbfc90633b0009b7d97ef2b222ea2748d403650a309a7f1e763"
+        }
+      ],
+      "decision": "pass（98.75 指示性，不作验收依据；A/B/C/D/E/F 4 档、H 3 档；硬门槛文本层 G1/G2/G3/G5/G6 pass、G4 audio_pending；JC-P006续修/P008/P009/P010/P011 fixed_pending_review；F001–F005 fixed_verified；新 minor F006/F007/F008 open；评估意见待父代理审定，findings 关闭权在父代理）",
+      "total_score": "98.75（指示性）",
+      "evaluated_input_sha256": "7e8c4f409df844fee4279b01ed0265c4a64ce0320db33f9d664b005c0b8225c4"
+    },
+    {
+      "unit": "xuankong-temple 20261008 稿组第二轮复审（12 章全读＋旧组→新组五稿全量 diff 逐行账户化＋时长口径逐章独立复算＋F001–F009 逐项复核＋XK-P001~P013/XK-PH001~004 逐条对稿＋0923-v01 评估反馈跨章复现扫描＋S3/S4/S7 三源 2026-10-08 重开逐字核验＋v08–v15 回归十项）",
+      "route_id": "xuankong-temple",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station1-20261008-v06.md",
+          "sha256": "4dd197490a9993faa02fdeb160b9b28faf61acde9980ad6a8c10f30159d8b42f",
+          "note": "ch00–ch03；research checkpoint completed_units 登记且 hash 本轮复算匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station2-20261008-v03.md",
+          "sha256": "88c81ed742eecd5b29d5c77a882a5f80b97370579c7109c376f94a6924637fe2",
+          "note": "ch04–ch05"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station3-20261008-v03.md",
+          "sha256": "f0e7b298022a37fb8867c9c5fecec3b6fa943b40eda48feaf58856cf56eeb956",
+          "note": "ch06–ch07"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station4-20261008-v03.md",
+          "sha256": "103d20222947828a6e5cf263b316bab033d571726bbea8db2139df6253319606",
+          "note": "ch08–ch09"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/manuscript-station5-20261008-v03.md",
+          "sha256": "e7701452be5ae111f9a9c496b17b9a3d5e843eda0307e3e18ec82f26d47306c0",
+          "note": "ch10–ch11"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/outline-20261008-v06.md",
+          "sha256": "2e489c640dc54797c55b863a4f4fc06fb7e1dfb424f15d84e02df0b2321dc43c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-20261008-v10.md + claims-20261008-v11.md + sources-20261008-v07.md + gaps-20261008-v07.md + gaps-20261008-v08.md",
+          "sha256": "3993b8f5cca02c21b50d636a96e8b0f5976a365a653bc481b3e8d893781c25da / 041fa9fbf178a2a986d1d2c6d736506c9d9bf599d408e4731a22fb57a85f816c / 554ada435486c948a23f49a747c1354fb5a90ff4de37fb7ad04fba7a166d17df / c8060696918d835c390540e95426765da0225211203420341fb82050cb09ed9f / 60862497b54bcb715ae324de7d8c9c3efe9bb8e97a51e71cb277910e27ae35c5",
+          "note": "v11/v08 为地图单元增量，无正文断言变化；地图处置登记 visual-eval"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v01.md",
+          "sha256": "83c6be18f84ac8240fd93763bdd37c8e5e3afb3bbfdd6ec74074350ea459b107",
+          "note": "本轮实读并复算 hash；文本域 0923 主审（XK-P006/P010/P011/P012/P007反复/P004+P008/P013＋评估反馈）"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v02.md",
+          "sha256": "126bf91efc893e807f552c23f08dfe15887372202d7243c2bfcf16c1d0c9a46c",
+          "note": "本轮实读并复算 hash；地图域 XK-M001–003，登记 visual-eval 不评"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260924-v01.md",
+          "sha256": "a774b45bcbecaed445407f6328faef024f3a0d76a0733ff4d0bfaa0f47c5e759",
+          "note": "本轮实读并复算 hash；XK-PH001–004；评估截止时本地点文本域最新父代理版本"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/xuankong-temple/xuankong-temple-evaluation-20260922-v01.md",
+          "sha256": "b8d6ccfebc7a13209169b2b2ed91b54fadaeebc3c7fa0706360c5fffde2faca9",
+          "note": "上轮评估（F001–F009 原文依据）"
+        },
+        {
+          "path": "中间稿组 station1 v05／station2 v02／station3 v02／station4 v02／station5 v02＋outline v05",
+          "note": "处置 F001–F009 的版本，本通道未单独评估即被取代，按先例不补评；全部改动经 diff 链核验并入当前稿组账户"
+        },
+        {
+          "path": "http://www.byhs.net.cn/culture_detial/204.html（S3）",
+          "note": "2026-10-08 本轮重开全文：2475以内/逐年减量/第四条两道票/第二条免费票计入配额/第六条北岳云游实名制/健康提示整段 逐字相符（XK-43 独立复核成立）"
+        },
+        {
+          "path": "http://www.byhs.net.cn/culture_detial/264.html（S4）",
+          "note": "2026-10-08 本轮重开全文：'线上仍可预定7日内登临票，且登临票总量为1200张不变'＋两时段配额600/600 逐字相符（XK-42 成立：调整的是时段与配额，7日预售期未变）"
+        },
+        {
+          "path": "http://www.byhs.net.cn/Travel_Guide/1.html（S7）",
+          "note": "2026-10-08 本轮重开全文：2025-01-01统一游客中心/禁宠物/预售7天内/限购规则/第(6)条60周岁以上入园免票登临0元票 逐字相符"
+        },
+        {
+          "path": "S1/S2/S8 本轮未重开",
+          "note": "其支撑引文与断言簇在 diff 中逐字未变，沿用 2026-09-22 本轮重开逐字核验记录；变更句全部落在票务域，已由 S3/S4/S7 今日重开覆盖"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/xuankong-temple/xuankong-temple-evaluation-20261008-v02.md",
+          "sha256": "ee422ff32a399188ca987c4ce2600bc6a7432da7a1aabf011001d379b0f4f624"
+        }
+      ],
+      "decision": "pass（95.0 指示性，不作验收依据；A/B/C/E/F 4 档、D/H 3 档；硬门槛文本层 G1/G2/G3/G5/G6 pass、G4 audio_pending；F001–F009 全部 fixed_verified；XK-P006/P010/P011/P012/P013＋XK-PH001–004 对稿属实 fixed_pending_review；新 minor F010 ch03 播读区'我们没有核实过'工作过程句式（父代理两次审同句未要求删，按 v12 提示，处置权在父代理）、F011 字数口径含标点未声明（纯汉字 3680≈14.7 分钟，结论方向不变）open；无未决 major；评估意见待父代理审定，findings 关闭权在父代理）",
+      "total_score": "95.0（指示性）",
+      "evaluated_input_sha256": "4dd197490a9993faa02fdeb160b9b28faf61acde9980ad6a8c10f30159d8b42f / 88c81ed742eecd5b29d5c77a882a5f80b97370579c7109c376f94a6924637fe2 / f0e7b298022a37fb8867c9c5fecec3b6fa943b40eda48feaf58856cf56eeb956 / 103d20222947828a6e5cf263b316bab033d571726bbea8db2139df6253319606 / e7701452be5ae111f9a9c496b17b9a3d5e843eda0307e3e18ec82f26d47306c0"
+    },
+    {
+      "unit": "datong-wall v15 定点复审（v14↔v15 全量 diff 26 行核对＋2.1 全章逐字重读＋F014 定点复核＋方向词/审稿腔两区全文检索回归）",
+      "route_id": "datong-wall",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261008-v15.md",
+          "sha256": "72598d5e37ed80274545cb4449cdd3e3eb5e9cc20e65a22486deae61a811daee",
+          "note": "site-wall checkpoint latest_complete 且 hash 本轮实算匹配，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-wall/datong-wall/datong-wall-full-guide-20261006-v14.md",
+          "sha256": "3d9e53e18ad341e5e9d6bc495b53f7745f462af90c49b5823e1bd1873fb01edb",
+          "note": "diff 比对用（已评基线）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20261008-v05.md",
+          "sha256": "27e3d8135207a86ea5d5eb96d17b9387fd696a67723067020ce06aecef9b8fa1",
+          "note": "上轮评估（F014 原文依据）"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v01.md",
+          "sha256": "d116c11f7cb15693dbd3cf32914238c0dc9ecf1ac3a40cfb5ea6141d75f91b79",
+          "note": "评估截止时文本域最新父代理版本（目录复核无 v03+）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-wall/datong-wall-evaluation-20261009-v06.md",
+          "sha256": "d1d0ea4db81c721152f695d42170f56a5410ec9acd3ee59021b59c0a81d814f6"
+        }
+      ],
+      "decision": "pass（指示性 95.0 维持，文字评估意见不作验收依据；F014 fixed_verified；B 维维持 3 档、扣分依据收缩为 3.1 平面方位句既定待核项；无新 finding；route_unverified 维持；评估意见待父代理审定）",
+      "total_score": "95.0（指示性）",
+      "evaluated_input_sha256": "72598d5e37ed80274545cb4449cdd3e3eb5e9cc20e65a22486deae61a811daee"
+    },
+    {
+      "unit": "jinci v05 定点复审（v04↔v05 全量 diff 53 行核对＋4.2 全章重读＋count-broadcast v02 脚本独立复跑 17 章一致＋大纲 v03 hash 实算＋F006/F007/F008 定点复核）",
+      "route_id": "jinci",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-full-guide-20261008-v05.md",
+          "sha256": "c866636ddfabf5caf6465defd06325ebe9e3cc167c675817a7be32e10f1ad60a",
+          "note": "site-jinci checkpoint completed_units 登记且 hash 本轮实算匹配、waiting_inputs 明示待评，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-full-guide-20261008-v04.md",
+          "sha256": "7e8c4f409df844fee4279b01ed0265c4a64ce0320db33f9d664b005c0b8225c4",
+          "note": "diff 比对用（已评基线）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-station4-20261008-v04.md",
+          "sha256": "cee4e2658180e5745dd573c6a5125c207452d7edfa262d44029ac064fd430a3e",
+          "note": "4.2 与整稿逐字一致性核对"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/count-broadcast-20261008-v02.py",
+          "sha256": "7a2a7569a83cb0a6ecbc79f0fcd4bda89a766c0ab0a5fd72c03afbc935224fea",
+          "note": "本轮独立复跑：17 章输出与稿内逐章一致，TOTAL 6645≈27.7 分钟"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-jinci/jinci/jinci-outline-20261008-v03.md",
+          "sha256": "79fd430ce7c6712b8da4be3c57eb9cfa178695b26c40a026c0772010a7b6ef06",
+          "note": "F007 核验：hash 实算与稿头引用一致"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/jinci/parent-review-20260923-v01.md",
+          "sha256": "57a2b5999b59277edfc9806449c5fcac3f95662cec0aa60674743b23831f3cf8",
+          "note": "评估截止时本地点最新父代理版本（目录复核无更新）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/jinci/jinci-evaluation-20261009-v03.md",
+          "sha256": "c3749620da42a6cbc7fbeb442a40e686fa8dd6cfeb2b79366699abe87891954c"
+        }
+      ],
+      "decision": "pass（指示性 98.75 维持，不作验收依据；F006/F007/F008 全部 fixed_verified；无新 finding；route_unverified 维持；评估意见待父代理审定）",
+      "total_score": "98.75（指示性）",
+      "evaluated_input_sha256": "c866636ddfabf5caf6465defd06325ebe9e3cc167c675817a7be32e10f1ad60a"
+    },
+    {
+      "unit": "datong-city v09 定点复审（v08↔v09 全量 diff 69 行核对＋13 个改动播读单元全读＋F010–F017 逐条定点复核＋未变 15 单元沿用 2026-10-08 轮 28 单元全读记录）",
+      "route_id": "datong-city",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20261008-v09.md",
+          "sha256": "30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195",
+          "note": "本通道 2026-10-09 实算；writing 通道 Changelog 登记 v09 处置 DT-C-P030–P037，确认送评稿"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/datong-city-full-guide-20260922-v08.md",
+          "sha256": "2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b",
+          "note": "diff 比对用（v03 轮已评基线）"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/writing/datong-city/source-recheck-20261008.json",
+          "note": "writing 通道本轮重开 S3/P1/H1/H4 的证据文件，已读"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v01.md",
+          "sha256": "fa77d4321f25b849d1a6086446ad7e07f20461cc26a220a4651bad5128b9162b",
+          "note": "DT-C-P030–P037 出处（本轮重读）"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v02.md",
+          "sha256": "3e00d3e4762da3dcf5d6e8525c6cc04aa3a352b09b0e6f50de59d072f0d6c07d",
+          "note": "方法批评差异通过≠整稿通过（本轮重读并执行）"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/datong-city/datong-city-evaluation-20261009-v04.md",
+          "sha256": "b766af412550ac917dcc9de7f0dba5374492a3b90c0df691c306244fddf1b356"
+        }
+      ],
+      "decision": "pass（指示性 95.0，不作验收依据；F010/F012/F013/F014/F015/F016/F017 fixed_verified；F011 维持 fixed_pending_review；无新 finding；route_unverified 收窄维持；评估意见待父代理审定）",
+      "total_score": "95.0（指示性）",
+      "evaluated_input_sha256": "30b9fb6d68618eeb6beb9d3ae2589372512f30ec5170cfe0c838679bd4438195"
+    }
+  ],
+  "next_action": "(1) pingyao S0–S9 全稿首轮（22 章 v01，site-pingyao 明示待评）：先读 0917-v01/v02/0923-v01 三份父代理，开工前确认最新送评组合（s8 已有 20261006-v02 与 research v04）；(2) datong-wall 若出 v15（处置 F014 或父代理新反馈）定点复审；地图单元 W-M001/W-M002 属 visual-eval；(3) shuanglin-temple 若出新 hash（处置 F001–F015 与 SL-PH 后）定点复审；其地图/图版属 visual-eval；(4) jinci 若出 v05（处置 F006–F008 或父代理新反馈）定点复审；JC-M001/M002 地图修复属 visual-eval；(5) xuankong-temple 若出新稿组（处置 F010/F011、扩章决定或父代理新反馈）定点复审；其地图提案 v02 四态截图（XK-M001–003/VE-XK 处置）待 visual-eval 复核；(6) datong-axis 旧队列 v05 仍待分配（本通道只评不写）。",
+  "waiting_inputs": [],
+  "rules_read": [
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+      "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+      "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+    },
+    {
+      "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+    },
+    {
+      "path": "codex-k3-runner/parallel-text-eval-prompt.txt",
+      "sha256": "acfce41d12a2d13b4af59b24065146b36b04f1d3388dd7d5d34c3b49d3bb5a71",
+      "note": "本通道任务书，2026-09-22 轮开卷已全读（611 行）；2026-10-08 轮⑨开卷重读新版全文 727 行（嵌 v15 双规则）"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v01.md",
+      "sha256": "eb3a51a457211724a5781b93c58819c2e38293dd6fa1f0a0176418719617056a"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v02.md",
+      "sha256": "260e52b36212c967715ca73a4dce6df72e3a80d0ce6b2fad06e99c2209111426"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v03.md",
+      "sha256": "06a826a7544291a5e33257f2ef19c1070c15e8d5c1c2643ac00bed2e1981b28c"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260916-v04.md",
+      "sha256": "b98b5cfa41ccf772c8d1f28e7f44012d29b9fd1c426ac408eb3e974cb5bf2bdd"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v01.md",
+      "sha256": "0efbf9f4cb14eb0d6d7023e94ef1f9e92b33968506ad5fcefeca2ca1e90353db"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v02.md",
+      "sha256": "e9fc572b3fa3d07f7bcb20f00ed3f3ba948f402fdfd13bdb00158f67a25d3dd2"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v03.md",
+      "sha256": "ecd58f7536038f2f400f2208d325957cd4e774cb6eb5db9df8782311279bf9f3"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260917-v04.md",
+      "sha256": "9d149cd8f1344a08019786586e487b0cd22694c0e247a4f843e49408cb8e380d"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260915-v01.md",
+      "note": "P001–P020 首批（2026-09-22 读）"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v02.md",
+      "note": "2026-09-22 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v03.md",
+      "note": "2026-09-22 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v04.md",
+      "note": "2026-09-22 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v05.md",
+      "note": "2026-09-22 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v06.md",
+      "note": "2026-09-22 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v07.md",
+      "note": "2026-09-22 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v08.md",
+      "sha256": "1cbf2b28440d18d160664699e653f9860428750afe292ea7b08fd3a98e8faf45"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v09.md",
+      "sha256": "ebfb8d1896a9d8696fbbd4b36e8d15d02b8fe0ff96b114ae20f951d303c1a834"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v10.md",
+      "sha256": "5e5ed0fecc85a11a18a8909e760139f37e16798b8e5f5b2d90b700872ab8d7ef"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260917-v11.md",
+      "sha256": "a1892590210de8119699a17ea6ddca9c9d9549214f569afb81a60075acc9d099"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v01.md",
+      "sha256": "fa77d4321f25b849d1a6086446ad7e07f20461cc26a220a4651bad5128b9162b",
+      "note": "DT-C-P030/P031，2026-10-08 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-city/parent-review-20260923-v02.md",
+      "sha256": "3e00d3e4762da3dcf5d6e8525c6cc04aa3a352b09b0e6f50de59d072f0d6c07d",
+      "note": "DT-C-P032–P037＋对 text-eval v02 方法反馈，2026-10-08 读；评估截止时最新"
+    },
+    {
+      "path": "S3 省文物局善化寺页 + P1 维基文库《宋史》卷373",
+      "note": "2026-10-08 本轮重开全文核验（断言簇见 evaluation-20261008-v03 coverage/inputs）"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v01.md",
+      "sha256": "6c2db577c07478f57ba658407331f21c3bf71f729c8a205e42a4586426ac51f9"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260917-v02.md",
+      "sha256": "bbc6819add526eb6fcc5a5a9cfdd20187173b72c13fd28557dc39d33712a6240"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/research/xuankong-temple/claims-sources-gaps 台账链",
+      "note": "claims v01/v02/v05/v06/v07、sources v02/v04、gaps v04 本轮实读；claims v03/v04 与 sources v01/v03 经增量链交叉核对"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v01.md",
+      "sha256": "69b06f8092e5b2abc2c7cf44d6aec31269a27665f466ec69cb00fba6d769adac",
+      "note": "JC-P001–P004，2026-09-22 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260917-v02.md",
+      "sha256": "19769f11173672e9d2b8c340eaf47d6410c61ff263ecd71b0dbba588b7789a16",
+      "note": "JC-P005–P008，2026-09-22 读；评估截止时最新（无 v03+）"
+    },
+    {
+      "path": "data-expansion/parallel-20260917/site-jinci/jinci/sources-20260921-v03.json + sources-20260922-v05.json",
+      "sha256": "2415eea696fa79edce0e8a95b8aa84509b7ecd7cf133ad323c97dbd9e457bebe / 8296600210fd809d03d6d526705febfcda30ba8ac45aa476be45fb97e8f6dd77",
+      "note": "整稿绑定台账 v03 全读；v05 增量（写稿后研究进展）全读作外部参照"
+    },
+    {
+      "path": "jinci A1–A23 中 18 个原始页",
+      "note": "2026-09-22 本轮重开逐字核验（URL 与断言簇见 jinci-evaluation-20260922-v01 coverage）"
+    },
+    {
+      "path": "S1/S2/S3/S4/S7/S8 原始页",
+      "note": "2026-09-22 本轮重开全文核验（URL 与断言簇见 evaluation-20260922-v01）"
+    },
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+      "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023",
+      "note": "2026-10-06 读（任务书内嵌全文与磁盘文件并存；本轮以磁盘 hash 登记）"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+      "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746",
+      "note": "2026-10-06 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v01.md",
+      "sha256": "bfbb07f9222413f19cce5dc4172687b21d29323c208aa7c5e05cc0eb59cdbfae",
+      "note": "SL-P001–P004，2026-10-06 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260917-v02.md",
+      "sha256": "aebdbed011be6c2d38c4feb6e3af536f1bfbe5a66f06c0e7dd06638b34c11dbc",
+      "note": "SL-P005–P008，2026-10-06 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v01.md",
+      "sha256": "d832357771a42698a8a020e3dba7d2e01e84a7b466f3a075fbf862bf54b30c6d",
+      "note": "SL-P009–P012+C13回顾，2026-10-06 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260923-v02.md",
+      "sha256": "9a6c8048165fae3319ecfc09f9a005ecbb50101500888da178fdef48ea6d2f00",
+      "note": "SL-M001–003 地图域，2026-10-06 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/shuanglin-temple/parent-review-20260924-v01.md",
+      "sha256": "f7e4c8b94a04217677522fb3251a99df58223329de7c27b2eb4274d52b460ef0",
+      "note": "SL-PH001–007，2026-10-06 读"
+    },
+    {
+      "path": "SL1/SL2/SL4/SL8/SL13/SL22 原始页",
+      "note": "2026-10-06 本轮重开逐字核验（URL 与断言簇见 evaluation-20261006-v01 coverage/inputs）"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v01.md",
+      "sha256": "d116c11f7cb15693dbd3cf32914238c0dc9ecf1ac3a40cfb5ea6141d75f91b79",
+      "note": "W-P020/021/022 新增＋W-P013/018/019 未关闭项，2026-10-08 读"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/datong-wall/parent-review-20260923-v02.md",
+      "sha256": "a2b1368d398bd08c5532d2d761235c2e35132757ebb2e210bf1f69e9e68bae1c",
+      "note": "W-M001/M002 地图域，2026-10-08 读"
+    },
+    {
+      "path": "W45 票务双源（10100.com/article/147962717＋搜狐转载大同广播电视台 2026-06-14 报道）",
+      "note": "2026-10-08 本轮重开：两源在线、口径与台账一致；官方原页仍未定位"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/jinci/parent-review-20260923-v01.md",
+      "sha256": "57a2b5999b59277edfc9806449c5fcac3f95662cec0aa60674743b23831f3cf8",
+      "note": "JC-P006续修/P008/P009/P010/P011＋JC-M001/M002，2026-10-08 轮⑨实读；评估截止时 jinci 最新父代理版本"
+    },
+    {
+      "path": "A24/A26/A30 原始页（太原地方志圣母殿页、省文物局晋祠国保档案页、太原市政府文物专栏鱼沼飞梁页）",
+      "note": "2026-10-08 轮⑨重开逐字核验（断言簇见 jinci-evaluation-20261008-v02 coverage/inputs）"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v01.md",
+      "sha256": "83c6be18f84ac8240fd93763bdd37c8e5e3afb3bbfdd6ec74074350ea459b107",
+      "note": "XK-P006/P010/P011/P012/P007反复/P004+P008/P013＋评估反馈，2026-10-08 轮⑩实读并复算 hash"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260923-v02.md",
+      "sha256": "126bf91efc893e807f552c23f08dfe15887372202d7243c2bfcf16c1d0c9a46c",
+      "note": "XK-M001–003 地图域＋对 VE-XK-02/06 评估纠错，2026-10-08 轮⑩实读并复算 hash；登记 visual-eval"
+    },
+    {
+      "path": "data-expansion/longrun-20260915/xuankong-temple/parent-review-20260924-v01.md",
+      "sha256": "a774b45bcbecaed445407f6328faef024f3a0d76a0733ff4d0bfaa0f47c5e759",
+      "note": "XK-PH001–004 图版与台账复审，2026-10-08 轮⑩实读并复算 hash；文本域评估截止时最新"
+    },
+    {
+      "path": "S3/S4/S7 原始页（byhs.net.cn 购票须知/预约调整公告/门票信息）",
+      "note": "2026-10-08 轮⑩重开全文逐字核验：XK-42/XK-43 独立复核成立（断言簇见 xuankong-temple-evaluation-20261008-v02 inputs）"
+    }
+  ],
+  "open_findings": [
+    {
+      "route_id": "datong-city",
+      "finding_ids": [],
+      "note": "v09（30b9fb6d）复审：F010/F012/F013/F014/F015/F016/F017 全部 fixed_verified（evaluation-20261009-v04，b766af41…），F011 维持 fixed_pending_review（S3 两次重开直接支持，关闭权在父代理）；本通道侧无未决 finding；route_unverified 收窄为步行连通＋殿内可入可见默认前提＋华严广场放大制作 2026 现状；C109 金碑计数冲突维持不写；P003 口径待父代理确认"
+    },
+    {
+      "route_id": "datong-wall",
+      "finding_ids": [
+        "F014(minor)"
+      ],
+      "note": "F014 经 v15 处置（2.1 垛口句改'靠城外一侧'，采评估替代句逐字），本通道 evaluation-20261009-v06 核为 fixed_verified；关闭权在父代理。v05 评估（27e3d813…）pass 95.0 仅绑 v14 hash；v06 维持 95.0 指示性绑 v15 hash"
+    },
+    {
+      "route_id": "datong-wall",
+      "finding_ids": [
+        "W-P005",
+        "W-P012",
+        "W-P013",
+        "W-P014",
+        "W-P015",
+        "W-P016",
+        "W-P018",
+        "W-P019",
+        "W-P020",
+        "W-P021",
+        "W-P022"
+      ],
+      "note": "v14 中全部核为 fixed_pending_review（0923-v01 六条处置逐条对稿属实），正式关闭权在父代理；W-P017 经父代理 0923-v01 确认关闭（改记 closed_by_parent）；W-P002/W-P006/W-P007 closed_by_parent；W-M001/W-M002（0923-v02 地图域）登记 visual-eval/制作通道"
+    },
+    {
+      "route_id": "datong-wall",
+      "finding_ids": [
+        "route_unverified(外部阻断)"
+      ],
+      "note": "v14 文本层面 G2 维持 pass（对象自由点播、不再承诺未验证路线；残留方向词记 minor F014）；外部事实阻断维持：雁塔站位、墙顶连通、和阳门下城口未核实（pendingGeo），解除前不制作正式音频、不接入"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "finding_ids": [
+        "F010(minor)",
+        "F011(minor)"
+      ],
+      "note": "evaluation-20261008-v02（ee422ff3…，对象 20261008 稿组 4dd19749/88c81ed7/f0e7b298/103d2022/e7701452＋outline v06 2e489c64）decision pass 95.0 指示性待父代理审定；F001–F009 全部 fixed_verified（播读区 16 个被删表述模式检索零命中、diff 链账户化、S3/S4/S7 今日重开佐证）；F010 ch03'我们没有核实过…要以现场为准'工作过程句式（0917-v01/0923-v01 两次主审未要求删该句，按 v12 条款提示，处置权在父代理）、F011 字数口径含标点未声明（含标点 4242≈17.0 分钟/纯汉字 3680≈14.7 分钟，时长结论方向不变）open；关闭权在父代理"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "finding_ids": [
+        "XK-P006",
+        "XK-P007(反复→已处置)",
+        "XK-P010",
+        "XK-P011",
+        "XK-P012",
+        "XK-P013",
+        "XK-PH001",
+        "XK-PH002",
+        "XK-PH003",
+        "XK-PH004"
+      ],
+      "note": "0923-v01 文本七项与 0924-v01 四项本轮逐条对稿属实，核为 fixed_pending_review（P012 新旧政策对照结论经 S3/S4/S7 今日重开独立复核成立，仍待父代理确认）；XK-P001–P005/P008/P009 维持 fixed_pending_review；XK-M001–003/VE-XK-01–06（0923-v02 地图域）登记 visual-eval——成图提案 v02 待其按 hash 复核，本通道不背书；关闭权均在父代理"
+    },
+    {
+      "route_id": "xuankong-temple",
+      "finding_ids": [
+        "route_unverified(外部阻断)"
+      ],
+      "note": "文本层 G2 pass（未核停驻/进入/通行指令已清零，残余为条件触发短提示）；外部阻断维持：寺内动线/检票口/可停驻处/单行、题刻近行路线与观景点、XK-22 坐标冲突未核（gaps v08 第 1/9/12 条），解除前不制作正式音频、不接入；纯讲解约 17 分钟是否扩章留父代理决定"
+    },
+    {
+      "route_id": "jinci",
+      "finding_ids": [
+        "F006(minor)",
+        "F007(minor)",
+        "F008(minor)"
+      ],
+      "note": "三条 minor 经 v05（c866636d）处置，本通道 evaluation-20261009-v03 核为 fixed_verified（count 脚本 v02 独立复跑 17 章一致、大纲 v03 hash 实算匹配、4.2 改句以记载为锚）；关闭权在父代理。v05 另有父代理决策项 D-20261008-01/02、P04、C1 待批（不改稿）；若批准入稿需随新版重送 hash"
+    },
+    {
+      "route_id": "jinci",
+      "finding_ids": [
+        "JC-P006(续修)",
+        "JC-P008",
+        "JC-P009",
+        "JC-P010",
+        "JC-P011"
+      ],
+      "note": "parent-review-20260923-v01（57a2b599…）文本五项本轮逐条对稿属实，核为 fixed_pending_review（P010 附 F006 口径观察）；JC-P001–P005 维持 fixed_pending_review；JC-M001/JC-M002 地图域（site 报告 map-render-v03 3587fad3 已修）登记 visual-eval；关闭权均在父代理"
+    },
+    {
+      "route_id": "jinci",
+      "finding_ids": [
+        "route_unverified(外部阻断)"
+      ],
+      "note": "文本层 G2 pass（整稿未承诺可步行路线，0.1 内容顺序声明）；外部阻断维持：园内步道连通性、2.1 绕台通行、3.3 题记现场可辨认、6.3 水母楼二层开放未核（pendingGeo），解除前不制作正式音频、不接入；C1 圣母殿创建年最终口径交父代理定夺（整稿两说并陈与证据兼容）"
+    },
+    {
+      "route_id": "datong-axis",
+      "note": "旧队列 v05 全稿未评估；按 v11 规则无 owner 待分配返工，本通道只评不写，先读其 parent-review-20260917-v01"
+    },
+    {
+      "route_id": "shuanglin-temple",
+      "finding_ids": [
+        "F001(major)",
+        "F002(major)",
+        "F003(major)",
+        "F004(major)",
+        "F005(major)",
+        "F006(major)",
+        "F007(major)",
+        "F008(major)",
+        "F009(major)",
+        "F010–F015(minor)"
+      ],
+      "note": "evaluation-20261006-v01（56ca888d…）decision revise 67.5 待父代理审定；F001–F004 审稿腔、F005/F006/F009 现场前提、F007/F008 推断桥、F010 时长标称、F011 台账映射、F012 大纲漂移、F013 南墙、F014/F015 图版台账域；关闭权在父代理"
+    },
+    {
+      "route_id": "shuanglin-temple",
+      "finding_ids": [
+        "SL-P009",
+        "SL-P010",
+        "SL-P011",
+        "SL-P007(残留)",
+        "C13回顾(0923末段)"
+      ],
+      "note": "父代理 0923 必须修改项本轮对稿核为原文仍在（open）；SL-P001/P002/P004/P005/P006/P008 核为 fixed_pending_review；SL-P003 partially→残留并入 SL-P011；SL-P012 已实测确认 v06=v05 同 hash，待 site 通道标别名"
+    },
+    {
+      "route_id": "shuanglin-temple",
+      "finding_ids": [
+        "route_unverified(外部阻断)"
+      ],
+      "note": "寺内动线/各殿当日开放与可见范围/出口未核实；SL16–18 修缮公告为快照层级（父代理 0923：正式接入前需核查有效性）；解除前不制作正式音频、不接入"
+    }
+  ],
+  "notes": "本通道不修改被评稿、不关闭父代理问题、不宣称正式验收；总分不作验收依据。同输入 hash 不重复评估；补审仅限未覆盖内容/新规则差异/新反馈（v11 补充条款）。2026-09-22 轮①：datong-city v06 首轮全量评估（pass 88.75）。2026-09-22 轮②：datong-wall v12 新hash复审（pass 91.3）——v12 已进 site-wall checkpoint（此前'未进 checkpoint 排除'状态已解除），v11 内容系首次评估；v11↔v12 diff 证实正文逐字相同；W1 原页重开核验 F010 直引与 13 断言簇；票务动态沿用 09-21/22 双通道记录（同日有效未重复打开）。云冈未触碰。2026-09-22 轮③：xuankong-temple 全稿首轮评估（revise 88.75）——队列更新：research 已完成开场+11章全部成稿（首站v04/二站v02/三站v01/四站v01/五站v01），按最新 hash 五份合并评估；S1/S2/S3/S4/S7/S8 六源重开，S4 确认'7日内可约'仍成立、S7 含禁宠物与限购规则；新发现 2 major（ch02'金'无源、ch07'北楼那一章'未核归属）；提出通用回归检查建议（跨章前瞻/回顾指代同样受证据边界约束）；datong-city v07（81737827…）已出现，列为下轮首选复审。2026-09-22 轮④：datong-city v07 新hash复审（pass 93.75）——任务书与调度政策本轮开卷重读（611行/7行）；diff 20 hunk 全量核对与声明一致；F001–F008 中 7 条 fixed_verified（P4《元史》卷13、S1 平城区页本轮重开）；新 minor F009：'取教化向善'取义 S1/S3 均无且台账注释误记来源范围；下轮首选 jinci 整稿 v01。2026-09-22 轮⑤：jinci full-guide-20260921-v01 首轮全稿评估（pass 93.75 指示性）——任务书/调度政策/checkpoint 开卷重读；jinci parent-review v01+v02 实读（无 v03+）；17 章逐章全读；18 源本轮重开逐字核验（A1–A3、A5–A10、A12–A16、A20–A23，含 archive.org 国保名单与维基文库水经注卷06/李白诗检索），直引与断言簇全部相符；12 组纪年换算无误；JC-P001–P008 全部 fixed_pending_review；C2 伪托文句确认今本无、C3 异文处置正确；5 条 minor（F001 前廊进深 A2 字面映射/F002 研究日志句式跨 5 章且将随 v05 进展过期/F003 1.2↔5.1 邑姜句重复/F004 6.3 拟人表态/F005 '也有资料'归属弱）；route_unverified 外部阻断维持；提出 guidance 增补建议 1 条（查阅截止陈述的音频时效风险）。下轮首选 shuanglin-temple v04 首轮评估。 2026-10-06 轮⑥：shuanglin-temple v05 首轮全稿评估（revise 67.5 指示性）——任务书（727行）/调度政策/checkpoint 开卷重读；规则升级 v15（guidance 2d4b8ec7/evaluator ba0aac90）；双林寺 5 份 parent-review 全读；确认 v06=v05 同 hash（7fb64e18）按别名处置；14 章全读；SL1/SL2/SL4/SL8/SL13/SL22 六源本轮重开逐字核验全部相符，SL9（403）/SL5（JS墙）/SL18（403）本轮未开如实记录；新发现：F010 8 章时长标称与自报公式偏差≥0.2 分钟（总数 26.1 分钟一致）、F011 台账 CL-C01-3 黑琉璃来源映射误记 SL8（实为 SL4/SL13）、F012 outline v01 与 v05 漂移、F013 南墙辨向、F014 图版台账章号错位、F015 台账证据范围；父代理 0923 五项必须修改对稿核为原文仍在（F001–F009）；route_unverified 外部阻断维持。下轮首选 datong-city v08 定点复审（先读 0923 新父代理两份）。 2026-10-08 轮⑦：datong-city v08 新hash第三轮复审（revise 66.25 指示性）——中断两日后重建状态：v08 2c1e45a3 仍为 writing latest_complete 送评稿，无 v09、无新父代理；任务书（727行）/调度政策/双 v15 规则开卷重读；0923-v01/v02 父代理实读；v07↔v08 diff 18 行全量核对与声明一致（纯删除无新增断言）；28 单元全读（应 0923-v02 对 text-eval v02'只核新增四单元却继承整稿 pass'的批评，差异通过与整稿通过分离）；S3/P1 两源本轮重开逐字核验：F009 fixed_verified（三处一致）；F011(=P031) 来源层 fixed_pending_review（S3 直接支持殿内两侧金碑，计数冲突 C109 维持不计数）；F017 新发现稿句压缩源自《宋史》朱弁传'十三年，和議成，弁得歸'史文本身、同卷洪皓传作十二年七月互异，转写公元仍须分开系年；F010(=P030 必须修改)/F012/F013/F014/F015/F016/F017 open；接受'可以想象体量'判断被父代理推翻并自省记录；route_unverified 外部阻断维持并扩列殿内动作/可见性/池水/入口下坡；提出 guidance 增补建议 2 条（事件链分别系年、档案范围词绑定）。下轮首选 datong-wall：v13（079345db）新hash复审，先确认 v14（20261006）是否已进 site-wall checkpoint，再读 wall 0923-v01/v02。 2026-10-08 轮⑧：datong-wall v14 首轮复审（pass 95.0 指示性）——v14 3d9e53e1 确认为 site-wall checkpoint latest_complete 送评稿，v13（079345db）被取代从未评估不补评；任务书（727行）/调度政策/双 v15 规则开卷重读；wall 0923-v01/v02 实读并补算 hash（d116c11f/a2b1368d）；v13↔v14 全量 diff 105 行与声明一致；0923-v01 六条定点修订逐条对稿属实 fixed_pending_review（W-P020 删因果改直述/W-P018 残留改明代增筑口径/W-P013 改对象自由点播/W-P019 删四处检索口播/W-P021 只并列日期/W-P022 通报写法直引）；播读区'没有核实到/没有交代/没有查到'全文检索证实清零；W45 票务双源本轮重开（10100 转载公告全文＋搜狐转载大同广播电视台报道）口径一致；F012/F013 fixed_verified；新 minor F014：2.1'右手边'方向依赖残留（旧句，父代理定点口径未覆盖不属漏改）；route_unverified 外部阻断维持；W-M001/M002 登记 visual-eval。下轮首选 jinci v03（b1e98799）复审 F001–F005＋读 0923-v01，开工先查 site-jinci checkpoint 与 station v03/sources v06 送评状态。 2026-10-08 轮⑨：jinci v04（7e8c4f40）第二轮复审（pass 98.75 指示性）——开卷重读任务书新版 727 行（acfce41d，嵌 v15 双规则）/调度政策/checkpoint；开工确认 v04 已进 site-jinci completed_units 且其 waiting_inputs 明示待评，v03（b1e98799）/v02（eb06fa78）被取代从未单独评估、按 wall v13 先例不补评；jinci parent-review-20260923-v01 首读（57a2b599，needs_revision）；17 章全读；v03↔v04 全量 diff 逐行核对与更新记录逐项一致、无未声明新增；v01↔v04 diff 226 行全部账户化；station↔整稿 17 章逐字一致性独立脚本复算成立；字数两口径独立复算：稿内 6637（不含标题，符 JC-P010 口径）逐章全符，所引脚本实际输出含标题 6826——记新 minor F006；F007 大纲引用滞后（outline v03 79fd430c 已落盘）；F008 4.2'中间隔了一千多年'歧义（v08 新增句核查）；A24/A26/A30 三源本轮重开逐字核验：F001/F005 fixed_verified、3.1 铁人绍圣四年1097铭文直持（A26 页内'崇宁元年(1023)'排印错误稿未采用处置正确）、4.1 A30 断言组全符、C8 沼尺寸冲突不写维持；父代理文本五项 fixed_pending_review；F001–F005 fixed_verified；播读区 14 个编辑台账句式模式检索零命中；route_unverified 外部阻断维持；JC-M001/M002 登记 visual-eval。下轮首选 xuankong-temple 新稿组复审（先查 research checkpoint 送评组合＋读 0923/0924 三份父代理）。 2026-10-08 轮⑩：xuankong-temple 20261008 稿组第二轮复审（pass 95.0 指示性）——开卷重读任务书 727 行/调度政策/双 v15 规则/checkpoint；research checkpoint 确认送评稿组（station1 v06／station2–5 v03＋outline v06＋台账 claims v10/v11、sources v07、gaps v07/v08），六稿 hash 本轮复算全符；中间稿组 v05/v02 系（处置 F001–F009）被取代未评，按 wall v13/jinci v02 先例不补评，改动经 diff 链账户化；五份父代理（0917-v01/v02、0923-v01/v02、0924-v01）全读并补算 hash（83c6be18/126bf91e/a774b45b）；12 章全读＋五稿旧→新全量 diff 逐行核对与更新记录一致、无未声明新增；时长独立复算：含标点口径 4242 字逐章全符、合计约 17.0 分钟成立，识别出口径实际含标点（纯汉字 3680）而方法说明未声明——记新 minor F011；播读区 16 个被删表述模式（天沟/硬钉/同一面崖壁/比它们都高/可以进去/北楼那一章/不挡人的位置/站在梁下/先在边上站一站/见方/整整齐齐/金、明、清/据现代资料等）检索零命中，落实 0923-v01 评估反馈的跨章复现扫描；S3/S4/S7 三源今日重开逐字核验：XK-42（S4 仅调预约时段与配额、7 日预售期不变）与 XK-43（两道票＋60 周岁 0 元票占配额）独立复核成立；F001–F009 全部 fixed_verified；XK-P006/P007反复/P010/P011/P012/P013＋XK-PH001–004 对稿属实 fixed_pending_review；新 minor F010（ch03 播读区'我们没有核实过…要以现场为准'工作过程句式，两次主审未要求删，按 v12 提示留父代理决定）；route_unverified 外部阻断维持；地图提案 v02（XK-M001–003/VE-XK 处置）登记 visual-eval 复核；提出 guidance 增补建议 1 条（字数口径须声明是否含标点）。下轮首选 pingyao S0–S9 全稿首轮（先读 0917-v01/v02/0923-v01，开工前确认最新送评组合）。。轮⑪（2026-10-09）：datong-city v09 定点复审完成（pass 95.0 指示性，输出 v04 b766af41）；本轮此前已完成 datong-wall v15（v06 d1d0ea4d）与 jinci v05（v03 c3749620）两单元"
+}

@@ -1,7 +1,9 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import vm from "node:vm";
 import { join, resolve } from "node:path";
+import { verifyVersionedAudio } from "./verify-versioned-audio.mjs";
 
 // Extracts the app's data model (cities/routes/stops/anchors/notes/audio minutes
 // + audio asset manifest) into miniprogram/miniprogram/data/routes.js as a
@@ -29,12 +31,46 @@ const context = {
 vm.createContext(context);
 vm.runInContext(`${readFileSync(join(root, "app.js"), "utf8")}
 globalThis.__api = {
-  data, sightAudioMinutes, contentAnchors, routeSourceNotes, cityIntros,
+  data, sightAudioMinutes, contentAnchors, routeSourceNotes, cityIntros, editorialSources,
   buildRouteIntroSegments, routeIntroDurationMinutes, buildStopAudioSegments, stopAudioMinutes
 };`, context);
 const api = context.__api;
 
 const audioManifest = JSON.parse(readFileSync(join(root, "audio-assets", "manifest.json"), "utf8"));
+
+// Versioned editorial audio: bind the
+// detail JSON timeline to ffprobe-measured segment offsets, matched by text
+// sha256 so new metadata can never silently ride on stale audio.
+const sha256Text = (t) => createHash("sha256").update(t, "utf8").digest("hex");
+const formatClock = (seconds) => {
+  const value = Math.max(0, Math.floor(Number(seconds) || 0));
+  return `${Math.floor(value / 60)}:${String(value % 60).padStart(2, "0")}`;
+};
+const versionedAudio = {};
+for (const routeId of ["yungang"]) {
+  // Fail closed: the manuscript markdown and every manifest-listed MP3 must
+  // exist on disk and match the recorded sha256 before any generated data is
+  // written. Throws on missing/corrupt/mismatched sources.
+  const m = verifyVersionedAudio(root, routeId);
+  if (m.manuscriptSha256 && api.data.cities.flatMap((city) => city.routes).find((route) => route.id === routeId)?.fullGuide?.manuscriptSha256 !== m.manuscriptSha256) {
+    throw new Error(`${routeId}: manuscript hash mismatch`);
+  }
+  versionedAudio[routeId] = m;
+}
+function attachTimeline(routeId, segments, asset) {
+  const timeline = asset?.chapters || asset?.segments;
+  if (!timeline) throw new Error(`${routeId}: missing chapter timeline in ${asset?.file || "unknown asset"}`);
+  if (timeline.length !== segments.length) {
+    throw new Error(`${routeId}: segment count mismatch (${segments.length} detail vs ${timeline.length} audio) in ${asset.file}`);
+  }
+  return segments.map((s, i) => {
+    const t = timeline[i];
+    if (t.textSha256 !== sha256Text(s.text)) {
+      throw new Error(`${routeId}: text hash mismatch in ${asset.file} segment ${i}; rebuild audio before regenerating data`);
+    }
+    return { ...s, seconds: t.startSec, durationSec: t.durationSec, timeLabel: formatClock(t.startSec), durationLabel: formatClock(t.durationSec), ...(t.title ? { title: t.title, bodyText: t.bodyText || s.bodyText } : {}) };
+  });
+}
 
 // Slim in-package data: navigation + map + sheet chrome only. Rich content
 // (script/notes/anchor/segments/intro) ships as per-route JSON over jsDelivr,
@@ -53,8 +89,16 @@ const routes = api.data.cities.flatMap((city) =>
     start: route.start,
     end: route.end,
     mapNote: route.mapNote,
-    audioMinutes: api.sightAudioMinutes[route.id] || Math.max(30, route.stops.length * 8),
-    audio: audioManifest.routes[route.id] || null,
+    ...(route.coverImage ? { coverImage: route.coverImage, coverCredit: route.coverCredit || "" } : {}),
+    audioMinutes: versionedAudio[route.id]
+      ? Math.max(1, Math.floor(versionedAudio[route.id].assets.reduce((sum, a) => sum + a.durationSec, 0) / 60))
+      : api.sightAudioMinutes[route.id] || Math.max(30, route.stops.length * 8),
+    audio: versionedAudio[route.id]
+      ? {
+          intro: { src: `audio-assets/${route.id}/${versionedAudio[route.id].version}/${versionedAudio[route.id].assets.find((asset) => asset.kind === "intro").file}`, durationSeconds: versionedAudio[route.id].assets.find((asset) => asset.kind === "intro").durationSec },
+          stops: Object.fromEntries(versionedAudio[route.id].assets.filter((asset) => asset.kind === "stop").map((asset) => [String(asset.stopIndex), { src: `audio-assets/${route.id}/${versionedAudio[route.id].version}/${asset.file}`, durationSeconds: asset.durationSec }]))
+        }
+      : audioManifest.routes[route.id] || null,
     stops: route.stops.map((stop) => ({
       title: stop.title,
       cue: stop.cue,
@@ -87,18 +131,41 @@ for (const city of api.data.cities) {
     const fullLayout = layout && layout.stopsXy?.length === route.stops.length && (layout.confident ?? 0) >= 0.6 ? layout : null;
     const anchorLayout = !fullLayout && layout?.anchorOnly && layout.features ? { stopsXy: null, features: layout.features } : null;
     const usableLayout = fullLayout || anchorLayout;
+    const audio = versionedAudio[route.id] || null;
+    const introSegments = api.buildRouteIntroSegments(route, 0).map((s) => ({ minute: s.minute, seconds: s.seconds, label: s.label, title: s.title, bodyText: s.bodyText, text: s.text, textSha256: s.textSha256, isPause: Boolean(s.isPause) }));
+    const stopSegments = route.stops.map((stop, index) =>
+      api.buildStopAudioSegments(route, stop, index).map((s) => ({ minute: s.minute, seconds: s.seconds, label: s.label, title: s.title, bodyText: s.bodyText, text: s.text, textSha256: s.textSha256, isPause: Boolean(s.isPause) }))
+    );
+    if (audio) {
+      const introAsset = audio.assets.find((a) => a.kind === "intro");
+      attachTimeline(route.id, introSegments, introAsset).forEach((s, i) => Object.assign(introSegments[i], { seconds: s.seconds, durationSec: s.durationSec }));
+      stopSegments.forEach((segs, index) => {
+        const asset = audio.assets.find((a) => a.kind === "stop" && a.stopIndex === index);
+        attachTimeline(route.id, segs, asset).forEach((s, i) => Object.assign(segs[i], { seconds: s.seconds, durationSec: s.durationSec }));
+      });
+    }
     const detail = {
       routeId: route.id,
       sourceNote: api.routeSourceNotes[route.id] || "",
-      layout: usableLayout ? { stopsXy: usableLayout.stopsXy || null, features: usableLayout.features } : null,
-      intro: api.buildRouteIntroSegments(route, 0).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) })),
+      ...(((api.editorialSources || {})[route.id] || []).length ? { sources: api.editorialSources[route.id] } : {}),
+      ...(audio ? { audioVersion: audio.version } : {}),
+      layout: usableLayout ? {
+        stopsXy: usableLayout.stopsXy || null,
+        features: usableLayout.features,
+        // Optional verified-geography extensions (present only where a route
+        // provides them — currently Yungang): real opening point and the
+        // bbox-fit window for the opt-in geographic rendering path.
+        ...(usableLayout.introXy ? { introXy: usableLayout.introXy } : {}),
+        ...(usableLayout.geoFit ? { geoFit: usableLayout.geoFit } : {})
+      } : null,
+      intro: introSegments,
       stops: route.stops.map((stop, index) => ({
         script: stop.script,
         notes: stop.notes || [],
         anchor: (api.contentAnchors[route.id] || [])[index] || "",
         image: stopImages[`${route.id}/${index}`]?.file || "",
         imageCredit: stopImages[`${route.id}/${index}`]?.name || "",
-        segments: api.buildStopAudioSegments(route, stop, index).map((s) => ({ minute: s.minute, label: s.label, text: s.text, isPause: Boolean(s.isPause) }))
+        segments: stopSegments[index]
       }))
     };
     await writeFile(join(detailDir, `${route.id}.json`), `${JSON.stringify(detail)}\n`, "utf8");

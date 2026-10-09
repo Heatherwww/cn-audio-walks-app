@@ -1,0 +1,38 @@
+PASS gate: our project + yungang page :: {"appid":"wx5fc91a46bdb35b52","path":"pages/route/index","route":"yungang"}
+PASS 01 initial: scroll top :: scrollTop=0
+PASS 01 initial: zoom1 not zoomed :: {"scale":1,"ox":0,"oy":0}
+PASS 01 initial: untouched playback :: playing=false progress=0:00 duration="" active=null
+PASS 01 initial: geo map complete (6 discs + intro) :: mapGeoFit=true discs=6
+PASS screenshot 01-initial-zoom1 :: try0 9596ms
+PASS 02 zoom3-sel3 selected via production path :: stopIndex=2 intro=false mode=stop
+PASS 02 zoom3-sel3 title agrees (data+DOM) :: data="第 6 窟" now="第 6 窟" dock="第 6 窟"
+PASS 02 zoom3-sel3 duration agrees (asset→dock) :: durationSec=653.856 expected=653.856 label=10:53 nowBar=10:53 dom="0:03/10:53"
+PASS 02 zoom3-sel3 narration src agrees :: src=stop-03.mp3 expected=stop-03.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-03.mp3
+PASS 02 zoom3-sel3 active chapter agrees :: active=0 chapters=[0,70.704,148.416,307.56,386.376,491.616] progress=3s
+PASS 02 zoom3-sel3: paused, selection kept :: playing=false stopIndex=2 btn=播放
+PASS 02 zoom3-sel3: scale=3, scroll top :: scale=3 scrollTop=0
+PASS 02 zoom3-sel3: selected disc inside canvas viewport :: disc3 screen=(184.52,90.11) canvas=390.3999938964844x230
+retry 02-zoom3-sel3 try0: timeout waiting for automator response
+PASS screenshot 02-zoom3-sel3 :: try1 9688ms
+PASS validate stop1 selected via production path :: stopIndex=0 intro=false mode=stop
+PASS validate stop1 title agrees (data+DOM) :: data="入口山崖" now="入口山崖" dock="入口山崖"
+PASS validate stop1 duration agrees (asset→dock) :: durationSec=320.4 expected=320.4 label=5:20 nowBar=5:20 dom="0:03/5:20"
+PASS validate stop1 narration src agrees :: src=stop-01.mp3 expected=stop-01.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-01.mp3
+PASS validate stop1 active chapter agrees :: active=0 chapters=[0,87,165.888] progress=3s
+PASS validate stop1: playing + progress ticking :: playing=true progress=0:03 sourceReady=true
+PASS validate stop3 selected via production path :: stopIndex=2 intro=false mode=stop
+PASS validate stop3 title agrees (data+DOM) :: data="第 6 窟" now="第 6 窟" dock="第 6 窟"
+PASS validate stop3 duration agrees (asset→dock) :: durationSec=653.856 expected=653.856 label=10:53 nowBar=10:53 dom="0:03/10:53"
+PASS validate stop3 narration src agrees :: src=stop-03.mp3 expected=stop-03.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-03.mp3
+PASS validate stop3 active chapter agrees :: active=0 chapters=[0,70.704,148.416,307.56,386.376,491.616] progress=3s
+PASS validate stop3: playing + progress ticking :: playing=true progress=0:03 sourceReady=true
+PASS validate stop6 selected via production path :: stopIndex=5 intro=false mode=stop
+PASS validate stop6 title agrees (data+DOM) :: data="云冈博物馆" now="云冈博物馆" dock="云冈博物馆"
+PASS validate stop6 duration agrees (asset→dock) :: durationSec=329.544 expected=329.544 label=5:29 nowBar=5:29 dom="0:04/5:29"
+PASS validate stop6 narration src agrees :: src=stop-06-museum.mp3 expected=stop-06-museum.mp3 currentPath=audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3
+PASS validate stop6 active chapter agrees :: active=0 chapters=[0,132.864,228.552,288.864] progress=4s
+PASS validate stop6: playing + progress ticking :: playing=true progress=0:04 sourceReady=true
+PASS no playback left running :: {"playing":false,"narrPaused":true}
+PASS no console errors / exceptions :: console=0 errLike=0 exceptions=0
+
+== 35/35 passed ==

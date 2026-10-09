@@ -1,0 +1,477 @@
+{
+  "url": "http://127.0.0.1:8777/temp/qa/route-review-20260914-v03.html",
+  "asserts": [
+    {
+      "name": "20260914-v01-375x812 map harness clean",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v01-375x812 schematic mode (anchorOnly layout)",
+      "pass": true,
+      "detail": "mapSchematic=true"
+    },
+    {
+      "name": "20260914-v01-375x812 opening stays separate (no intro marker on map)",
+      "pass": true,
+      "detail": "introPoint=null"
+    },
+    {
+      "name": "20260914-v01-375x812 six stop points",
+      "pass": true,
+      "detail": "stopPoints=6"
+    },
+    {
+      "name": "20260914-v01-375x812 hint label",
+      "pass": true,
+      "detail": "路线示意 · 以现场标识为准"
+    },
+    {
+      "name": "20260914-v01-375x812 hint above map above audio dock",
+      "pass": true,
+      "detail": "hintBottom=228 canvas=230..460 dockTop=709"
+    },
+    {
+      "name": "20260914-v01-375x812 canvas sized",
+      "pass": true,
+      "detail": "335x230"
+    },
+    {
+      "name": "20260914-v01-375x812 route line + markers drawn",
+      "pass": true,
+      "detail": "red=563 dark=1323 bitmap=670x460"
+    },
+    {
+      "name": "20260914-v01-375x812 initial selection is opening",
+      "pass": true,
+      "detail": "开场｜先到石窟前 / /audio-assets/yungang/20260914-full-v02/intro.mp3"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 tap selects station",
+      "pass": true,
+      "detail": "1. 入口山崖"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 tap loads matching audio",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-01.mp3"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 audio metadata real",
+      "pass": true,
+      "detail": "readyState=4 duration=320.4s"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 audio duration matches manifest",
+      "pass": true,
+      "detail": "5:20 vs 5:20"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 chapters rendered",
+      "pass": true,
+      "detail": "chapters=3"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 transcript matches stop",
+      "pass": true,
+      "detail": "0:00 1.1 先看洞口。先找一处不挡住通行的位置，看看山崖上的洞口。云冈的主体是从山体中开凿出来"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 dock title",
+      "pass": true,
+      "detail": "1. 入口山崖 · 5:20"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 map marker selected",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-375x812 stop1 other marker (stop3) stays unselected",
+      "pass": true,
+      "detail": "white=25/25"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 tap selects station",
+      "pass": true,
+      "detail": "3. 第 6 窟"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 tap loads matching audio",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-03.mp3"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 audio metadata real",
+      "pass": true,
+      "detail": "readyState=4 duration=653.9s"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 audio duration matches manifest",
+      "pass": true,
+      "detail": "10:53 vs 10:53"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 chapters rendered",
+      "pass": true,
+      "detail": "chapters=6"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 transcript matches stop",
+      "pass": true,
+      "detail": "0:00 2.3 先找到中间的塔柱。进入第6窟，先辨认中央的大塔柱。与第5窟相比，这里的视线没有那么"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 dock title",
+      "pass": true,
+      "detail": "3. 第 6 窟 · 10:53"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 map marker selected",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-375x812 stop3 other marker (stop6) stays unselected",
+      "pass": true,
+      "detail": "white=25/25"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 tap selects station",
+      "pass": true,
+      "detail": "6. 云冈博物馆"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 tap loads matching audio",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 audio metadata real",
+      "pass": true,
+      "detail": "readyState=4 duration=329.5s"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 audio duration matches manifest",
+      "pass": true,
+      "detail": "5:29 vs 5:29"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 chapters rendered",
+      "pass": true,
+      "detail": "chapters=4"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 transcript matches stop",
+      "pass": true,
+      "detail": "0:00 5.1 展签、残件与复制展示：用云冈的实物核对。进入博物馆后，先按当日展厅安排参观。这部分"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 dock title",
+      "pass": true,
+      "detail": "6. 云冈博物馆 · 5:29"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 map marker selected",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-375x812 stop6 other marker (stop1) stays unselected",
+      "pass": true,
+      "detail": "white=25/25"
+    },
+    {
+      "name": "20260914-v01-375x812 chapter tap seeks to measured position",
+      "pass": true,
+      "detail": "currentTime=71.258992"
+    },
+    {
+      "name": "20260914-v01-375x812 chapter tap marks active chapter",
+      "pass": true,
+      "detail": "1:10"
+    },
+    {
+      "name": "20260914-v01-375x812 station button selects stop 4",
+      "pass": true,
+      "detail": "4. 第 9-13 窟 / /audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3"
+    },
+    {
+      "name": "20260914-v01-375x812 station button highlights map marker 4",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-375x812 refresh: map harness clean",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v01-375x812 refresh: six stops redrawn",
+      "pass": true,
+      "detail": "stopPoints=6 red=563 dark=1323"
+    },
+    {
+      "name": "20260914-v01-375x812 refresh: opening selected at same URL",
+      "pass": true,
+      "detail": "开场｜先到石窟前 / /audio-assets/yungang/20260914-full-v02/intro.mp3"
+    },
+    {
+      "name": "20260914-v01-390x844 map harness clean",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v01-390x844 schematic mode (anchorOnly layout)",
+      "pass": true,
+      "detail": "mapSchematic=true"
+    },
+    {
+      "name": "20260914-v01-390x844 opening stays separate (no intro marker on map)",
+      "pass": true,
+      "detail": "introPoint=null"
+    },
+    {
+      "name": "20260914-v01-390x844 six stop points",
+      "pass": true,
+      "detail": "stopPoints=6"
+    },
+    {
+      "name": "20260914-v01-390x844 hint label",
+      "pass": true,
+      "detail": "路线示意 · 以现场标识为准"
+    },
+    {
+      "name": "20260914-v01-390x844 hint above map above audio dock",
+      "pass": true,
+      "detail": "hintBottom=228 canvas=230..460 dockTop=741"
+    },
+    {
+      "name": "20260914-v01-390x844 canvas sized",
+      "pass": true,
+      "detail": "350x230"
+    },
+    {
+      "name": "20260914-v01-390x844 route line + markers drawn",
+      "pass": true,
+      "detail": "red=612 dark=1280 bitmap=700x460"
+    },
+    {
+      "name": "20260914-v01-390x844 initial selection is opening",
+      "pass": true,
+      "detail": "开场｜先到石窟前 / /audio-assets/yungang/20260914-full-v02/intro.mp3"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 tap selects station",
+      "pass": true,
+      "detail": "1. 入口山崖"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 tap loads matching audio",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-01.mp3"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 audio metadata real",
+      "pass": true,
+      "detail": "readyState=4 duration=320.4s"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 audio duration matches manifest",
+      "pass": true,
+      "detail": "5:20 vs 5:20"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 chapters rendered",
+      "pass": true,
+      "detail": "chapters=3"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 transcript matches stop",
+      "pass": true,
+      "detail": "0:00 1.1 先看洞口。先找一处不挡住通行的位置，看看山崖上的洞口。云冈的主体是从山体中开凿出来"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 dock title",
+      "pass": true,
+      "detail": "1. 入口山崖 · 5:20"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 map marker selected",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-390x844 stop1 other marker (stop3) stays unselected",
+      "pass": true,
+      "detail": "white=25/25"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 tap selects station",
+      "pass": true,
+      "detail": "3. 第 6 窟"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 tap loads matching audio",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-03.mp3"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 audio metadata real",
+      "pass": true,
+      "detail": "readyState=4 duration=653.9s"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 audio duration matches manifest",
+      "pass": true,
+      "detail": "10:53 vs 10:53"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 chapters rendered",
+      "pass": true,
+      "detail": "chapters=6"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 transcript matches stop",
+      "pass": true,
+      "detail": "0:00 2.3 先找到中间的塔柱。进入第6窟，先辨认中央的大塔柱。与第5窟相比，这里的视线没有那么"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 dock title",
+      "pass": true,
+      "detail": "3. 第 6 窟 · 10:53"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 map marker selected",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-390x844 stop3 other marker (stop6) stays unselected",
+      "pass": true,
+      "detail": "white=25/25"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 tap selects station",
+      "pass": true,
+      "detail": "6. 云冈博物馆"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 tap loads matching audio",
+      "pass": true,
+      "detail": "/audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 audio metadata real",
+      "pass": true,
+      "detail": "readyState=4 duration=329.5s"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 audio duration matches manifest",
+      "pass": true,
+      "detail": "5:29 vs 5:29"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 chapters rendered",
+      "pass": true,
+      "detail": "chapters=4"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 transcript matches stop",
+      "pass": true,
+      "detail": "0:00 5.1 展签、残件与复制展示：用云冈的实物核对。进入博物馆后，先按当日展厅安排参观。这部分"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 dock title",
+      "pass": true,
+      "detail": "6. 云冈博物馆 · 5:29"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 map marker selected",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-390x844 stop6 other marker (stop1) stays unselected",
+      "pass": true,
+      "detail": "white=24/25"
+    },
+    {
+      "name": "20260914-v01-390x844 chapter tap seeks to measured position",
+      "pass": true,
+      "detail": "currentTime=71.271822"
+    },
+    {
+      "name": "20260914-v01-390x844 chapter tap marks active chapter",
+      "pass": true,
+      "detail": "1:10"
+    },
+    {
+      "name": "20260914-v01-390x844 station button selects stop 4",
+      "pass": true,
+      "detail": "4. 第 9-13 窟 / /audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3"
+    },
+    {
+      "name": "20260914-v01-390x844 station button highlights map marker 4",
+      "pass": true,
+      "detail": "red=25/25"
+    },
+    {
+      "name": "20260914-v01-390x844 refresh: map harness clean",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20260914-v01-390x844 refresh: six stops redrawn",
+      "pass": true,
+      "detail": "stopPoints=6 red=612 dark=1280"
+    },
+    {
+      "name": "20260914-v01-390x844 refresh: opening selected at same URL",
+      "pass": true,
+      "detail": "开场｜先到石窟前 / /audio-assets/yungang/20260914-full-v02/intro.mp3"
+    }
+  ],
+  "screenshots": [
+    "route-review-map-20260914-v01-375x812-stop1.png",
+    "route-review-map-20260914-v01-375x812-stop3.png",
+    "route-review-map-20260914-v01-375x812-stop6.png",
+    "route-review-map-20260914-v01-375x812-refreshed.png",
+    "route-review-map-20260914-v01-390x844-stop1.png",
+    "route-review-map-20260914-v01-390x844-stop3.png",
+    "route-review-map-20260914-v01-390x844-stop6.png",
+    "route-review-map-20260914-v01-390x844-refreshed.png"
+  ],
+  "playback": [
+    {
+      "tag": "20260914-v01-375x812-stop1",
+      "paused": false,
+      "time": 0
+    },
+    {
+      "tag": "20260914-v01-375x812-stop3",
+      "paused": false,
+      "time": 0
+    },
+    {
+      "tag": "20260914-v01-375x812-stop6",
+      "paused": false,
+      "time": 0.1
+    },
+    {
+      "tag": "20260914-v01-390x844-stop1",
+      "paused": false,
+      "time": 0.1
+    },
+    {
+      "tag": "20260914-v01-390x844-stop3",
+      "paused": false,
+      "time": 0.1
+    },
+    {
+      "tag": "20260914-v01-390x844-stop6",
+      "paused": false,
+      "time": 0.1
+    }
+  ]
+}

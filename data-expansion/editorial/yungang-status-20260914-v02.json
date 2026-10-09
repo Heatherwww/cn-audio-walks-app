@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "route_id": "yungang",
+  "date": "2026-09-14",
+  "version": "v02",
+  "supersedes": "data-expansion/editorial/yungang-status-20260914-v01.json",
+  "scope": "yungang only; local integration authorized by parent for user evaluation; not user acceptance; not release approval; no publish/commit",
+  "active_versions": {
+    "manuscript": {"path": "data-expansion/yungang-full-guide-20260914-v04.md", "sha256": "2e3756d2ee3c6755959f999db9b8b874e8188f0f30c6952d19eba61423406ed0"},
+    "audio": {"version": "20260914-full-v02", "dir": "audio-assets/yungang/20260914-full-v02/", "total_duration_sec": 2791.418, "total_duration_hms": "46:31", "display_minutes": 46, "chapters": 28, "assets": 7, "voice": "zh-CN-YunxiNeural", "rate": "-5%"},
+    "pointer": "audio-assets/yungang/current.json -> 20260914-full-v02",
+    "stops": {"count": 6, "order": ["入口山崖", "第 5 窟", "第 6 窟", "第 9-13 窟", "第 20 窟", "云冈博物馆"], "retired_chapter_ids": ["2.6", "5.2"]}
+  },
+  "integration": {
+    "status": "done",
+    "wired": ["data-expansion/datong.js fullGuide", "app.js (6 stops, map labels, fallback manifest, measured durations)", "audio-assets/manifest.json", "miniprogram/miniprogram/data/routes.js", "miniprogram-data/yungang.json"],
+    "build": "scripts/build-miniprogram-data.mjs: 16 cities, 96 routes, 483 stops; fail-closed source verification passed",
+    "preserved": ["audio-assets/yungang/20260910-full-v01/", "data-expansion/yungang-full-guide-20260909-v01.md", "yungang-full-guide-20260910-v02.md", "yungang-full-guide-20260911-v03.md"]
+  },
+  "evaluation_coverage": {
+    "authoritative_source": "data-expansion/editorial/yungang-evaluation-20260914-v02 round 2 (final)",
+    "key_claims_total": 25,
+    "directly_verified": 24,
+    "corroborated_then_upgraded": ["C01", "C02", "C23"],
+    "unverified": ["C18 (Getty S10 dead link; conservative wording in text)"],
+    "note": "corrects earlier inconsistency: handoff v01 said 24 direct, evaluation round 1 said 21 direct + 3 corroborated; round 2 upgraded the 3 corroborated to direct"
+  },
+  "tests_passed": [
+    "node qa-smoke.mjs (six-stop mapping, 28 chapters, retired IDs absent, 第6窟 split asset, 46-minute label, per-asset sha256/ffprobe/timeline/text binding)",
+    "miniprogram/tests/app-runtime-regression.mjs",
+    "miniprogram/tests/route-runtime-regression.mjs",
+    "miniprogram/tests/route-source-readiness-regression.mjs",
+    "scripts/verify-versioned-audio.test.mjs",
+    "scripts/dev-local-server-range.test.mjs",
+    "temp/qa/parent-build-guard-20260909.mjs",
+    "temp/qa/parent-runtime-audit-20260909.mjs",
+    "temp/qa/parent-loading-chapter-audit-20260911.mjs",
+    "scripts/check-template-coverage.mjs (WeChat compiler unavailable locally)"
+  ],
+  "screenshot_qa": {
+    "script": "temp/qa/qa-route-20260914-v03.mjs",
+    "report": "temp/qa/route-20260914-v03-qa-report.json",
+    "count": 26,
+    "states": ["routes list 375/390", "stop2/stop3 collapsed, open-full, open-scrolled, settings, error, active-chapter"],
+    "data": "actual current local data (20260914-full-v02); header meta exactly [46 分钟讲解, 6 站]; no 51/5 leftover asserted",
+    "approximation": "headless Chromium, NOT WeChat renderer"
+  },
+  "browser_review": {
+    "page": "temp/qa/route-review-20260914-v03.html",
+    "generator": "temp/qa/gen-route-review-20260914-v03.mjs",
+    "url": "http://127.0.0.1:8777/temp/qa/route-review-20260914-v03.html",
+    "server": "scripts/dev-local-server.mjs on 127.0.0.1:8777 (background; loopback only; Range verified 206)",
+    "features": "real HTML audio of the 7 v02 MP3s, station + chapter selection with measured offsets, transcript identical to mini detail JSON, v04 source ledger with honest status"
+  },
+  "immutability_evidence": {
+    "before_after": ["temp/qa/hashes-before-20260914-integration.txt", "temp/qa/hashes-after-20260914-integration.txt"],
+    "detail_json_changed": ["miniprogram-data/yungang.json only (95 other routes byte-identical)"],
+    "parent_baseline_recheck": "temp/qa/parent-full-integration-baseline-20260910.json: all 97 entries unchanged"
+  },
+  "not_done": [
+    "human audio listening test",
+    "field route verification",
+    "real WeChat device test",
+    "C18 direct verification (Getty dead link)",
+    "user acceptance; release; other routes untouched by design"
+  ],
+  "leftovers": "audio-assets/yungang/.staging-20260910-full-v01/ and .staging-20260914-full-v02/ still on disk (untracked intermediates, not frozen assets; deletion deferred to parent)",
+  "background_tasks": {"servers": ["127.0.0.1:8777 dev-local-server (review)"], "cron_jobs": 0},
+  "handoff_doc": "data-expansion/editorial/yungang-handoff-20260914-v02.md"
+}

@@ -1,0 +1,48 @@
+OK        research-packet-v01 | research-shuanglin-20260917-v01.md
+SUPERSEDED research-packet-v01 | sources.json 记录值 4b0b9b02b893 为当时版本，现行 aaaf1b2fcf91 与后续单元登记一致：是
+OK        outline-v01 | outline-shuanglin-20260917-v01.md
+OK        manuscript-S0S1-v01 | full-guide-shuanglin-20260921-v01.md
+OK        manuscript-S2S3-v02 | full-guide-shuanglin-20260921-v02.md
+OK        manuscript-S4-v03 | full-guide-shuanglin-20260921-v03.md
+OK        manuscript-full-v04 | full-guide-shuanglin-20260921-v04.md
+OK        map-data-v01 | map-data-shuanglin-20260921-v01.md
+OK        map-render-v01 | map-render-shuanglin-20260922-v01.md
+SUPERSEDED map-render-v01 | map.html 记录值 8ed8b03d3315 为当时版本，现行 787449ca0ed5 与后续单元登记一致：是
+OK        map-render-v01 | osm-base-20260922.json
+OK        map-render-v01 | osm-data.js
+OK        map-render-v01 | shot-390-overview.png
+OK        map-render-v01 | shot-390-temple.png
+OK        map-render-v01 | shot-375-overview.png
+OK        map-render-v01 | shot-375-temple.png
+OK        map-render-v02 | map-render-shuanglin-20260922-v02.md
+SUPERSEDED map-render-v02 | map.html 记录值 cdad0cbded81 为当时版本，现行 787449ca0ed5 与后续单元登记一致：是
+OK        map-render-v02 | shot-390-overview-v02.png
+OK        map-render-v02 | shot-390-temple-v02.png
+OK        map-render-v02 | shot-375-overview-v02.png
+OK        map-render-v02 | shot-375-temple-v02.png
+OK        research-packet-v02 | research-shuanglin-20260922-v02.md
+SUPERSEDED research-packet-v02 | sources.json 记录值 49887a90a03c 为当时版本，现行 aaaf1b2fcf91 与后续单元登记一致：是
+OK        manuscript-v05 | full-guide-shuanglin-20260922-v05.md
+OK        plates-ledger-v01 | plates-ledger-shuanglin-20260922-v01.md
+OK        research-packet-v03 | research-shuanglin-20260922-v03.md
+OK        research-packet-v03 | sources.json
+OK        plates-ledger-v02 | plates-ledger-shuanglin-20260922-v02.md
+OK        plates-ledger-v02 | imageinfo-20260922-batch2.json
+OK        plates-ledger-v03 | plates-ledger-shuanglin-20261008-v03.md
+OK        plates-ledger-v03 | verify-plates-meta-20261008.py
+OK        plates-ledger-v03 | plates-meta-verify-20261008.txt
+OK        manuscript-v07 | full-guide-shuanglin-20261008-v07.md
+OK        manuscript-v07 | make-v07.py
+OK        manuscript-v07 | count-chapter-chars.py
+OK        manuscript-v07 | bing-xiushan-20261008.txt
+OK        outline-v02 | outline-shuanglin-20261008-v02.md
+OK        map-render-v03 | map-render-shuanglin-20261008-v03.md
+OK        map-render-v03 | map.html
+OK        map-render-v03 | shot-390-overview-v03.png
+OK        map-render-v03 | shot-390-temple-v03.png
+OK        map-render-v03 | shot-375-overview-v03.png
+OK        map-render-v03 | shot-375-temple-v03.png
+OK        map-data-recheck-v01 | map-data-shuanglin-recheck-20261008-v01.md
+OK        map-data-recheck-v01 | overpass-recheck-20261008.json
+OK        map-data-recheck-v01 | overpass-roads-20261008.json
+SUMMARY OK=43 SUPERSEDED(expected)=4 MISSING=0 MISMATCH=0 SKIPPED=2 | plates16: set-match 16/16 OK

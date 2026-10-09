@@ -1,0 +1,480 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-22T05:46:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1946786157,
+  "lat": 39.6596954,
+  "lon": 113.7079908,
+  "tags": {
+    "alt_name": "玄空阁;Hanging Monastery;Xuankong Temple",
+    "amenity": "place_of_worship",
+    "heritage": "2",
+    "heritage:operator": "ncha",
+    "heritage:operator:wikidata": "Q7603002",
+    "heritage:operator:wikipedia": "zh:国家文物局",
+    "heritage:since": "1957",
+    "historic": "heritage",
+    "historic:civilization": "imperial_chinese",
+    "historic:period": "ming",
+    "name": "悬空寺",
+    "name:ar": "المعبد المعلق",
+    "name:de": "Xuankong Si",
+    "name:en": "Hanging Temple",
+    "name:es": "Templos Colgantes",
+    "name:fr": "Xuankongsi",
+    "name:hi": "हवा में खड़ा मंदिर",
+    "name:it": "Tempio sospeso",
+    "name:ja": "懸空寺",
+    "name:ka": "სიუანკუნ-სი",
+    "name:ko": "현공사",
+    "name:nan": "Kuân-khang-sī",
+    "name:pl": "Wisząca Świątynia",
+    "name:ro": "Templul Xuankong",
+    "name:ru": "Сюанькун-сы",
+    "name:sv": "Xuankongsi",
+    "name:th": "อารามลอยฟ้า",
+    "name:tt": "Эленмә кәшишханә",
+    "name:uk": "Сюанькун-си",
+    "name:zh": "悬空寺",
+    "name:zh-Hans": "悬空寺",
+    "name:zh-Hant": "懸空寺",
+    "ncha:inscription_date": "1982-02-23",
+    "ncha:type": "古建筑",
+    "protection_title": "全国重点文物保护单位",
+    "ref:heritage:CN": "2-0030-3-015",
+    "religion": "taoist;buddhist",
+    "tourism": "attraction",
+    "wikidata": "Q1276887",
+    "wikipedia": "zh:悬空寺"
+  }
+},
+{
+  "type": "node",
+  "id": 5060037915,
+  "lat": 39.6625019,
+  "lon": 113.7274729,
+  "tags": {
+    "barrier": "toll_booth"
+  }
+},
+{
+  "type": "node",
+  "id": 5060038060,
+  "lat": 39.6678853,
+  "lon": 113.7244332,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "关帝庙",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5060038075,
+  "lat": 39.6674630,
+  "lon": 113.7236591,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "山神庙",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5060038120,
+  "lat": 39.6680522,
+  "lon": 113.7254906,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "龙王庙",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5060038282,
+  "lat": 39.6677195,
+  "lon": 113.7234858,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "九天宫",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5608317702,
+  "lat": 39.6691515,
+  "lon": 113.7260135,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "贞元殿",
+    "name:en": "Zhenyuan hall",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5608317704,
+  "lat": 39.6675098,
+  "lon": 113.7237688,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "疮神庙",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5611354599,
+  "lat": 39.6682223,
+  "lon": 113.7261189,
+  "tags": {
+    "amenity": "toilets",
+    "check_date": "2024-07-13",
+    "fee": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5611354600,
+  "lat": 39.6681869,
+  "lon": 113.7268288,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "寝宫",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5611354604,
+  "lat": 39.6691859,
+  "lon": 113.7253741,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "会仙府",
+    "name:en": "Huixian cave",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "node",
+  "id": 5611409439,
+  "lat": 39.6612764,
+  "lon": 113.7092257,
+  "tags": {
+    "barrier": "toll_booth"
+  }
+},
+{
+  "type": "node",
+  "id": 6786941386,
+  "lat": 39.6567518,
+  "lon": 113.7139165,
+  "tags": {
+    "name:en": "Start point",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7704429620,
+  "lat": 39.6659605,
+  "lon": 113.7262498,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 11043966735,
+  "lat": 39.6629327,
+  "lon": 113.7076031,
+  "tags": {
+    "amenity": "toilets",
+    "check_date:wheelchair": "2023-07-29",
+    "fee": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11755091069,
+  "lat": 39.6600542,
+  "lon": 113.7096102,
+  "tags": {
+    "amenity": "toilets",
+    "fee": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12050513635,
+  "lat": 39.6690916,
+  "lon": 113.7250604,
+  "tags": {
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12051025506,
+  "lat": 39.6511925,
+  "lon": 113.7160278,
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 454348988,
+  "center": {
+    "lat": 39.6660840,
+    "lon": 113.7036677
+  },
+  "tags": {
+    "natural": "cliff",
+    "source": "mapbox"
+  }
+},
+{
+  "type": "way",
+  "id": 454348989,
+  "center": {
+    "lat": 39.6621222,
+    "lon": 113.7070714
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 518544844,
+  "center": {
+    "lat": 39.6508920,
+    "lon": 113.7175300
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "三元宫",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "way",
+  "id": 518544847,
+  "center": {
+    "lat": 39.6605244,
+    "lon": 113.7106689
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518544852,
+  "center": {
+    "lat": 39.6643358,
+    "lon": 113.7095317
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518544853,
+  "center": {
+    "lat": 39.6618376,
+    "lon": 113.7261817
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 518544856,
+  "center": {
+    "lat": 39.6680894,
+    "lon": 113.7171492
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518544860,
+  "center": {
+    "lat": 39.6740312,
+    "lon": 113.7226042
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518544863,
+  "center": {
+    "lat": 39.6614252,
+    "lon": 113.7281186
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "真武庙",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "way",
+  "id": 518803672,
+  "center": {
+    "lat": 39.6714211,
+    "lon": 113.7179562
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518803688,
+  "center": {
+    "lat": 39.6645272,
+    "lon": 113.7279545
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518803708,
+  "center": {
+    "lat": 39.6662843,
+    "lon": 113.7263140
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518803716,
+  "center": {
+    "lat": 39.6704219,
+    "lon": 113.7173983
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 518803729,
+  "center": {
+    "lat": 39.6644385,
+    "lon": 113.7246322
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 587066096,
+  "center": {
+    "lat": 39.6643319,
+    "lon": 113.6993116
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 587066097,
+  "center": {
+    "lat": 39.6645342,
+    "lon": 113.7026966
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 587066098,
+  "center": {
+    "lat": 39.6606939,
+    "lon": 113.7065804
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 587459632,
+  "center": {
+    "lat": 39.6641609,
+    "lon": 113.7067550
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 587459639,
+  "center": {
+    "lat": 39.6598386,
+    "lon": 113.7082142
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 1301090038,
+  "center": {
+    "lat": 39.6491795,
+    "lon": 113.7168632
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1301090042,
+  "center": {
+    "lat": 39.6614079,
+    "lon": 113.7120190
+  },
+  "tags": {
+    "natural": "cliff"
+  }
+}
+
+  ]
+}

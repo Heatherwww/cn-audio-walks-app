@@ -1,0 +1,284 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-22T05:44:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1946786157,
+  "lat": 39.6596954,
+  "lon": 113.7079908,
+  "tags": {
+    "alt_name": "玄空阁;Hanging Monastery;Xuankong Temple",
+    "amenity": "place_of_worship",
+    "heritage": "2",
+    "heritage:operator": "ncha",
+    "heritage:operator:wikidata": "Q7603002",
+    "heritage:operator:wikipedia": "zh:国家文物局",
+    "heritage:since": "1957",
+    "historic": "heritage",
+    "historic:civilization": "imperial_chinese",
+    "historic:period": "ming",
+    "name": "悬空寺",
+    "name:ar": "المعبد المعلق",
+    "name:de": "Xuankong Si",
+    "name:en": "Hanging Temple",
+    "name:es": "Templos Colgantes",
+    "name:fr": "Xuankongsi",
+    "name:hi": "हवा में खड़ा मंदिर",
+    "name:it": "Tempio sospeso",
+    "name:ja": "懸空寺",
+    "name:ka": "სიუანკუნ-სი",
+    "name:ko": "현공사",
+    "name:nan": "Kuân-khang-sī",
+    "name:pl": "Wisząca Świątynia",
+    "name:ro": "Templul Xuankong",
+    "name:ru": "Сюанькун-сы",
+    "name:sv": "Xuankongsi",
+    "name:th": "อารามลอยฟ้า",
+    "name:tt": "Эленмә кәшишханә",
+    "name:uk": "Сюанькун-си",
+    "name:zh": "悬空寺",
+    "name:zh-Hans": "悬空寺",
+    "name:zh-Hant": "懸空寺",
+    "ncha:inscription_date": "1982-02-23",
+    "ncha:type": "古建筑",
+    "protection_title": "全国重点文物保护单位",
+    "ref:heritage:CN": "2-0030-3-015",
+    "religion": "taoist;buddhist",
+    "tourism": "attraction",
+    "wikidata": "Q1276887",
+    "wikipedia": "zh:悬空寺"
+  }
+},
+{
+  "type": "way",
+  "id": 51781666,
+  "center": {
+    "lat": 39.6753941,
+    "lon": 113.6900629
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "天神线",
+    "ref": "G336;G239",
+    "source": "GPS",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 51781667,
+  "center": {
+    "lat": 39.6591554,
+    "lon": 113.7122120
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "-1",
+    "maxheight": "4.5",
+    "maxspeed": "30",
+    "maxspeed:type": "sign",
+    "name": "天神线",
+    "ref": "G336;G239",
+    "source": "estimated",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "tunnel:name": "恒山隧道"
+  }
+},
+{
+  "type": "way",
+  "id": 51782264,
+  "center": {
+    "lat": 39.6473599,
+    "lon": 113.7209951
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "30",
+    "maxspeed:type": "sign",
+    "name": "天神线",
+    "ref": "G336;G239",
+    "source": "osm-gpx",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 85054681,
+  "center": {
+    "lat": 39.6522149,
+    "lon": 113.7118340
+  },
+  "tags": {
+    "code": "BCC11310153",
+    "name": "恒山水库",
+    "name:en": "Hengshan Shuiku",
+    "name:zh": "恒山水库",
+    "name:zh-Latn-pinyin": "héngshān shuǐkù",
+    "natural": "water",
+    "source": "landsat",
+    "source:name": "GNS",
+    "wikidata": "Q11072906",
+    "wikipedia": "zh:恒山水库"
+  }
+},
+{
+  "type": "way",
+  "id": 518544844,
+  "center": {
+    "lat": 39.6508920,
+    "lon": 113.7175300
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "三元宫",
+    "religion": "taoist"
+  }
+},
+{
+  "type": "way",
+  "id": 518544854,
+  "center": {
+    "lat": 39.6828483,
+    "lon": 113.6880838
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "恒山南路",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 825114599,
+  "center": {
+    "lat": 39.6595435,
+    "lon": 113.7219362
+  },
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "恒山风景名胜区",
+    "name:en": "Mount Heng Scenic Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1316287390,
+  "center": {
+    "lat": 39.6591462,
+    "lon": 113.7122130
+  },
+  "tags": {
+    "layer": "-1",
+    "man_made": "tunnel",
+    "name": "恒山隧道",
+    "tunnel": "culvert"
+  }
+},
+{
+  "type": "relation",
+  "id": 19968919,
+  "center": {
+    "lat": 39.7140713,
+    "lon": 113.7019232
+  },
+  "tags": {
+    "admin_level": "8",
+    "admin_type:CN": "town",
+    "boundary": "administrative",
+    "name": "永安镇",
+    "name:en": "Yong'an Town",
+    "name:etymology": "因永安寺而得名",
+    "name:zh": "永安镇",
+    "official_name": "永安镇",
+    "old_name": "城关镇",
+    "old_name:en": "Chengguan",
+    "old_name:zh": "城关镇",
+    "ref:admin:CN:nbs": "140225100",
+    "source:name": "GNS",
+    "type": "boundary",
+    "wikidata": "Q11131745",
+    "wikipedia": "zh:永安镇 (浑源县)"
+  }
+},
+{
+  "type": "relation",
+  "id": 19969822,
+  "center": {
+    "lat": 39.5798678,
+    "lon": 113.7464908
+  },
+  "tags": {
+    "admin_level": "8",
+    "admin_type:CN": "town",
+    "boundary": "administrative",
+    "name": "青磁窑镇",
+    "name:en": "Qingciyao Town",
+    "name:zh": "青磁窑镇",
+    "note": "原浑源县下属青磁窑乡，2021年与大磁窑镇合并为青磁窑镇",
+    "official_name": "青磁窑镇",
+    "ref:admin:CN:nbs": "140225106",
+    "source": "GNS",
+    "source:name": "GNS",
+    "type": "boundary",
+    "wikidata": "Q14024913",
+    "wikipedia": "zh:青磁窑镇"
+  }
+},
+{
+  "type": "relation",
+  "id": 19969824,
+  "center": {
+    "lat": 39.6313121,
+    "lon": 113.7161158
+  },
+  "tags": {
+    "boundary": "historic",
+    "end_date": "2021-04-12",
+    "name": "大磁窑镇",
+    "name:en": "Daciyao Town",
+    "name:zh": "大磁窑镇",
+    "official_name": "大磁窑镇",
+    "old_admin_level": "8",
+    "old_admin_type:CN": "town",
+    "source:name": "GNS",
+    "type": "boundary",
+    "wikidata": "Q10937126",
+    "wikipedia": "zh:大磁窑镇"
+  }
+},
+{
+  "type": "relation",
+  "id": 19972168,
+  "center": {
+    "lat": 39.6230898,
+    "lon": 113.6352225
+  },
+  "tags": {
+    "admin_level": "8",
+    "admin_type:CN": "township",
+    "boundary": "administrative",
+    "name": "东坊城乡",
+    "name:en": "Dongfangcheng Township",
+    "name:etymology": "因乡政府驻地于东坊城村而得名，其旧为茶坊，且位置在东",
+    "name:zh": "东坊城乡",
+    "official_name": "东坊城乡",
+    "ref:admin:CN:nbs": "140225201",
+    "source:name": "GNS",
+    "type": "boundary",
+    "wikidata": "Q10869810",
+    "wikipedia": "zh:东坊城乡"
+  }
+}
+
+  ]
+}

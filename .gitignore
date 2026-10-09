@@ -35,3 +35,7 @@ desktop.ini
 data/.geo-cache.json
 data/.img-cache.json
 .venv-img/
+
+# secrets & runtime locks (excluded from backup)
+codex-k3-runner/api-keys.json
+codex-k3-runner/*.lock

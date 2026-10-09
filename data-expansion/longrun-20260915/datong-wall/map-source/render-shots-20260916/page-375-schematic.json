@@ -1,0 +1,19 @@
+{
+ "state": {
+  "file": "page-harness.html",
+  "name": "page-375-schematic",
+  "query": "w=375&stop=2",
+  "cssW": 375,
+  "cssH": 250,
+  "note": "L3页面原代码：375 选中第3站示意图"
+ },
+ "qa": {
+  "cssW": 375,
+  "cssH": 250,
+  "dpr": 3,
+  "stopIndex": 2,
+  "mapSchematic": true,
+  "mapGeoFit": false,
+  "geoActive": false
+ }
+}

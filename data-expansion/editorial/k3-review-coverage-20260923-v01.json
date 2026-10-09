@@ -1,0 +1,1797 @@
+{
+  "date": "2026-09-23",
+  "note": "This batch only; prior manuscript reviews remain valid. Inventory does not imply review. Raw references, research and source code not automatically covered.",
+  "images_actually_viewed": 20,
+  "files": [
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\checkpoint.json",
+      "sha256": "522fbaa6e5dc8d6b8b535211bfcf84836bb8288c8c10aee5e04ddbe33d6efce6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\assets\\hengshan-guide-map-official.webp",
+      "sha256": "f3e2aa7c528847ebc75d6862408767d1c133a46e77c7ed91445b15c8d2068d74",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260917-v01.md",
+      "sha256": "323bbd30b8872e9e68061ff0a952a5f2a370e08a4e71021c03c44d32ffd707df",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260917-v02.md",
+      "sha256": "92d74b9d423f1c1d95a0cc94988317cd213853248fb13aba51300b8c395ca1dc",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260921-v03.md",
+      "sha256": "4732dad03bff408e59c3c0f661fb2848275df87bf357ed5b37b888e40011c72b",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260921-v04.md",
+      "sha256": "a9ea58312059e2534e0110075f059a3eb8190a9441a48c7bfa329476175875dd",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260921-v05.md",
+      "sha256": "f8ad504e54ed4c30814f5be247857c43e635ec18b9e6e0570befbb21be437e78",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260922-v06.md",
+      "sha256": "9d2802a712f847abad6e0bc2e8cb0c1cec801ba195ac5bc29f70e4d7668e7b08",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260922-v07.md",
+      "sha256": "75481cbb047dc0cd27ccbb20b61805126164b73af7df4784ed26efe41d107357",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260922-v08.md",
+      "sha256": "0bbba34f7b36d1389295d0255fe4e422664f83a360ff5caff6784f9a87ac001e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\claims-20260922-v09.md",
+      "sha256": "1375f6e9f0fdc5b970d1ad6aeade0b813467e254ea624dee84940d01da42b67a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\gaps-20260917-v01.md",
+      "sha256": "420c13e9ce70672b336332c4fc9d82ed87426cc3ba24b5a347a531e985971cf0",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\gaps-20260917-v02.md",
+      "sha256": "367a722b5d238629aa8105e166674144e5297d845edbf1e0d789a2c02e531768",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\gaps-20260922-v03.md",
+      "sha256": "76dfc758861905e3d8e34bf07ae3ea336bf32fc1d4ad0306e7ddc01a8d051806",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\gaps-20260922-v04.md",
+      "sha256": "07da2ca49e8a7c4494bd2e6872531c703d6fbbaf83c5f7b90bb0d654437ccea5",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\gaps-20260922-v05.md",
+      "sha256": "efa3d2c69c80e57bd0d7721d226b526b5c473b5f1e6d1fa988dbde0654d666ff",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\gaps-20260922-v06.md",
+      "sha256": "5f87584fd2fc8acf9f836c01afca1a6d085ef404c58ff2ec1a2afd1ac974251a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\nominatim-hengshan-vc.json",
+      "sha256": "8d0c6083b164933f1ca75d22e8917d4106a9aef3c7f91c0a632e0150543a6725",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\osm-node-1946786157-full.json",
+      "sha256": "a71d877e0fe12ea9a610c43829587d17569d8c15be21bac2a82a1a67669d3988",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\overpass-amenity-tourism-2km.json",
+      "sha256": "f3a5bd76008eb54da5937719dde8abfabc0d4499a781e0758f7f0e37de97517a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\overpass-cliffs-800m.json",
+      "sha256": "c31e6509062a1ab5b8735f17180fb3820390e67674a6b514241d433c3dc5d249",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\overpass-core-400m.json",
+      "sha256": "124974754d298122fb1f5749fcf87f4b27de1d4ea4f20e89c182b2ee133eaaf3",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\overpass-footways-800m.json",
+      "sha256": "5643864e5ba54cbf5232caceaa71e648c4fc98f23d01118eb47eebffaa4f1adc",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\overpass-named.json",
+      "sha256": "cdc88ee4e735ec6cbecd80820570c05ffd8b829d0e4fa7f1dd5dd2fb66902258",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\overpass-tollbooth-ways.json",
+      "sha256": "3e4a8e75316c84ef7149b25b9ee9bb222af96681a699288a8b15dd0459ba12d9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\geo-20260922\\overpass-vc-10km.json",
+      "sha256": "2bb61d12bc0969f15976ec7044aefb35afa89b7ebf56366a83cec659204add66",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station1-20260917-v01.md",
+      "sha256": "3edc374cf2c41be2994198b6e120ac3340374002b40b1a11b979015c48d92c1c",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station1-20260921-v02.md",
+      "sha256": "93ae5bfa27d1a7b0676bd42b02d0631aa5f6fe827100855cee5cf1122e663d9d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station1-20260921-v03.md",
+      "sha256": "e73ea97f49bc6fc6d55995d9a730f2cf985e52429af2bda4ae2d4e62192a061f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station1-20260921-v04.md",
+      "sha256": "c0dc8527a07252c0422bc9d99d3ac7117addd38280701c0f7a38a4c9c81758e6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station1-20260922-v05.md",
+      "sha256": "9a8fdb1102c0e4460678a65d4920bacc1216eaab7cb67887371416958eccf35d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station2-20260921-v01.md",
+      "sha256": "a853f6ab0612cceab934b93dd89c2412bbbe5f2441f0d41c02a7426bc44418ef",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station2-20260921-v02.md",
+      "sha256": "034e6ea7375a1454d9da194618d5faaa94648190a5b8063ffa0a22755dff530a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station3-20260921-v01.md",
+      "sha256": "7c11d8ff0c75c37476567f37d05122e614a3d830db227bba916ba63afed27f96",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station3-20260922-v02.md",
+      "sha256": "c971b7f5ad1714e19898501545bb4fff4b91bd426c984b71a8844f9e5f5edc25",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station4-20260922-v01.md",
+      "sha256": "1ba80d74aa73186cf060c2ae2141ecd6326f05187edf38e23b3fca101369871e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station4-20260922-v02.md",
+      "sha256": "a2fed6fff3ed59fc80de40ecbe2b974167579785d26191ce8e1d7c55d8fae53b",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station5-20260922-v01.md",
+      "sha256": "c88f20d8f4eb3dff9aacfacffda2f8e7c478eed4b106573bd79d5dfffb709098",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\manuscript-station5-20260922-v02.md",
+      "sha256": "4b0efc51e1be32acde021293a0fc96b94da22df4f0d89c140d62e2782f1fca56",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\build-layout-xuankong-20260922-v01.py",
+      "sha256": "659c5bcff7bc310912ede105ce895b084dfb192caf06b98de6e1615528a2b0ee",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\map-harness-xuankong-20260922-v01.mjs",
+      "sha256": "db6afb9b161b2110f30a0e401ab1a7baa714a42771b9899541668b0ca9b91a2d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\map-proposal-xuankong-20260922-v01.md",
+      "sha256": "8445282fb8efde385613144a431e09b72268c1fb47130c86d8557c82909f508d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\map-shot-xuankong-20260922-v01.mjs",
+      "sha256": "79f2a2b6443e1f64dc5e94720a752b48375282280a84761961949a5c4903c7ca",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\.edge-profile\\Default\\arbitration_service_config.json",
+      "sha256": "10fd9f7498f2534271aec65104fa7659b1bcf58a593dc3a526dfc099e1f82b91",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\debug-crop-darkline.png",
+      "sha256": "f258e7e81047d947241033e142e6c9b4d53bd33840d803cb46e87431ec4d5217",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\harness.html",
+      "sha256": "1eb32289134131966cf234af5d12037994b1ce2b924686aa6c655f9c9c248608",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\overlay-capture-20260922.json",
+      "sha256": "64e56040f7fbcada0bcd32a1ba744193e14fe21ce7aa50ccf2ed854877d1b007",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-375-default.json",
+      "sha256": "159048af3f5102e42f6870ff4a98799c1f98bb310c65d63970f9d95c95f895e8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-375-default.png",
+      "sha256": "8f4fa8c28a0dd38b802be89ff1e5ebdae863fb81a526fdad64267748f2d1f246",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-375-zoom2-cluster.json",
+      "sha256": "514006ad9617566e4cf315184cc5fe93a580cb8e85be3abe43aec93d7c08eab7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-375-zoom2-cluster.png",
+      "sha256": "f62e7d573c378786c8a9bb55a4897e44081b31d9c34963991faf7b1541227386",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-390-default.json",
+      "sha256": "83c8b01d6944f96a427a67490bb6eb038eee81bdb66e4a3b8bcdafe583dc4c97",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-390-default.png",
+      "sha256": "36cbf1375f1e030af138f9ea45988111404611339d81f5e3162a021d6e8e3af3",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-390-zoom2-cluster.json",
+      "sha256": "97de5a62e3dfb17ee49b367b378222f95f4686b21d2cfd40a7e20cfaa78f1d75",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\overlay-preview-20260922\\proposal-v01-390-zoom2-cluster.png",
+      "sha256": "fab293c6b7c7f92480747f38714b2bfef1fb9d2a92e368c0f9accecb35209181",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-20260922\\route-layout-proposal-xuankong-20260922-v01.json",
+      "sha256": "03ea877ea39665e23876387728a8676f97ecc0b740ab5462c794a30deee17f37",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\map-data-xuankong-20260922-v01.md",
+      "sha256": "fa6fee53fc97c9bf353821760f19bbc5716d2ee4934b71813a5bf8f2868c3b48",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\outline-20260917-v01.md",
+      "sha256": "36f6dfd7cfa928a75320a890cc79afb939f04075ab35ac5ed697e2e8c104c81a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\outline-20260921-v02.md",
+      "sha256": "4b8f1155dfa23a1f7634e3c8937d5859667fb65c7f1811935b8e780a49bf3364",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\outline-20260921-v03.md",
+      "sha256": "bd3bef9e9ab061623c9f3e7e09d8e89e2e2be458f170f936666b3167b52664d2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\outline-20260921-v04.md",
+      "sha256": "5c9bc36ba690b40b9e533c3ea4de4eed5cc39b29d058b36c28e8cc0cf745ad57",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\outline-20260922-v05.md",
+      "sha256": "b0b50c40b674460f76b5fb97747818e8a12a1526b9ecab5066094a2f4d3cb116",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-2006-hanging-temple-1-1280.jpg",
+      "sha256": "d4d1b645207d2d68aa0084308ed4cc31205579dc1e6947bbbeacfda872eb3a3a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-2007-vue-du-temple.jpg",
+      "sha256": "cbdd89fae783af90f42b804117e8f6877bf2840d11309a999bbf0ddd19b1ddfc",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-2012-hanging-monastery-01-1280.jpg",
+      "sha256": "edb983542f9e2636b52c97fc8e8bd19fdaea43c29109dd7e29b78dfc9328834d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-20250604-110136-1280.jpg",
+      "sha256": "d108849fbf2eef7993f691cdf43dcc985e554ad5f464716313e0da4816cc60fe",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\photos-20260922\\commons-20250604-122059-1280.jpg",
+      "sha256": "b9cef8a5706cfe6c5e39af14c8385a8106d419b82330bf54197bf0b44e73cb33",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\sources-20260917-v01.md",
+      "sha256": "f534cb439a839c506308efc656e005bbcddfa1a5d87cd1e96ebbc055ef315d02",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\sources-20260917-v02.md",
+      "sha256": "57fdbebc1bb94bf978623d00456ff559eb97165fc618b4a44d7cd6f53d9195b3",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\sources-20260922-v03.md",
+      "sha256": "7c3bf23c4151a160b6c06dace09e53f0ae5fbc716d9190cd28c59847909765d2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\sources-20260922-v04.md",
+      "sha256": "9a17e5918acbc6be606d84f336e0215b02b0d38b03c41042b04c385b949a09d2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\sources-20260922-v05.md",
+      "sha256": "913cbc91c734ad64149b4f5a50818a8a354b70974393ac423cb50b0481c44d55",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\sources-20260922-v06.md",
+      "sha256": "f230ebb1eedc3f78bb767f096faa92eb1c4c9a9e04347b5cf3a0aac5fbb464fd",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\research\\xuankong-temple\\xuankong-geo-20260922-v01.json",
+      "sha256": "af28be0900016a62f46c47fb38b3e2e0ed8232dbca5062603e9e80a1d2774218",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\checkpoint.json",
+      "sha256": "1f7b2da9646743cd1fb45dbce978df90f62fe19ca38ab9b1bf72b89dc3c6d2d2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\nominatim-jinci.json",
+      "sha256": "f4a1819db38299973077ddd70dbe035b4b5498754729ef01e29fff9eebc5178e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-buildings-water-geom.json",
+      "sha256": "9eb55e2ed5026a0588c088c95f92e5c7c5dc2e332ab57e8bf95d707b2e5996fe",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-bus.json",
+      "sha256": "b253d0d42839f6ec39c087645d3086fdcd9cb5c31a6b45301653d00127f545e4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-bw1-main.json",
+      "sha256": "2c8ef198f890f19667fd78912603c230742f8f2154a20e80c023faf1f6a08809",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-bw1.json",
+      "sha256": "b6fbcbd1ee7300a86682eb258ac3c29ca5ec4401992320edbed59c1358b8f03f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-bw2-main.json",
+      "sha256": "b05536a528272a1a13e0002f002c34fb1180b301a33bc0cbb8dcd822e4ccdd40",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-bw2.json",
+      "sha256": "9eb55e2ed5026a0588c088c95f92e5c7c5dc2e332ab57e8bf95d707b2e5996fe",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-core-geom.json",
+      "sha256": "67c18884a5ddff8f36bf31ffffd99a5d5e63d5f4b98976583f5939c139ede046",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-entrance-named.json",
+      "sha256": "b253d0d42839f6ec39c087645d3086fdcd9cb5c31a6b45301653d00127f545e4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-footways.json",
+      "sha256": "660b64913d68fc66ec1bc0cac59e7582bcf5925d0a3c29d232e28574bf9dfe36",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-gates-transport.json",
+      "sha256": "90e1bdacf7b7aa6d4ee8fa85ced591b33b58f91171709aa6fdab4a7ce6736743",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-named.json",
+      "sha256": "c55337f9741ef4622beb7676b5a48d3065122911f189c624c0789b3618509c56",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-relations.json",
+      "sha256": "99ac787e6feb08ff0962c84e8799039ed7f47134c80412ab78cf9a5145e75321",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\overpass-ways.json",
+      "sha256": "9e8d149c02b9ab7719f9e6cfdf696730c39abead6f27e39eb13793b7d2adbb82",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\geo-20260922\\try.json",
+      "sha256": "829b4ff9c77dfbb64a2cd66f17d19477bb5c21feb81e1e2dd11125b2e8b543f0",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-full-guide-20260921-v01.md",
+      "sha256": "6b868e56984d805af505fbaaf690b0bf075fbbad50ef0b900af693263b2a4b08",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-full-guide-20260922-v02.md",
+      "sha256": "eb06fa786659bb102278db2b4472784c1173d43fced92fffc62617bd27e10f71",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-full-guide-20260922-v03.md",
+      "sha256": "b1e9879919081df16c9d5d330f82cb68dc2cada1f9554fca8e30b8dd63ca1322",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-geo-20260922-v01.json",
+      "sha256": "5bd000186c3525459454ae53c2b33816932f6e37b4573ce6703cd19f71b30a05",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-geo-20260922-v02.json",
+      "sha256": "142ac8e7266ab2f9d6fcc63b32777a49eda5ba67b56d08c96c9841eee2338301",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-outline-20260917-v01.md",
+      "sha256": "3af7776751b5f26f01e254684b8a01bf3eb21c7551ea9b94daf75b16ff3b457e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-outline-20260921-v02.md",
+      "sha256": "b451d302f920bedf5e323cd68ac474554a369eccbc3b6124932e92fcbb427d91",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station1-20260921-v01.md",
+      "sha256": "806e77d862b2cc7940612aeb0f823a602898b19108dabb00769791f4e1013785",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station1-20260922-v02.md",
+      "sha256": "143960505bc8baf55034de262b876d6fb3508e98a3cd53f2676fea77fa0f03bc",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station2-20260921-v01.md",
+      "sha256": "c869d904271370a1013a9251d3ac7640d30443f9a27e5cbb54a1983882a2f715",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station2-20260922-v02.md",
+      "sha256": "35877436af604705a3dbf1c8128c1005c7a4e1a0d77b50919fc787a461ebdcfd",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station3-20260921-v01.md",
+      "sha256": "f85abbeba9c2bb648cc435d5dba6d766f3c908fdfe1c71987161d202256740eb",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station3-20260922-v02.md",
+      "sha256": "d01159febb5dc73fa4760708c706da394faeff05e5f399bc158f50449f87e301",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station4-20260921-v01.md",
+      "sha256": "8cb2cab11633a6f2df09167d7cc8e26650a7f283215f7b4da0e6bbc97a17eed6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station4-20260922-v02.md",
+      "sha256": "7634aea76299e6e5f0b6b8a44c7d9063bd84498abe8616722d4485da2c8232ad",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station5-20260921-v01.md",
+      "sha256": "4c62a345bc28c2a51267c6710978202e952f8552bac6973e724ad3c4c7e73d2e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station5-20260922-v02.md",
+      "sha256": "e3583ad34669245e73949082c2797a9c7ed8ee381c8b061f9741faee6e1ace1b",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station6-20260921-v01.md",
+      "sha256": "bfa15da0d6f3a97cc7d2076c0fa7ae01f5fc23589765fdc6fb1fe72ad058bb16",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\jinci-station6-20260922-v02.md",
+      "sha256": "7d1323aed55eacb78f36be869bbaeedeb1ace8d53ea7ecf76e527394902d3c09",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\build-layout-20260922-v01.py",
+      "sha256": "86883450ec85a1a73d132b5c841b471079d861a507a6b1480f0d6f99f69635f2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\map-harness-jinci-20260922-v01.mjs",
+      "sha256": "f5001ac1a71e1bac01e5e95b69d66945584fe706b92f99bf2944cc0911c2b757",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\map-proposal-jinci-20260922-v01.md",
+      "sha256": "34d8260f21ceba06ad30a52c2abad96b3386eabae0fa79789e90fbf38ee04c40",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\map-proposal-jinci-20260922-v02.md",
+      "sha256": "5268a10a552e28dc809200550d30ca96eda9490a475d378fdadda40a906b60eb",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\map-shot-jinci-20260922-v01.mjs",
+      "sha256": "6adbf6c862a73c4a54be5a8f9efef36cc1b496bd8ec5cad29f35cac5abbd77e7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\map-shot-jinci-20260922-v02.mjs",
+      "sha256": "ba32fc2b78e2e5a1d749a0310a59564325cb949636cb68f78390530893d48cc7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\.edge-profile\\Default\\arbitration_service_config.json",
+      "sha256": "10fd9f7498f2534271aec65104fa7659b1bcf58a593dc3a526dfc099e1f82b91",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\harness.html",
+      "sha256": "a2b7906a16cfeab790ac15a80b9bf26a1073a5ad9ad645e3fe2091000762d307",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\overlay-capture-20260922.json",
+      "sha256": "d156f8347e86571c0f69625989a14cde6835126e07116b39b9b4db128dd036c4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-375-default.json",
+      "sha256": "edbf3f2098b23dc2aab52b1dcfb335f41b2f5287120824278300791898b33daf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-375-default.png",
+      "sha256": "8a5aa2f3d5a5dfb28e65a2aac0582f3c9e34b682a4cbc9221410d489456387e6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-375-zoom2-cluster.json",
+      "sha256": "101b60d6de6f82a23ba8a5acbf4e898980366c7e45c69aba777f4f9a307d6f16",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-375-zoom2-cluster.png",
+      "sha256": "e1d40810f5a857e7d152d56476232868b5b5d693ebdb3c849e78467b4bc3fb32",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-390-default.json",
+      "sha256": "cf92286c6091a64274f8890ea0f7480d36980a32bb65c7e9914048213e416119",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-390-default.png",
+      "sha256": "7332733eb6d8fa6220214ac18faf8e0ae7e8e0004708bb8b37fea8e6ca551e1d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-390-zoom2-cluster.json",
+      "sha256": "37af95153e5a099af1e2cbd3b9760dc6d720a0556e5633b1d77ba125094e6bfa",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\overlay-preview-20260922\\proposal-v02-390-zoom2-cluster.png",
+      "sha256": "0e3ebef3db86e1713c33c8cd35ee9c04f2dfaa1b24f6bdc0eb2d28149dcb253c",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\route-layout-proposal-jinci-20260922-v01.json",
+      "sha256": "47b4d6df17655eb3dc1457c05d9daebe52fb7249107123027043826807af8647",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-20260922\\route-layout-proposal-jinci-20260922-v02.json",
+      "sha256": "e3e745894ccf53eddc9335d7ae37ca1e548b98f3f83e352dbd3254cf53d8aec8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-data-jinci-20260922-v01.md",
+      "sha256": "538293a8a5aea1535aa8c95a0d865199c79d97e1f20ac5f5bc1034c9c6a3f307",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\map-data-jinci-20260922-v02.md",
+      "sha256": "ddc137093c392a20c1ac96d0138fdd30ecae605aa9914fe32e33436aa02f4000",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\research-c1-shengmudian-20260922-v01.md",
+      "sha256": "2b2429be141574b81f412a629208080146c4fe2cabb30eceeece73e3f93345c5",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\research-inventory-20260917-v01.md",
+      "sha256": "0c71ddf218a1c7ca198929774331460de21a90253b20d32b8fa1a400c1c18363",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\research-p02-yuzhao-20260922-v01.md",
+      "sha256": "78e59a4846830baab602dc47c79c421527dd5c2351ef7e0acb54181b51a7ce64",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\research-p07-jinfen-20260922-v01.md",
+      "sha256": "bce7ba5645b304541f2e6ee1e1fc385f274616d3a9c32a67dc17cf6eab2f4c55",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\sources-20260917-v01.json",
+      "sha256": "5bd711c737e8f890e59480ebdbfcbc121d3972f64807f6f48e6b3e67ab5bb15e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\sources-20260917-v02.json",
+      "sha256": "27c765c4fa3198c57d0c620177667878160b019327cba8d54f84c461c9a3e5b5",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\sources-20260921-v03.json",
+      "sha256": "2415eea696fa79edce0e8a95b8aa84509b7ecd7cf133ad323c97dbd9e457bebe",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\sources-20260922-v04.json",
+      "sha256": "a4707b664a838ad540abf811822ce0acc71af9fe436f862777bb3bcc40c1cb65",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\sources-20260922-v05.json",
+      "sha256": "8296600210fd809d03d6d526705febfcda30ba8ac45aa476be45fb97e8f6dd77",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-jinci\\jinci\\sources-20260922-v06.json",
+      "sha256": "591334d16bf587058dfe78747585c6be42b1c618ecdc5921a4e91f055f4aadf8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\checkpoint.json",
+      "sha256": "bc43bd0242b4f8f723d8feceee1a9eef1ed5094692afbc260a4631ac94168ae2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-outline-20260917-v01.md",
+      "sha256": "ff10a83cb0cb0df3f2850d101facdad76072593c9c71493339f357db71baa43b",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-outline-20260922-v02.md",
+      "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-outline-20260922-v03.md",
+      "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s0-opening-20260922-v01.md",
+      "sha256": "d36e84193f5a8bd46c8ee128f3acd9d1e1464846554d374ceab8a52186bb2b59",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s1-citywall-20260922-v01.md",
+      "sha256": "09bceac6c84a488243fd218913c9b5b6433e675c4f1e03cfb525f6c549e50957",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s2-county-yamen-20260922-v01.md",
+      "sha256": "4085dbacf915bc59083a05e1a0f881bd7f9c08baf7259f2b233065a83db9327f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s3-nandajie-market-tower-20260922-v01.md",
+      "sha256": "54d56bef1eab22966c54ad8ef1726ed75b7ae73e161b18e1345472cbe1adc96f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s4-xietongqing-20260922-v01.md",
+      "sha256": "d002cd5062b5f47f9db125bca68bd6cb875e9f6c8d76e8663af02100ba666999",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s5-rishengchang-20260922-v01.md",
+      "sha256": "b5d9655cff0c99730db6bf703bec87a1e38e93a757918ba639a73a166586a385",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s6-qingxuguan-20260922-v01.md",
+      "sha256": "30202cf075a2412de367346c36db0a59c6bc55cee7fcff5fd6167a6953a43395",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s7-city-god-temple-20260922-v01.md",
+      "sha256": "8f4efb0817d9496713637420160bcd4a924df6c9fa9901d3e6518740628d9cba",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s8-confucian-temple-20260922-v01.md",
+      "sha256": "9fbc79381d33c4db9ae36b20923830c01e282958d66bbac2a7d8d773f5d151ba",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\pingyao-station-s9-ending-20260922-v01.md",
+      "sha256": "326835195c3eaee622f3dd1385235daf9d42d2c53ce914912b858c9f427fc3dd",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\research-pingyao-20260917-v01.md",
+      "sha256": "8033a3df316165d4dc0c287ab732d12ec02e327ba6f33abcdf8ddf096ce256ba",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\research-pingyao-20260922-v02.md",
+      "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\research-pingyao-20260922-v03.md",
+      "sha256": "96e289a1f1723c1ab2dad3a531ce2e65e2b314a330c0b2d54f5af4a1ab74e4a8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\sources-20260917-v01.json",
+      "sha256": "ab69c824919ca2f07546ad5e0291c8bf41c8ceb99b1ab52627491805711d8bad",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-pingyao\\pingyao\\sources.json",
+      "sha256": "07ffb956961361d34661e149fe0a3bb5c37cd6bcf4cc6708decb222f62b859e9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\checkpoint.json",
+      "sha256": "7439358df92d5f5a73d51023c8f72b36e63b05c1e4c86d4c36bf8c162d1c86d1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\full-guide-shuanglin-20260921-v01.md",
+      "sha256": "bdc94ea23d85d35af5fe77fb59af52589eca470dabebfd4519d3304ff7af7404",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\full-guide-shuanglin-20260921-v02.md",
+      "sha256": "d95bd2182ecc34c14939ddf9785aaab9175dacb1295c9fe1cdbf1b73156bd947",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\full-guide-shuanglin-20260921-v03.md",
+      "sha256": "40f01ac087f7c435fd4658727895ddcfaf23da68615bce6bcd5f177146cd0f22",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\full-guide-shuanglin-20260921-v04.md",
+      "sha256": "62cd9d833384e18465b8df176801de4a6d4fdcdd292bca61d1efcde1fdb53d2a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\full-guide-shuanglin-20260922-v05.md",
+      "sha256": "7fb64e18e54ef5f02f2fc77386875103783e6fc536a3a6ae01f0609c979b91e4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\full-guide-shuanglin-20260923-v06.md",
+      "sha256": "7fb64e18e54ef5f02f2fc77386875103783e6fc536a3a6ae01f0609c979b91e4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-data-shuanglin-20260921-v01.md",
+      "sha256": "b34894bc8186ea9e6a88243a284d43e335d841c3b947a4f405fb6430166207c3",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\diag-390.png",
+      "sha256": "8cd54e83c3a42066368b03017df7118c6581e7d453421eed88a7b4fb5e21b0ed",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\diag-old.png",
+      "sha256": "8cd54e83c3a42066368b03017df7118c6581e7d453421eed88a7b4fb5e21b0ed",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\diag2.png",
+      "sha256": "37bdff6a2b14d2a1b34267a25db8d5a9d4bf883d956aa6a590dac72092456390",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\map.html",
+      "sha256": "cdad0cbded815b87590f6d7fbbc5acd0606fa0bf85e0f1d87d5dce576b3cbaf4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\osm-base-20260922.json",
+      "sha256": "c82c5b686e83476fbc698a46fb6c1e32695563f9492a0cf355854f1b3fd990f5",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-375-overview-v02.png",
+      "sha256": "ffdbc994dfa74b31b08b33d77a2336a6bd25ff1ee66d765b3566ad0709449b43",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-375-overview.png",
+      "sha256": "fbeffcae05389220f9564d6591030684d79241efd7f2ddbd0fb38493b5c9061f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-375-temple-v02.png",
+      "sha256": "4c3b1b5d1b91a38ca0883bd0201ed955efbffe0debf35668563cbe445218e3ae",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-375-temple.png",
+      "sha256": "a646485df5f244e8431f59df90431429b8d58c9086a593142638b6adedc80fdf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-390-overview-v02.png",
+      "sha256": "1fc50cc0c5bf68e5edb553bbe8ea26da761d11230e524f249bf88f562968896d",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-390-overview.png",
+      "sha256": "ea17c46c18864c2739d12d3b67ec1e1790bf3aafad381741b4cbe2bae618b0a8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-390-temple-v02.png",
+      "sha256": "f67a854cac86ab23cafee201c2efef56c285ad22bee667a4855d6f45a4998406",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-preview\\shot-390-temple.png",
+      "sha256": "05ef0934be9d2c438d0a21c67eaa7b80c900603eae8606733fb1faf2408d5ff6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-render-shuanglin-20260922-v01.md",
+      "sha256": "60e46238082fe8ff60990458a4bb0d80177cc26d0c6ad98b2442cf451cdf3b78",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\map-render-shuanglin-20260922-v02.md",
+      "sha256": "d493a7288c86cfd909de85a629fef47248110eb18f33ea861f4d012063726f6e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\outline-shuanglin-20260917-v01.md",
+      "sha256": "8de7c480afaf2780e6a5c7441adf70ecf69f5c083e86409dd72a7049c475a684",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\imageinfo-20260922-batch2.json",
+      "sha256": "495d22c91a26997ba5caa46d20aac27382070c59bf5f1ff82ba3e95f4d0347b7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\imageinfo.json",
+      "sha256": "f0afd565df6f87bed9a9273c9e974035d8fa6e611e3ee7338e6d4c579b8e4de6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿东壁左侧塑像.jpg",
+      "sha256": "6b8724ba5d76ac036e64270edaa0bd8a819bde6b28762e67e4eb68da30046f29",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音仰视视角.jpg",
+      "sha256": "1bd68f66fd1a943b26ed98d6e7027af731b064ac7a476cad20158ef32c3999f2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音左侧韦陀.jpg",
+      "sha256": "8a95c3aeb01dc438a6f129578f05cc60954423130835de557cb32e28e877f963",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音左侧韦陀特写.jpg",
+      "sha256": "8809eeaa900d4803b928aa618e9d12acf09464f0516e6b690da9275899d0d375",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺千佛殿自在观音正面.jpg",
+      "sha256": "8634373e1f3d48a293d56b92fcaea7ba94915c797333aaa07cdf60cb6850329b",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺土地殿殿内塑像.jpg",
+      "sha256": "fe84881358998ab73e7805a97e604549aabe95671a5f4ec69df41461368a7016",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺大雄宝殿.jpg",
+      "sha256": "435ce8ef7aa54677ea5b4eaa5672ef9e490ff0dcc28f0a0dffd7cf25c77490ad",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿右侧天王.jpg",
+      "sha256": "ab33248a4f865cbd343d79cbd837715bf23fdb3fe0a33eebb8e0372846780183",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿弥勒右侧塑像.jpg",
+      "sha256": "a3db682169509cd1d9ecd781198aba674831ce68bf2b73cf082d904fb8825171",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿弥勒左侧塑像.jpg",
+      "sha256": "11aa18dbfe786f0bd14317bfdf6dcb00a4eca40f080232511a2a3903454b09db",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿弥勒菩萨.jpg",
+      "sha256": "982c9099f32b433d3135bc8e591656556168544c13b0d697adf9715cbd0f8024",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿当心间右侧金刚正面.jpg",
+      "sha256": "7875c84727ee22ff9bc4103a23be3cbcc98ecacefdd266b06cb253612eecd6c1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿当心间左侧金刚正面.jpg",
+      "sha256": "be7d02484fef61b362eda4a6fdf4328c25663e7251583659fc70677025277f7b",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿最右侧金刚正面.jpg",
+      "sha256": "f8bb7774ec1d8b9d47b51ea552f596f17294bde78793b374eb1007c0b750d5b1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿最左侧金刚正面.jpg",
+      "sha256": "642242028fd7b3bcea3486a54fee0b33d06b4b9088da9dad582b1a0335bbf5cf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿最左侧金刚正面特写.jpg",
+      "sha256": "72c2daa1f4238febebf1e406f1281a3813754da3647e465eb46f84452eed49ba",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺天王殿背面.jpg",
+      "sha256": "4ab4c91878dc0466aa4dfef49502fd04ea8b9ef797c4c5af5e01ef8dff85e1f6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺武圣殿殿内塑像.jpg",
+      "sha256": "001ffeb38922524c486768a159d12d05d289fa8e9733d7d5b241052d10bf9a70",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺罗汉殿殿内塑像.jpg",
+      "sha256": "234a0724e5a777c873e719457321794b1f74315b6e21cc701aa42d3bbfe5aa4f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿二十六臂观音座下方龙.jpg",
+      "sha256": "ba89cc94d38a9f82d338f60d6b7748a7941fbaf87b313bd932c46cb5fe8020ac",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿二十六臂观音菩萨.jpg",
+      "sha256": "d759152dac5ff5870baf2297556f2d5e220820a5d3cc9a4967a20fb8a69d86e1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿二十六臂观音菩萨特写.jpg",
+      "sha256": "05a868c610ed32b3036c01e92bd265e0784daef56425fa1d7914eaa730e0b9ba",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿北壁右侧塑像.jpg",
+      "sha256": "326f0d0cf30e327666c748e5ad5119ab05005335f992f4cd11467d54b20e1284",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺菩萨殿北壁左侧塑像.jpg",
+      "sha256": "0819ffb0c2c89fecba7dfdcc5fe5e8ef0735e10713f5df26930730555b1c2c0f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿南壁观音塑像.jpg",
+      "sha256": "d0cbec1d2cbd8f7dedf276129ad7f7abc4eb9467bbf18481fec2446fa3aff1b4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿左侧胁侍菩萨特写.jpg",
+      "sha256": "ef4d621e4163d20840310d94b610d06fc909c414f4602ca41c038352f33d7856",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿背面观音塑像正面.jpg",
+      "sha256": "b86e6404b40d6773f729388d1143468588bb32039a2babda3dfd4d25647e96be",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates\\img-平遥双林寺释迦殿释迦摩尼正面.jpg",
+      "sha256": "64ce6dc50315acdfa7c13f4eeb358552bca88439d36d438b81b03b15e27fe5ab",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates-ledger-shuanglin-20260922-v01.md",
+      "sha256": "0bf5a1d544afdd7d6657956a5d145ad7f8eab7aee3769e4f1232cb288af38fc1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\plates-ledger-shuanglin-20260922-v02.md",
+      "sha256": "a1c3feef00030942fe02237eff01d7307853a6ee0b411e9f6826f538c8909c3a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\research-shuanglin-20260917-v01.md",
+      "sha256": "392826b7fff50bddcbd1a3b44afb6b361aa2085da34abdbdadd529e04ac153d9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\research-shuanglin-20260922-v02.md",
+      "sha256": "45a9da5376bd657e239b216024617f8c4d7eabea1909060a39ecc92620c2a15d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\research-shuanglin-20260922-v03.md",
+      "sha256": "eac0d8eee5c5932646fe821b42ced12784950f821c5253470d885477e1844ff6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\sources.json",
+      "sha256": "aaaf1b2fcf915301cc5fe1abfdf6b48355c3b823a49115bb3e9fb66a5db12c60",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\bing-diag.py",
+      "sha256": "8f6a091daa900ca63f06b098c1342436fc70ae040bcffe8713ae6114c620f00a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\bing-search.py",
+      "sha256": "638e689204a2598223f609d4fa1dc9de861edf8e67d0277203f100304c3be0e3",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\category-20260922.json",
+      "sha256": "b8377cfa2fae9169a1f39c04730090bf7eac6c0f0d564fa0760b9387d3fb79f8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\download-batch2-retry.py",
+      "sha256": "7b78da53200f311a64d232f620b69aca4368cccd465b846fc1912b3debacbfb4",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\download-batch2.py",
+      "sha256": "cba70f5b912b1bb834c5ed09f8e67a6fdad5f7619055ca1720b9818e6bb30f0c",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\resolve-urls.py",
+      "sha256": "c396e47bfd8e6099b7dff9930514e4eeaad3cefc4d6a919e2cabeebd366c6d2f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\search-diag3.py",
+      "sha256": "5d62ba9393def0bc0a89111d1efd9e1835f68da47baa304a1500e4d92749523e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-shuanglin\\shuanglin-temple\\tools\\so360-search.py",
+      "sha256": "94ddf87cc73e651334738aff4a101dfb91a088a05300c663b8457431ad9b50c7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\checkpoint.json",
+      "sha256": "5e4e612b710e2878b6e01be1f46d15f168137d6bccf0a7009346fb99956fd388",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\datong-wall-full-guide-20260917-v10.md",
+      "sha256": "dd829d479435209e41d9be4e3e03e53d8d2c4200c5a560e979abdc95d5a3c865",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\datong-wall-full-guide-20260917-v11.md",
+      "sha256": "f8cea1fb1d82bcb41a5bca16433467bc6f69455a78ae229b6407a6d4742a1d6b",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\datong-wall-full-guide-20260921-v12.md",
+      "sha256": "84eef2907049c5c8828df1680e4f314178a1aac3e57cef701a7f5455f2855f90",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\datong-wall-full-guide-20260922-v13.md",
+      "sha256": "079345dbb6af9da9fba60f865bb65d76e0e1421660e1855a7e1f97740e154170",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\build-proposal-20260922.mjs",
+      "sha256": "964ae7d016bc61a73743b4cded185b6725d7de9fdf5beecb82216bb6192d0b47",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\map-render-shots-20260922.mjs",
+      "sha256": "b7d5b16712452f06e42771cb57f17c0f3d368293d98e2e5d3e599736aab32878",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\map-validation-20260922-v01.md",
+      "sha256": "87063b97048737d3498229a34d0548a63c3bac445986585c3a65a1b79e85aed7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\map-validation-20260922-v02.md",
+      "sha256": "3976ea394e66a2b3ef64cd231f369dc400e89f2a6bccc8476e20d59ae82cdf86",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\.edge-profile\\Default\\arbitration_service_config.json",
+      "sha256": "10fd9f7498f2534271aec65104fa7659b1bcf58a593dc3a526dfc099e1f82b91",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-375-default.json",
+      "sha256": "fa285be54227610537fa753008b12dde7a39df8b4b041f25eedb8934e65f4554",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-375-default.png",
+      "sha256": "3995f931e092aaba47ccf42d64b5da921f44093bb15c5c71bc5d9fdfa60d5018",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-375-zoom2-yongtai.json",
+      "sha256": "44f65481dcfdfa74d2631df26e86f775e6d7b9322d83e1ed88657f31f88350f2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-375-zoom2-yongtai.png",
+      "sha256": "95d3a3a2bf0043eb7847a4a8042310a1b1330bfc348bb8d693caaa33d9d0c65b",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-390-default.json",
+      "sha256": "4935d3be63eabba97c172887831c25685ce9155201c0a26923a772e1b55acc55",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-390-default.png",
+      "sha256": "87aa6216d1ec34e651b5918502be5e7a099e975c7cd0e4cecb89acf77d566a10",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-390-zoom2-yongtai.json",
+      "sha256": "bac1a028223d12caadb449c2d52bdbfa72b5f854262cf502ba3fddf0a525d2eb",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug-390-zoom2-yongtai.png",
+      "sha256": "8965b08c7ee12ef7dabdbc2223626713a734dc7bab3ac713ecbed2f2149990be",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\debug.html",
+      "sha256": "851a64b5851e4fc059330a592855df58263a0c4e9b07f5c87cce23a3af56788a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-375-schematic-current.json",
+      "sha256": "071c283a850b45e85ecc3c18d0c4120c79a08f644186425c684480343b026cdf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-375-schematic-current.png",
+      "sha256": "6ba5a3f1da5ee95428e56e363b2fb0f5a4b3e612cc8ec117e5b615705cdf0a16",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-375-schematic-proposed.json",
+      "sha256": "5589f9b2d569ce59d1e6bd6642758253efcafb4db076a4907344483c5f28cae6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-375-schematic-proposed.png",
+      "sha256": "a50448ce10cfd10def70145efff728b6cf8d4989b4cc4b4d86ed20faeaa8ccb3",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-390-schematic-current.json",
+      "sha256": "6fb953479377dea4acd82af57c9f5dde189ac7a436bd560b53b73048e6598d40",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-390-schematic-current.png",
+      "sha256": "12222aadcb80dc7387d05f12a4c91569bd161f00b6c5f83192c2da0bd6cebd51",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-390-schematic-proposed.json",
+      "sha256": "2924542e390e8689c128d3523d206016580adb42d9c9fc040b2e67f3783b4fd7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-390-schematic-proposed.png",
+      "sha256": "c4f9d67b5d26d7881e652439c28de5818ccd8a1cf52df186d150fc068910de77",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\page-harness.html",
+      "sha256": "0db2aeb0aed37ffa454121170554e37ebe007cf7e6e13b1e70c62c245830574c",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\render-shots-20260922\\render-capture-20260922.json",
+      "sha256": "28b7225ff5e34624d4aa93212cf883f5719e02ead74b86de440339254d14e2c8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\site-wall\\datong-wall\\map-source-20260922\\route-layout-proposal-20260922.json",
+      "sha256": "3907c3ff66044debe19098f23877bcfc19e0c219136ba43048ffdfe41a084bbd",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\checkpoint.json",
+      "sha256": "c3ca8cdbf2e493c816e9b68afef517bfe983906d3972e54c2039ef1f1dc41e59",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\datong-city\\datong-city-evaluation-20260922-v01.md",
+      "sha256": "c85c24d8b4132ee7325d608c40a050e3cf9db60ccd9dfbca688ee72c8e0689e8",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\datong-city\\datong-city-evaluation-20260922-v02.md",
+      "sha256": "765c9c82c706fa4f5f5157f4a04f821fbefc6940481afbfbf7a20f5de50e24f9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\datong-wall\\datong-wall-evaluation-20260917-v01.md",
+      "sha256": "d7448b85c291ee6016e6294347de0a5b323c633a79cb935aa1d40b60cd8c6264",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\datong-wall\\datong-wall-evaluation-20260917-v02.md",
+      "sha256": "d0995341ff92a4aaf54a14dae4e7e41b47184ab75b85d5d0af82af2c91214e0a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\datong-wall\\datong-wall-evaluation-20260921-v03.md",
+      "sha256": "28fd3b855a552ae6ff9836b69774cbafb3194b67850edf1da47a82059f4198bf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\datong-wall\\datong-wall-evaluation-20260922-v04.md",
+      "sha256": "d1a70226d058eae8a0b2e01a4f2cefe8f61b628a2b30b76893b916681706474e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\jinci\\jinci-evaluation-20260922-v01.md",
+      "sha256": "0c522dd1c1ca5cb32b5fcc6ffc4b60c680f804c32e434d1a1160e11b3da9d068",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\text-eval\\xuankong-temple\\xuankong-temple-evaluation-20260922-v01.md",
+      "sha256": "b8d6ccfebc7a13209169b2b2ed91b54fadaeebc3c7fa0706360c5fffde2faca9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\checkpoint.json",
+      "sha256": "1f26bec680bf4df3022f2d230d5a6a4b7ccc3fa41efed89e82b392fab748cbd5",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\map-overlay-harness-20260917.mjs",
+      "sha256": "50dc7abaef194005118e386f0f425ba0510187e27ffc79a59e199b386b067c16",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\map-overlay-shot-20260917.mjs",
+      "sha256": "59300d09c2017f40f48dbb50d875b1881ab1efa0e7d2d4bc9b41894c06f64092",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\map-p022-p023-proposal-20260917-v01.md",
+      "sha256": "192e45c07db3d41cf4b37b0eb597939a116fe45bce0d1362525c0f2c15d6435e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\.edge-profile\\Default\\arbitration_service_config.json",
+      "sha256": "10fd9f7498f2534271aec65104fa7659b1bcf58a593dc3a526dfc099e1f82b91",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\_crop-gaplabel-zoom.png",
+      "sha256": "70c63e8791c58bec91f901cbd2c960b1146e7676fd41d1f234ef10756f70bc5a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\_crop-temple-default.png",
+      "sha256": "6513a5f59d1d8738cd6b376bd5ffb7a66cc9b21944639ad933823799e3868eac",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\harness.html",
+      "sha256": "e523e72922c051b2f012ae0ca002613725f705854f5dcfaaa6b7e366da1d81ba",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\overlay-capture-20260917.json",
+      "sha256": "e695f2f8e6d6ec15b865e6ed67bd702fa2f7de5199f0071053fe820de8e2f8da",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-375-default.json",
+      "sha256": "3009bb96ea9b2ccf3118d5fb7703b5ad4bf751cbf677bceee6794cffe8af1903",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-375-default.png",
+      "sha256": "47fdf241d4624f0229c8379dd305ec81aee0b3f4d298fd4a99dd0297202fb81d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-375-zoom2-sel2.json",
+      "sha256": "4025082b87c10083525ca99fd4b5681b88a82e5c96116023b93cebdce03273c7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-375-zoom2-sel2.png",
+      "sha256": "2e09100cf5be30cc19f912c54674d3e5d9f9c9af3374b5d732d99bc0cce08760",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-390-default.json",
+      "sha256": "34aa4bfcc047d9e0d255a56dcd59ffd12fa3b9ece2d6790d50b8ec5fe9df36c9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-390-default.png",
+      "sha256": "c13897ccda402a4c985b71b4c5c149a72d5439872779da0bdd8e68dab48f1068",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-390-zoom2-sel2.json",
+      "sha256": "04096812bdaf3f09abba62413d9ee89a1415449800d7a9f2399fa11d93333503",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual\\datong-city\\overlay-preview-20260917\\proposal-390-zoom2-sel2.png",
+      "sha256": "74d66af57c961d611c3383f15e384c278bcd2b93a6cd4e9ef3448ea3d09d5ac3",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\checkpoint.json",
+      "sha256": "b54ef71f8611298a7e23a51678ed99fcc95d5bfafda80740c4bdaccd8c633bae",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-city\\visual-eval-20260917-v01.md",
+      "sha256": "37ccf0d25e071952e0519a5b94ea234d8322c3643fa951ae46ea034c5602c3f1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-city\\visual-eval-20260921-v02.md",
+      "sha256": "3907d1963cb1a8385e61aacd2a2e3f014d5aa9651e7bcb579760caa078299a46",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-city\\visual-eval-20260921-v03.md",
+      "sha256": "93ce0fd70958eb3944e21dfd9d7a077c4aa0a8002e036b299b433520cb50bfbf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-city\\visual-eval-20260922-v04.md",
+      "sha256": "52b9d3eaaac23466fb8705fc54f0537411f48d54c0fd9fcab04095ae6068759c",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-wall\\debug-crops-20260922\\_ve-crop-plate3-390zoom.png",
+      "sha256": "f249616a1db3adf5d7a8405fe607c056ecfd277ca8d3b2e13092265252c05ee5",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-wall\\debug-crops-20260922\\_ve-crop-scale-390default.png",
+      "sha256": "d9da3a881eb8eb7f450bf4336564e42c11fdfcd1f15858683045712222c8a6f9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-wall\\debug-crops-20260922\\_ve-crop-scale-390zoom.png",
+      "sha256": "36e35a085cc3adc741d99406d79d54a72d87348242a44d5e87f13c26e79c95ce",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-wall\\debug-crops-20260922\\_ve-crop-shanhua-390zoom.png",
+      "sha256": "8bdcd826b9e17a7f059cf597396ee00529940d1f7296ec095f7981ec8ac30bf6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-wall\\visual-eval-20260917-v01.md",
+      "sha256": "b17981a0715e10cf118c6f99491a7d62b7c64a915dc48182816f15d2d8f4f4c1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-wall\\visual-eval-20260922-v02.md",
+      "sha256": "ac049fdbd0a58ac5141032e433ee4f365855a00628a015e57995817a9143fb12",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\datong-wall\\visual-eval-20260922-v03.md",
+      "sha256": "8e15e91945d342caf3ff7a8450115107957e7b79e06f7f0946f38e0bc31ee63e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\jinci\\verify-geo-20260922.py",
+      "sha256": "c68d935fcf530df79e4726ba9acac9b575752bf53004848ce31729c06fb12b39",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\jinci\\visual-eval-20260922-v01.md",
+      "sha256": "3cdb7577e01a3a4408ea630b2a380d0d3639a75b30a9c58f68d9bf69b0f099a2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\jinci\\visual-eval-20260922-v02.md",
+      "sha256": "cac151005aa1011c9caa6659070714b79367886f3af3518c058653d6c9ecacc7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\jinci\\visual-eval-20260922-v03.md",
+      "sha256": "38281f09cee1d117f5603493a8a740e750918cf2f4cbaf0125a07b439a2decf2",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\jinci\\visual-eval-20260922-v04.md",
+      "sha256": "c9f815066e7c62a66c6721bcd0d975c3a456ae9d1a16fa80558b59bcff8b594e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\shuanglin-temple\\visual-eval-20260921-v01.md",
+      "sha256": "43e6a4a395770c2ec3bea28108909293f239cc65d5c7466a62b95307ba40fb38",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\shuanglin-temple\\visual-eval-20260922-v02.md",
+      "sha256": "40ad126a151afba9f2f13e74bf51a9929e59d713af93a12563c56fc990995019",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\shuanglin-temple\\visual-eval-20260922-v03.md",
+      "sha256": "9b6577caed53144069cfd6a2dd945438eb80a2a2dfa0f9397eb4b5491fb6e33f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\visual-eval\\xuankong-temple\\visual-eval-20260922-v01.md",
+      "sha256": "e498f0035d862b08092e027933c989127689d91443c81d1ee9f3dd05a1100c17",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\checkpoint.json",
+      "sha256": "d626f7e1d4a4df3e740025f5a1aaa89f02d207414783108d958539ad0a118cd1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\datong-city-full-guide-20260917-v06.md",
+      "sha256": "f12617443a99f15893b9b5655f2e8936835f7d5135162cc1b7c0ab40760777e9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\datong-city-full-guide-20260922-v07.md",
+      "sha256": "81737827adacc88a1f3c176f0145c5ad42b8c033bf5ec133df2ae45408655586",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\datong-city-full-guide-20260922-v08.md",
+      "sha256": "2c1e45a36ef64938e88a849f2a541849ebba1bace469532b7e20f4ce8dca030b",
+      "coverage_this_batch": "full_body_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\dynamic-info-entrance-recheck-20260922-v01.md",
+      "sha256": "27a9261e57c60f926058dac667c662d9b3658ebdf018d78537f88ee302ea41ad",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\fix-verification-20260917-v01.md",
+      "sha256": "c01e0c2b5873be29fde7a127851d309516b52b8650bf0edc9c1d46543b130b1e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\full-read-v06-20260921-v01.md",
+      "sha256": "afbf7a4639a674efdc0a45c82c2e2614bdfa1db50b0806d39651d6b8328bd95f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-p026-p029-proposal-20260921-v02.md",
+      "sha256": "e6d64b11e21d02f6a7b409c1af8b311c55f814318652e075fb5f9937438a7c39",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\map-overlay-harness-20260921-v02.mjs",
+      "sha256": "85e71978789fa32e44980604742e0149175fc591c33700ac8d9fa369132b5eb1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\map-overlay-harness-20260922-v03.mjs",
+      "sha256": "7ed3e3b7e4a2286d606541e98511bc6279bc55e9a537cc7d0f330f717aeaa4ee",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\map-overlay-shot-20260921-v02.mjs",
+      "sha256": "ad88407493c0b00f823fa7b173511d21dc0ef141e976b2b01d739be9168adc75",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\map-overlay-shot-20260922-v03.mjs",
+      "sha256": "9beb444b0f4fd2bac1a4ea37946a627a1d1328c567aea2f08ac071bf34bf2a4d",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\.edge-profile\\Default\\arbitration_service_config.json",
+      "sha256": "10fd9f7498f2534271aec65104fa7659b1bcf58a593dc3a526dfc099e1f82b91",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\_crop-v02-compass-zoom.png",
+      "sha256": "d7cfdc6622a49038ea16fe9e0a9589b37d6ab02a9fd63e2b8e5344607eda8af7",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\_crop-v02-end-default.png",
+      "sha256": "3994ab30fe831cfa4184117df073bcbef9401dcb06593f14bcfba58fc4e50ddb",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\_crop-v02-temple-default.png",
+      "sha256": "b7808863ff43a95703aca4a5e91024ddf1b6a6e67b3ead4aa3d8cce481b59ebf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\_crop-v02-tick0.png",
+      "sha256": "c84493f009a02bb36fa55871b6e388b2a58f26b4fbf847df51900a0ed19ebf84",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\_crop-v02-tick1.png",
+      "sha256": "34ad02dfa286edef5f7bc25f55d9f8ad209eb4c6ab8340e48435e7c490f4883c",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\_crop-v02-tick2.png",
+      "sha256": "db1eaabe87c1a1682f5c044d61786e2c88ce30cc1442e2c68798e220bb33b390",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\_crop-v02-tick3.png",
+      "sha256": "e42e5ece0babf818ee242b85d800baacd548386e5dd3fae8aebc1d3bd5e6f87a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\harness.html",
+      "sha256": "7fa6bac1ad257293d474c132db67893c5ad842f5bc9e4e7df700c31c9e509b40",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\overlay-capture-20260921.json",
+      "sha256": "d758dd0760725833abebb211140feec5bf010b5aae9b3e7a0cb891772b630ca0",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-375-default.json",
+      "sha256": "6dcd5d9776fcb1ce6370991d0d05f6afcab2cd6062bbe8fc9d36734f734d5d48",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-375-default.png",
+      "sha256": "c1965a384da0eaa3ec851d5750c64a007e164cf8b304f7899cb80dae77437243",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-375-zoom2-sel2.json",
+      "sha256": "2c00f316d0e2869ab427abe5b696c9991b70682dabe8996cee22425ba076cf2a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-375-zoom2-sel2.png",
+      "sha256": "869d637cff8dafb3d8e4a98dde073608508eb8040fae2bf2075f2b4c4a8ee69f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-390-default.json",
+      "sha256": "ce4f467e1bc8f604e72ba7a9590fc27d0594432a051ceeb98b05ab94c434766e",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-390-default.png",
+      "sha256": "f01e5c594bf25a1a84b179ec1642507b1a61db210db46ebb252975bcedc249fe",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-390-zoom2-sel2.json",
+      "sha256": "d303cdadc571313d31a3988e83edcfe9a5d68a1dbff29043932cc47c8a26191a",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260921\\proposal-v02-390-zoom2-sel2.png",
+      "sha256": "5b11f52e017d6df646694bdb6b5ec90c6bf3491017947df93d2057de6ea4b1a5",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\.edge-profile\\Default\\arbitration_service_config.json",
+      "sha256": "10fd9f7498f2534271aec65104fa7659b1bcf58a593dc3a526dfc099e1f82b91",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\_crop-v03-compass-375-zoom.png",
+      "sha256": "2b66d2363b472c870c21f25ede32a55244d25e8cda0d1ae568e99c79199c09de",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\_crop-v03-compass-390-zoom.png",
+      "sha256": "fbd2a2365e3866030ad0daa8e7ccdfa721b36edb32b7915fe2ce87e216fec5af",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\_crop-v03-end-default.png",
+      "sha256": "5374103555ddad4e938744cb5acc7c2cfdacdd1fdd56f91f1aec283cff960221",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\_crop-v03-tick0.png",
+      "sha256": "43b7f8361ad57b3cf86e4ef3ffc3e3ae97ea965f76c07fe6fa7a4a065cb9a512",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\_crop-v03-tick1.png",
+      "sha256": "3ba8d35167a39b3fd1dcd74452fc2d13d4312defbe1d4754cb0e1291c6135d88",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\_crop-v03-tick2.png",
+      "sha256": "64ad146a069a2983d406824daf64c8e9d359c5470c0909f6e8546d2b8184835f",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\_crop-v03-tick3.png",
+      "sha256": "d49f3715d05c14b91e9cacf7356bc1511227d6efa19903e2413b6f05b5e853c0",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\harness.html",
+      "sha256": "3947d8ef7795d417e40312e4b4c86b540a685e1eeecd349f76c5995706e8d209",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\overlay-capture-20260922.json",
+      "sha256": "cff2a4dea5c77e58c1c6ac38e1a202463a2ecd6b22f30c6f43d224ed43bf82f1",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-375-default.json",
+      "sha256": "66d9bd31d0295b1e3b70bc5f9fb626b7421fded6961ac809df1e189f1ab906a0",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-375-default.png",
+      "sha256": "c1965a384da0eaa3ec851d5750c64a007e164cf8b304f7899cb80dae77437243",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-375-zoom2-sel2.json",
+      "sha256": "716136dac9813557c4cdf997a1aba39c58d7961b38d5d1b31c3069fac2fa0e08",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-375-zoom2-sel2.png",
+      "sha256": "8aed4f4889889a46926411d0e4f3b1152f620ca91bc0298bf1aaec8dedb9302c",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-390-default.json",
+      "sha256": "9ebb60e9b8f6d70e30bfd707e6ebacf45e4701ce69b43cab8380fc241312b933",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-390-default.png",
+      "sha256": "f01e5c594bf25a1a84b179ec1642507b1a61db210db46ebb252975bcedc249fe",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-390-zoom2-sel2.json",
+      "sha256": "02baa332c6c6d1b206a4abc3fa2b12f4e09d58abefce28194e0455078a529fc6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-proposal-20260921\\overlay-preview-20260922\\proposal-v03-390-zoom2-sel2.png",
+      "sha256": "16ff67e52d70cae3ffe2c8365651da6933019f7655736b94786b6f0bddc0edcb",
+      "coverage_this_batch": "visually_reviewed_needs_revision"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-ve-ct-07-proposal-20260922-v03.md",
+      "sha256": "e7636d51408ce6b65d7ee8c3581e02c5f12017240d2dd235fbd1837ba5f779fe",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\map-ve-ct-07-proposal-20260922-v04.md",
+      "sha256": "6dc8e3cb16a19c9c3f79e002e8f72d2e9b7cc1d8422a01d3eeb2065282e46ebf",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\s1-pingcheng-shanhuasi-recheck-20260922.json",
+      "sha256": "7e6d1dd179a8bd269ae8dbcf3e5af1a15b4229aa31ca0f4a9213675d4cdb2001",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\sources-ledger-reference-20260921-v01.md",
+      "sha256": "596e5f00c925b7174158b5f2fde46227721e170bf31f555383486d8a0da73bf6",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-city\\yuanshi-juan013-wikisource-20260922.json",
+      "sha256": "6112663aeb1c1d286ab1b345ba19f970b633b007c8667e852fa52c76be6cb3c9",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    },
+    {
+      "path": "data-expansion\\parallel-20260917\\writing\\datong-wall\\fix-verification-20260917-v01.md",
+      "sha256": "0ac4d6f6a939cd3243cd2fa837240214d42391b640db499e6776dec230291242",
+      "coverage_this_batch": "inventoried_not_reviewed_in_this_batch"
+    }
+  ]
+}

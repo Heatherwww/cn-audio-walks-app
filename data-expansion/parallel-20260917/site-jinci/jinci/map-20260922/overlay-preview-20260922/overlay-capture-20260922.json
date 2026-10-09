@@ -1,0 +1,115 @@
+{
+ "capturedAt": "2026-09-22T05:47:44.405Z",
+ "renderer": "map canvas: miniprogram/miniprogram/pages/route/index.js verbatim (renderGeoLayoutMap/renderMapCanvas), Chromium Canvas2D, system CJK fonts, real ctx.measureText. Layout: route-layout-proposal-jinci-20260922-v02.json embedded in harness.html (built by map-harness-jinci-20260922-v01.mjs). Overlay v01 (终 end marker at last stop, screen-fixed compass/scale at zoom, legend strip with attribution + 约示 + 未画步行线说明): 20260922 proposal layer, NOT page code.",
+ "evidenceLevel": "proposal preview: real page render + clearly separated proposal overlay in desktop Chromium; NOT current page behavior, NOT the WeChat IDE simulator (IDE not running; GUI forbidden) — simulator layer remains pending",
+ "states": [
+  {
+   "name": "proposal-v02-390-default",
+   "png": "proposal-v02-390-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 7,
+   "labels": 8,
+   "endMarker": {
+    "x": 101.04630381803412,
+    "y": 116.49065800162472,
+    "trueX": 73.04630381803412,
+    "trueY": 116.49065800162472,
+    "displaced": true
+   },
+   "screenFixed": null,
+   "legendMaxX1": 321.1,
+   "legendRowOverflow": false,
+   "skipped": []
+  },
+  {
+   "name": "proposal-v02-375-default",
+   "png": "proposal-v02-375-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 7,
+   "labels": 8,
+   "endMarker": {
+    "x": 93.54630381803413,
+    "y": 116.49065800162472,
+    "trueX": 65.54630381803413,
+    "trueY": 116.49065800162472,
+    "displaced": true
+   },
+   "screenFixed": null,
+   "legendMaxX1": 321.1,
+   "legendRowOverflow": false,
+   "skipped": []
+  },
+  {
+   "name": "proposal-v02-390-zoom2-cluster",
+   "png": "proposal-v02-390-zoom2-cluster.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -53.59734633089633,
+    "oy": -23.361765502301722
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 7,
+   "labels": 6,
+   "endMarker": {
+    "x": 87.04630381803412,
+    "y": 116.49065800162472,
+    "trueX": 73.04630381803412,
+    "trueY": 116.49065800162472,
+    "displaced": true
+   },
+   "screenFixed": {
+    "compass": true,
+    "scaleBarMeters": 50,
+    "scaleBarPx": 126.9
+   },
+   "legendMaxX1": 321.1,
+   "legendRowOverflow": false,
+   "skipped": []
+  },
+  {
+   "name": "proposal-v02-375-zoom2-cluster",
+   "png": "proposal-v02-375-zoom2-cluster.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -46.09734633089633,
+    "oy": -23.361765502301722
+   },
+   "cssW": 375,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 7,
+   "labels": 6,
+   "endMarker": {
+    "x": 79.54630381803413,
+    "y": 116.49065800162472,
+    "trueX": 65.54630381803413,
+    "trueY": 116.49065800162472,
+    "displaced": true
+   },
+   "screenFixed": {
+    "compass": true,
+    "scaleBarMeters": 50,
+    "scaleBarPx": 126.9
+   },
+   "legendMaxX1": 321.1,
+   "legendRowOverflow": false,
+   "skipped": []
+  }
+ ]
+}

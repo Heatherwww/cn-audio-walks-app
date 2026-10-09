@@ -1,0 +1,253 @@
+{
+ "when": "2026-09-15T04:35:37.318Z",
+ "route": "yungang",
+ "results": [
+  {
+   "name": "systemInfo(devtools simulator)",
+   "pass": true,
+   "detail": "platform=devtools model=iPhone 12/13 (Pro) dpr=3 SDK=3.8.0"
+  },
+  {
+   "name": "reLaunch route=yungang",
+   "pass": true,
+   "detail": "path=pages/route/index query={\"route\":\"yungang\"} "
+  },
+  {
+   "name": "detail ready (loopback 8777)",
+   "pass": true,
+   "detail": "detailStatus=ready"
+  },
+  {
+   "name": "route data",
+   "pass": true,
+   "detail": "id=yungang stops=6"
+  },
+  {
+   "name": "geoFit map active",
+   "pass": true,
+   "detail": "mapGeoFit=true"
+  },
+  {
+   "name": "canvas dpr bitmap",
+   "pass": true,
+   "detail": "{\"cssW\":390.3999938964844,\"cssH\":230,\"bmpW\":1171,\"bmpH\":690,\"pageDpr\":3,\"winDpr\":3,\"pageCssW\":390.3999938964844,\"pageCssH\":230}"
+  },
+  {
+   "name": "canvas css width > 0",
+   "pass": true,
+   "detail": "cssW=390.3999938964844"
+  },
+  {
+   "name": "screenshot 01-initial-zoom1",
+   "pass": false,
+   "detail": "timeout waiting for automator response"
+  },
+  {
+   "name": "rings sel2 @zoom1 gap>=5.9px(design 6)",
+   "pass": true,
+   "detail": "worstGap=6.00px pair=d2-d4 mv={\"scale\":1,\"ox\":0,\"oy\":0}"
+  },
+  {
+   "name": "rings sel3 @zoom1 gap>=5.9px(design 6)",
+   "pass": true,
+   "detail": "worstGap=6.00px pair=d2-d4 mv={\"scale\":1,\"ox\":0,\"oy\":0}"
+  },
+  {
+   "name": "rings sel4 @zoom1 gap>=5.9px(design 6)",
+   "pass": true,
+   "detail": "worstGap=6.00px pair=d0-d1 mv={\"scale\":1,\"ox\":0,\"oy\":0}"
+  },
+  {
+   "name": "pinch zoom-in works",
+   "pass": true,
+   "detail": "scale=4.00 mapZoomed=true"
+  },
+  {
+   "name": "pan after zoom moves viewport",
+   "pass": true,
+   "detail": "ox=-60.0 oy=-30.0"
+  },
+  {
+   "name": "rings sel2 @zoom3 gap>=5.9px(design 6)",
+   "pass": true,
+   "detail": "worstGap=6.00px pair=d2-d3 mv={\"scale\":3,\"ox\":-347.48184887210255,\"oy\":-142.97872100729023}"
+  },
+  {
+   "name": "screenshot 02-zoom3-sel2",
+   "pass": false,
+   "detail": "timeout waiting for automator response"
+  },
+  {
+   "name": "rings sel3 @zoom3 gap>=5.9px(design 6)",
+   "pass": true,
+   "detail": "worstGap=6.00px pair=d2-d3 mv={\"scale\":3,\"ox\":-347.48184887210255,\"oy\":-142.97872100729023}"
+  },
+  {
+   "name": "screenshot 02-zoom3-sel3",
+   "pass": false,
+   "detail": "timeout waiting for automator response"
+  },
+  {
+   "name": "rings sel4 @zoom3 gap>=5.9px(design 6)",
+   "pass": true,
+   "detail": "worstGap=6.01px pair=d2-d3 mv={\"scale\":3,\"ox\":-347.48184887210255,\"oy\":-142.97872100729023}"
+  },
+  {
+   "name": "screenshot 02-zoom3-sel4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "reset button visible when zoomed",
+   "pass": true,
+   "detail": "found"
+  },
+  {
+   "name": "reset restores zoom1",
+   "pass": true,
+   "detail": "scale=1 mapZoomed=false"
+  },
+  {
+   "name": "tap stop-2 disc selects+plays",
+   "pass": true,
+   "detail": "at={\"x\":192.25029309485043,\"y\":72.45324548594743} → stopIndex=1 playing=true src=http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-02.mp3"
+  },
+  {
+   "name": "audio src is loopback (devtools)",
+   "pass": true,
+   "detail": "http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-02.mp3"
+  },
+  {
+   "name": "stop-2 audio canplay (simulator loopback)",
+   "pass": true,
+   "detail": "http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-02.mp3"
+  },
+  {
+   "name": "stop-2 playback ticking",
+   "pass": true,
+   "detail": "currentTime=2.9 progressSec=2"
+  },
+  {
+   "name": "tap stop-4 disc selects+plays",
+   "pass": true,
+   "detail": "stopIndex=3 src=http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3"
+  },
+  {
+   "name": "stop1 chapter[1] seek+highlight",
+   "pass": true,
+   "detail": "ch[1] expect=87s active=87 t=88.0 playing=true OK"
+  },
+  {
+   "name": "stop1 chapter[2] seek+highlight",
+   "pass": true,
+   "detail": "ch[2] expect=165.888s active=165.888 t=166.9 playing=true OK"
+  },
+  {
+   "name": "screenshot 05-chapters-stop1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "stop3 chapter[1] seek+highlight",
+   "pass": true,
+   "detail": "ch[1] expect=70.704s active=70.704 t=71.7 playing=true OK"
+  },
+  {
+   "name": "stop3 chapter[3] seek+highlight",
+   "pass": true,
+   "detail": "ch[3] expect=307.56s active=307.56 t=308.6 playing=true OK"
+  },
+  {
+   "name": "stop3 chapter[5] seek+highlight",
+   "pass": true,
+   "detail": "ch[5] expect=491.616s active=491.616 t=492.8 playing=true OK"
+  },
+  {
+   "name": "stop6 chapter[1] seek+highlight",
+   "pass": true,
+   "detail": "ch[1] expect=132.864s active=132.864 t=133.9 playing=true OK"
+  },
+  {
+   "name": "stop6 chapter[2] seek+highlight",
+   "pass": true,
+   "detail": "ch[2] expect=228.552s active=228.552 t=229.6 playing=true OK"
+  },
+  {
+   "name": "intro marker exists on geo map",
+   "pass": true,
+   "detail": "{\"x\":289.38057042658716,\"y\":94.06683765265501}"
+  },
+  {
+   "name": "intro independent select+play",
+   "pass": true,
+   "detail": "{\"introSelected\":true,\"mode\":\"intro\",\"src\":\"http://127.0.0.1:8777/audio-assets/yungang/20260914-full-v02/intro.mp3\",\"stopIndex\":2}"
+  },
+  {
+   "name": "intro audio canplay",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "screenshot 06-intro-playing",
+   "pass": false,
+   "detail": "timeout waiting for automator response"
+  },
+  {
+   "name": "intro transcript opens",
+   "pass": true,
+   "detail": "transcriptOpen=true el=true"
+  },
+  {
+   "name": "intro transcript collapses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "skip-to-first-stop leaves intro",
+   "pass": true,
+   "detail": "{\"introSelected\":false,\"stopIndex\":0}"
+  },
+  {
+   "name": "stop transcript opens with content",
+   "pass": true,
+   "detail": "open=true h=332"
+  },
+  {
+   "name": "screenshot 07-transcript-open",
+   "pass": false,
+   "detail": "timeout waiting for automator response"
+  },
+  {
+   "name": "stop transcript collapses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "player dock fixed",
+   "pass": true,
+   "detail": "position=fixed"
+  },
+  {
+   "name": "player dock stays on screen after scroll",
+   "pass": true,
+   "detail": "scrollTop 0→292.79998779296875 viewportTop before=654.5 after=654.5"
+  },
+  {
+   "name": "dock play button present",
+   "pass": true,
+   "detail": "暂停"
+  },
+  {
+   "name": "screenshot 08-player-scrolled",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": "consoleEntries=0 errLike=0 exceptions=0"
+  }
+ ],
+ "consoleEntries": [],
+ "exceptions": []
+}

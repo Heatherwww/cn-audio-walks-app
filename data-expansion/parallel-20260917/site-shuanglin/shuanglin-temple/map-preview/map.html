@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双林寺彩塑线 站点示意图</title>
+<style>html,body{margin:0;padding:0;overflow:hidden;background:#f6f3ec}canvas{display:block}</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script src="osm-data.js"></script>
+<script>
+(function(){
+const params=new URLSearchParams(location.search);
+const VIEW=params.get('view')||'overview'; // overview | temple
+const W=parseInt(params.get('vw')||'390',10),H=parseInt(params.get('vh')||'844',10); // 固定逻辑尺寸：本环境 --window-size 不改变 CSS 视口，截图区域为页面左上 1:1
+const canvas=document.getElementById('c');
+const ctx=canvas.getContext('2d');
+canvas.width=W;canvas.height=H;
+const FONT='"Microsoft YaHei","PingFang SC",sans-serif';
+const RED='#b03a2e',BLUE='#2e6db0',INK='#333333',APPROX_FILL='#fff8e7';
+
+const R=6378137;
+const merc=(lat,lon)=>[R*lon*Math.PI/180,R*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))];
+
+const ways=OSM_BASE.elements.filter(e=>e.type==='way'&&e.geometry);
+const nodes=OSM_BASE.elements.filter(e=>e.type==='node');
+const temple=ways.find(w=>w.id===337531647);
+const gate=nodes.find(n=>n.id===3446064826);
+const bus=nodes.find(n=>n.id===4770501622);
+const parking=nodes.find(n=>n.id===3446064825);
+const templePts=temple.geometry.map(g=>merc(g.lat,g.lon));
+const namedRoad=ways.filter(w=>(w.tags||{}).name==='双林寺路');
+
+// ---------- layout regions ----------
+const TITLE_H=54, CAP_H=46, LEG_H=58;
+const PANEL_H=(VIEW==='temple'?206:0); // 章节顺序示意面板（非地理）
+const MAP_T=TITLE_H, MAP_B=H-CAP_H-LEG_H-PANEL_H;
+
+function bboxOf(pts){let a=Infinity,b=Infinity,c=-Infinity,d=-Infinity;for(const p of pts){if(p[0]<a)a=p[0];if(p[1]<b)b=p[1];if(p[0]>c)c=p[0];if(p[1]>d)d=p[1];}return{minX:a,minY:b,maxX:c,maxY:d};}
+let bounds;
+if(VIEW==='temple'){
+  // 地理画布只含 OSM 实测要素：寺域、大门、停车场、公交站
+  bounds=bboxOf(templePts.concat([merc(parking.lat,parking.lon),merc(gate.lat,gate.lon),merc(bus.lat,bus.lon)]));
+  const mx=(bounds.maxX-bounds.minX)*0.06,my=(bounds.maxY-bounds.minY)*0.06;
+  bounds.minX-=mx;bounds.maxX+=mx;bounds.minY-=my;bounds.maxY+=my;
+}else{
+  // 视窗调整（SL-M001）：固定窗口含寺院+桥头村东侧街巷+双林寺路南段，寺院居中不再挤底部
+  const w={minLat:37.1682,maxLat:37.1748,minLon:112.1230,maxLon:112.1296};
+  const a=merc(w.minLat,w.minLon),b=merc(w.maxLat,w.maxLon);
+  bounds={minX:a[0],minY:a[1],maxX:b[0],maxY:b[1]};
+}
+const pad=VIEW==='temple'?{t:14,b:14,l:20,r:20}:{t:20,b:20,l:14,r:14};
+const s=Math.min((W-pad.l-pad.r)/(bounds.maxX-bounds.minX),(MAP_B-MAP_T-pad.t-pad.b)/(bounds.maxY-bounds.minY));
+const cx=(bounds.minX+bounds.maxX)/2,cy=(bounds.minY+bounds.maxY)/2;
+const mapCX=W/2,mapCY=(MAP_T+MAP_B)/2;
+const px=p=>[mapCX+(p[0]-cx)*s,mapCY-(p[1]-cy)*s];
+const centerLat=VIEW==='temple'?37.1708:37.1715;
+const metersPerPixel=Math.cos(centerLat*Math.PI/180)/s;
+
+// ---------- base layers ----------
+ctx.fillStyle='#f6f3ec';ctx.fillRect(0,0,W,H);
+// clip map drawing to map region
+ctx.save();ctx.beginPath();ctx.rect(0,MAP_T,W,MAP_B-MAP_T);ctx.clip();
+
+function drawWay(w){
+  const pts=w.geometry.map(g=>px(merc(g.lat,g.lon)));
+  const t=w.tags||{};const hw=t.highway||'';
+  let casing='#c9c4b8',inner='#ffffff',cw=5,iw=3;
+  if(hw==='tertiary'){casing='#caa64b';inner='#fff3c2';cw=6.5;iw=4;}
+  else if(hw==='unclassified'){casing='#cfcabd';inner='#ffffff';cw=4.5;iw=2.5;}
+  else if(hw==='residential'){casing='#d6d1c4';inner='#fdfdfb';cw=4;iw=2.2;}
+  ctx.lineJoin='round';ctx.lineCap='round';
+  ctx.strokeStyle=casing;ctx.lineWidth=cw;ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke();
+  ctx.strokeStyle=inner;ctx.lineWidth=iw;ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke();
+}
+if(VIEW!=='temple'){ways.filter(w=>w.id!==337531647).forEach(drawWay);}
+else{ways.filter(w=>[337531645,1296769452,1296769453].includes(w.id)).forEach(drawWay);}
+
+// temple polygon
+ctx.beginPath();templePts.forEach((p,i)=>{const q=px(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);});ctx.closePath();
+ctx.fillStyle='#efe3c4';ctx.fill();
+ctx.strokeStyle='#a08050';ctx.lineWidth=2;ctx.stroke();
+
+// road label (双林寺路, the only named road) — anchored on the visible portion
+if(VIEW!=='temple'&&namedRoad.length){
+  const longest=namedRoad.slice().sort((a,b)=>b.geometry.length-a.geometry.length)[0];
+  const g=longest.geometry;
+  let anchor=null;
+  const vis=g.filter(pt=>pt.lat>=37.1682&&pt.lat<=37.1743);
+  if(vis.length>=2){
+    const mid=Math.floor(vis.length/2);
+    anchor=[vis[mid-1],vis[mid]];
+  }else{
+    const mid=Math.floor(g.length/2);anchor=[g[mid-1],g[mid]];
+  }
+  const p1=px(merc(anchor[0].lat,anchor[0].lon)),p2=px(merc(anchor[1].lat,anchor[1].lon));
+  let ang=Math.atan2(p2[1]-p1[1],p2[0]-p1[0]);
+  if(ang>Math.PI/2||ang<-Math.PI/2)ang+=Math.PI;
+  ctx.save();ctx.translate((p1[0]+p2[0])/2,(p1[1]+p2[1])/2);ctx.rotate(ang);
+  ctx.font='12px '+FONT;ctx.textAlign='center';ctx.textBaseline='bottom';
+  ctx.strokeStyle='rgba(255,255,255,0.9)';ctx.lineWidth=3;ctx.strokeText('双林寺路',0,-4);
+  ctx.fillStyle='#7a6420';ctx.fillText('双林寺路',0,-4);ctx.restore();
+}
+
+// ---------- markers ----------
+function markerSolid(p,num,color){
+  ctx.beginPath();ctx.arc(p[0],p[1],10,0,7);ctx.fillStyle=color;ctx.fill();
+  ctx.lineWidth=2;ctx.strokeStyle='#ffffff';ctx.stroke();
+  ctx.fillStyle='#ffffff';ctx.font='bold 11px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(num,p[0],p[1]+0.5);
+}
+function markerApprox(p,num){
+  ctx.beginPath();ctx.arc(p[0],p[1],11,0,7);ctx.fillStyle=APPROX_FILL;ctx.fill();
+  ctx.lineWidth=2;ctx.strokeStyle=RED;ctx.stroke();
+  ctx.fillStyle=RED;ctx.font='bold 11px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(num,p[0],p[1]+0.5);
+}
+function label(p,text,dx,dy,color,border){
+  ctx.font='12px '+FONT;
+  const w=ctx.measureText(text).width;
+  const x=p[0]+dx,y=p[1]+dy;
+  ctx.fillStyle='rgba(255,255,255,0.93)';
+  ctx.strokeStyle=border||'rgba(120,100,60,0.55)';
+  ctx.lineWidth=1;
+  ctx.beginPath();ctx.rect(x-w/2-5,y-9,w+10,18);ctx.fill();ctx.stroke();
+  ctx.fillStyle=color||INK;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,x,y);
+}
+function iconSquare(p,ch,color){
+  ctx.fillStyle=color;ctx.fillRect(p[0]-8,p[1]-8,16,16);
+  ctx.strokeStyle='#ffffff';ctx.lineWidth=1.5;ctx.strokeRect(p[0]-8,p[1]-8,16,16);
+  ctx.fillStyle='#ffffff';ctx.font='bold 11px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(ch,p[0],p[1]+0.5);
+}
+
+const gateP=px(merc(gate.lat,gate.lon));
+const busP=px(merc(bus.lat,bus.lon));
+const parkP=px(merc(parking.lat,parking.lon));
+
+if(VIEW==='overview'){
+  iconSquare(busP,'公',BLUE); label(busP,'公交站',0,-26);
+  iconSquare(parkP,'P',BLUE); label(parkP,'停车场',-44,0);
+  markerSolid(gateP,'0',RED); label(gateP,'大门 · C00',-54,-4);
+  // 寺名标注：放在寺域北缘上方，避免压盖多边形
+  let northY=Infinity;let sumX=0;
+  templePts.forEach(p=>{const q=px(p);if(q[1]<northY)northY=q[1];sumX+=q[0];});
+  const tcX=sumX/templePts.length;
+  ctx.font='bold 13px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.strokeStyle='rgba(255,255,255,0.9)';ctx.lineWidth=3;
+  ctx.strokeText('双林寺',tcX,northY-28);ctx.fillStyle='#5a4720';ctx.fillText('双林寺',tcX,northY-28);
+  ctx.font='11px '+FONT;ctx.fillStyle='#6b5a33';
+  ctx.strokeText('寺内章节见放大图',tcX,northY-12);ctx.fillText('寺内章节见放大图',tcX,northY-12);
+}else{
+  // 地理画布：仅 OSM 实测要素（大门/停车场/公交站/寺域/道路）。S1–S5 不在此布点。
+  markerSolid(gateP,'0',RED); label(gateP,'大门 · C00',-58,-24);
+  iconSquare(parkP,'P',BLUE); label(parkP,'停车场',40,16);
+  iconSquare(busP,'公',BLUE); label(busP,'公交站',34,-2);
+  // 寺名标注于寺域内中部
+  let sumX=0,sumY=0;
+  templePts.forEach(p=>{const q=px(p);sumX+=q[0];sumY+=q[1];});
+  const tc=[sumX/templePts.length,sumY/templePts.length];
+  ctx.font='bold 14px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.strokeStyle='rgba(255,255,255,0.92)';ctx.lineWidth=3;
+  ctx.strokeText('双林寺',tc[0],tc[1]-8);ctx.fillStyle='#5a4720';ctx.fillText('双林寺',tc[0],tc[1]-8);
+  ctx.font='11px '+FONT;ctx.fillStyle='#6b5a33';
+  ctx.strokeText('殿宇位置无公开测绘数据，未绘',tc[0],tc[1]+10);ctx.fillText('殿宇位置无公开测绘数据，未绘',tc[0],tc[1]+10);
+}
+ctx.restore(); // end map clip
+
+// ---------- fixed overlays ----------
+// title bar
+ctx.fillStyle='rgba(255,255,255,0.94)';ctx.fillRect(0,0,W,TITLE_H);
+ctx.fillStyle=INK;ctx.font='bold 15px '+FONT;ctx.textAlign='left';ctx.textBaseline='middle';
+ctx.fillText('双林寺彩塑线 · 站点示意图',12,20);
+ctx.font='11px '+FONT;ctx.fillStyle='#666';
+ctx.fillText(VIEW==='temple'?'寺内放大｜山西平遥 · 桥头村（章节见下方示意）':'寺外到达与周边｜山西平遥 · 桥头村',12,40);
+
+// north arrow (screen-fixed, bottom-left of map area to avoid markers)
+ctx.beginPath();ctx.arc(26,MAP_B-28,14,0,7);ctx.fillStyle='rgba(255,255,255,0.94)';ctx.fill();ctx.strokeStyle='#888';ctx.lineWidth=1;ctx.stroke();
+ctx.beginPath();ctx.moveTo(26,MAP_B-38);ctx.lineTo(21,MAP_B-24);ctx.lineTo(31,MAP_B-24);ctx.closePath();ctx.fillStyle=RED;ctx.fill();
+ctx.fillStyle=INK;ctx.font='bold 10px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('N',26,MAP_B-18);
+
+// scale bar (map area only; 示意面板不适用)
+(function(){
+  const opts=[10,20,50,100,200,500];let len=10;
+  for(const o of opts){if(o/metersPerPixel<=110)len=o;}
+  const pxLen=len/metersPerPixel;
+  const x=W-14-pxLen,y=MAP_B-14;
+  ctx.strokeStyle=INK;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+pxLen,y);ctx.moveTo(x,y-4);ctx.lineTo(x,y+4);ctx.moveTo(x+pxLen,y-4);ctx.lineTo(x+pxLen,y+4);ctx.stroke();
+  ctx.font='11px '+FONT;ctx.fillStyle=INK;ctx.textAlign='center';ctx.textBaseline='bottom';ctx.fillText(len+' 米',x+pxLen/2,y-4);
+  ctx.textAlign='right';ctx.fillText('上北下南',x+pxLen,y+16);
+})();
+
+// legend strip (own band, never covers map content; user-facing words only)
+const lgY=MAP_B;
+ctx.fillStyle='rgba(255,255,255,0.96)';ctx.fillRect(0,lgY,W,LEG_H);
+ctx.strokeStyle='#b9ac8f';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,lgY+0.5);ctx.lineTo(W,lgY+0.5);ctx.stroke();
+ctx.font='11px '+FONT;
+function lgText(x,y,text){ctx.fillStyle=INK;ctx.font='11px '+FONT;ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(text,x,y);}
+if(VIEW==='temple'){
+  markerSolid([20,lgY+17],'0',RED);
+  lgText(38,lgY+17,'大门（OSM 实测）');
+  iconSquare([168,lgY+17],'P',BLUE);
+  lgText(186,lgY+17,'停车场与公交站（以现场为准）');
+  markerApprox([20,lgY+42],'1');
+  lgText(38,lgY+42,'章节序号为顺序示意，非地理位置');
+}else{
+  markerSolid([20,lgY+17],'0',RED);
+  lgText(38,lgY+17,'大门 · 到达 C00（OSM 实测）');
+  iconSquare([20,lgY+42],'P',BLUE);
+  lgText(38,lgY+42,'停车场与公交站（以现场为准）');
+}
+
+// ---------- schematic station panel (temple view only; SL-M002 独立章节示意面板) ----------
+if(VIEW==='temple'){
+  const pY=MAP_B+LEG_H;
+  ctx.fillStyle='#f0ebe0';ctx.fillRect(0,pY,W,PANEL_H);
+  ctx.strokeStyle='#b9ac8f';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,pY+0.5);ctx.lineTo(W,pY+0.5);ctx.stroke();
+  ctx.fillStyle=INK;ctx.font='bold 12px '+FONT;ctx.textAlign='left';ctx.textBaseline='middle';
+  ctx.fillText('章节顺序示意（非地理位置 · 不按比例）',12,pY+16);
+  const ST=[
+    {n:1,name:'天王殿（四大金刚 · 弥勒）',ch:'C01–C02'},
+    {n:2,name:'前院两厢（罗汉殿 · 武圣殿）',ch:'C03–C04'},
+    {n:3,name:'释迦殿（灵鹫遗风 · 四壁佛传）',ch:'C05–C07'},
+    {n:4,name:'中院（千佛殿 · 菩萨殿）',ch:'C08–C10'},
+    {n:5,name:'后院（大雄宝殿 · 佛母殿）',ch:'C11–C12'}
+  ];
+  const rowH=25,firstY=pY+38,chipX=30;
+  ctx.strokeStyle='#c2b493';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(chipX,firstY);ctx.lineTo(chipX,firstY+rowH*(ST.length-1));ctx.stroke();
+  ST.forEach((st,i)=>{
+    const y=firstY+i*rowH;
+    markerApprox([chipX,y],String(st.n));
+    ctx.fillStyle=INK;ctx.font='12px '+FONT;ctx.textAlign='left';ctx.textBaseline='middle';
+    ctx.fillText(st.name,48,y);
+    ctx.fillStyle='#6b5a33';ctx.font='11px '+FONT;
+    ctx.fillText(st.ch,W-58,y);
+  });
+  ctx.fillStyle='#554433';ctx.font='10.5px '+FONT;ctx.textAlign='left';ctx.textBaseline='middle';
+  ctx.fillText('顺序按文献记载由南向北；间距不代表真实距离',12,pY+PANEL_H-26);
+  ctx.fillText('寺内殿宇暂无公开测绘坐标，位置待有来源数据补绘',12,pY+PANEL_H-11);
+}
+
+// caption bar (user-visible honesty line required by map-data §4.4)
+ctx.fillStyle='rgba(255,255,255,0.95)';ctx.fillRect(0,H-CAP_H,W,CAP_H);
+ctx.fillStyle='#554433';ctx.font='11px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';
+ctx.fillText(VIEW==='temple'?'章节为顺序示意（非实测位置）；开放与出口以现场标识为准':'大门/停车场/公交站为 OSM 实测位置；开放与出口以现场标识为准',W/2,H-30);
+ctx.fillStyle='#8a7a5a';
+ctx.fillText('底图 © OpenStreetMap 贡献者（志愿者测绘，2026-09-22 查询）',W/2,H-13);
+})();
+</script>
+</body>
+</html>

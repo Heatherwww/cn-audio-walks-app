@@ -1,0 +1,554 @@
+{
+ "capturedAt": "2026-09-22T03:10:58.730Z",
+ "layers": {
+  "L2_debug": "standalone debug renderer (NOT page code), real Chromium CJK fonts + real measureText at true 375/390 canvas sizes; 20260922 adds deterministic label↔plate nudge avoidance with arithmetic-collision record; proves data-layer geometry coherence only",
+  "L3_page": "verbatim miniprogram/miniprogram/pages/route/index.js + routes.js datong-wall (current=现行数据 / proposed=仅 stops[4].title 改'和阳门') + proposal stopsXy:null → clean schematic fallback = current supported behavior, unchanged",
+  "L4_wechat": "NOT verified (WeChat IDE not running; GUI launch forbidden) — remains an external blocker, not claimed by L2/L3"
+ },
+ "states": [
+  {
+   "name": "debug-390-default",
+   "note": "L2调试：390全览（真实Chromium字形；非页面代码）；标签↔盘避让已启用",
+   "qa": {
+    "cssW": 390,
+    "cssH": 250,
+    "zoom": 1,
+    "markers": [
+     {
+      "id": "intro",
+      "num": "起",
+      "x": 147.3,
+      "y": 149.4,
+      "displaced": true
+     },
+     {
+      "id": "s1",
+      "num": "1",
+      "x": 147.3,
+      "y": 176.4,
+      "displaced": true
+     },
+     {
+      "id": "s3",
+      "num": "3",
+      "x": 199.2,
+      "y": 174.5,
+      "displaced": false
+     },
+     {
+      "id": "s5",
+      "num": "5",
+      "x": 271.3,
+      "y": 41.6,
+      "displaced": false
+     }
+    ],
+    "labelRects": [
+     {
+      "text": "永泰门",
+      "x": 96.8,
+      "y": 156.9,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       -34,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "永泰门广场",
+      "x": 121.6,
+      "y": 217.1,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "和阳门",
+      "x": 254.8,
+      "y": 15.5,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       0,
+       -20
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "云路街",
+      "x": 179.5,
+      "y": 139.7,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "东南角楼(区域)",
+      "x": 162.5,
+      "y": 188.5,
+      "w": 73.4,
+      "h": 12,
+      "nudge": [
+       0,
+       20
+      ],
+      "unresolvedCollision": false
+     }
+    ],
+    "labelPlateCollisions": [],
+    "labelLabelOverlaps": []
+   }
+  },
+  {
+   "name": "debug-375-default",
+   "note": "L2调试：375全览",
+   "qa": {
+    "cssW": 375,
+    "cssH": 250,
+    "zoom": 1,
+    "markers": [
+     {
+      "id": "intro",
+      "num": "起",
+      "x": 139.8,
+      "y": 149.4,
+      "displaced": true
+     },
+     {
+      "id": "s1",
+      "num": "1",
+      "x": 139.8,
+      "y": 176.4,
+      "displaced": true
+     },
+     {
+      "id": "s3",
+      "num": "3",
+      "x": 191.7,
+      "y": 174.5,
+      "displaced": false
+     },
+     {
+      "id": "s5",
+      "num": "5",
+      "x": 263.8,
+      "y": 41.6,
+      "displaced": false
+     }
+    ],
+    "labelRects": [
+     {
+      "text": "永泰门",
+      "x": 89.3,
+      "y": 156.9,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       -34,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "永泰门广场",
+      "x": 114.1,
+      "y": 217.1,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "和阳门",
+      "x": 247.3,
+      "y": 15.5,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       0,
+       -20
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "云路街",
+      "x": 172,
+      "y": 139.7,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "东南角楼(区域)",
+      "x": 155,
+      "y": 188.5,
+      "w": 73.4,
+      "h": 12,
+      "nudge": [
+       0,
+       20
+      ],
+      "unresolvedCollision": false
+     }
+    ],
+    "labelPlateCollisions": [],
+    "labelLabelOverlaps": []
+   }
+  },
+  {
+   "name": "debug-390-zoom2-yongtai",
+   "note": "L2调试：390放大2倍聚焦永泰门/瓮城群（VE-WA-01 复核态：zoom 下东南角楼标签不再压 3 盘）",
+   "qa": {
+    "cssW": 390,
+    "cssH": 250,
+    "zoom": 2,
+    "markers": [
+     {
+      "id": "intro",
+      "num": "起",
+      "x": 195,
+      "y": 111.5,
+      "displaced": true
+     },
+     {
+      "id": "s1",
+      "num": "1",
+      "x": 195,
+      "y": 138.5,
+      "displaced": true
+     },
+     {
+      "id": "s3",
+      "num": "3",
+      "x": 298.8,
+      "y": 148.2,
+      "displaced": false
+     },
+     {
+      "id": "s5",
+      "num": "5",
+      "x": 443,
+      "y": -117.7,
+      "displaced": false
+     }
+    ],
+    "labelRects": [
+     {
+      "text": "永泰门",
+      "x": 144.5,
+      "y": 119,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       -34,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "永泰门广场",
+      "x": 171.1,
+      "y": 228.4,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       -11
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "善化寺广场",
+      "x": 126.3,
+      "y": 93.5,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "云路街",
+      "x": 275.8,
+      "y": 84.7,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "永泰门内街",
+      "x": 106.7,
+      "y": 74.6,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       -29
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "关城",
+      "x": 182.8,
+      "y": 164.5,
+      "w": 22,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "东南角楼(区域)",
+      "x": 262.1,
+      "y": 122.2,
+      "w": 73.4,
+      "h": 12,
+      "nudge": [
+       0,
+       -20
+      ],
+      "unresolvedCollision": false
+     }
+    ],
+    "labelPlateCollisions": [],
+    "labelLabelOverlaps": []
+   }
+  },
+  {
+   "name": "debug-375-zoom2-yongtai",
+   "note": "L2调试：375同区放大",
+   "qa": {
+    "cssW": 375,
+    "cssH": 250,
+    "zoom": 2,
+    "markers": [
+     {
+      "id": "intro",
+      "num": "起",
+      "x": 187.5,
+      "y": 111.5,
+      "displaced": true
+     },
+     {
+      "id": "s1",
+      "num": "1",
+      "x": 187.5,
+      "y": 138.5,
+      "displaced": true
+     },
+     {
+      "id": "s3",
+      "num": "3",
+      "x": 291.3,
+      "y": 148.2,
+      "displaced": false
+     },
+     {
+      "id": "s5",
+      "num": "5",
+      "x": 435.5,
+      "y": -117.7,
+      "displaced": false
+     }
+    ],
+    "labelRects": [
+     {
+      "text": "永泰门",
+      "x": 137,
+      "y": 119,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       -34,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "永泰门广场",
+      "x": 163.6,
+      "y": 228.4,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       -11
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "善化寺广场",
+      "x": 118.8,
+      "y": 93.5,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "云路街",
+      "x": 268.3,
+      "y": 84.7,
+      "w": 33,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "永泰门内街",
+      "x": 99.2,
+      "y": 74.6,
+      "w": 55,
+      "h": 12,
+      "nudge": [
+       0,
+       -29
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "关城",
+      "x": 175.3,
+      "y": 164.5,
+      "w": 22,
+      "h": 12,
+      "nudge": [
+       0,
+       0
+      ],
+      "unresolvedCollision": false
+     },
+     {
+      "text": "东南角楼(区域)",
+      "x": 254.6,
+      "y": 122.2,
+      "w": 73.4,
+      "h": 12,
+      "nudge": [
+       0,
+       -20
+      ],
+      "unresolvedCollision": false
+     }
+    ],
+    "labelPlateCollisions": [],
+    "labelLabelOverlaps": []
+   }
+  },
+  {
+   "name": "page-390-schematic-current",
+   "note": "L3页面原代码+现行 routes.js：anchorOnly 示意图回退（现行生产行为；第5站标题仍为'和阳门下城'=VE-WA-04 现状记录）",
+   "qa": {
+    "cssW": 390,
+    "cssH": 250,
+    "dpr": 3,
+    "stopIndex": 0,
+    "variant": "current",
+    "stopTitles": [
+     "永泰门瓮城",
+     "城墙顶步道南段",
+     "东南角楼",
+     "雁塔（文峰塔）",
+     "和阳门下城"
+    ],
+    "mapSchematic": true,
+    "mapGeoFit": false,
+    "geoActive": false
+   }
+  },
+  {
+   "name": "page-375-schematic-current",
+   "note": "L3页面原代码+现行数据：375 选中第3站",
+   "qa": {
+    "cssW": 375,
+    "cssH": 250,
+    "dpr": 3,
+    "stopIndex": 2,
+    "variant": "current",
+    "stopTitles": [
+     "永泰门瓮城",
+     "城墙顶步道南段",
+     "东南角楼",
+     "雁塔（文峰塔）",
+     "和阳门下城"
+    ],
+    "mapSchematic": true,
+    "mapGeoFit": false,
+    "geoActive": false
+   }
+  },
+  {
+   "name": "page-390-schematic-proposed",
+   "note": "L3页面原代码+提案数据（仅 stops[4].title 改'和阳门'）：390 默认态",
+   "qa": {
+    "cssW": 390,
+    "cssH": 250,
+    "dpr": 3,
+    "stopIndex": 0,
+    "variant": "proposed",
+    "stopTitles": [
+     "永泰门瓮城",
+     "城墙顶步道南段",
+     "东南角楼",
+     "雁塔（文峰塔）",
+     "和阳门"
+    ],
+    "mapSchematic": true,
+    "mapGeoFit": false,
+    "geoActive": false
+   }
+  },
+  {
+   "name": "page-375-schematic-proposed",
+   "note": "L3页面原代码+提案数据：375 选中第5站（修订后标题取证）",
+   "qa": {
+    "cssW": 375,
+    "cssH": 250,
+    "dpr": 3,
+    "stopIndex": 4,
+    "variant": "proposed",
+    "stopTitles": [
+     "永泰门瓮城",
+     "城墙顶步道南段",
+     "东南角楼",
+     "雁塔（文峰塔）",
+     "和阳门"
+    ],
+    "mapSchematic": true,
+    "mapGeoFit": false,
+    "geoActive": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+  "ackVersion": "20260916-v02",
+  "route": "datong-city",
+  "writtenAt": "2026-09-16",
+  "status": "awaiting_parent_review",
+  "selfClosePolicy": "P001–P020 无任何一条由本代理自行关闭；全部 fixed_pending_review，父代理标 closed 才关闭。v03 第四轮自评 100/100 已被父代理驳回，本 ack 不含自评分数，不打分、不宣称 pass。",
+  "rulesRead": {
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260915-v01.md": {
+      "sha256": "c45a20cab06b317cfed0425ab61cf7f2e7aac4ad2f55eccc511c9d6674e7ea69",
+      "note": "P001–P020 全文逐条重读"
+    },
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v02.md": {
+      "sha256": "53a8f0a46d01ef0fafac040b6ef27491033b1db1193fc5b023378af7db3fae14",
+      "note": "确认 P001/P020 在 v03 仍存在；audio 标 text_revision_pending；禁止无依据自评验收"
+    },
+    "data-expansion/editorial/narration-guidance-20260916-v03.md": {
+      "sha256": "6d826547f78fa2f361296fea8be5e02ea668ca631ba81060bbd20fa7836a3b08"
+    },
+    "data-expansion/editorial/narration-evaluator-20260916-v03.md": {
+      "sha256": "dae51914c4e53a53cf6911d9fdf5a5932853536fea1d1547494f790d3208895c"
+    },
+    "data-expansion/longrun-20260915/datong-city/datong-city-full-guide-20260915-v03.md": {
+      "sha256": "69a4a289e2d5a561d4d7a6f63021bbd82b1671b9ff47551a997cd6052fafbe72",
+      "note": "被驳回稿件，作为修订底本"
+    },
+    "data-expansion/editorial/narration-guidance-20260916-v07.md": {
+      "sha256": "ad8066b62fac7ba03c91675ae78eb9741a6d38e95ca84784db6b4d7245563946",
+      "note": "现行规则；controller packet 全文 + 磁盘 hash 核实"
+    },
+    "data-expansion/editorial/narration-evaluator-20260916-v07.md": {
+      "sha256": "2e0a5170acfe90b4fc60cd489707fdb246522d84278a4045af77ae7ceb9603d6",
+      "note": "现行规则；同上"
+    },
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v07.md": {
+      "sha256": "9b0bc284628e448597bb555e5226325d264a40d08b6c974cf0e5eb4430df7744",
+      "note": "回执复核：确认旧 ack 只覆盖 v03 规则；本轮已补读 v07 规则与 v07–v09 复核"
+    },
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v08.md": {
+      "sha256": "1cbf2b28440d18d160664699e653f9860428750afe292ea7b08fd3a98e8faf45",
+      "note": "真实字形地图复核"
+    },
+    "data-expansion/longrun-20260915/datong-city/parent-review-20260916-v09.md": {
+      "sha256": "ebfb8d1896a9d8696fbbd4b36e8d15d02b8fe0ff96b114ae20f951d303c1a834",
+      "note": "文字定点复核（对象 v04）"
+    }
+  },
+  "sourceReverification": [
+    {
+      "source": "S4",
+      "url": "http://wwj.shanxi.gov.cn/gzdt/sxxx/202208/t20220816_6950460.shtml",
+      "fetchedAt": "2026-09-16",
+      "findings": "地势原话'善化寺在整个大同古城内处于低洼处，保留了唐代时的地基高度，比寺外的马路低了近3米'（P010 限缩依据）；普贤阁'保留着辽时原迹'（P012 并存归属依据）；大雄宝殿'以单体面积1200多平米排名全国第三'未给样本总体/统计口径（P014 删名次依据）"
+    },
+    {
+      "source": "H2",
+      "url": "https://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202009/123563f2543c4a559af4a9190169eda5.shtml",
+      "fetchedAt": "2026-09-16",
+      "findings": "'明成化、万历年间（１４６５－１６２０）寺院一分为二'——v03'十五世纪后半到十六世纪初'换算错误实锤（万历迄 1620 属十七世纪初），v04 改来源原始年份区间（P003）"
+    }
+  ],
+  "artifacts": {
+    "manuscript_v04": {
+      "path": "data-expansion/longrun-20260915/datong-city/datong-city-full-guide-20260916-v04.md",
+      "sha256": "d5dd40fd8611389eccab03cff7ba1f6e7c0bb0f7d12f349285805e3b6c4993d4",
+      "note": "60434 字节；与 v03 的 diff 逐行核对只有计划内改动；含 P 逐项处理记录、断言 C102–C106、制作边界"
+    },
+    "map_geo_extract_script": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/datong-city-geo-extract-20260916.mjs",
+      "sha256": "548fef39360c407fe6bd22fcfd7f410934ab13358f5a46b50dd712669fc2dbcc"
+    },
+    "map_geo": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/datong-city-geo-20260916.json",
+      "sha256": "fea94a7db1cb83f75921c5fb7fe284ca3a699bc1d82c5c77b09b5f079b51d4d3"
+    },
+    "map_layout_proposal_script": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/datong-city-layout-proposal-20260916.mjs",
+      "sha256": "49319697587ef65f7b7c03b3cb2675f9566d2967a971fefd815fc78e8a52573b"
+    },
+    "map_layout_proposal": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/route-layout-proposal-20260916.json",
+      "sha256": "1cc59532bc10791ec479d6055d7143b02f31cc98482f85834248c6d7a3f7cee9"
+    },
+    "map_geometry_check": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/map-geometry-check-20260916.json",
+      "sha256": "96a8b67f280b6cf3df2c9c323b2eb7f70ec76ecd63280302a5a2a1d8f922c641"
+    },
+    "map_renderer_check_script": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/datong-city-map-renderer-check-20260916.mjs",
+      "sha256": "4e2c0a1f353fab06d42a059498559fcef6a736a07936bd002593cad5988f39f5"
+    },
+    "map_render_check": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/map-render-check-20260916.json",
+      "sha256": "57159ce4db37b1c500fcd82712b2ca4c222bad5cadd4da66d0c0312c29edb791"
+    },
+    "map_render_default_375": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/map-check-20260916-default-375.png",
+      "sha256": "4d1062bf83d340f7004782fbf38663a5502b539e6c4297a2056ca7822e30f825"
+    },
+    "map_render_default_390": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/map-check-20260916-default-390.png",
+      "sha256": "995af52d4786109b317c6df94e458f5aee3284ed4302a161a9bad9d99465241d"
+    },
+    "map_render_zoom_selected_375": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/map-check-20260916-zoom-selected-375.png",
+      "sha256": "8043302316a84b9cb545d8c0ac751e381e8d58697458079d35da9495fb68f2de"
+    },
+    "map_validation_doc": {
+      "path": "data-expansion/longrun-20260915/datong-city/map-source/map-validation-20260916-v02.md",
+      "sha256": "035793f6d8fc6361d32d1409813f04f78b556e25e9cacc89a302132b66db171b"
+    },
+    "audio_manifest_updated": {
+      "path": "data-expansion/longrun-20260915/datong-city/audio/20260915-full-v01/manifest.json",
+      "sha256": "b9898788405949aa74528173a5e53d79f656b8c85746d521b8f66558fe075356",
+      "note": "新增 status=text_revision_pending 等字段；7 个 mp3 与 txt 未动"
+    },
+    "manuscript_v05": {
+      "path": "data-expansion/longrun-20260915/datong-city/datong-city-full-guide-20260916-v05.md",
+      "sha256": "e6e8c4bb6251def6f3bcc585ea82f0d771babfe4ff5061e6eb9e37aec7da41b8",
+      "note": "复核 v09 定点修订 9 播读单元；v04 保留不覆盖"
+    },
+    "integration_plan_updated": {
+      "path": "data-expansion/longrun-20260915/datong-city/integration-plan-20260915.md",
+      "note": "新增 §5：复核 v08 页面层缺口（P022 缺段说明/P023 图例/P021 入口对应）与版本绑定更新，K3 不改共享页面，仅记录为接入前提"
+    }
+  },
+  "dispositions": [
+    {
+      "id": "P001",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "v04 开场改为点名：'华严寺和善化寺早在1961年就列入第一批国保名单，九龙壁则在2001年列入第五批'，删除'前两处'回指；全文复查无'前者/后者/两者'指代残留（grep 验证）",
+      "evidence": "v04 行48；稿内 P 记录第1条"
+    },
+    {
+      "id": "P002",
+      "status": "fixed_pending_review",
+      "area": "manuscript+map",
+      "fix": "v04 开场/4.1/5.1 删除全部里程数字与'以地图实测为准'免责声明；地图侧 fullRouteDistanceMeters=null 并立 missingSegments 台账；与 P020 联动，非换数字关单",
+      "evidence": "v04 断言 C106；geo-20260916 meta.knownSegmentsMeters/fullRouteNote"
+    },
+    {
+      "id": "P003",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "1.3 按 H2 原文改'明成化到万历年间，也就是1465年到1620年之间'，删除错误的世纪换算",
+      "evidence": "v04 行80、断言 C102；H2 原文 2026-09-16 重开核对"
+    },
+    {
+      "id": "P004",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "删 1.1'朝向是可以亲眼验证的事实……'方法论句；删 1.2'你心里有这笔双轨的账就可以'；来源分歧改为一句自然归属",
+      "evidence": "v04 稿内 P 记录第4条"
+    },
+    {
+      "id": "P005",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "2.1 删 33×19/53.75/27/1559/1443.5 连读精确值，保留 4 米台基、九间五间、三米半多出檐、一千五百平方米上下（均绑观察/比较）；1.3 删国保编号九十一与 4A 年份，移入资料区 H3/H5 条目",
+      "evidence": "v04 稿内 P 记录第5条、资料区 H1/H3/H5 注记"
+    },
+    {
+      "id": "P006",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "2.4 改'往佛坛看的视线，也少了柱子的隔断'，不再承诺'任何位置'；全文排查全称词",
+      "evidence": "v04 稿内 P 记录第6条"
+    },
+    {
+      "id": "P007",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "2.3 金代重建动机问答改为背景陈述（朝代更迭与城市地位，不编造当事人心声）；3.1'学唐代的样子'限缩为资料中记载的部门评语口径",
+      "evidence": "v04 稿内 P 记录第7条"
+    },
+    {
+      "id": "P008",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "4.4 改'用眼睛完成'观察指令，删'动手'表述",
+      "evidence": "v04 稿内 P 记录第8条"
+    },
+    {
+      "id": "P009",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "5.1 删'向西走到第一个路口左转'路口指令，改'按现场标识往南寺街方向走'；S2 的'十几分钟'明确归属来源保留；标 route_pending 待现场核实",
+      "evidence": "v04 行212、断言 C106"
+    },
+    {
+      "id": "P010",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "5.1 限缩为 S4 原话归属：'保留着唐代时的地基高度，比寺外的马路低了近三米'；删'这不是下陷，而是保存''走进唐代的地平面'等升级表述",
+      "evidence": "v04 行214；S4 原文 2026-09-16 重开核对"
+    },
+    {
+      "id": "P011",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "4.5 删'拆、编号、搬、再拼起来'工序描写（J1 未载），只保留'1954 年按原状向南迁移二十八米'；删'或许…用意'猜动机句，水池倒影改为直接视觉描述",
+      "evidence": "v04 行204、资料区 J1 注记"
+    },
+    {
+      "id": "P012",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "5.6 删'后来的调查有了新的依据'编造研究史；改为三归属并列：S4'保留着辽时原迹'、S3 金代 1154 重建、S7 梁思成辽代遗构说，写明当前采用口径",
+      "evidence": "v04 稿内 P 记录第12条；S4 原文复核"
+    },
+    {
+      "id": "P013",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "5.6 删'一座站着金代的木头，一座站着今天的木头'与'八百年材龄'可见性断言，改为原存楼阁与重建楼阁的关系",
+      "evidence": "v04 稿内 P 记录第13条"
+    },
+    {
+      "id": "P014",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "5.7 删'体量排在全国第三'（S4 未给样本总体/指标口径/统计时间）；保留'单体面积一千二百多平方米'并限定比较范围'放在辽代留下的木构建筑里，这是很大的体量'",
+      "evidence": "v04 行258、断言 C105"
+    },
+    {
+      "id": "P015",
+      "status": "fixed_pending_review",
+      "area": "manuscript",
+      "fix": "删 5.4'这正是学者看古建的方式'元评论（两条梁思成评语分开归属 S4 与 S7）、5.5'寺在，碑在，字在。'、5.7'生活气息浓郁，极富感染力。'",
+      "evidence": "v04 稿内 P 记录第15条、资料区 S2 注记"
+    },
+    {
+      "id": "P016",
+      "status": "fixed_pending_review",
+      "area": "map",
+      "fix": "6 站点全部 approx:true、anchor_kind:feature_centroid、visitor_stop:false，每站 note 写明 OSM way id 与'要素锚点；入口/站位以现场标识为准'",
+      "evidence": "datong-city-geo-20260916.json stations + meta.stationAnchorPolicy"
+    },
+    {
+      "id": "P017",
+      "status": "fixed_pending_review",
+      "area": "map",
+      "fix": "旧 3 处投影 hop 全部消除：快照内找到真实共节点步道链（含已测绘人行横道 way/1358679184 与两条人行道接驳链），20 处衔接全部 OSM 共节点并逐一 joinExact 断言；纯步行图 NO PATH 如实记录，保留主街序列+步道接驳并写 walkabilityNote 未现场核验",
+      "evidence": "geo-20260916 meta.connections（20 条）/walkabilityNote；extract 脚本 21 处硬断言"
+    },
+    {
+      "id": "P018",
+      "status": "fixed_pending_review",
+      "area": "map",
+      "fix": "清除全部 surveyed/已测/实测措辞（grep geo JSON 0 命中）；meta.geometryDiscipline 写明 OSM 来源几何、采集日 2026-09-15、本团队未现场测绘或核验",
+      "evidence": "geo-20260916 meta.geometryDiscipline"
+    },
+    {
+      "id": "P019",
+      "status": "fixed_pending_review",
+      "area": "map",
+      "fix": "按真机画布（cssH=clamp(cssW×aspect,230,250)→375×250/390×250，scale=0.3846）重做几何校验：15 组全配对、默认+6 选中态×2 视口共 14 态，worstMargin=0；另将页面渲染管线逐行移植到离线光栅器渲 3 张真实画布 PNG（默认 375/390 开机态 stopIndex=0、zoom2 选中大雄宝殿态）并逐张目检通过",
+      "evidence": "map-geometry-check-20260916.json；map-render-check-20260916.json（allPass:true）；三张 PNG 已逐张查看；validation v02 §6 记录字宽近似与页面既有行为"
+    },
+    {
+      "id": "P020",
+      "status": "fixed_pending_review",
+      "area": "map+manuscript",
+      "fix": "meta 改名 knownSegmentsMeters（leg1 243/leg2 303/leg3 1100/leg4 1113，drawnTotal 2759），另列 missingSegments 两段回返缺段，fullRouteDistanceMeters=null；正文总里程已删（见 P002）",
+      "evidence": "geo-20260916 meta；validation v02 §4"
+    }
+  ],
+  "newFindingDuringFix": "旧提取脚本 leg3 隐藏缺陷：钟楼环岛北弧 way/586790921 节点序为东→西与行进方向相反，旧脚本未反转且无连续性断言，leg3 在弧两端静默跳变；20260916 版已反转并加 joinExact 断言。旧 20260915 地图系列作废保留（validation v02 §5）",
+  "audio": {
+    "dir": "data-expansion/longrun-20260915/datong-city/audio/20260915-full-v01/",
+    "status": "text_revision_pending（已写入 manifest.json）",
+    "policy": "不删除、不覆盖、不批量重生成；v05 相对音频绑定版 v03 累计 18 个变更单元（0.0/1.1/1.2/1.3/2.1/2.3/2.4/2.5/3.1/4.1/4.4/4.5/5.1/5.2/5.4/5.5/5.6/5.7），10 个未变；文本批准后按 textSha256 增量重制变更章节；桌面静音规则延续，任何校验播放前 volume=0",
+    "notRegenerated": true
+  },
+  "nextActions": [
+    "父代理复核 v05（P003/P004/P005/P012/P015/P025 处置）并确认 P003 口径",
+    "父代理决策 P022/P023 页面层实现方式（K3 不改共享页面）",
+    "文本批准后按 textSha256 增量重制 18 个变更单元音频（先小样，volume=0）",
+    "回 datong-wall：第 5 站（5.1/5.2）与开场 0.1 续写"
+  ],
+  "dispositionsRound2": {
+    "reviewObjects": [
+      "parent-review-20260916-v08.md（地图）",
+      "parent-review-20260916-v09.md（文字，对象 v04）"
+    ],
+    "manuscript": "datong-city-full-guide-20260916-v05.md",
+    "items": [
+      {
+        "id": "P003",
+        "status": "fixed_pending_review",
+        "fix": "重开 H2 原文核实：数字区间（１４６５－１６２０）为来源自带括注；v05 口播写明成化、万历年间，不再合并转写为连续区间1465年到1620年之间；区间留 C102",
+        "evidence": "v05 1.3；C102"
+      },
+      {
+        "id": "P004",
+        "status": "fixed_pending_review",
+        "fix": "删 1.2这笔皇家账（并入 P025 改写）；删 5.6这条导览采用文物部门现在的定代",
+        "evidence": "v05 1.2/5.6"
+      },
+      {
+        "id": "P005",
+        "status": "fixed_pending_review",
+        "fix": "2.5 删壁画 887.25 ㎡与天花 1001/124/58/566 连报；口播保留上千块、花果最多、另有龙凤和乐舞神鸟；细目留 C91/H11 与 H1 条目",
+        "evidence": "v05 2.5；C91"
+      },
+      {
+        "id": "P012",
+        "status": "fixed_pending_review",
+        "fix": "5.6 改文物部门记为1154年重建；梁思成曾将它归入辽代建筑（S3/S7 归属），删并存几十年，并不稀奇无来源研究史与采用口径解释；S4保留着辽时原迹并列保留",
+        "evidence": "v05 5.6；C104"
+      },
+      {
+        "id": "P015",
+        "status": "fixed_pending_review",
+        "fix": "5.6 编辑腔两句已删（同 P012 处置）",
+        "evidence": "v05 5.6"
+      },
+      {
+        "id": "P025",
+        "status": "fixed_pending_review",
+        "fix": "1.2上一章说过（实指 0.2）改自足句《辽史》还记下了寺院供奉皇帝造像的一年……；全文清理跨章依赖 5 处：3.1刚才的庑殿顶→大雄宝殿那种庑殿顶、4.4刚才在薄伽教藏殿见过的→自足释义、5.2庑殿顶在华严寺讲过→直接给定义、5.5我们前面讲的整部寺史→这座寺的整部寺史、5.7诸天在华严寺讲过→直接给定义",
+        "evidence": "v05 1.2/3.1/4.4/5.2/5.5/5.7；grep 无残留（章内前面说的保留）"
+      },
+      {
+        "id": "P006",
+        "status": "closed_by_parent",
+        "note": "父代理 v09 关闭（限措辞层；事实来源仍按事实验收程序）"
+      },
+      {
+        "id": "P008",
+        "status": "closed_by_parent",
+        "note": "同上"
+      },
+      {
+        "id": "P010",
+        "status": "closed_by_parent",
+        "note": "同上"
+      },
+      {
+        "id": "P011",
+        "status": "closed_by_parent",
+        "note": "同上"
+      },
+      {
+        "id": "P013",
+        "status": "closed_by_parent",
+        "note": "同上"
+      },
+      {
+        "id": "P014",
+        "status": "closed_by_parent",
+        "note": "同上"
+      },
+      {
+        "id": "P021",
+        "status": "partial_per_parent_open",
+        "note": "375 默认视图可识别主要对象；开场/山门引线拥挤、入口对应关系需实地来源。记入 integration-plan §5"
+      },
+      {
+        "id": "P022",
+        "status": "open_page_layer",
+        "note": "缺段用户可见说明属共享页面层，K3 不改页面；已记入 integration-plan §5 待父代理决策；不可虚构连接"
+      },
+      {
+        "id": "P023",
+        "status": "open_page_layer",
+        "note": "图例缺；同 P022 路径"
+      },
+      {
+        "id": "P024",
+        "status": "partial_accepted_browser_layer",
+        "note": "浏览器层证据父代理接受为静态地图证据，非微信运行时；L4 模拟器层外部阻塞未验证；其余视图父代理待看"
+      }
+    ]
+  }
+}

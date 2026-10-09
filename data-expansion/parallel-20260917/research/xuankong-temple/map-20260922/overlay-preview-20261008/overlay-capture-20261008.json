@@ -1,0 +1,214 @@
+{
+ "capturedAt": "2026-10-08T04:12:24.169Z",
+ "renderer": "map canvas: miniprogram/miniprogram/pages/route/index.js injected with TWO documented proposal patches (shared source untouched): P1 gates the world-coordinate compass/100m-scale-bar block to zoom<=1.02 (XK-M001/VE-XK-03 — at zoom only the overlay's screen-fixed pair is drawn); P2 filters layout.pendingStopIndices out of renderGeoLayoutMap's numbered markers (XK-M003 — pending stops get no fixed disc/label). Overlay v02 then annotates pending stops in user wording (以现场为准), merges 终点 into the 寺下 note (XK-M002, v01 red 终 marker + red dashed leader removed), labels the nearest OSM cliff way 崖壁 (no building outline fabricated), and draws the screen-fixed compass/scale at zoom. Layout: route-layout-proposal-xuankong-20261008-v02.json embedded in harness.html (built by build-layout-xuankong-20261008-v02.py; geometry unchanged from v01, same 2026-09-22 OSM snapshots). Route data: INLINE proposal stops, NOT the shared routes.js old 5-stop entry.",
+ "evidenceLevel": "proposal preview: real page render code + two enumerated proposal patches + clearly separated proposal overlay in desktop Chromium; NOT current page behavior, NOT the WeChat IDE simulator (IDE not running; GUI forbidden) — simulator layer remains pending (P024)",
+ "collisionAudit": "window.__qa.overlay.collision per state: all-pairs over RENDERED screen-css-px geometry (page discs/labels transformed via mapView, overlay annotation rects/rings, chrome zones) PLUS leader-segment vs disc/label checks; pair counts reported per state",
+ "states": [
+  {
+   "name": "proposal-v02-390-default",
+   "png": "proposal-v02-390-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 2,
+   "labels": 2,
+   "pendingAnnotations": [
+    {
+     "index": 1,
+     "text": "登临入口（以现场为准）",
+     "x": 240.92480790340286,
+     "y": 64.61416026344676,
+     "displaced": true
+    },
+    {
+     "index": 3,
+     "text": "寺下·终点（以现场为准）",
+     "x": 237.23833854552313,
+     "y": 211.41731483775948,
+     "displaced": true
+    }
+   ],
+   "cliffLabels": [
+    {
+     "text": "崖壁",
+     "x": 199.1790161941516,
+     "y": 229.5444936744624,
+     "nearestSegDistLayout": 14
+    }
+   ],
+   "screenFixed": null,
+   "legendMaxX1": 332.6,
+   "legendRowOverflow": false,
+   "skipped": [],
+   "collision": {
+    "space": "rendered screen css px (post-mapView transform), leaders included",
+    "discs": 3,
+    "labels": 5,
+    "leaders": 2,
+    "pairsChecked": 28,
+    "collisions": []
+   }
+  },
+  {
+   "name": "proposal-v02-375-default",
+   "png": "proposal-v02-375-default.png",
+   "mapView": {
+    "scale": 1,
+    "ox": 0,
+    "oy": 0
+   },
+   "cssW": 375,
+   "cssH": 241.26059322033905,
+   "legendH": 58,
+   "discs": 2,
+   "labels": 2,
+   "pendingAnnotations": [
+    {
+     "index": 1,
+     "text": "登临入口（以现场为准）",
+     "x": 231.81938559322035,
+     "y": 62.9147245762712,
+     "displaced": true
+    },
+    {
+     "index": 3,
+     "text": "寺下·终点（以现场为准）",
+     "x": 230.24665801975826,
+     "y": 204.65623579654738,
+     "displaced": true
+    }
+   ],
+   "cliffLabels": [
+    {
+     "text": "崖壁",
+     "x": 191.53292770431366,
+     "y": 221.52016285745262,
+     "nearestSegDistLayout": 14
+    }
+   ],
+   "screenFixed": null,
+   "legendMaxX1": 332.6,
+   "legendRowOverflow": false,
+   "skipped": [],
+   "collision": {
+    "space": "rendered screen css px (post-mapView transform), leaders included",
+    "discs": 3,
+    "labels": 5,
+    "leaders": 2,
+    "pairsChecked": 28,
+    "collisions": []
+   }
+  },
+  {
+   "name": "proposal-v02-390-zoom2-cluster",
+   "png": "proposal-v02-390-zoom2-cluster.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -116.1672155140871,
+    "oy": -266.83132089279184
+   },
+   "cssW": 390,
+   "cssH": 250,
+   "legendH": 58,
+   "discs": 2,
+   "labels": 2,
+   "pendingAnnotations": [
+    {
+     "index": 3,
+     "text": "寺下·终点（以现场为准）",
+     "x": 201.37065495792172,
+     "y": 161.35119376891973,
+     "displaced": true
+    }
+   ],
+   "cliffLabels": [
+    {
+     "text": "崖壁",
+     "x": 260.3613245517746,
+     "y": 208.88766922795458,
+     "nearestSegDistLayout": 14
+    }
+   ],
+   "screenFixed": {
+    "compass": true,
+    "scaleBarMeters": 50,
+    "scaleBarPx": 85.8
+   },
+   "legendMaxX1": 332.6,
+   "legendRowOverflow": false,
+   "skipped": [
+    {
+     "kind": "pendingAnnotation",
+     "index": 1,
+     "reason": "out of viewport (zoom sub-view)"
+    }
+   ],
+   "collision": {
+    "space": "rendered screen css px (post-mapView transform), leaders included",
+    "discs": 2,
+    "labels": 4,
+    "leaders": 1,
+    "pairsChecked": 15,
+    "collisions": []
+   }
+  },
+  {
+   "name": "proposal-v02-375-zoom2-cluster",
+   "png": "proposal-v02-375-zoom2-cluster.png",
+   "mapView": {
+    "scale": 2,
+    "ox": -111.42302259887009,
+    "oy": -257.50353107344637
+   },
+   "cssW": 375,
+   "cssH": 241.26059322033905,
+   "legendH": 58,
+   "discs": 2,
+   "labels": 2,
+   "pendingAnnotations": [
+    {
+     "index": 3,
+     "text": "寺下·终点（以现场为准）",
+     "x": 194.24223163841805,
+     "y": 156.74006146878392,
+     "displaced": true
+    }
+   ],
+   "cliffLabels": [
+    {
+     "text": "崖壁",
+     "x": 250.576447740113,
+     "y": 201.58545197740114,
+     "nearestSegDistLayout": 14
+    }
+   ],
+   "screenFixed": {
+    "compass": true,
+    "scaleBarMeters": 50,
+    "scaleBarPx": 82.8
+   },
+   "legendMaxX1": 332.6,
+   "legendRowOverflow": false,
+   "skipped": [
+    {
+     "kind": "pendingAnnotation",
+     "index": 1,
+     "reason": "out of viewport (zoom sub-view)"
+    }
+   ],
+   "collision": {
+    "space": "rendered screen css px (post-mapView transform), leaders included",
+    "discs": 2,
+    "labels": 4,
+    "leaders": 1,
+    "pairsChecked": 15,
+    "collisions": []
+   }
+  }
+ ]
+}

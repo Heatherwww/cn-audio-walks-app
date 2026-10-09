@@ -1,0 +1,395 @@
+{
+  "checkVersion": "20260916-v01 (anchorOnly: data-layer model for the 4 anchored markers only)",
+  "pageCanvasRule": "miniprogram/miniprogram/pages/route/index.js: cssH = clamp(cssW * geoFitAspect, 230, 250); fit scale = min(cssW/winW, cssH/winH); markers screen-constant (R_STOP=12, R_INTRO=9, R_SEL=13, R_RING=16.5 css px) with all-pairs spread (outerA+outerB+6px, <=240 iterations)",
+  "evidenceLevel": "L1 data-layer geometric model. NOT page verification: the current shared page cannot render partial anchors (pointAt falls back to old schematic xy), so no geo-mode screenshot exists for datong-wall. Page-layer evidence = current anchorOnly schematic fallback (unchanged production behavior).",
+  "geoFit": {
+    "minX": -39.7,
+    "minY": -192.3,
+    "maxX": 1026.3,
+    "maxY": 906.9
+  },
+  "contentWidthUnits": 1066,
+  "contentHeightUnits": 1099.2,
+  "geoFitExceeds960x680": true,
+  "geoFitDeviationNote": "真实走廊尺度（约1.6km宽×1.7km高）在 0.625u/m 共享比例下超出手绘 960x680 约定空间；geo 渲染路径对 geoFit 纯线性，无 960 上限；保留共享比例使 100m 比例尺真实。",
+  "anchorDistancesMeters": {
+    "intro=stop1 (coincident, 瓮城)": 0,
+    "s1_瓮城→s3_东南角楼": 374.3,
+    "s3_东南角楼→s5_和阳门": 1063.9
+  },
+  "unplacedStations": [
+    {
+      "pageStopIndex": 1,
+      "manuscriptStation": "2",
+      "label": "城墙顶步道南段",
+      "reason": "移动章，无单点对象；墙顶步道在 OSM 无测绘几何，不设点位，避免虚构站位"
+    },
+    {
+      "pageStopIndex": 3,
+      "manuscriptStation": "4",
+      "label": "雁塔",
+      "reason": "雁塔（城墙上新塔）在 OSM 无任何要素（两份快照均无）；位置 position_pending，待可靠来源后补点"
+    }
+  ],
+  "viewports": {
+    "375": {
+      "canvasCssPx": {
+        "width": 375,
+        "height": 250,
+        "heightRule": "clamp(vw*aspect,230,250) per route page"
+      },
+      "scalePxPerUnit": 0.2274,
+      "fittedContentPx": {
+        "width": 242.4,
+        "height": 250
+      },
+      "horizontalPadPx": 66.3,
+      "states": {
+        "default": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 164.3,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 183.2,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s1": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 31.5,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 58.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 162.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52.1,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 184.8,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s3": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 164.3,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 183.2,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 34.5
+            }
+          ]
+        },
+        "selected_s5": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 164.3,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 183.2,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 34.5
+            }
+          ]
+        }
+      }
+    },
+    "390": {
+      "canvasCssPx": {
+        "width": 390,
+        "height": 250,
+        "heightRule": "clamp(vw*aspect,230,250) per route page"
+      },
+      "scalePxPerUnit": 0.2274,
+      "fittedContentPx": {
+        "width": 242.4,
+        "height": 250
+      },
+      "horizontalPadPx": 73.8,
+      "states": {
+        "default": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 164.3,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 183.2,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s1": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 31.5,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 58.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 162.9,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52.1,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 184.8,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 30
+            }
+          ]
+        },
+        "selected_s3": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 164.3,
+              "requiredPx": 27
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 183.2,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 34.5
+            }
+          ]
+        },
+        "selected_s5": {
+          "baseScalePxPerUnit": 0.2274,
+          "iterations": 2,
+          "displaced": [
+            "intro",
+            "s1"
+          ],
+          "minPairMarginPx": 0,
+          "pairs": [
+            {
+              "pair": "intro-s1",
+              "distPx": 27,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s3",
+              "distPx": 57.7,
+              "requiredPx": 27
+            },
+            {
+              "pair": "intro-s5",
+              "distPx": 164.3,
+              "requiredPx": 31.5
+            },
+            {
+              "pair": "s1-s3",
+              "distPx": 52,
+              "requiredPx": 30
+            },
+            {
+              "pair": "s1-s5",
+              "distPx": 183.2,
+              "requiredPx": 34.5
+            },
+            {
+              "pair": "s3-s5",
+              "distPx": 151.2,
+              "requiredPx": 34.5
+            }
+          ]
+        }
+      }
+    }
+  },
+  "worstCaseMinMarginPx": 0
+}

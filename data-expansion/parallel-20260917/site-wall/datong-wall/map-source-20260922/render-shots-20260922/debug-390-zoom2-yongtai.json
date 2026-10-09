@@ -1,0 +1,133 @@
+{
+ "state": {
+  "file": "debug.html",
+  "name": "debug-390-zoom2-yongtai",
+  "query": "w=390&zoom=2",
+  "cssW": 390,
+  "cssH": 250,
+  "note": "L2调试：390放大2倍聚焦永泰门/瓮城群（VE-WA-01 复核态：zoom 下东南角楼标签不再压 3 盘）"
+ },
+ "qa": {
+  "cssW": 390,
+  "cssH": 250,
+  "zoom": 2,
+  "markers": [
+   {
+    "id": "intro",
+    "num": "起",
+    "x": 195,
+    "y": 111.5,
+    "displaced": true
+   },
+   {
+    "id": "s1",
+    "num": "1",
+    "x": 195,
+    "y": 138.5,
+    "displaced": true
+   },
+   {
+    "id": "s3",
+    "num": "3",
+    "x": 298.8,
+    "y": 148.2,
+    "displaced": false
+   },
+   {
+    "id": "s5",
+    "num": "5",
+    "x": 443,
+    "y": -117.7,
+    "displaced": false
+   }
+  ],
+  "labelRects": [
+   {
+    "text": "永泰门",
+    "x": 144.5,
+    "y": 119,
+    "w": 33,
+    "h": 12,
+    "nudge": [
+     -34,
+     0
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "永泰门广场",
+    "x": 171.1,
+    "y": 228.4,
+    "w": 55,
+    "h": 12,
+    "nudge": [
+     0,
+     -11
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "善化寺广场",
+    "x": 126.3,
+    "y": 93.5,
+    "w": 55,
+    "h": 12,
+    "nudge": [
+     0,
+     0
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "云路街",
+    "x": 275.8,
+    "y": 84.7,
+    "w": 33,
+    "h": 12,
+    "nudge": [
+     0,
+     0
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "永泰门内街",
+    "x": 106.7,
+    "y": 74.6,
+    "w": 55,
+    "h": 12,
+    "nudge": [
+     0,
+     -29
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "关城",
+    "x": 182.8,
+    "y": 164.5,
+    "w": 22,
+    "h": 12,
+    "nudge": [
+     0,
+     0
+    ],
+    "unresolvedCollision": false
+   },
+   {
+    "text": "东南角楼(区域)",
+    "x": 262.1,
+    "y": 122.2,
+    "w": 73.4,
+    "h": 12,
+    "nudge": [
+     0,
+     -20
+    ],
+    "unresolvedCollision": false
+   }
+  ],
+  "labelPlateCollisions": [],
+  "labelLabelOverlaps": []
+ }
+}

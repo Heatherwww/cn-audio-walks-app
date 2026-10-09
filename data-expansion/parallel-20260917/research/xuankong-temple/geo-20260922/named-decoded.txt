@@ -1,0 +1,14 @@
+osm_base 2026-09-22T05:44:17Z
+node 1946786157 39.6596954,113.7079908 | name=悬空寺 name:zh=悬空寺 amenity=place_of_worship tourism=attraction historic=heritage
+way 51781666 39.6753941,113.6900629 | name=天神线 highway=trunk ref=G336;G239
+way 51781667 39.6591554,113.712212 | name=天神线 highway=trunk ref=G336;G239
+way 51782264 39.6473599,113.7209951 | name=天神线 highway=trunk ref=G336;G239
+way 85054681 39.6522149,113.711834 | name=恒山水库 name:zh=恒山水库 natural=water
+way 518544844 39.650892,113.71753 | name=三元宫 amenity=place_of_worship
+way 518544854 39.6828483,113.6880838 | name=恒山南路 highway=secondary
+way 825114599 39.6595435,113.7219362 | name=恒山风景名胜区 leisure=nature_reserve
+way 1316287390 39.6591462,113.712213 | name=恒山隧道 man_made=tunnel
+relation 19968919 39.7140713,113.7019232 | name=永安镇 name:zh=永安镇
+relation 19969822 39.5798678,113.7464908 | name=青磁窑镇 name:zh=青磁窑镇
+relation 19969824 39.6313121,113.7161158 | name=大磁窑镇 name:zh=大磁窑镇
+relation 19972168 39.6230898,113.6352225 | name=东坊城乡 name:zh=东坊城乡

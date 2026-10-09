@@ -1,0 +1,1144 @@
+{
+  "lane": "site-pingyao",
+  "route": "pingyao",
+  "updatedAt": "2026-10-09",
+  "status": "working",
+  "latest_complete": "station_s9_manuscript_v03",
+  "in_progress": null,
+  "completed_units": [
+    {
+      "unit": "research_packet_v01",
+      "stage": "research",
+      "inputs": [
+        {
+          "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+          "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260916-v07.md",
+          "sha256": "ad8066b62fac7ba03c91675ae78eb9741a6d38e95ca84784db6b4d7245563946"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260916-v07.md",
+          "sha256": "2e0a5170acfe90b4fc60cd489707fdb246522d84278a4045af77ae7ceb9603d6"
+        },
+        {
+          "path": "web:P1-P20 官方/党媒/转述来源正文",
+          "sha256": null,
+          "note": "详见 sources-20260917-v01.json，访问日期2026-09-17"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260917-v01.md",
+          "sha256": "8033a3df316165d4dc0c287ab732d12ec02e327ba6f33abcdf8ddf096ce256ba"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/sources-20260917-v01.json",
+          "sha256": "ab69c824919ca2f07546ad5e0291c8bf41c8ceb99b1ab52627491805711d8bad",
+          "note": "原 sources.json 的 v01 快照"
+        }
+      ],
+      "summary": "平遥古城票号线官方资料小包v01（首轮，2026-09-17落盘）。"
+    },
+    {
+      "unit": "outline_v01",
+      "stage": "outline",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260917-v01.md",
+          "sha256": "8033a3df316165d4dc0c287ab732d12ec02e327ba6f33abcdf8ddf096ce256ba"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260917-v01.md",
+          "sha256": "ff10a83cb0cb0df3f2850d101facdad76072593c9c71493339f357db71baa43b"
+        }
+      ],
+      "summary": "9站22章初版大纲（上一轮次落盘，本轮补登记）。父代理已审：parent-review-20260917-v01（PY-P001至P005）与 v02（PY-P004撤销、PY-P006至P010）。"
+    },
+    {
+      "unit": "research_packet_v02",
+      "stage": "research",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v01.md",
+          "sha256": "2047c026d758596710ee274a3888d62f52c51d474af568cf49b0d19af0e860d4"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v02.md",
+          "sha256": "30f30ece4c3bd43e372b2b991bc735108496073cc5bc2b1fc5339e0ddce12c2b"
+        },
+        {
+          "path": "web:P4/P6/P17 重开确认（2026-09-22）；P21 山西晚报日昇昌专文经腾讯镜像开全文",
+          "sha256": null,
+          "note": "详见 sources.json 20260922-v02"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/sources.json",
+          "sha256": "52fc7795fcbb2d1ef71dedb20af5d835d0781dc89ad40d9b9b16b953b8cccb7f",
+          "note": "版本20260922-v02"
+        }
+      ],
+      "summary": "落实 PY-P001/P003/P006/P007/P008/P009/P010 资料侧要求：新增 P21（汇票水印防伪、三进院落分区、东掌合伙制三掌柜分工、年汇兑3800万两、西大街38号地址、1932改营银号）；登记冲突 C2–C8；作废 v01 票务推荐写法（PY-P009）。"
+    },
+    {
+      "unit": "outline_v02_revision",
+      "stage": "outline",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v01.md",
+          "sha256": "2047c026d758596710ee274a3888d62f52c51d474af568cf49b0d19af0e860d4"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v02.md",
+          "sha256": "30f30ece4c3bd43e372b2b991bc735108496073cc5bc2b1fc5339e0ddce12c2b"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        }
+      ],
+      "summary": "大纲 v02：落实 PY-P001–P010 全部意见（修订记录逐条映射）；15章修订、7章未变；仍9站22章，全段 route_pending；自评对照 evaluator v11 硬门槛与 v10/v11 回归检查。待父代理复审。"
+    },
+    {
+      "unit": "station_s5_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s5-rishengchang-20260922-v01.md",
+          "sha256": "b5d9655cff0c99730db6bf703bec87a1e38e93a757918ba639a73a166586a385"
+        }
+      ],
+      "summary": "S5日升昌站正文v01：5.1-5.4四章（诞生1823/东掌分工/汇通天下/落幕与博物馆），含发音表、制作备注、20条断言台账（S5-C01至C20）；冲突C3/C4口播化为两说并存归属；密押不写；全站route_pending无方向距离指令；时长为估计（约250字/分钟）。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s1_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s1-citywall-20260922-v01.md",
+          "sha256": "09bceac6c84a488243fd218913c9b5b6433e675c4f1e03cfb525f6c549e50957"
+        }
+      ],
+      "summary": "S1城墙站正文v01：1.1-1.3三章（1370明代定型与规模/垛口敌楼护城河构件观察/2021坍塌与改性夯土修缮），含发音表、制作备注、12条断言台账（S1-C01至C12）；落实PY-P002（总数标资料记载）、PY-P004（8亿/61处带2023时点）；1370明确不等于每块砖年代；无方向距离指令不指定城门站位。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s4_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s4-xietongqing-20260922-v01.md",
+          "sha256": "d002cd5062b5f47f9db125bca68bd6cb875e9f6c8d76e8663af02100ba666999"
+        }
+      ],
+      "summary": "S4协同庆站正文v01：4.1-4.2两章（同院两家票号1853独资/1856合资、P4口径钱庄仅馆名；地下金库规模与开放不预设），含发音表、制作备注、11条断言台账（S4-C01至C11）；写作中删除一处'或许'猜想句；金库与日升昌银窑对比带P4归属与2022时点。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s2_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s2-county-yamen-20260922-v01.md",
+          "sha256": "4085dbacf915bc59083a05e1a0f881bd7f9c08baf7259f2b233065a83db9327f"
+        }
+      ],
+      "summary": "S2县衙站正文v01：2.1-2.3三章（前朝后寝左文右武格局/大堂与六房/重狱女狱轻狱），含发音表、制作备注、13条断言台账（S2-C01至C13）；落实PY-P005（2.66万㎡尺寸与中轴序列入资料卡不口播堆叠）；PY-P010关联：不采用'全国最大''始建北魏'百科口径（PY-OPEN-002）；升堂表演标P3 2020口径以现场为准；六房/督捕厅职能标常识级解释待父代理确认；登记前修正台账S2-C07漏'刑'字；未采用大纲v02 2.1③'两个多足球场'错误换算（应为约3.7个），留待大纲下次修订更正。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s6_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260917-v01.md",
+          "sha256": "8033a3df316165d4dc0c287ab732d12ec02e327ba6f33abcdf8ddf096ce256ba",
+          "note": "清虚观逐字口径在v01集群8（P15/P1/P10），v02记'同v01'"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s6-qingxuguan-20260922-v01.md",
+          "sha256": "30202cf075a2412de367346c36db0a59c6bc55cee7fcff5fd6167a6953a43395"
+        }
+      ],
+      "summary": "S6清虚观站正文v01：6.1-6.2两章（太平观→清虚观改名沿革与三进格局/龙虎殿元代断代与青龙白虎彩塑），含发音表、制作备注、13条断言台账（S6-C01至C13）。本轮续跑：该文件系上轮未登记中断草稿，本轮按v11恢复规则逐条对照大纲v02（6.1-6.2设计与备注）、research v01集群8逐字口径与v02来源状态复核全部断言后收口；仅一处实质修改（6.2'市博物馆'补全称'晋中市博物馆'，单章点播自足）；龙虎殿元代vs全观'元至清'全体/子类分清；'悬梁吊柱'只引不释；东大街109号门牌仅L6摘要未进口播；台账登记'太平兴国'年号与'元初'对应疑点按来源原文归属不评议；常识级解释（观/彩塑/青龙白虎/身高比较）标待父代理确认；全站route_pending无方向距离指令；时长为估计。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s7_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260917-v01.md",
+          "sha256": "8033a3df316165d4dc0c287ab732d12ec02e327ba6f33abcdf8ddf096ce256ba",
+          "note": "城隍庙逐字口径在v01集群8（P17/P1/P8）及v02集群8重开确认"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s7-city-god-temple-20260922-v01.md",
+          "sha256": "8f4efb0817d9496713637420160bcd4a924df6c9fa9901d3e6518740628d9cba"
+        }
+      ],
+      "summary": "S7城隍庙站正文v01：7.1一章（城隍职能/始建北宋据考证vs P1名单断代清/官署建筑意趣与县衙对照/城隍灶王财神同奉），含发音表、制作备注、11条断言台账（S7-C01至C11）；落实PY-P006（删'1100多年'，冲突C5）；始建记载与现存断代分两层（v07）；县衙'阳间/神界衙门'对照仅依P17'官署建筑意趣'+常识解释并标待确认；'极为特殊''为数不多保存完好'带P17归属（PY-P010）；P8旧版页仅取街名与面积（资料卡），开放时刻旧口径不播；全站route_pending无方向距离指令；时长为估计。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s8_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c",
+          "note": "集群7为P6文庙页2026-09-22重开确认的逐字口径"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/sources.json",
+          "sha256": "52fc7795fcbb2d1ef71dedb20af5d835d0781dc89ad40d9b9b16b953b8cccb7f",
+          "note": "P1第六批名单note未含文庙条目，文庙国保批次标待核"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s8-confucian-temple-20260922-v01.md",
+          "sha256": "9fbc79381d33c4db9ae36b20923830c01e282958d66bbac2a7d8d773f5d151ba"
+        }
+      ],
+      "summary": "S8文庙站正文v01：8.1-8.2两章（大成殿金大定三年重建vs唐贞观始建两层时间/县学沿革至2004开放；状元卷观察提示章），含资料卡、发音表、制作备注、16条断言台账（S8-C01至C16）；落实PY-P008（8.2不问'为什么在这里'不展开科举）、PY-P010（仅存/最久/唯一均P6归属引用，C6/C7）；贞观=唐太宗/大定=金世宗年号归属与五百多年间隔标常识级+算术待确认；始建记载与现存断代分层（v07）；全站route_pending无方向距离指令；时长为估计。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s3_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260917-v01.md",
+          "sha256": "8033a3df316165d4dc0c287ab732d12ec02e327ba6f33abcdf8ddf096ce256ba",
+          "note": "P8名单与市楼P5口径在v01集群1/集群8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "web:P2 平遥古城页 2026-09-22 重开确认",
+          "sha256": null,
+          "note": "确认'龟城/土字形/街道商铺体现历史原貌/清代晚期票号多达22家金融中心'逐字口径；P2未点名南大街"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s3-nandajie-market-tower-20260922-v01.md",
+          "sha256": "54d56bef1eab22966c54ad8ef1726ed75b7ae73e161b18e1345472cbe1adc96f"
+        }
+      ],
+      "summary": "S3南大街·市楼站正文v01：3.1-3.2两章（明清一条街的生意凭据：商铺历史原貌+清代晚期22家票号金融中心，均P2归属；市楼方向锚点章），含资料卡（P8旧名单全录）、发音表、制作备注、11条断言台账（S3-C01至C11）；落实PY-P001（不用全城统计）、PY-P008（市楼年代高度如实不讲）；'明清古街=南大街''南大街南北向主街''市楼在南大街街面'按通行口径入正文并标待父代理确认（两次检索未见官方映射页，记'本次查阅未见'）；无方向距离指令与导航承诺；时长为估计。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s0_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260917-v01.md",
+          "sha256": "8033a3df316165d4dc0c287ab732d12ec02e327ba6f33abcdf8ddf096ce256ba",
+          "note": "一城二寺P7与评价原文在v01集群11"
+        },
+        {
+          "path": "web:P2 平遥古城页 2026-09-22 重开确认",
+          "sha256": null,
+          "note": "龟城/土字形/八卦方位/300多处/近4000座/评价原文逐字确认"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s0-opening-20260922-v01.md",
+          "sha256": "d36e84193f5a8bd46c8ee128f3acd9d1e1464846554d374ceab8a52186bb2b59"
+        }
+      ],
+      "summary": "S0开场正文v01：0.1-0.2两章（线路八站与听法/一城二寺范围P7/通票动态信息一句PY-P009；龟城土字街格局P2归属+300多处近4000座按PY-P001只带P2归属、P13差异入资料卡C8），含资料卡、发音表、制作备注、10条断言台账（S0-C01至C10）；不预设城门与入场（v06/v09）；'不容易迷路'引申标常识级待确认；自查删去口播括号内的元注；时长为估计。待父代理阶段审核。"
+    },
+    {
+      "unit": "station_s9_manuscript_v01",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "S0-S8各站正文v01（回收对象）",
+          "sha256": null,
+          "note": "回收内容逐条对应各站台账，见S9稿S9-C01至C06"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s9-ending-20260922-v01.md",
+          "sha256": "326835195c3eaee622f3dd1385235daf9d42d2c53ce914912b858c9f427fc3dd"
+        }
+      ],
+      "summary": "S9结尾正文v01：9.1一章（汇通天下之后），全线回收无新增事实，10条断言台账（S9-C01至C10）逐条映射S1-S8台账；不做升华段、不重复各站总结；保护提示全线一次；动态信息与两寺专线沿用0.1口径；不绑定出口（v09）；结束语不追加转场next。至此22章正文v01全部齐稿（S0-S9共10个站稿文件）。待父代理阶段审核。"
+    },
+    {
+      "unit": "research_packet_v03",
+      "stage": "research",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v02.md",
+          "sha256": "71f88aab6eee2a649d282f9f9aa1ab0b43323a2de41eae40e33227c6c18ed84c"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s3-nandajie-market-tower-20260922-v01.md",
+          "sha256": "54d56bef1eab22966c54ad8ef1726ed75b7ae73e161b18e1345472cbe1adc96f",
+          "note": "回填来源：S3写作轮次重开P2确认的逐字口径（S3-C04/S3-C05）"
+        },
+        {
+          "path": "web:P2 平遥古城页 2026-09-22 重开确认",
+          "sha256": null,
+          "note": "确认'街道商铺都体现历史原貌'与'票号多达22家，成为当时的金融中心'（清代晚期）逐字口径"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v03.md",
+          "sha256": "96e289a1f1723c1ab2dad3a531ce2e65e2b314a330c0b2d54f5af4a1ab74e4a8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/sources.json",
+          "sha256": "07ffb956961361d34661e149fe0a3bb5c37cd6bcf4cc6708decb222f62b859e9",
+          "note": "版本20260922-v03；v01快照sources-20260917-v01.json不动"
+        }
+      ],
+      "summary": "research v03：回填P2重开确认的两条逐字口径入集群8增补（'街道商铺都体现历史原貌'；'票号多达22家，成为当时的金融中心'，清代晚期，S3 3.1已用）；精度说明齐全（全城尺度未点名南大街、与P21'平祁太总号40余家'不横向比较、'金融中心'归属引用不升级）；sources.json升20260922-v03同步P2 note/accessDate与changelog；未核实清单同v02无变化。待父代理复审。"
+    },
+    {
+      "unit": "research_packet_v04",
+      "stage": "research",
+      "inputs": [
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v03.md",
+          "sha256": "96e289a1f1723c1ab2dad3a531ce2e65e2b314a330c0b2d54f5af4a1ab74e4a8"
+        },
+        {
+          "path": "web:P15 清虚观页/P21 山西晚报日昇昌专文 2026-10-06 重开确认；P22 晋中市博物馆平遥文庙条目 2026-10-06 新开",
+          "sha256": null,
+          "note": "河南政报PDF文字层不可用、gov.cn第五批原文页本次查阅未见，如实登记为L8"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/sources.json",
+          "sha256": "7483a50dfcf6b6ce5e7216b9c7aef676896750b4ad84092035f00060ac25c335",
+          "note": "版本20261006-v04；2026-10-09补登（text-eval F005：v04单元当时未登记该文件）。磁盘文件2026-10-09已升20261009-v05"
+        }
+      ],
+      "summary": "research v04（上轮中断草稿，本轮核验收口）：落实 PY-P013（P22核得文庙国保2001-06-25公布，登记冲突C9，1997仅用于古城世界遗产）、PY-P016（P15全文确认'悬梁吊柱'主语为龙虎殿梁架非彩塑）、PY-P017（P21汇兑过程细节：柜房两区/换票提银/起镖运银对照）、PY-P014（状元卷原件身份无馆方证据，只称展品）；龙虎殿建筑细部入库；未核实清单更新第6/7条、新增第13条。待父代理复审。"
+    },
+    {
+      "unit": "station_s8_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s8-confucian-temple-20260922-v01.md",
+          "sha256": "9fbc79381d33c4db9ae36b20923830c01e282958d66bbac2a7d8d773f5d151ba"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s8-confucian-temple-20261006-v02.md",
+          "sha256": "69492f2e45e358428a7013bc6c74fada470cecaae4d0b87554d9619bc2e06f3c"
+        }
+      ],
+      "summary": "S8文庙站v02（上轮中断草稿，本轮核验并补齐估时后收口）：落实PY-P013（国保更正为2001年P22口径，与1997古城世界遗产分开；1163重建补'据庙碑与梁架题记载'；庙内断代改用P22'唯有大成殿为金代遗构'，P6全国表述移资料卡C7）、PY-P014（状元卷只称展品，'唯一/仅存'不口播C6）、PY-P018（编辑话术清理；count-spoken.py实测8.1约641字≈2.6分、8.2约163字≈0.7分）；v01保留不覆盖；台账S8-C01至C17。待父代理复审。"
+    },
+    {
+      "unit": "outline_v03",
+      "stage": "outline",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v02.md",
+          "sha256": "b477e19138396fd747ada90578a9a785d26c15681f9ef8356a822ef86967ef7a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20260922-v03.md",
+          "sha256": "96e289a1f1723c1ab2dad3a531ce2e65e2b314a330c0b2d54f5af4a1ab74e4a8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s3-nandajie-market-tower-20260922-v01.md",
+          "sha256": "54d56bef1eab22966c54ad8ef1726ed75b7ae73e161b18e1345472cbe1adc96f",
+          "note": "3.1对齐对象：S3-C04/S3-C05为P2两条逐字口径的实际使用处"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v01.md",
+          "sha256": "2047c026d758596710ee274a3888d62f52c51d474af568cf49b0d19af0e860d4"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v02.md",
+          "sha256": "30f30ece4c3bd43e372b2b991bc735108496073cc5bc2b1fc5339e0ddce12c2b"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260917-v11.md",
+          "sha256": "1fd4560b766df6490dd8897a623c7fdb4b4ec21453c9777ca19ba2041015fbb3"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260917-v11.md",
+          "sha256": "39dba551aaedb85f9cdee7d02220b882939e495d8da6625fe3fd418afbb238ce"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        }
+      ],
+      "summary": "大纲v03：① 更正2.1③'约两个多标准足球场'换算错误为'约3.7个'（标准足球场按105×68米约7140㎡计，26600÷7140≈3.7；S2正文v01未采用该错误换算，无需联动回改）；② 3.1补登P2两条逐字口径（'街道商铺都体现历史原貌'；'票号多达22家，成为当时的金融中心'清代晚期），全城尺度与归属限定照录research v03集群8增补，与已交付S3正文v01（S3-C04/S3-C05）对齐；③ 新增v02→v03修订记录表；其余20章与路线前提未变，v01/v02保留不覆盖。本轮复核：平遥主审仅v01/v02（哈希不变，无v03+新意见）；text-eval无平遥输出；规则仍为v11（哈希不变）。待父代理复审。"
+    },
+    {
+      "unit": "station_s0_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s0-opening-20261008-v02.md",
+          "sha256": "dfb75e41700f7346dee9077c511c7b8f379889bf148f5fa0c299712df717295a"
+        }
+      ],
+      "summary": "S0开场v02：PY-P011（0.2删方正网格解释与'分清横竖街就不易迷路'定位保证，土字形只留P2归属+字形解释，几何对应入资料卡待核）；PY-P018（删'放在资料卡里对照'话术；估时实测0.1约281字1.1分、0.2约246字1.0分）。待父代理复审。"
+    },
+    {
+      "unit": "station_s1_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s1-citywall-20261008-v02.md",
+          "sha256": "76b8dee7fbb63e9d177dce69709f24a6f37bdb72e8b00f43d4078c78e652da11"
+        }
+      ],
+      "summary": "S1城墙站v02：PY-P018（删'四座名单口径报道没有展开'话术；估时更正：v01标约8–10分钟量级与字数不符，实测1.1约371字1.5分、1.2约286字1.1分、1.3约296字1.2分，合计约3.8分）。事实断言无变动。待父代理复审。"
+    },
+    {
+      "unit": "station_s2_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s2-county-yamen-20261008-v02.md",
+          "sha256": "59706c18f6e1a24fd2ab3d7f1270fa0dd5d03e6bd24bb85343dc9b3f2b8378b4"
+        }
+      ],
+      "summary": "S2县衙站v02：PY-P015（删'工作日安静'体验保证、'先到六房变文书再送大堂'自造流程；二堂区分历史功能与今日开放）；PY-P018（删'本次查阅没有找到…这里不采用''收在资料卡里'话术；S2-C05中轴序列更正为2.1口播一次；估时实测2.1约294字1.2分、2.2约287字1.1分、2.3约230字0.9分）。待父代理复审。"
+    },
+    {
+      "unit": "station_s3_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s3-nandajie-market-tower-20261008-v02.md",
+          "sha256": "964d412b9b97dede103c5c7abab1fea4b61bd6bd7481ec8ff10f5e429f3ba4e3"
+        }
+      ],
+      "summary": "S3南大街·市楼站v02：PY-P011（3.2删'看见市楼就知道还在南大街'定位保证，章题改'街面上的记号'；3.1删'土字中间那条街/位置是正的'几何定位，章题改'街面与院子里的生意'）；0923末段意见（3.1不以全城22票号口径回答南大街为何成商业中心，22家标明全城尺度）；PY-P018（删'官方介绍里没有细说'话术；估时实测3.1约292字1.2分、3.2约99字0.4分）。待父代理复审。"
+    },
+    {
+      "unit": "station_s4_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s4-xietongqing-20261008-v02.md",
+          "sha256": "6ea76ed3ff184dd95016c46a82b8b62ca4017c120677d025bfaf12e7f3d366b9"
+        }
+      ],
+      "summary": "S4协同庆站v02：PY-P017（4.2删'票号卖一张纸/总号存着纸背后银子'误导概括，S4-C11撤销，金库只按P4描述）；PY-P018（删'我们也按这个口径讲'；估时实测4.1约479字1.9分、4.2约289字1.2分）；4.1维持'与P4转述一致'，PY-P003维持不全项关闭。待父代理复审。"
+    },
+    {
+      "unit": "station_s5_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s5-rishengchang-20261008-v02.md",
+          "sha256": "8f3f168eb924c7a7727880cdcc673e497bb146e81ada0517ac3f41e494e65840"
+        }
+      ],
+      "summary": "S5日升昌站v02：PY-P012（5.4改营银号1932/P21与歇业1948/P16分两类事件各自归属，不宣称互斥不合成连续史；5.3海外列举按不同范围归属）；PY-P017（5.3补汇兑过程：P21讲解员口径柜房两区/换票异地提银/起镖运银对照/信房账房对账，新增S5-C21/C22）；PY-P018（删'本次查阅没有找到…这里不讲'密押句、'两组数字年头不清楚'等话术；继任掌柜姓名移出台词入台账；估时实测5.1约375字1.5分、5.2约393字1.6分、5.3约446字1.8分、5.4约300字1.2分）。待父代理复审。"
+    },
+    {
+      "unit": "station_s6_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s6-qingxuguan-20261008-v02.md",
+          "sha256": "eed470e7ddf08d5b71e01527eb66edd1aca5c796e20fe11d2a67451271af073c"
+        }
+      ],
+      "summary": "S6清虚观站v02：PY-P016（'悬梁吊柱'主语更正为龙虎殿梁架，S6-C10更正；补大殿台基/面宽五间/歇山顶与彩塑'面南而坐'，均P15重开全文；6.1补1979接管维修，新增S6-C15）；PY-P018（删'精确面积收在资料卡里'；估时实测6.1约335字1.3分、6.2约424字1.7分）。待父代理复审。"
+    },
+    {
+      "unit": "station_s7_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s7-city-god-temple-20261008-v02.md",
+          "sha256": "ddd05dec5258902a45d93078ac273fd264c52d6c8b8b7f0369460239faa52a85"
+        }
+      ],
+      "summary": "S7城隍庙站v02：PY-P018（删'介绍说得很谨慎'编辑性评论；估时实测7.1约487字1.9分）。事实断言无变动。待父代理复审。"
+    },
+    {
+      "unit": "station_s9_manuscript_v02",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "S0–S8各站正文v02（回收对象）",
+          "sha256": null,
+          "note": "回收内容逐条对应各站v02台账，见S9稿S9-C01至C10"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s9-ending-20261008-v02.md",
+          "sha256": "d991b5023149fe1f187e65c9e8104e4451a6005ef0c78741069140245dd5854a"
+        }
+      ],
+      "summary": "S9结尾v02：跨章一致性（S3 v02删'土字格局中间'几何定位，回收句同步删除，S9-C03更新映射）；PY-P018（估时实测9.1约377字1.5分）。无新增事实。待父代理复审。"
+    },
+    {
+      "unit": "outline_v04",
+      "stage": "outline",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20260922-v03.md",
+          "sha256": "15b989d664a523465fca50d0082d74dfdc789dea60d759def559fd4842f248d8"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+          "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a"
+        },
+        {
+          "path": "S0–S9各站正文v02",
+          "sha256": null,
+          "note": "同步章题/问题/估时口径"
+        },
+        {
+          "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+          "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023"
+        },
+        {
+          "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+          "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-outline-20261008-v04.md",
+          "sha256": "078e455ea143e8eda7e17f18ba49e6ed2c6789b62409096a6604fe209710ba61"
+        }
+      ],
+      "summary": "大纲v04：落实PY-P011–P018及0923末段两条意见（v03→v04修订记录逐条映射）；同步全部站稿v02章题与口径；章表估时改count-spoken.py实测字数口径（全线7391字≈29.6分钟，估计，250字/分），作废v03'45–58分钟'粗估；待补证清单第9/10条改写、新增第11条（南大街几何位置地图阶段核验）。待父代理复审。"
+    },
+    {
+      "unit": "research_packet_v05",
+      "stage": "research",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/pingyao/pingyao-evaluation-20261008-v01.md",
+          "sha256": "8c49362c35287ff4072bc62ed57b5006b8097eb256873803f3e853fca8b85bc2"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261006-v04.md",
+          "sha256": "2f4e2e97c9bc906db9d43e3bbff69e11b6ce9e488a7f9b43e76e31e20e94da59"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/sources.json",
+          "sha256": "7483a50dfcf6b6ce5e7216b9c7aef676896750b4ad84092035f00060ac25c335",
+          "note": "版本20261006-v04（本轮输入时点）"
+        },
+        {
+          "path": "web:P16 日昇昌旧址条目 2026-10-09 重开确认",
+          "sha256": null,
+          "note": "逐字确认源内'1923年改营钱庄为股份制，总号设在日昇昌票号后院，有北平、天津、太古3处分号，总经理有白培兰、霍天一等，1948年歇业'句存在（text-eval F003）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/research-pingyao-20261009-v05.md",
+          "sha256": "cc714660050c882fd415d88dbbd04c760675ab184773d06372dbb04ac241de8f"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/sources.json",
+          "sha256": "ff8eb9b47c72e9e5af2080c8088c1821a9b89894855f2fa7a3b2fd4024d3fbac",
+          "note": "版本20261009-v05；v01快照sources-20260917-v01.json不动"
+        }
+      ],
+      "summary": "research v05：处置text-eval平遥首轮评估F003——重开P16确认源内1923改营钱庄股份制句逐字存在，补记入冲突登记C3并登记主语范围疑点（总经理白培兰/霍天一不在日昇昌历任大掌柜名单，不自行断定主语、不与P21 1932句拼接、不合成连续史）；改营/歇业时间节点三笔并登（1923 P16源内/1932 P21/1948 P16），S5 v02正文5.4两类事件分述维持有效，后续稿不得把1932当唯一改营节点；未核实清单第8条更新；sources.json升20261009-v05（P16 note/accessDate同步）。F001/F002处置权留父代理，正文未动。待父代理复审。"
+    },
+    {
+      "unit": "station_s1_manuscript_v03",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s1-citywall-20261008-v02.md",
+          "sha256": "76b8dee7fbb63e9d177dce69709f24a6f37bdb72e8b00f43d4078c78e652da11"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/pingyao/pingyao-evaluation-20261008-v01.md",
+          "sha256": "8c49362c35287ff4072bc62ed57b5006b8097eb256873803f3e853fca8b85bc2"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s1-citywall-20261009-v03.md",
+          "sha256": "19c2622f38f9de287f70117b2595f998652252d48e1dfa8e806fb33beae6d1a0"
+        }
+      ],
+      "summary": "S1城墙站v03：F004 H1版本号补正（H1停留v01→v03，与版本行/文件名一致）；diff仅H1、版本行、更新记录三处，播读内容与事实断言零改动，估时沿用v02实测口径；v01/v02保留不覆盖。待父代理复审。"
+    },
+    {
+      "unit": "station_s7_manuscript_v03",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s7-city-god-temple-20261008-v02.md",
+          "sha256": "ddd05dec5258902a45d93078ac273fd264c52d6c8b8b7f0369460239faa52a85"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/pingyao/pingyao-evaluation-20261008-v01.md",
+          "sha256": "8c49362c35287ff4072bc62ed57b5006b8097eb256873803f3e853fca8b85bc2"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s7-city-god-temple-20261009-v03.md",
+          "sha256": "fc42f80ee2260de73ffa703fe30eb0b117c5b4855e33665e76fe8a8edbf04c8a"
+        }
+      ],
+      "summary": "S7城隍庙站v03：F004 H1版本号补正（H1停留v01→v03，与版本行/文件名一致）；diff仅H1、版本行、更新记录三处，播读内容与事实断言零改动，估时沿用v02实测口径；v01/v02保留不覆盖。待父代理复审。"
+    },
+    {
+      "unit": "station_s9_manuscript_v03",
+      "stage": "manuscript",
+      "inputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s9-ending-20261008-v02.md",
+          "sha256": "d991b5023149fe1f187e65c9e8104e4451a6005ef0c78741069140245dd5854a"
+        },
+        {
+          "path": "data-expansion/parallel-20260917/text-eval/pingyao/pingyao-evaluation-20261008-v01.md",
+          "sha256": "8c49362c35287ff4072bc62ed57b5006b8097eb256873803f3e853fca8b85bc2"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data-expansion/parallel-20260917/site-pingyao/pingyao/pingyao-station-s9-ending-20261009-v03.md",
+          "sha256": "af0b83d1209f018c0f974d44a5da95352aba3e1b51dfb74c9a17a184cfdf5a80"
+        }
+      ],
+      "summary": "S9结尾v03：F004 H1版本号补正（H1停留v01→v03，与版本行/文件名一致）；diff仅H1、版本行、更新记录三处，播读内容与事实断言零改动，估时沿用v02实测口径；v01/v02保留不覆盖。待父代理复审。"
+    }
+  ],
+  "next_action": "text-eval平遥首轮评估（pingyao-evaluation-20261008-v01，pass指示性95.0、硬门槛G1/G2/G3/G5/G6 pass、G4 audio_pending、无未决major、route_unverified外部阻断维持）5条minor findings已处置：F003→research v05+sources v05（C3补记P16源内1923句，登记主语疑点）；F004→S1/S7/S9 v03（H1补正，播读零改动）；F005→checkpoint research_packet_v04补登sources.json v04；F001/F002处置权经评估方明示留父代理，正文未动、登记open_findings。下一步均为外部依赖：一、父代理复审（大纲v04、S0–S9站稿v02组、S1/S7/S9 v03、research v04/v05，含F001/F002裁定与全部fixed_pending_review关闭）；二、text-eval对本轮新增hash（research v05/sources v05/S1/S7/S9 v03）的差异复审；三、地图阶段前提（PY-OPEN-005步行衔接与出入口核验+P021–P024真实容器截图验证能力）。无新反馈时不重写已有稿、不重复评估、不编造研究；若父代理或text-eval出现平遥新反馈，优先处置对应finding。",
+  "waiting_inputs": [
+    {
+      "item": "父代理复审：大纲v04、S0–S9站稿v02组（S8为20261006-v02）、S1/S7/S9 v03、research v04/v05、sources v05，以及text-eval首轮评估结论与F001–F005处置（F001/F002需父代理裁定是否修订正文）",
+      "blocking": "正文冻结、音频制作、finding关闭",
+      "note": "PY-P001–P018与EVAL-F003–F005均为fixed_pending_review，仅父代理复核后可标closed；EVAL-F001/F002处置权留父代理，正文未动"
+    },
+    {
+      "item": "text-eval通道对本轮新增hash（research v05、sources v05、S1/S7/S9 v03）的差异复审",
+      "blocking": "新增版本的独立评估确认",
+      "note": "text-eval首轮已完成22章v02组全量评估；本通道不自评打分，新增hash是否复审由text-eval与父代理安排"
+    },
+    {
+      "item": "地图阶段前提：各站间步行衔接与当前可用入口/出口的官方或现场证据（PY-OPEN-005）+ P021–P024要求的真实容器截图验证能力",
+      "blocking": "地图资料制作与验收",
+      "note": "本通道后台静音、不开可见GUI；核验前正文与地图均无方向距离指令；route_unverified外部阻断维持，解除前不制作正式音频、不接入"
+    }
+  ],
+  "rules_read": [
+    {
+      "path": "codex-k3-runner/parallel-dispatch-policy-20260917.md",
+      "sha256": "f77b3f78682f0005e0aa2b2df342289a83a355688dde62b06cbd79db6970adc0"
+    },
+    {
+      "path": "data-expansion/editorial/narration-guidance-20260924-v15.md",
+      "sha256": "2d4b8ec70b3d8f3b2e9f86e7ea5968d4a9b42277ab920a1c1c165f3f9751d023",
+      "note": "2026-10-06读：任务书内嵌全文+磁盘hash核对一致，v11升v15"
+    },
+    {
+      "path": "data-expansion/editorial/narration-evaluator-20260924-v15.md",
+      "sha256": "ba0aac90e063472d80cccc0b0ec4d7987db2a7716a7556c1f180332217fc1746",
+      "note": "2026-10-06读：同上"
+    }
+  ],
+  "parent_review_read": {
+    "files": [
+      {
+        "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v01.md",
+        "sha256": "2047c026d758596710ee274a3888d62f52c51d474af568cf49b0d19af0e860d4"
+      },
+      {
+        "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260917-v02.md",
+        "sha256": "30f30ece4c3bd43e372b2b991bc735108496073cc5bc2b1fc5339e0ddce12c2b"
+      },
+      {
+        "path": "data-expansion/longrun-20260915/pingyao/parent-review-20260923-v01.md",
+        "sha256": "740d3ab7b3eb0dbc55b4fc13805f61c2f1b454ae3ec63ee8e94e08bda3e5573a",
+        "note": "2026-10-06读：PY-P011至P018，needs_revision；4.1（PY-P003）与3.1两条保留意见"
+      }
+    ],
+    "note": "其他地点 parent-review 按'每轮只读本地点适用反馈'规则未重读；通用规则经 guidance/evaluator v15 正文吸收。text-eval checkpoint（2026-10-06）确认平遥全稿首轮评估在其队列中、尚无平遥输出。"
+  },
+  "open_findings": [
+    {
+      "id": "PY-P001",
+      "status": "fixed_pending_review",
+      "detail": "0.2两条近4000数字分别归属；3.1删全城统计转移；台账C8"
+    },
+    {
+      "id": "PY-P002",
+      "status": "fixed_pending_review",
+      "detail": "1.2删'局部验证'暗示；总数标资料记载"
+    },
+    {
+      "id": "PY-P003",
+      "status": "fixed_pending_review",
+      "detail": "P4重开落实：两家机构均称票号，钱庄仅馆名；4.1改准确名称"
+    },
+    {
+      "id": "PY-P004",
+      "status": "closed_by_parent_v02",
+      "detail": "父代理v02核P13原文撤销疑点"
+    },
+    {
+      "id": "PY-P005",
+      "status": "fixed_pending_review",
+      "detail": "2.1数字移资料卡；2.2不重述序列"
+    },
+    {
+      "id": "PY-P006",
+      "status": "fixed_pending_review",
+      "detail": "7.1删'1100多年'；台账C5"
+    },
+    {
+      "id": "PY-P007",
+      "status": "fixed_pending_review",
+      "detail": "5.3取消跨时点比较；海外业务补P21；台账C2/C4"
+    },
+    {
+      "id": "PY-P008",
+      "status": "fixed_pending_review",
+      "detail": "5.2补P21分工机制；8.2缩观察提示章；3.2改方向锚点"
+    },
+    {
+      "id": "PY-P009",
+      "status": "fixed_pending_review",
+      "detail": "台账推荐写法改为保守口径，与大纲一致"
+    },
+    {
+      "id": "PY-P010",
+      "status": "fixed_pending_review",
+      "detail": "8.1/8.2宣传性表述改归属引用；台账C6/C7；0923主审确认继续未关闭（唯一/最久/仅存v02起不口播）"
+    },
+    {
+      "id": "PY-P011",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：0.2删方正网格解释与'分清横竖街就不易迷路'（S0 v02 dfb75e41）；3.2删'看见市楼就知道还在南大街'、3.1删'土字中间那条街'几何定位并改章题（S3 v02 964d412b）；南大街几何位置入待补证11地图阶段核验"
+    },
+    {
+      "id": "PY-P012",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：S5 v02（8f3f168e）5.4改营银号1932（P21）与歇业1948（P16）分两类事件各自归属，不宣称互斥不合成连续史；5.3海外列举按不同范围归属（C4）"
+    },
+    {
+      "id": "PY-P013",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：research v04新开P22核得2001-06-25公布国保；S8 v02更正1997→2001、世界遗产与国保分开；批次序号摘要级不口播"
+    },
+    {
+      "id": "PY-P014",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：S8 v02状元卷只称展品，原件/复制/借展以展签为准，'唯一/仅存'不口播（C6）"
+    },
+    {
+      "id": "PY-P015",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：S2 v02（59706c18）删'工作日安静'体验保证与'先到六房变文书再送大堂'自造流程；二堂区分历史功能与今日开放"
+    },
+    {
+      "id": "PY-P016",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：research v04经P15全文确认'悬梁吊柱'主语为龙虎殿梁架；S6 v02（eed470e7）更正并补大殿建筑细部与彩塑'面南而坐'"
+    },
+    {
+      "id": "PY-P017",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：S5 v02 5.3补汇兑过程（P21讲解员口径，S5-C21/C22）；S4 v02（6ea76ed3）删'卖一张纸/纸背后银子'误导概括（S4-C11撤销）"
+    },
+    {
+      "id": "PY-P018",
+      "status": "fixed_pending_review",
+      "detail": "0923主审：全线清理'本次没找到/这里不采用/按原话转述/两组数字年头不清/收在资料卡里'等编辑话术；名单口播与备注口径一致（S5继任掌柜姓名移出台词）；估时全部改count-spoken.py实测（250字/分估计），全线7391字≈29.6分钟，更正S1/S2约8–10分钟量级标称"
+    },
+    {
+      "id": "PY-OPEN-001",
+      "type": "source_gap",
+      "detail": "现行通票价格、景点名单、入城预约均无官方原文；正文统一'以景区官方平台当日公告为准'，不播数字",
+      "status": "open"
+    },
+    {
+      "id": "PY-OPEN-002",
+      "type": "source_gap",
+      "detail": "县衙始建北魏/元至正大仙楼/全国最大说法仅百科口径",
+      "status": "open"
+    },
+    {
+      "id": "PY-OPEN-003",
+      "type": "source_gap",
+      "detail": "汇票'密押'密码制度、镖局细节、市楼年代、蔚泰厚/蔚盛长/百川通/雷履泰故居细节未核实；水印防伪已补P21",
+      "status": "open"
+    },
+    {
+      "id": "PY-OPEN-004",
+      "type": "source_gap",
+      "detail": "UNESCO列入精确月份未核原文（403）；正文写1997年",
+      "status": "open"
+    },
+    {
+      "id": "PY-OPEN-005",
+      "type": "route_pending",
+      "detail": "入城通道与步行衔接未核实；全段route_pending，地图阶段核验",
+      "status": "open"
+    },
+    {
+      "id": "PY-OPEN-006",
+      "type": "source_conflict",
+      "detail": "日升昌歇业时间两说（P16:1948 vs P21:1932改营银号）无第三源裁决；状元卷'全国唯一'与年代作者未外部核实；大成殿'仅存金代建筑'未外部核实",
+      "status": "open"
+    },
+    {
+      "id": "EVAL-F001",
+      "status": "open_pending_parent_decision",
+      "detail": "text-eval 20261008-v01（minor）：6.2播读区两句更正/边界句式（'注意，悬梁吊柱说的是大殿梁架的做法，不是殿里彩塑的做法'、'这种手法具体怎么处理，介绍没有展开，这里也不替它补解释'）；评估方按xuankong F010先例明示处置权留父代理，父代理裁定前正文不动"
+    },
+    {
+      "id": "EVAL-F002",
+      "status": "open_pending_parent_decision",
+      "detail": "text-eval 20261008-v01（minor）：1.3播读区'这个名称报道里没有展开配方，可以确定的是：2007年以后的修复段，用的已不是传统夯土'来源边界说明句式；处置权留父代理，正文未动"
+    },
+    {
+      "id": "EVAL-F003",
+      "status": "fixed_pending_review",
+      "detail": "text-eval 20261008-v01（minor）：C3未覆盖P16源内1923改营钱庄股份制句——research v05补记并登记主语范围疑点，sources.json升v05同步，未核实清单第8条更新；S5 v02正文5.4维持有效（评估确认播读无错误）"
+    },
+    {
+      "id": "EVAL-F004",
+      "status": "fixed_pending_review",
+      "detail": "text-eval 20261008-v01（minor）：S1/S7/S9 H1停留v01与版本行/文件名不一致——三站20261009-v03补正，播读零改动"
+    },
+    {
+      "id": "EVAL-F005",
+      "status": "fixed_pending_review",
+      "detail": "text-eval 20261008-v01（minor）：sources.json v04未登记checkpoint——research_packet_v04单元outputs补登7483a50d（2026-10-09复算一致）"
+    }
+  ],
+  "notes": "本轮（2026-09-22）续跑：重读任务prompt与调度策略全文；核查无v03+新主审、text-eval无平遥反馈、规则仍v11；完成research v03——把S3写作轮次重开P2确认的两条逐字口径（'街道商铺都体现历史原貌'、'票号多达22家，成为当时的金融中心'清代晚期）回填集群8增补，sources.json同步升20260922-v03（P2 note/accessDate/changelog），v01/v02快照均不动；登记入completed_units。成果为阶段审核前草稿，K3自评不代表父代理验收；未触碰其他通道目录、调度器、凭证与控制文件。此前轮次（2026-09-22）：S9结尾v01（22章齐稿）；S0开场v01；S3南大街·市楼站v01（重开P2确认口径；两次检索未见南大街官方映射页，标待确认）；S8文庙站v01（含P1名单不含文庙条目的发现）；收口S6中断草稿；S7城隍庙站v01；读平遥主审v01/v02逐条处置；新增P21来源；台账与大纲各升一版，v01全部保留。本轮（2026-09-22，续）：重读任务prompt与调度策略全文；重读平遥主审v01/v02（哈希不变，无v03+新意见）；核查text-eval目录无平遥输出、规则仍为v11（guidance/evaluator哈希均不变）、dispatch policy哈希不变；完成大纲v03——更正2.1③'约两个多标准足球场'换算错误为约3.7个（26600÷7140≈3.7，S2正文v01未采用该错误无需回改），3.1补登P2两条逐字口径与已交付S3正文v01（S3-C04/S3-C05）对齐，新增v02→v03修订记录表，其余20章未变；v01/v02保留不覆盖；登记completed_units，waiting_inputs改写为三条具体外部依赖（父代理复审、text-eval评估、地图阶段前提）。本地点制作侧有边界单元至此全部完成，剩余工作均为外部依赖，不编造研究、不重复评估。未触碰其他通道目录、调度器、凭证与控制文件。本轮（2026-09-22，续3）：重读任务prompt全文与dispatch policy（内容不变）；复核平遥主审仍仅v01/v02（哈希不变）、text-eval无平遥输出（现有datong-city/datong-wall/xuankong-temple评估不涉及本地点）、规则无v12+新版（v11两文件哈希不变）；checkpoint完整（16单元、latest=outline_v03、3条waiting_inputs）。无新反馈、无新输入，维持等待状态：不重写已有大纲/站稿、不重复评估、不编造研究。本轮（2026-09-22，续4）：重读任务prompt全文与dispatch policy（内容不变）；复核平遥主审仍仅v01/v02（哈希不变）、text-eval新增jinci评估一份但无平遥输出（其他地点反馈不抢占本通道）、规则仍v11（哈希不变）、dispatch policy哈希不变；checkpoint完整（16单元、latest=outline_v03、3条waiting_inputs）。仍无新输入，继续等待外部依赖，未编造工作。本轮（2026-09-22，续5）：重读任务prompt全文与dispatch policy（内容不变）；复核平遥主审仍仅v01/v02（哈希不变）、text-eval无平遥输出（现有jinci/datong-city/datong-wall/xuankong-temple评估均不涉及本地点）、规则仍v11（哈希不变）、dispatch policy哈希不变；checkpoint完整（16单元、latest=outline_v03、3条waiting_inputs）。无新反馈，维持等待，不重写已有稿、不重复评估、不编造研究。本轮（2026-09-22，续6）：重读任务prompt全文与dispatch policy（内容不变）；复核平遥主审仍仅v01/v02（哈希不变）、text-eval无平遥输出、规则仍v11（哈希不变，无v12+）、dispatch policy哈希不变；checkpoint完整（16单元、latest=outline_v03、3条waiting_inputs）。无新输入，继续等待外部依赖，未编造工作。本轮（2026-09-22，续7）：重读任务prompt全文与dispatch policy（内容不变）；复核平遥主审仍仅v01/v02（哈希不变）、text-eval无平遥输出、规则仍v11（哈希不变，无v12+）、dispatch policy哈希不变；checkpoint完整（16单元、latest=outline_v03、3条waiting_inputs）。无新输入，维持等待，不重写已有稿、不重复评估、不编造研究。本轮（2026-10-08）：发现平遥新主审parent-review-20260923-v01（740d3ab7，PY-P011至P018，needs_revision）与规则升级v15（guidance 2d4b8ec7/evaluator ba0aac90，任务书内嵌全文与磁盘hash一致）；发现上轮中断草稿research v04与S8 v02未登记，按v11恢复规则核验收口（S8 v02补齐count-spoken.py实测估时后登记）；随后完成0923主审制作侧全部处置：S0/S1/S2/S3/S4/S5/S6/S7/S9共9个站稿20261008-v02（PY-P011定位保证与几何定位删除、PY-P012两类事件分述、PY-P015体验保证与自造流程删除、PY-P016悬梁吊柱归梁架、PY-P017汇兑过程补强与误导概括删除、PY-P018编辑话术清理与全线估时改实测字数口径合计7391字≈29.6分钟）、大纲20261008-v04同步（修订记录逐条映射、作废v03粗估、待补证新增第11条）；S9回收句与S3 v02跨章一致性同步。PY-P011至P018全部标fixed_pending_review（关闭权在父代理）。text-eval checkpoint确认平遥首轮评估在其队列、暂无输出。本轮未触碰其他通道目录、调度器、凭证与控制文件；v01–v03全部保留不覆盖。本轮一处操作事故已自查修复：checkpoint编辑时误吞next_action键，经JSON校验发现并用脚本修复，终态json.loads通过、28单元、latest=outline_v04。本轮（2026-10-08，续8）：重读任务prompt全文（727行，sha256 bcc081af）与dispatch policy（f77b3f78），内容不变；复核平遥主审仍仅至parent-review-20260923-v01（740d3ab7，无新复审，PY-P011至P018维持fixed_pending_review待父代理关闭）；text-eval/pingyao目录仍不存在，平遥首轮评估暂无输出；规则仍v15（guidance 2d4b8ec7 / evaluator ba0aac90，无v16+），k3-review-coverage-20260924-v01.json经全文检索不含平遥条目；dispatch policy哈希不变；checkpoint完整（28单元、latest=outline_v04、in_progress=null）。无新输入，维持等待父代理复审与text-eval评估，不重写已有稿、不重复评估、不编造研究。本轮（2026-10-08，续9）：重读任务prompt全文（727行）与dispatch policy全文；sha256复核dispatch policy f77b3f78、平遥主审v01 2047c026/v02 30f30ece/0923-v01 740d3ab7、guidance v15 2d4b8ec7、evaluator v15 ba0aac90均与checkpoint登记一致，无v16+新规则、无0923-v02+新主审；text-eval目录最新输出为datong-wall 20261008-v05与datong-city 20261008-v03，无平遥条目，其checkpoint（2026-10-08）next_action第(3)项仍将平遥S0–S9首轮列为待父审确认后处理；visual-eval无平遥输出。无新反馈、无新输入，制作侧28个有边界单元维持原状，继续等待三条外部依赖（父代理复审/text-eval评估/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。本轮（2026-10-08，续10）：重读任务prompt全文（727行，sha256 bcc081af，不变）与dispatch policy全文（f77b3f78，不变）；复核平遥主审仍仅至0923-v01（740d3ab7，PY-P011至P018维持fixed_pending_review）；规则仍v15（guidance 2d4b8ec7/evaluator ba0aac90，无v16+）；text-eval无平遥输出（无pingyao条目）；checkpoint完整（28单元、latest=outline_v04、in_progress=null、waiting_inputs=3）。无新输入，维持等待父代理复审与text-eval评估，不重写已有稿、不重复评估、不编造研究。本轮（2026-10-08，续11）：重读任务prompt全文（727行，bcc081af，不变）与dispatch policy全文（f77b3f78，不变）；平遥主审仍仅至0923-v01（740d3ab7）；规则仍v15（2d4b8ec7/ba0aac90，无v16+）；text-eval无平遥条目（最新仍datong-wall/datong-city 1008版）；checkpoint完整（28单元、latest=outline_v04、waiting_inputs=3）。无新输入，维持等待，不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。本轮（2026-10-08，续12）：重读任务prompt全文（727行，bcc081af，不变）与dispatch policy全文（f77b3f78，不变）；平遥主审仍仅至0923-v01（740d3ab7）；规则仍v15（2d4b8ec7/ba0aac90，editorial目录共30个规则文件、最新即0924-v15，无v16+）；text-eval无平遥条目（最新仍datong-wall/datong-city 1008版）；checkpoint完整（28单元、latest=outline_v04、waiting_inputs=3）。无新输入，维持等待，不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。本轮（2026-10-08，续13）：重读任务prompt全文（727行，bcc081af，不变）与dispatch policy全文（f77b3f78，不变）；平遥主审仍仅至0923-v01（740d3ab7）；规则仍v15（2d4b8ec7/ba0aac90，无v16+）；text-eval无平遥条目（最新仍datong-wall/datong-city 1008版）；checkpoint完整（28单元、latest=outline_v04、waiting_inputs=3）。无新输入，维持等待，不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。本轮（2026-10-08，续14）：重读任务prompt全文（727行，bcc081af，不变）与dispatch policy全文（f77b3f78，不变）；平遥主审仍仅至0923-v01（740d3ab7）；规则仍v15（2d4b8ec7/ba0aac90，无v16+）；text-eval无平遥条目；checkpoint完整（28单元、latest=outline_v04、waiting_inputs=3）。无新输入，维持等待，不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。本轮（2026-10-08，续15）：重读任务prompt全文（727行，bcc081af，不变）与dispatch policy全文（f77b3f78，不变）；平遥主审仍仅至0923-v01（740d3ab7）；规则仍v15（2d4b8ec7/ba0aac90，无v16+）；text-eval无平遥条目；checkpoint完整（28单元、latest=outline_v04、waiting_inputs=3）。无新输入，维持等待，不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-08，续17）：复读任务书727行与调度政策v02/v03；核查无新输入——平遥主审仍止parent-review-20260923-v01（sha256=740d3ab7，PY-P001~P018全fixed_pending_review待父代理关闭）、text-eval目录无平遥输出、规则仍止v15（guidance=2d4b8ec7/evaluator=ba0aac90，无v16）；任务书与政策hash不变（bcc081af/f77b3f78）。completed_units=28、latest_complete=outline_v04、in_progress=null不变。三条waiting_inputs维持：父代理复审大纲v04与S0~S9站稿v02；text-eval对平遥22章v02独立评估；地图阶段前提（步行衔接/出入口核验+真实容器截图验证能力）。无适合本通道新工作，继续等待外部依赖。\n本轮（2026-10-08，续18）：复读任务书727行与调度政策v02/v03；核查无新输入——平遥主审仍止parent-review-20260923-v01（sha256=740d3ab7，PY-P001~P018全fixed_pending_review待父代理关闭）、text-eval目录无平遥输出、规则仍止v15（guidance=2d4b8ec7/evaluator=ba0aac90，无v16）；任务书与政策hash不变（bcc081af/f77b3f78）。completed_units=28、latest_complete=outline_v04、in_progress=null不变。三条waiting_inputs维持：父代理复审大纲v04与S0~S9站稿v02；text-eval对平遥22章v02独立评估；地图阶段前提（步行衔接/出入口核验+真实容器截图验证能力）。无适合本通道新工作，继续等待外部依赖。\n本轮（2026-10-08，续19）：复读任务书727行与调度政策v02/v03；核查无新输入——平遥主审仍止parent-review-20260923-v01（sha256=740d3ab7，PY-P001~P018全fixed_pending_review待父代理关闭）、text-eval目录无平遥输出、规则仍止v15（guidance=2d4b8ec7/evaluator=ba0aac90，editorial共30份规则文件无v16）；任务书与政策hash不变（bcc081af/f77b3f78）。completed_units=28、latest_complete=outline_v04、in_progress=null不变。三条waiting_inputs维持：父代理复审大纲v04与S0~S9站稿v02；text-eval对平遥22章v02独立评估；地图阶段前提（步行衔接/出入口核验+真实容器截图验证能力）。无适合本通道新工作，继续等待外部依赖。\n本轮（2026-10-08，续20）：复读任务书727行与调度政策v02/v03；核查无新输入——平遥主审仍止parent-review-20260923-v01（sha256=740d3ab7，PY-P001~P018全fixed_pending_review待父代理关闭）、text-eval目录无平遥输出、规则仍止v15（guidance=2d4b8ec7/evaluator=ba0aac90，editorial共30份规则文件无v16）；任务书与政策hash不变（bcc081af/f77b3f78）。completed_units=28、latest_complete=outline_v04、in_progress=null不变。三条waiting_inputs维持：父代理复审大纲v04与S0~S9站稿v02；text-eval对平遥22章v02独立评估；地图阶段前提（步行衔接/出入口核验+真实容器截图验证能力）。无适合本通道新工作，继续等待外部依赖。\n本轮（2026-10-08，续21）：复读任务书727行与调度政策v02/v03；核查无新输入——平遥主审仍止parent-review-20260923-v01（sha256=740d3ab7，PY-P001~P018全fixed_pending_review待父代理关闭）、text-eval目录无平遥输出、规则仍止v15（guidance=2d4b8ec7/evaluator=ba0aac90，editorial共30份规则文件无v16）；任务书与政策hash不变（bcc081af/f77b3f78）。completed_units=28、latest_complete=outline_v04、in_progress=null不变。三条waiting_inputs维持：父代理复审大纲v04与S0~S9站稿v02；text-eval对平遥22章v02独立评估；地图阶段前提（步行衔接/出入口核验+真实容器截图验证能力）。无适合本通道新工作，继续等待外部依赖。\n本轮（2026-10-08，续22）：复读任务书727行与调度政策v02/v03；核查无新输入——平遥主审仍止parent-review-20260923-v01（sha256=740d3ab7，PY-P001~P018全fixed_pending_review待父代理关闭）、text-eval目录无平遥输出、规则仍止v15（guidance=2d4b8ec7/evaluator=ba0aac90，editorial共30份规则文件无v16）；任务书与政策hash不变（bcc081af/f77b3f78）。completed_units=28、latest_complete=outline_v04、in_progress=null不变。三条waiting_inputs维持：父代理复审大纲v04与S0~S9站稿v02；text-eval对平遥22章v02独立评估；地图阶段前提（步行衔接/出入口核验+真实容器截图验证能力）。无适合本通道新工作，继续等待外部依赖。\n本轮（2026-10-08，续23）：复读任务书727行全文（bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；复读平遥主审0923-v01全文（740d3ab7，PY-P011至P018维持fixed_pending_review待父代理关闭）并复核主审v01 2047c026/v02 30f30ece；规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，editorial共30份规则文件最新即0924-v15，无v16+）；text-eval仍无平遥输出（无pingyao目录，现有xuankong-temple/jinci/datong-wall/datong-city/shuanglin-temple），其checkpoint（2026-10-08）next_action第(2)项仍列'pingyao S0–S9全稿首轮'待评；旧all-sites-review-queue-20260915.json无pingyao条目；动态核查：UNESCO原文页（whc.unesco.org/en/list/812，PY-OPEN-004）本轮重试仍403，平遥县政府网（L5，PY-OPEN-001相关）本轮重试网络错误仍不可达；completed_units=28、latest_complete=outline_v04、in_progress=null、waiting_inputs=3不变。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖，不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-08，续24）：复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；平遥主审仍止parent-review-20260923-v01（740d3ab7，PY-P001~P018维持fixed_pending_review待父代理关闭），主审v01 2047c026/v02 30f30ece哈希复核不变；规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，editorial最新即0924-v15，无v16+）；text-eval仍无平遥输出（无pingyao目录），其checkpoint（2026-10-08）next_action仍列'pingyao S0–S9全稿首轮'待评；本通道checkpoint完整（completed_units=28、latest_complete=outline_v04、in_progress=null、waiting_inputs=3）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖（父代理复审/text-eval首轮评估/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-08，续25）：复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；平遥主审仍止parent-review-20260923-v01（740d3ab7，PY-P001~P018维持fixed_pending_review待父代理关闭），主审v01 2047c026/v02 30f30ece哈希复核不变；规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，无v16+）；text-eval仍无平遥输出（无pingyao目录），其checkpoint（2026-10-08）next_action仍含'pingyao S0–S9全稿首轮'待评；本通道checkpoint完整（completed_units=28、latest_complete=outline_v04、in_progress=null、waiting_inputs=3）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖，不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-08，续26）：复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；平遥主审仍止parent-review-20260923-v01（740d3ab7，PY-P001~P018维持fixed_pending_review待父代理关闭），主审v01 2047c026/v02 30f30ece哈希复核不变；规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，无v16+）；text-eval仍无平遥输出（无pingyao目录），其checkpoint（2026-10-08）next_action仍含平遥全稿首轮待评；本通道checkpoint完整（completed_units=28、latest_complete=outline_v04、in_progress=null、waiting_inputs=3）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖（父代理复审/text-eval首轮评估/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-08，续27）：复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；平遥主审仍止parent-review-20260923-v01（740d3ab7，PY-P001~P018维持fixed_pending_review待父代理关闭），主审v01 2047c026/v02 30f30ece哈希复核不变；规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，无v16+）；text-eval仍无平遥输出（无pingyao目录），其checkpoint（2026-10-08）next_action仍含平遥全稿首轮待评；本通道checkpoint完整（completed_units=28、latest_complete=outline_v04、in_progress=null、waiting_inputs=3）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖（父代理复审/text-eval首轮评估/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-08，续28）：复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；平遥主审仍止parent-review-20260923-v01（740d3ab7，PY-P001~P018维持fixed_pending_review待父代理关闭），主审v01 2047c026/v02 30f30ece哈希复核不变；规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，editorial共30份规则文件最新即0924-v15，无v16+）；text-eval仍无平遥输出（无pingyao目录），其checkpoint（2026-10-08）next_action仍含平遥全稿首轮待评；本通道checkpoint完整（completed_units=28、latest_complete=outline_v04、in_progress=null、waiting_inputs=3、open_findings=24）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖（父代理复审/text-eval首轮评估/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-09）：复读任务书727行全文（bcc081af，不变）与调度政策全文（f77b3f78，不变）；核查平遥主审仍止0923-v01（740d3ab7，PY-P001~P018维持fixed_pending_review）、规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，无v16+）；发现text-eval平遥首轮评估pingyao-evaluation-20261008-v01（8c49362c）为新输入，按'新反馈先处理'规则处置：F003重开P16（2026-10-09）逐字确认源内1923句，research升v05补记C3并登记主语范围疑点、sources.json升v05同步（P16 note/accessDate）、未核实清单第8条更新；F004 S1/S7/S9升20261009-v03补正H1版本号（diff仅H1/版本行/更新记录三处，播读零改动）；F005 checkpoint research_packet_v04单元outputs补登sources.json v04（7483a50d，本轮复算一致）；F001/F002评估方明示处置权留父代理，正文未动、登记open_findings待裁定。visual-eval无平遥输出（无pingyao目录）。completed_units 28→32，latest_complete=station_s9_manuscript_v03，waiting_inputs三条更新。未触碰其他通道目录、调度器、凭证与控制文件；v01–v04全部保留不覆盖。\n本轮（2026-10-09，续2）：按指示复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；复核平遥主审仍止0923-v01（740d3ab7，无新复审）、规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，editorial共30份规则文件无v16+/无202610新文件）；text-eval平遥目录仍仅20261008-v01一份（上轮已处置F001–F005），其对本轮新增hash（research v05/sources v05/S1/S7/S9 v03）的差异复审暂无输出；visual-eval无平遥输出（无pingyao目录）。checkpoint完整（completed_units=32、latest_complete=station_s9_manuscript_v03、waiting_inputs=3、open_findings=29）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖（父代理复审含EVAL-F001/F002裁定/text-eval差异复审/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-09，续3）：按指示复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；复核平遥主审仍止0923-v01（740d3ab7，无新复审）、规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，editorial无v16+/无202610新文件）；text-eval平遥目录仍仅20261008-v01一份（F001–F005已处置），对新增hash（research v05/sources v05/S1/S7/S9 v03）的差异复审暂无输出；visual-eval无平遥输出（无pingyao目录）。checkpoint完整（completed_units=32、latest_complete=station_s9_manuscript_v03、waiting_inputs=3、open_findings=29）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖（父代理复审含EVAL-F001/F002裁定/text-eval差异复审/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。\n本轮（2026-10-09，续4）：按指示复读任务书727行全文（分两次读完，bcc081af，不变）与调度政策v02/v03全文（f77b3f78，不变）；复核平遥主审仍止0923-v01（740d3ab7，无新复审）、规则仍止v15（guidance 2d4b8ec7/evaluator ba0aac90，editorial无v16+/无202610新文件）；text-eval平遥目录仍仅20261008-v01一份（F001–F005已处置），对新增hash（research v05/sources v05/S1/S7/S9 v03）的差异复审暂无输出；visual-eval无平遥输出（无pingyao目录）。checkpoint完整（completed_units=32、latest_complete=station_s9_manuscript_v03、waiting_inputs=3、open_findings=29）。无新输入、无适合本职责的有边界单元，维持等待三条外部依赖（父代理复审含EVAL-F001/F002裁定/text-eval差异复审/地图阶段前提），不重写已有稿、不重复评估、不编造研究。未触碰其他通道目录、调度器、凭证与控制文件。"
+}
