@@ -39,3 +39,18 @@ data/.img-cache.json
 # secrets & runtime locks (excluded from backup)
 codex-k3-runner/api-keys.json
 codex-k3-runner/*.lock
+# Local Kimi sessions, runtime state and generated review artifacts
+/.kimi/
+__pycache__/
+*.pyc
+/temp/qa/
+/data/route-layout.json.bak*
+/codex-k3-runner/runtime*/
+/codex-k3-runner/*.json
+/codex-k3-runner/*.jsonl
+/codex-k3-runner/*.log
+/codex-k3-runner/*.pid
+/codex-k3-runner/*-output.txt
+/codex-k3-runner/*.zip
+/data-expansion/*.zip
+/codex-k3-runner/*.tmp
