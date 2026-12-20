@@ -1,6 +1,9 @@
 const store = require("../../data/routes.js");
 
 Page({
+  onImageError(event) {
+    getApp().retryImage(this, event);
+  },
   data: { city: null, routes: [], introPlaying: false, introError: "" },
   onLoad(options) {
     const city = store.cities.find((item) => item.id === options.city) || store.cities[0];

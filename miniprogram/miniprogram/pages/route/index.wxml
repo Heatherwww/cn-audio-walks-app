@@ -67,7 +67,7 @@
     <view class="btn-ghost sheet-toggle" bindtap="toggleTranscript">{{transcriptOpen ? "收起文字稿" : "查看文字稿"}}</view>
 
     <scroll-view scroll-y class="transcript" wx:if="{{transcriptOpen && detailReady}}">
-      <image wx:if="{{detail.stops[stopIndex].imageUrl}}" class="stop-photo" src="{{detail.stops[stopIndex].imageUrl}}" mode="widthFix" lazy-load />
+      <image wx:if="{{detail.stops[stopIndex].imageUrl}}" class="stop-photo" src="{{detail.stops[stopIndex].imageUrl}}" data-src="{{detail.stops[stopIndex].imageUrl}}" data-field="detail.stops[{{stopIndex}}].imageUrl" binderror="onImageError" mode="widthFix" lazy-load />
       <view class="anchor" wx:if="{{detail.stops[stopIndex].anchor}}">
         <view class="anchor-label">看点提示</view>
         <view class="anchor-text">{{detail.stops[stopIndex].anchor}}</view>

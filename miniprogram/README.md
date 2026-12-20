@@ -3,9 +3,17 @@
 与 Web 版共享同一套内容数据（由 `scripts/build-miniprogram-data.mjs` 从主项目 `app.js` 生成）。为把主包压到 2MB 上传限制以内，数据分两层：
 
 - 包内 `miniprogram/data/routes.js`（约 300KB）：城市、路线导航/地图/卡片字段（每个 stop 只留 title/cue/location/duration/xy/next）+ 音频清单 + `detailBaseUrl`
-- 包外详情 `miniprogram-data/<routeId>.json`（项目根目录，96 个文件）：每站的 script/notes/anchor/segments 和路线 intro/sourceNote，由 route 页 `onLoad` 时通过 `wx.request` 从 jsDelivr 拉取（`https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/miniprogram-data/`），加载完成前显示「内容加载中」占位
+- 包外详情 `miniprogram-data/<routeId>.json`（项目根目录，120 个文件）：每站的 script/notes/anchor/segments 和路线 intro/sourceNote，由 route 页 `onLoad` 时通过 `wx.request` 从 jsDelivr 拉取（`https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/miniprogram-data/`），加载完成前显示「内容加载中」占位
 
-**注意**：详情 JSON 走 GitHub 仓库 + jsDelivr 分发，`miniprogram-data/` 的改动需要 push 到 `Heatherwww/cn-audio-walks` 的 `main` 分支后小程序端才能拿到（jsDelivr 有缓存，急用时可在 jsDelivr 上刷新）。
+## 微信独立资源版本
+
+0.2.4 开发版使用镜像仓库 Heatherwww/cn-audio-walks 的 wx-0.2.3 分支快照。在项目根目录运行下列命令，将打印出的目录作为微信开发者工具项目。源码默认使用 @main，直接上传源码会指向不同资源。
+
+```powershell
+node scripts/build-wechat-release.mjs 29214a096dceee4d5d4eaee31d13d8eb024c497b
+```
+
+后续更换资源时，先核对镜像提交包含配套音频、图片和详情 JSON，再将命令参数换成该提交的完整 SHA。脚本只生成本地副本。
 
 ## 结构
 
@@ -21,11 +29,11 @@
 2. 安装微信开发者工具，导入本目录（`miniprogram/` 为项目根）。
 3. 把 `project.config.json` 里的 `appid` 换成你的小程序 AppID（测试可先用测试号）。
 4. 在 mp 管理后台「开发管理 → 开发设置 → 服务器域名」把以下四个域名**全部**加进 **request 合法域名**（拉取每路线详情 JSON）和 **downloadFile 合法域名**（在线播放音频）两个白名单：`https://cdn.jsdelivr.net`、`https://fastly.jsdelivr.net`、`https://testingcf.jsdelivr.net`、`https://raw.githubusercontent.com`。cdn.jsdelivr.net 在部分国内运营商网络下不可达，且 jsDelivr 对超过 50 MB 的仓库在缓存未命中时会间歇性 403（本仓库音频已约 2.2 GB），小程序会自动轮换到可用镜像，但前提是每个域名都在白名单里——少加一个，轮到它时就静默失败（开发者工具里勾选「不校验合法域名」会先跳过这一步调试，但体验版用户严格校验）。点位配图走 `<image>` 组件加载，不占白名单名额。
-5. 内容更新后，在项目根目录运行 `node scripts/build-miniprogram-data.mjs` 重新生成数据；包内数据直接生效，详情 JSON 需把 `miniprogram-data/` push 到镜像仓库 `main` 分支。
+5. 内容更新后，在项目根目录运行 `node scripts/build-miniprogram-data.mjs` 重新生成数据，再按上文固定对应的镜像提交。
 
 ## 本地预览版本化音频（dev）
 
-小程序 release/体验版固定从 jsDelivr `@main` 拉音频与详情 JSON。云冈完整导览 `20260910-full-v01` 已在本地生成并接入，**远程尚未发布**；本地验收方式：
+本地调试可使用以下配置。真机与体验版应使用上文固定的资源版本。
 
 1. 项目根目录运行 `node scripts/dev-local-server.mjs`（127.0.0.1:8777，仅环回，支持 Range）。
 2. 开发者工具（develop 环境）打开本项目：`miniprogram/app.js` 通过 `wx.getAccountInfoSync().miniProgram.envVersion === "develop"` 自动把 `devBaseUrl` 切到 `http://127.0.0.1:8777/`，`cdnUrl()` 全部走本地——云冈加载 `audio-assets/yungang/20260910-full-v01/` 的 MP3 与匹配的详情 JSON，不会出现新元数据配旧远程音频。release/trial 构建不受影响，始终走 CDN。

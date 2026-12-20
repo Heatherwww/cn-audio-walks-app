@@ -54,6 +54,19 @@ App({
     return this.globalData.cdnBases[this.globalData.cdnIndex] + path;
   },
 
+  // Retry each image independently so a broken cover cannot switch the audio host.
+  retryImage(page, event) {
+    const { field, src } = event.currentTarget.dataset;
+    const bases = this.globalData.cdnBases;
+    const index = bases.findIndex((base) => src.startsWith(base));
+    if (index < 0) return;
+    const current = field.split(/[.\[\]]+/).filter(Boolean)
+      .reduce((value, key) => value && value[key], page.data);
+    if (current !== src) return;
+    const path = src.slice(bases[index].length);
+    page.setData({ [field]: bases[index + 1] ? bases[index + 1] + path : "" });
+  },
+
   // Returns true when a fallback host exists and has been selected.
   rotateCdn() {
     if (this.globalData.devBaseUrl) return false;

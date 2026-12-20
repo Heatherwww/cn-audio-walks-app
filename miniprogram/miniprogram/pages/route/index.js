@@ -21,6 +21,9 @@ function segHitsRect(x0, y0, x1, y1, q) {
 }
 
 Page({
+  onImageError(event) {
+    getApp().retryImage(this, event);
+  },
   data: {
     route: null,
     stopIndex: 0,
@@ -133,7 +136,8 @@ Page({
             };
           };
           res.data.stops.forEach((s) => {
-            s.imageUrl = s.illustration ? app.cdnUrl(s.illustration) : (s.image ? app.cdnUrl(s.image) : "");
+            const imagePath = s.illustration || s.image;
+            s.imageUrl = imagePath ? (app.globalData.devBaseUrl || app.globalData.cdnBases[0]) + imagePath : "";
             s.imageIsIllustration = Boolean(s.illustration);
             s.segments = (s.segments || []).map(withTime);
           });

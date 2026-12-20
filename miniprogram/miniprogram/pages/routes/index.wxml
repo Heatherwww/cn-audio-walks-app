@@ -13,7 +13,7 @@
 <view class="section-label">选择一条路线，进入地图</view>
 <view class="route-list">
   <view wx:for="{{routes}}" wx:key="id" class="card route-card" data-id="{{item.id}}" bindtap="openRoute">
-    <image wx:if="{{item.coverImage}}" class="route-cover" src="{{item.coverImage}}" mode="aspectFill" />
+    <image wx:if="{{item.coverImage}}" class="route-cover" src="{{item.coverImage}}" data-src="{{item.coverImage}}" data-field="routes[{{index}}].coverImage" binderror="onImageError" mode="aspectFill" />
     <view class="route-top">
       <view class="route-title">{{item.title}}</view>
       <view class="route-audio">{{item.audioMinutes}} 分钟语音</view>

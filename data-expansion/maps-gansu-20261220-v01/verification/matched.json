@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-12-20",
+  "scope": "甘肃 M04 优先四条路线的 OSM 地物核对（仅证据，非生产数据）",
+  "source": "OpenStreetMap api.openstreetmap.org/api/0.6/map.json 小窗口 bbox 定向查询（4 次），查询日 2026-12-20，ODbL 1.0",
+  "method": "osm-way-node-centroid（way 全部节点坐标均值）或 osm-node-coords（node 原始坐标），坐标均为 WGS84",
+  "caveats": [
+    "地物代表点仅用于辨认与候选几何，不等于经核实的讲解站位或入口，navigationVerified=false",
+    "一个景点中心不重复充当各站：景点级锚点单独列出，不赋给任何 stop",
+    "殿内/室内内容站（如殿内壁画与佛首）无独立地物，不虚构室内坐标"
+  ],
+  "routes": {
+    "zhangye-giant-buddha": {
+      "title": "大佛寺西夏卧佛线",
+      "stationMatchCount": "3/5 实匹配 + 1/5 存疑（经籍厅）",
+      "siteAnchor": {
+        "osm": "way/458773994", "name": "大佛寺",
+        "lat": 38.9300758, "lon": 100.4543697,
+        "tags": {"tourism": "attraction", "amenity": "place_of_worship", "religion": "buddhist"},
+        "method": "osm-way-node-centroid", "use": "site-anchor-only"
+      },
+      "stops": [
+        {"index": 1, "title": "山门", "matched": false, "reason": "OSM 大佛寺范围内无独立山门/gate 地物；不以景点中心充当"},
+        {"index": 2, "title": "大佛殿", "matched": true, "confidence": "high",
+         "osm": "way/958220434", "osmName": "大佛殿", "tags": {"building": "temple"},
+         "lat": 38.9300281, "lon": 100.4541866, "method": "osm-way-node-centroid",
+         "note": "站名与 OSM 名称一致，位于大佛寺 way 内中部，范围约 34x54m"},
+        {"index": 3, "title": "殿内壁画与佛首", "matched": false,
+         "reason": "大佛殿殿内内容站，无独立地物；不重复用大佛殿中心、不虚构室内坐标"},
+        {"index": 4, "title": "土塔与藏经殿", "matched": true, "confidence": "high(土塔)/medium(藏经殿)",
+         "osm": "node/8866185399", "osmName": "土塔", "tags": {"man_made": "tower", "tower:type": "stupa", "old_name": "弥陀千佛塔"},
+         "lat": 38.9301162, "lon": 100.4555392, "method": "osm-node-coords",
+         "note": "土塔与站名一致；藏经殿未见同名地物，邻近有 way/958220432「经籍厅」(38.9300601,100.4552672, building=temple)，职能相近但名称不同，仅作存疑参考，不计入实匹配"},
+        {"index": 5, "title": "山西会馆", "matched": true, "confidence": "high",
+         "osm": "way/1383725390", "osmName": "山西会馆", "tags": {"landuse": "commercial"},
+         "lat": 38.9306219, "lon": 100.4560113, "method": "osm-way-node-centroid",
+         "note": "名称一致，在大佛寺东侧相邻；OSM 标为商业用地（会馆现作经营场所），几何为真实建筑组"}
+      ]
+    },
+    "wuwei-wenmiao": {
+      "title": "武威文庙西夏碑线",
+      "stationMatchCount": "0/5（仅景点锚点）",
+      "siteAnchor": {
+        "osm": "way/1456198470", "name": "武威文庙",
+        "lat": 37.9246125, "lon": 102.6416514,
+        "tags": {"amenity": "place_of_worship"},
+        "method": "osm-way-node-centroid", "use": "site-anchor-only",
+        "note": "bbox 内另有 way/1455642881 文庙历史文化街区（tourism=theme_park, historic=district），为街区范围非景点本体"
+      },
+      "stops": [
+        {"index": 1, "title": "棂星门", "matched": false, "reason": "OSM 无棂星门/大成殿/碑廊等子地物，站点无法逐一落位"},
+        {"index": 2, "title": "大成殿", "matched": false, "reason": "同上"},
+        {"index": 3, "title": "碑廊", "matched": false, "reason": "同上"},
+        {"index": 4, "title": "西夏碑", "matched": false, "reason": "同上"},
+        {"index": 5, "title": "凉州陈列", "matched": false, "reason": "同上"}
+      ]
+    },
+    "luoshi-temple": {
+      "title": "鸠摩罗什寺线",
+      "stationMatchCount": "0/5（仅景点锚点）",
+      "siteAnchor": {
+        "osm": "way/405377191", "name": "鸠摩罗什寺",
+        "lat": 37.9316144, "lon": 102.6338589,
+        "tags": {"amenity": "place_of_worship", "religion": "buddhist"},
+        "method": "osm-way-node-centroid", "use": "site-anchor-only",
+        "note": "OSM 未单独绘出罗什塔、碑廊等子地物"
+      },
+      "stops": [
+        {"index": 1, "title": "罗什寺山门", "matched": false, "reason": "无子地物，不以景点中心充当"},
+        {"index": 2, "title": "大殿前", "matched": false, "reason": "同上"},
+        {"index": 3, "title": "罗什塔", "matched": false, "reason": "OSM 无罗什塔独立地物"},
+        {"index": 4, "title": "碑廊", "matched": false, "reason": "同上"},
+        {"index": 5, "title": "殿前广场", "matched": false, "reason": "同上"}
+      ]
+    },
+    "muta-xilai": {
+      "title": "木塔寺西来寺线",
+      "stationMatchCount": "0/5（仅景点锚点 1 处；西来寺 OSM 无寺庙地物）",
+      "siteAnchor": {
+        "osm": "way/527863069", "name": "木塔寺",
+        "lat": 38.9317704, "lon": 100.4495586,
+        "tags": {"tourism": "attraction", "amenity": "place_of_worship", "religion": "buddhist"},
+        "method": "osm-way-node-centroid", "use": "site-anchor-only",
+        "note": "万寿寺即木塔寺，范围约 64x52m，覆盖 stop1-2 所在塔院区域，但不重复赋给两个站；西来寺在 OSM 仅有「西来寺社区」地名，无寺庙地物"
+      },
+      "stops": [
+        {"index": 1, "title": "万寿寺木塔下", "matched": false, "reason": "木塔寺 way 为院落级锚点，不与 stop2 共用同一中心"},
+        {"index": 2, "title": "塔院", "matched": false, "reason": "同上"},
+        {"index": 3, "title": "西来寺山门", "matched": false, "reason": "OSM 无西来寺寺庙地物（仅社区地名）"},
+        {"index": 4, "title": "西来寺大殿", "matched": false, "reason": "同上"},
+        {"index": 5, "title": "藏经楼前", "matched": false, "reason": "同上"}
+      ]
+    }
+  },
+  "osmQueries": [
+    {"file": "osm/wenmiao.json", "bbox": "102.6295,37.9235,102.6415,37.9325", "elements": 401},
+    {"file": "osm/luoshi.json", "bbox": "102.6280,37.9290,102.6380,37.9380", "elements": 277},
+    {"file": "osm/dafo.json", "bbox": "100.4460,38.9300,100.4570,38.9390", "elements": 1017},
+    {"file": "osm/muta.json", "bbox": "100.4380,38.9280,100.4480,38.9370", "elements": 706}
+  ]
+}

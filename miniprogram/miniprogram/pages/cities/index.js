@@ -32,6 +32,9 @@ function buildDirectory() {
 const directory = buildDirectory();
 
 Page({
+  onImageError(event) {
+    getApp().retryImage(this, event);
+  },
   data: {
     provinces: directory.provinces,
     query: "",
