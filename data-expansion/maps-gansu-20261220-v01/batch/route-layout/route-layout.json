@@ -1,0 +1,137 @@
+{
+  "xuanbi-wall": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 480], [300, 340], [460, 420], [630, 270], [800, 200]],
+    "labels": ["入口", "城墙脚", "半山马面", "山顶敌台", "山脚回望"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "示意攀登折返顺序，非真实坡度，台阶陡量力而行",
+    "navigationVerified": false
+  },
+  "diyidun-taolaihe": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[180, 230], [340, 320], [510, 430], [670, 500], [790, 270]],
+    "labels": ["观景台", "墩台前", "峡谷栈道", "讨赖河边", "崖顶回望"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "先下谷底再返崖顶，栈道临渊勿越栏，示意非实测",
+    "navigationVerified": false
+  },
+  "weijin-tombs": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 240], [340, 240], [510, 310], [680, 420], [800, 280]],
+    "labels": ["陈列室", "驿使图", "农牧砖画", "墓群戈壁", "六号墓"],
+    "legModes": ["indoor", "indoor", "walk", "indoor"],
+    "note": "先室内看砖画再去戈壁墓群，墓室低矮弯腰，示意顺序",
+    "navigationVerified": false
+  },
+  "heishan-petroglyphs": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 440], [320, 340], [480, 250], [660, 200], [790, 400]],
+    "labels": ["入口", "谷地寻画", "人物岩画", "山顶观景台", "出口"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "谷地碎石坡慢行，岩画只看不摸，登顶量力而行，示意",
+    "navigationVerified": false
+  },
+  "jiayuguan-steel": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 300], [340, 230], [520, 290], [670, 400], [800, 280]],
+    "labels": ["雄关广场", "老城街区", "生态带", "河畔夕阳", "夜市"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "市区步行线，过街口走斑马线，傍晚风大，示意顺序",
+    "navigationVerified": false
+  },
+  "tiantishan-grottoes": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 290], [340, 250], [510, 290], [680, 250], [790, 450]],
+    "labels": ["山门", "崖壁步道", "大佛窟", "残窟区", "陈列馆"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "临崖步道勿越护栏，坝上湿滑，先石窟后陈列馆，示意",
+    "navigationVerified": false
+  },
+  "leitai-han-tomb": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[180, 250], [350, 340], [510, 430], [680, 350], [800, 220]],
+    "labels": ["雷台观前", "墓道", "中室", "铜车马陈列", "墓道出口"],
+    "legModes": ["walk", "indoor", "walk", "walk"],
+    "note": "墓道低窄弯腰慢行，先墓室后陈列馆，示意参观顺序",
+    "navigationVerified": false
+  },
+  "wuwei-wenmiao": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 460], [330, 360], [500, 270], [670, 340], [800, 460]],
+    "labels": ["棂星门", "大成殿", "碑廊", "西夏碑", "凉州陈列"],
+    "legModes": ["walk", "walk", "indoor", "indoor"],
+    "note": "中轴进庙两侧看碑，后进馆参观，殿内勿触摸，示意",
+    "navigationVerified": false
+  },
+  "luoshi-temple": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[220, 240], [400, 320], [560, 420], [720, 330], [560, 200]],
+    "labels": ["山门", "大殿前", "罗什塔", "碑廊", "殿前广场"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "寺院中轴步行，绕塔顺时针，殿内轻声勿拍佛像，示意",
+    "navigationVerified": false
+  },
+  "baita-temple": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 250], [340, 320], [510, 400], [680, 320], [790, 450]],
+    "labels": ["山门", "塔林遗址", "灵骨塔", "陈列馆", "遗址广场"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "露天遗址沿步道走，勿入围栏踩踏遗迹，末站陈列馆",
+    "navigationVerified": false
+  },
+  "zhangye-giant-buddha": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[180, 480], [340, 370], [510, 290], [660, 380], [800, 250]],
+    "labels": ["山门", "大佛殿", "殿内壁画", "土塔", "山西会馆"],
+    "legModes": ["walk", "indoor", "walk", "walk"],
+    "note": "殿内禁闪光灯，卧佛前轻声，出殿看土塔再访会馆",
+    "navigationVerified": false
+  },
+  "mati-temple": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 480], [330, 400], [490, 310], [650, 220], [790, 340]],
+    "labels": ["入口观景台", "三十三天", "窟内石阶", "顶层平台", "马蹄殿"],
+    "legModes": ["walk", "indoor", "indoor", "walk"],
+    "note": "窟内石阶陡窄单行，扶稳慢行不插队，出窟看马蹄殿",
+    "navigationVerified": false
+  },
+  "zhangye-drum-tower": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[190, 220], [370, 310], [520, 430], [690, 480], [800, 330]],
+    "labels": ["镇远楼", "老街巷", "老面馆", "甘泉公园", "夜市"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "老城步行线，巷口看车，夜市人多看好随身物，示意",
+    "navigationVerified": false
+  },
+  "muta-xilai": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[180, 250], [350, 400], [530, 300], [680, 440], [800, 300]],
+    "labels": ["木塔下", "塔院", "西来寺", "大殿", "藏经楼"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "两寺相邻步行串联，塔院看塔后过街访西来寺，示意",
+    "navigationVerified": false
+  },
+  "heishuiguo-ruins": {
+    "schematic": true,
+    "canvas": [960, 680],
+    "schematicPoints": [[170, 470], [340, 380], [510, 300], [680, 230], [790, 420]],
+    "labels": ["遗址入口", "北城垣", "城内台地", "烽燧", "南城垣"],
+    "legModes": ["walk", "walk", "walk", "walk"],
+    "note": "戈壁日晒风大备水，沿标识步道走，勿攀爬残墙",
+    "navigationVerified": false
+  }
+}

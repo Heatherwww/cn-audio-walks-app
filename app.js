@@ -12664,6 +12664,7 @@ function stopImageFor(route, index) {
 function layoutFor(route) {
   const layout = state.routeLayouts?.[route.id];
   if (!layout) return null;
+  if (layout.schematic && layout.schematicPoints?.length === route.stops.length) return layout;
   if (layout.stopsXy && layout.stopsXy.length === route.stops.length && (layout.confident ?? 0) >= 0.6) return layout;
   if (layout.anchorOnly && layout.features) return { ...layout, stopsXy: null };
   return null;
@@ -12671,7 +12672,7 @@ function layoutFor(route) {
 
 function mapStopXY(route, index) {
   const layout = layoutFor(route);
-  return layout?.stopsXy?.[index] || route.stops[index].xy;
+  return layout?.stopsXy?.[index] || layout?.schematicPoints?.[index] || route.stops[index].xy;
 }
 
 function mapPoints(route) {
@@ -12739,7 +12740,7 @@ function renderLayoutBackdrop(route, layout) {
     ${strokes(walls, "layout-wall")}
     ${caveMarks}
     ${streetLabels}
-    ${mapLabel(110, 150, `${route.theme || route.title} · ${route.start} 到 ${route.end} · ${layout.stopsXy ? "实景方位" : "示意方位"}`, "map-landmark")}
+    ${layout.note ? "" : mapLabel(110, 150, `${route.theme || route.title} · ${route.start} 到 ${route.end} · ${layout.stopsXy ? "实景方位" : "示意方位"}`, "map-landmark")}
   `;
 }
 
@@ -14928,7 +14929,7 @@ function mapGeometry(route, points = mapPoints(route)) {
     if (!stackGroups.has(key)) stackGroups.set(key, []);
     stackGroups.get(key).push(i);
   });
-  const prelimVB = routeViewBox(points);
+  const prelimVB = routeViewBox(points, layoutFor(route)?.schematic ? 1.35 : mapAspect());
   const pCompX = (prelimVB.minX + prelimVB.maxX) / 2 + (prelimVB.maxX - prelimVB.minX) / 2 - 48;
   const pCompY = (prelimVB.minY + prelimVB.maxY) / 2 - (prelimVB.maxY - prelimVB.minY) / 2 + 48;
   const pCompRect = { x0: pCompX - 44, y0: pCompY + 170 - 44, x1: pCompX + 44, y1: pCompY + 170 + 44 };
@@ -14962,6 +14963,7 @@ function mapGeometry(route, points = mapPoints(route)) {
 function renderMap(route) {
   const layout = layoutFor(route);
   const isAnchorOnly = !layout?.stopsXy;
+  const shuttle = layout?.legModes?.every(mode => mode === "shuttle");
   const isMobileMap = mapAspect() < 1;
   const points = mapPoints(route);
   // DW routemap v05 entries carry the real walking-network path per leg;
@@ -14998,6 +15000,7 @@ function renderMap(route) {
   introY = Math.max(84, Math.min(614, introY));
   // Compass rides inside the visible viewBox (it is drawn in viewBox space,
   // not in the shifted map-drawing space).
+  if (layout?.note && layout.introXy) [introX, introY] = layout.introXy;
   const compassX = vbCX + vbW / 2 - 48;
   const compassY = vbCY - vbH / 2 + 48;
   const compassRect = { x0: compassX - 44, y0: compassY + 170 - 44, x1: compassX + 44, y1: compassY + 170 + 44 }; // drawing space (group is translate(0 -170))
@@ -15012,7 +15015,7 @@ function renderMap(route) {
     allMarkers.some((m) => !(rect.x1 < m.x - m.r || rect.x0 > m.x + m.r || rect.y1 < m.y - m.r || rect.y0 > m.y + m.r)) ||
     !(rect.x1 < compassRect.x0 || rect.x0 > compassRect.x1 || rect.y1 < compassRect.y0 || rect.y0 > compassRect.y1);
   const placeLabel = (x, y, title) => {
-    const w = title.length * (isMobileMap ? 19 : 14);
+    const w = title.length * (layout?.note && isMobileMap ? 29 : isMobileMap ? 19 : 14);
     const h = isMobileMap ? 26 : 20;
     const candidates = [
       { tx: x + 28, ty: y + 5, anchor: "start", rect: { x0: x + 26, y0: y - 9, x1: x + 26 + w, y1: y + 11 } },
@@ -15020,6 +15023,12 @@ function renderMap(route) {
       { tx: x, ty: y - 32, anchor: "middle", rect: { x0: x - w / 2, y0: y - 46, x1: x + w / 2, y1: y - 26 } },
       { tx: x, ty: y + 44, anchor: "middle", rect: { x0: x - w / 2, y0: y + 30, x1: x + w / 2, y1: y + 50 } }
     ];
+    if (layout?.note) {
+      candidates.unshift(
+        { tx: x, ty: y - 38, anchor: "middle", rect: { x0: x - w / 2, y0: y - 65, x1: x + w / 2, y1: y - 30 } },
+        { tx: x, ty: y + 60, anchor: "middle", rect: { x0: x - w / 2, y0: y + 30, x1: x + w / 2, y1: y + 68 } }
+      );
+    }
     for (const c of candidates) {
       if (!hitsAny(c.rect)) {
         placedRects.push(c.rect);
@@ -15054,7 +15063,7 @@ function renderMap(route) {
           <circle cx="${xy[0]}" cy="${xy[1]}" r="21"></circle>
           <text x="${xy[0]}" y="${xy[1] + 1}">${index + 1}</text>
         </g>
-        ${placeLabel(xy[0], xy[1], stop.title)}
+        ${placeLabel(xy[0], xy[1], layout?.labels?.[index] || stop.title)}
       `;
     })
     .join("");
@@ -15062,7 +15071,7 @@ function renderMap(route) {
   const pillW = 92;
   let hereX = currentXY[0] + 26;
   let hereY = currentXY[1] - 46;
-  let pillVisible = true;
+  let pillVisible = !layout?.note;
   const pillRect = { x0: hereX, y0: hereY, x1: hereX + pillW, y1: hereY + 30 };
   if (hitsAny(pillRect)) {
     hereY = currentXY[1] + 28;
@@ -15077,7 +15086,7 @@ function renderMap(route) {
   const introLabel = placeLabel(introX, introY, "路线开场");
 
   return `
-    <svg class="route-map${isMobileMap ? " mobile" : ""}${isAnchorOnly ? " schematic" : ""}${view.scale > 1 ? " zoomed" : ""}" viewBox="${viewBoxValue}" role="img" aria-label="${route.title}路线地图">
+    <svg class="route-map${layout?.note ? " guide-map" : ""}${layout?.schematic ? " stop-sequence" : ""}${isMobileMap ? " mobile" : ""}${isAnchorOnly ? " schematic" : ""}${view.scale > 1 ? " zoomed" : ""}" viewBox="${viewBoxValue}" role="img" aria-label="${route.title}路线地图">
       <defs>
         <filter id="mapWobble" x="-5%" y="-5%" width="110%" height="110%">
           <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="7" result="noise" />
@@ -15089,7 +15098,7 @@ function renderMap(route) {
         </linearGradient>
       </defs>
       <rect x="-200" y="-400" width="1360" height="1480" fill="url(#mapSky)"></rect>
-      <g class="map-compass">
+      <g class="map-compass" visibility="${isAnchorOnly ? "hidden" : "visible"}">
         <circle cx="${compassX}" cy="${compassY}" r="30" class="map-compass-ring"></circle>
         <path d="M${compassX - 18} ${compassY - 6} l18 -34 l18 34 l-18 -8Z"></path>
         <text x="${compassX}" y="${compassY + 20}">N</text>
@@ -15099,9 +15108,9 @@ function renderMap(route) {
           ${layout ? renderLayoutBackdrop(route, layout) : mapBackdrop(route.id)}
         </g>
         <g filter="url(#mapWobble)">
-          <path class="route-line-shadow" d="${path}"></path>
+          ${layout?.note && !routeLegs?.length ? `<path d="${path}" fill="none" stroke="${shuttle ? "#206a78" : "#a83d31"}" stroke-width="5" stroke-dasharray="${shuttle ? "18 9" : "7 7"}"></path>` : `<path class="route-line-shadow" d="${path}"></path>
           <path class="route-line${isAnchorOnly ? " schematic-line" : ""}" d="${path}"></path>
-          <path class="route-line-dash" d="${path}"></path>
+          <path class="route-line-dash" d="${path}"></path>`}
         </g>
         ${leaders}${stackPieces.join("")}${floorTags.join("")}${labels}
         <g class="poi-button intro-point${state.introSelected ? " active" : ""}" role="button" tabindex="0" data-intro onclick="selectIntroAndPlay()" aria-label="路线开场">
@@ -15440,7 +15449,7 @@ function renderRouteView(city, route, stop) {
         </div>
       </header>
       <section class="map-stage" aria-label="${route.title}景点地图">
-        <p class="map-hint">点击地图上的编号点直接播放该站讲解，点击「起」点听路线开场。${route.mapNote}</p>
+        <p class="map-hint">点击地图上的编号点直接播放该站讲解，点击「起」点听路线开场。${layoutFor(route)?.note || route.mapNote}</p>
         <div class="map-wrap"><div class="map-scroll">${renderMap(route)}</div></div>
         ${renderRouteGuide(route, stop)}
       </section>

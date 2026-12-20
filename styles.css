@@ -3442,3 +3442,7 @@ svg .icon-stroke {
   stroke-dasharray: 5 4;
   fill: none;
 }
+
+.route-map.stop-sequence { aspect-ratio: 1.35; }
+.route-map.guide-map.mobile .poi-label { font-size: 27px; }
+.route-map.guide-map.mobile .poi-button text { font-size: 26px; }

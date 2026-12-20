@@ -685,6 +685,30 @@ function checkPlaybackAndMaps() {
   const { x, y, w, h } = api.effectiveMapViewBox();
   assert(svg.includes(`viewBox="${[x,y,w,h].map(Math.round).join(" ")}"`), "Tower map jumps during zoom");
   for (const { route } of routeList(api.data)) {
+    const layout = api.state.routeLayouts[route.id];
+    assert(layout, `Missing route map: ${route.id}`);
+    const detail = JSON.parse(fs.readFileSync(`miniprogram-data/${route.id}.json`, "utf8"));
+    const points = layout.schematic ? layout.schematicPoints : layout.stopsXy;
+    assert(points?.length === route.stops.length && points.every(p => p.length === 2 && p.every(Number.isFinite)),
+      `Invalid stop coordinates: ${route.id}`);
+    const miniPoints = layout.schematic ? detail.layout?.schematicPoints : detail.layout?.stopsXy;
+    assert(JSON.stringify(points) === JSON.stringify(miniPoints), `Stale mini map: ${route.id}`);
+    if (layout.schematic) {
+      assert(!layout.geoFit && !layout.stopsXy && !layout.features?.routeLegs && layout.navigationVerified === false,
+        `Schematic marked as geographic: ${route.id}`);
+      assert(layout.labels?.length === points.length && layout.legModes?.length === points.length - 1 &&
+        layout.note && JSON.stringify(layout) === JSON.stringify(detail.layout), `Incomplete schematic: ${route.id}`);
+      const markup = api.renderMap(route);
+      assert(markup.includes('class="map-compass" visibility="hidden"') && markup.includes("参观顺序示意"),
+        `Schematic needs a disclaimer and no compass: ${route.id}`);
+      if (route.id === "zhangye-danxia") assert(layout.legModes.every(mode => mode === "shuttle"), "Danxia requires shuttle connections");
+      if (route.id === "wuwei-museum") assert(layout.legModes.every(mode => mode === "indoor"), "Wuwei museum must stay indoors");
+    }
+    if (route.id === "jiayuguan-fort") {
+      const { minX, maxX, minY, maxY } = layout.geoFit;
+      assert(points.every(([x,y]) => x >= minX && x <= maxX && y >= minY && y <= maxY), "Fort geoFit must use projected pixels");
+      assert(!layout.features.routeLegs && !layout.navigationVerified && detail.layout.pixelsPerMeter > 0, "Fort geometry is not a surveyed walk");
+    }
     const { dispPoints } = api.mapGeometry(route);
     dispPoints.forEach(([px, py], i) => {
       for (const [qx, qy] of dispPoints.slice(i + 1)) {

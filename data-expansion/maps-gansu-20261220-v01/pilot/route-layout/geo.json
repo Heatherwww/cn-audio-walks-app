@@ -1,0 +1,24 @@
+{
+  "crs": "EPSG:4326 (WGS84, 经度/纬度)",
+  "scope": "site-anchor-only",
+  "warning": "仅为景区级锚点坐标，非站点级几何；不含 stopsXy/geoFit/features，不含路网。不得据此渲染站点导航。",
+  "anchors": {
+    "jiayuguan-fort": {
+      "name": "Jiayuguan (嘉峪关关城)",
+      "source": "OpenStreetMap Nominatim, osm_type=way, osm_id=98947100, 查询于 2026-12-20",
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
+      "center": [98.2178152, 39.8021741],
+      "bbox": {"minLon": 98.2146146, "minLat": 39.8003226, "maxLon": 98.2201417, "maxLat": 39.8040586},
+      "limit": "景区整体面要素，不含东闸门/光化门/瓮城/游击将军府/嘉峪关门五个站点的独立坐标"
+    },
+    "zhangye-danxia": {
+      "name": "Tourist Service Center of Colorful Danxia Scenic Area (七彩丹霞游客服务中心)",
+      "source": "OpenStreetMap Nominatim, osm_type=way, osm_id=689640085, 查询于 2026-12-20",
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
+      "center": [100.0617058, 38.9712611],
+      "bbox": {"minLon": 100.0600661, "minLat": 38.9701623, "maxLon": 100.0631978, "maxLat": 38.9723408},
+      "limit": "仅游客服务中心点/面要素，对应第1站附近；仙缘台/云海台/锦绣台/虹霞台四个观景台未取得独立坐标"
+    },
+    "wuwei-museum": null
+  }
+}

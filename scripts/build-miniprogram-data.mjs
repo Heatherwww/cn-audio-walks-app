@@ -160,9 +160,11 @@ for (const city of api.data.cities) {
       sourceNote: api.routeSourceNotes[route.id] || "",
       ...(((api.editorialSources || {})[route.id] || []).length ? { sources: api.editorialSources[route.id] } : {}),
       ...(audio ? { audioVersion: audio.version } : {}),
-      layout: usableLayout ? {
+      layout: layout?.schematic ? layout : usableLayout ? {
+        ...(layout.note && layout.navigationVerified === false ? { note: layout.note, navigationVerified: false } : {}),
         stopsXy: usableLayout.stopsXy || null,
         features: usableLayout.features,
+        ...(layout.projection?.metersPerPixel ? { pixelsPerMeter: 1 / layout.projection.metersPerPixel } : {}),
         // Optional verified-geography extensions (present only where a route
         // provides them — currently Yungang): real opening point and the
         // bbox-fit window for the opt-in geographic rendering path.

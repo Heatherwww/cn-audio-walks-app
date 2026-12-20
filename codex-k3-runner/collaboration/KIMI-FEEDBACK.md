@@ -51,3 +51,13 @@
 5. 验证：脚本运行后校验 features 共 951 个坐标点 0 越界、5 个 stopsXy 全部在画布内；evidence.md 记录分类规则、裁剪半径与限制。
 
 未决：站点为地物代表点而非经核实的讲解站位/入口；roads 未做步行可达性筛选；500m 裁剪舍去停车场等较远地物；未做现场人工核对。建议：Codex 复跑脚本核对输出一致性后验收；后续若升级实测图，按 DECISIONS 需官方导览图或实地核对支撑。
+
+## M03（2026-12-20 Kimi，范围：甘肃余下 15 条地图，仅新增 data-expansion/maps-gansu-20261220-v01/batch/ 与本文件追加）
+
+1. 交付：batch/route-layout/route-layout.json（15 条，schema 与 M01 pilot 同名文件一致：schematic:true、canvas:[960,680]、5 示意点+5 短标签+4 段 legModes+note、navigationVerified:false）与 batch/evidence.md（方法与逐条核验缺口）。站序站名用 node 读 miniprogram/miniprogram/data/routes.js，筛 jiayuguan/wuwei/zhangye 并排除 jiayuguan-fort、zhangye-danxia、wuwei-museum，得 15 条 75 站，label 与原站名一一对应（≤6 字短写）。
+2. 布局按主题定制非同一折线：攀登线点序上行（悬壁、黑山、马蹄寺），下谷返程（第一墩），入墓再出（雷台），中轴递进（文庙、罗什寺、大佛寺），临崖横切（天梯山），先室内后戈壁（魏晋墓），遗址露天（白塔寺、黑水国），市区步行（钢城、镇远楼、木塔西来）。
+3. 校验（脚本全过）：x∈[170,800]、y∈[200,500]，两两最小间距 170.0–184.4（≥170），无自交，note 21–24 字（≤35），legModes 仅 walk/indoor（本批无区间车线）。未运行构建、未改生产数据、未读凭据。
+4. 影响：15 条可直接作为兜底示意图渲染；全部为示意点位，不表达真实方位、比例、楼层与开放状态，发布前 UI 需沿用「示意图」明示。
+5. 建议：后续升级实测图按 M02 方式用 Overpass 快照逐站补地物代表点；遗址类（白塔寺保护棚、黑水国残墙、六号墓）开放边界与马蹄寺窟内动线需官方导览或现场确认后再标 navigationVerified。
+
+未决：15 条站点真实坐标、站间动线、开放状态均未核实（evidence.md 逐条列出）；本轮未新增 OSM 附件（M01 geo.json 已有两个景区级锚点可复用）；leitai-han-tomb 真实参观顺序按 routes.js 原序绘制未独立核实。

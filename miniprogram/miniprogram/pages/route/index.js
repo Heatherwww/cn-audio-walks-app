@@ -200,6 +200,7 @@ Page({
   pointAt(index) {
     const layout = this.data.detail && this.data.detail.layout;
     if (layout && layout.stopsXy && layout.stopsXy[index]) return layout.stopsXy[index];
+    if (layout && layout.schematicPoints && layout.schematicPoints[index]) return layout.schematicPoints[index];
     return this.data.route.stops[index].xy;
   },
 
@@ -229,6 +230,14 @@ Page({
     const stops = this.data.route.stops;
     const xs = stops.map((s, i) => this.pointAt(i)[0]);
     const ys = stops.map((s, i) => this.pointAt(i)[1] - 170);
+    if (this.data.detail?.layout?.schematic) {
+      const w = this.canvasCssWidth, h = this.canvasCssHeight || 240;
+      const dx = Math.max(...xs) - Math.min(...xs), dy = Math.max(...ys) - Math.min(...ys);
+      const scale = Math.min((w - 94) / dx, (h - 96) / dy);
+      const minX = Math.min(...xs) - (w / scale - dx) / 2;
+      const minY = Math.min(...ys) - (h / scale - dy) / 2;
+      return { minX, minY, maxX: minX + w / scale, maxY: minY + h / scale, scale };
+    }
     const minX = Math.max(10, Math.min(...xs) - 170);
     const maxX = Math.min(950, Math.max(...xs) + 170);
     const minY = Math.max(0, Math.min(...ys) - 170);
@@ -405,10 +414,13 @@ Page({
     });
     (f.waterLines || []).forEach((l) => strokeLine(l.pts, "#8ea7b3", 1.6));
     (f.buildings || []).forEach((b) => {
-      fillPoly(b.pts, "#dfd8c6");
-      if (b.pts && b.pts.length >= 3) { trace(b.pts); ctx.closePath(); ctx.strokeStyle = "#c8bfa9"; ctx.lineWidth = 0.8; ctx.stroke(); }
+      const pts = b.pts || b;
+      fillPoly(pts, "#dfd8c6");
+      if (pts.length >= 3) { trace(pts); ctx.closePath(); ctx.strokeStyle = "#c8bfa9"; ctx.lineWidth = 0.8; ctx.stroke(); }
     });
     (f.roads || []).forEach((r) => strokeLine(r, "#b0a89a", 0.9));
+
+    (f.walls || []).forEach((wall) => strokeLine(wall.pts || wall, "#8e6c56", 2.3));
 
     // sandstone cliff: soft scarp wash on the uphill side of the surveyed
     // line (fixed world-width low-alpha bands — a symbol for the real cliff,
@@ -468,7 +480,7 @@ Page({
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.fillText("N", w - 30, 43);
-    const bar = 100 * 0.625 * t.scale; // 100m in canvas units, projected
+    const bar = 100 * (this.geoLayout()?.pixelsPerMeter || 0.625) * t.scale; // 100m in canvas units, projected
     ctx.strokeStyle = "#5d564a";
     ctx.lineWidth = 1.2;
     ctx.beginPath(); ctx.moveTo(14, h - 12); ctx.lineTo(14 + bar, h - 12); ctx.stroke();
@@ -573,6 +585,18 @@ Page({
       ctx.stroke();
       ctx.setLineDash([]);
     });
+
+    if (layout.navigationVerified === false && !f.routeLegs?.length) {
+      ctx.beginPath();
+      items.filter(m => m.kind === "stop").forEach((m, i) => {
+        if (i) ctx.lineTo(m.tx, m.ty); else ctx.moveTo(m.tx, m.ty);
+      });
+      ctx.strokeStyle = "#a83d31";
+      ctx.lineWidth = 2;
+      ctx.setLineDash([5, 5]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
 
     // Reserve station-name slots BEFORE secondary place labels: in a crowded
     // zoom view the place label yields instead of overlapping a station name
@@ -823,8 +847,10 @@ Page({
     if (hasGeo) this.drawLayoutScene(ctx, layout);
     else this.drawSchematicScene(ctx);
 
-    // route line: stable schematic geometry, without decorative jitter
-    ctx.strokeStyle = "#a83d31";
+    const shuttle = layout?.schematic && layout.legModes.every(mode => mode === "shuttle");
+    const lineColor = shuttle ? "#206a78" : "#a83d31";
+    if (shuttle) ctx.setLineDash([9, 5]);
+    ctx.strokeStyle = lineColor;
     ctx.lineWidth = 5;
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
@@ -837,8 +863,8 @@ Page({
     });
     ctx.stroke();
 
-    // walking direction chevrons at the midpoint of each leg
-    ctx.fillStyle = "#a83d31";
+    if (shuttle) ctx.setLineDash([]);
+    ctx.fillStyle = lineColor;
     for (let i = 0; i < linePts.length - 1; i += 1) {
       const [x0, y0] = linePts[i];
       const [x1, y1] = linePts[i + 1];
@@ -954,7 +980,7 @@ Page({
       ctx.textBaseline = "middle";
       ctx.fillText(String(i + 1), x, y);
       markers.push({ x, y, r: hasGeo ? 24 : 20 });
-      placeLabel(x, y, stop.title, i);
+      placeLabel(x, y, layout?.labels?.[i] || stop.title, i);
       return { x, y };
     });
   },

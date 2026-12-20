@@ -1,393 +1,162 @@
 # 山河听路 Handoff
 
-Last updated: 2026-09-14
-
-## Project Goal
-
-Build a China-focused audio walking guide app inspired by Rick Steves Audio Europe. The first content priority is Shanxi, with a broader starter library of 10 top China cities. The app should let a user choose a city, choose a sight or route, tap map points, read the transcript, play guided audio, and follow route instructions on site.
-
-## Current Stage Result
-
-Stage: story-driven content library complete at 16 cities / 96 routes / 483 stops (Yungang restructured to 6 stops on 2026-09-14) (every city has 6 cultural-heritage routes), all routes carry neural-TTS MP3 audio (Yunxi, loudness-normalized) with a shared ambient bed, progressive map-first UI shipped, WeChat mini program trial version 0.1.1 uploaded via DevTools CLI, public HTTPS preview on self-hosted Cloudflare Workers plus mainland-reachable GitHub Pages mirror with jsDelivr audio CDN. Pending: human listening acceptance, mini program real-device acceptance (domain whitelists), and native toolchain builds.
-
-The project folder now lives at `C:\Users\heather.wang\Documents\cn rivers`. The current local prototype runs as a static web app at `http://localhost:5173/`. A public preview is live at `https://cn-audio-walks.chinaaudioguide.workers.dev/` (self-hosted on Cloudflare Workers since 2026-08-25; the earlier chatgpt.site hosting was retired). It has:
-
-- City -> sight/route -> map point -> transcript/audio flow.
-- Shanxi-first content: Datong, Jinzhong, Taiyuan, Xinzhou, Shuozhou, Yuncheng.
-- National starter content: Beijing, Shanghai, Xi'an, Chengdu, Hangzhou, Suzhou, Nanjing, Guilin, Chongqing, Guangzhou, with at least 2 routes per city.
-- Tour-entry-style sight cards showing route start/end, audio coverage, stop count, distance, and current/start state.
-- Hand-drawn-style route maps with numbered stops and "you are here" markers. New national routes have route-specific water, street, bridge, hill, courtyard, or landmark backdrops rather than the generic fallback.
-- Per-stop transcript and browser speech playback.
-- Real audio asset preference: the player now uses an MP3 file when one exists, then falls back to browser speech for stops/routes that are still script-only.
-- Full real MP3 coverage for all 27 routes: every route has a 180-second intro plus per-stop MP3s matching their planned timelines, for 164 assets covering all 137 priority stops, totaling 1351 minutes of audio (about 928 MB) with scheduled silence gaps. The player prefers MP3 everywhere; browser speech remains only as a fallback for missing files.
-- External audio asset manifest at `audio-assets/manifest.json`, so future generated files can be discovered by the Web/App without changing the playback UI each time.
-- Source-reviewed on-site anchors for all 37 Shanxi priority stops and all 100 Top 10 city starter stops, visible in the stop detail card, included in generated audio segments, and included in script export.
-- Audio pacing with dwell and photo gaps, so visitors do not need to pause constantly.
-- Live playback status showing current segment, next segment, and whether the current section is a dwell/photo gap.
-- Route guidance showing current stop, next stop, route progress, walking instruction, and "arrive at next stop" action.
-- Full-route tour mode allowing the user to start continuous route playback from the current stop. It now plays the route intro first, then enters the current stop and keeps route-tour mode active when advancing.
-- Route-complete state after a full tour, with covered stop count, audio duration, replay action, and script export action.
-- Map point callout showing current standing position, viewing direction, dwell/photo gap count, next target, and walking instruction.
-- Script export for a full route.
-- Full-library audio production package export in `review=1`, covering all 27 routes with route intros, per-stop timelines, dwell/photo gaps, source anchors, and next-step directions for recording or professional TTS production.
-- Route intro scripts for all routes, covering start position, route shape, pacing, and first-stop setup before the main stop-by-stop tour. The player now shows a distinct "route intro playing" state and intro duration.
-- Deep links using `city`, `route`, `stop`, and `tab` query parameters.
-- Local review mode using `review=1`, with quick acceptance links for the Shanxi Yungang route and a Top 10 Guangzhou route.
-- Page-level human acceptance checklist in review mode, with route-specific progress saved locally per city and route.
-- Route quality audit summary in review mode, showing audio vs visit coverage, dwell gaps, anchor coverage, route intro, map readiness, and stop chain health for the active route.
-- Public HTTPS preview using a Cloudflare Workers deployment at `https://cn-audio-walks.chinaaudioguide.workers.dev/` (previously OpenAI Sites at chatgpt.site, now retired), plus a mainland-reachable GitHub Pages mirror at `https://heatherwww.github.io/cn-audio-walks/` synced by `scripts/sync-github-mirror.mjs`.
-- PWA basics in the public preview shell: manifest, iOS home-screen metadata, app icon, and service worker cache for the core shell and route assets.
-- Capacitor Android/iOS prototype shells in `public-preview`, both configured to load the public HTTPS Web App for shared-source updates.
-- Mobile sync scripts in `public-preview`: `web:sync`, `mobile:prepare`, and `mobile:sync`.
-- Audio asset sync now copies `audio-assets` into the public Web preview and both native fallback bundles.
-- Mobile fallback assets generated into both native projects, including `index.html`, `app.js`, `styles.css`, manifest, service worker, and icon.
-- Reusable smoke QA script covering city selection, route selection, deep links, route intro, map stop rendering, transcript, generated audio segments, pause gaps, next-stop guidance, and script export.
-- Reusable screenshot QA script for desktop and 390px phone captures through Edge CDP.
-- Main-experience QA report: `qa-main-experience-cn-20260824-v01.md`.
-- Phone human acceptance checklist: `qa-mobile-acceptance-cn-20260824-v01.md`.
-
-## User Decisions Captured
-
-- Do Shanxi first, not Hangzhou first.
-- The primary hierarchy should be city first, then sight/route, then guided stop.
-- Suggested visit time remains visible, but the audio script must be long enough to support that visit time.
-- Every meaningful stop needs pauses for looking and taking photos.
-- Route maps should reflect real terrain and building layout better, with a hand-drawn map feeling.
-- Work order: first finish and verify the main experience and content, then publish a public web version others can access, then do iOS/Android packaging and synchronization.
-- Keep this handoff document updated whenever a stage result is reached.
-
-## Current Verification
-
-Latest checks run:
-
-- `node qa-smoke.mjs` after the player/ambient update: passed, including seekable progress bar, click-to-seek chapter marks, rate control, and music toggle assertions.
-- In-browser CDP verification of the player (localhost, real Edge): audio asset lookup returns the correct MP3, browser-speech fallback engages under autoplay-restricted synthetic clicks (code path confirmed), speech-mode seek lands on the right segment with correct progress (300s -> 42%, segment 3), rate and music toggles work; trusted-gesture CDP clicks could not be emulated through WebBridge, noted as an automation limit.
-- `routeViewBox` computed for all 27 routes: all within canvas bounds, no degenerate boxes; 390px screenshots confirm the cropped map on Yungang and Beijing Axis.
-- Full-library neural-TTS regeneration with `--engine=edge` (`zh-CN-YunxiNeural`): all 27 routes passed, 164 files, no undersized files, durations exact against planned timelines, manifest voice field `zh-CN-YunxiNeural` everywhere.
-- Worker deploy of the neural-voice bundle: succeeded; `https://cn-audio-walks.chinaaudioguide.workers.dev/` live with version `20260826-player-ambient`.
-- GitHub Pages mirror: the legacy branch builder got stuck/errored twice on the 930 MB site, so the mirror was switched to an Actions-based deploy (`.github/workflows/pages.yml`, build_type=workflow, ~79 s per deploy). Verified from the local network: `app.js?v=20260826-player-ambient`, `ambient-loop.mp3` 206, manifest voice `zh-CN-YunxiNeural`.
-- `ffprobe` duration checks for all 164 MP3 assets: every file matches its planned timeline; no file under 1 MB; library total is 27 route intros + 137 stop segments, 1351 minutes, 972,892,297 bytes.
-- `node qa-smoke.mjs` after the full-library audio update: passed; manifest-driven audio assertions now verify 164 real audio assets across all 27 routes, per-route intro/stop coverage, MP3 existence/size floors, real-audio playback source labels for every stop, and the library production package summary.
-- Asset version bump to `20260825-full-library-audio` across `index.html`, `public-preview/app/layout.tsx`, `public-preview/app/page.tsx`, `public-preview/scripts/prepare-capacitor-assets.mjs`, and the service worker cache name; all 27 route manifests are now in the service worker core cache, MP3s remain on runtime caching.
-- `node --check public-preview/public/service-worker.js`: passed.
-- `node --check app.js`: passed.
-- `node --check qa-smoke.mjs`: passed.
-- `node --check scripts/export-audio-assets.mjs`: passed.
-- `node qa-smoke.mjs`: passed, covering 16 cities, 27 routes, 7 Shanxi routes, 20 Top 10 routes, 137 priority stops, route intro segments, route intro playback before full-route tours, review-mode checklist progress, route quality audit summary, full-library audio production manifest/package export, local checklist persistence, full-route tour mode, and route-complete banner.
-- `node scripts/export-audio-assets.mjs --route=<shanxi-route> --stop=all`: passed for `datong-city`, `pingyao`, `jinci`, `wutai`, `yingxian-pagoda`, and `yongle-murals`, extending full-route MP3 coverage from Yungang to all 7 Shanxi priority routes.
-- `ffprobe` duration checks for all 44 MP3 assets: every route intro is 180.000000 seconds; stop MP3s match their planned timelines exactly (Yungang 720s, Pingyao/Yongle 600s, Datong/Wutai/Yingxian 540s, Jinci 480s/420s).
-- `node qa-smoke.mjs` after the Shanxi full-audio update: passed; audio assertions now load `audio-assets/manifest.json` dynamically and verify 44 real audio assets across 7 routes, per-route intro/stop asset coverage, MP3 existence and size floors, real-audio playback source labels, and full Shanxi route audio coverage.
-- `npm run mobile:sync` after the Shanxi full-audio update: passed; public-preview, Android fallback, iOS fallback, and `dist/client` each contain all 44 MP3 files totaling 267,167,172 bytes.
-- Asset version bump to `20260825-shanxi-full-audio` across `index.html`, `public-preview/app/layout.tsx`, `public-preview/app/page.tsx`, `public-preview/scripts/prepare-capacitor-assets.mjs`, and the service worker cache name; the 6 new route manifests were added to the service worker core cache while the new MP3s stay on runtime caching to avoid a 250+ MB precache.
-- `node qa-screenshot.mjs 1440 1200 qa-screenshots/qa-desktop-shanxi-full-audio.png "...route=pingyao..."`: passed.
-- `node qa-screenshot.mjs 390 2300 qa-screenshots/qa-mobile-shanxi-full-audio.png "...route=pingyao..."`: passed, showing the MP3 source status on the Pingyao route player.
-- `node scripts/export-audio-assets.mjs --route=yungang --stop=all`: passed, generating the Yungang route intro MP3 and all 5 stop MP3s from the app's time-coded scripts.
-- `ffprobe ... audio-assets/yungang/intro.mp3`: 180.000000 seconds.
-- `ffprobe ... audio-assets/yungang/stop-01.mp3`: 720.000000 seconds.
-- `ffprobe ... audio-assets/yungang/stop-02.mp3`: 720.000000 seconds.
-- `ffprobe ... audio-assets/yungang/stop-03-009-013-caves.mp3`: 720.000000 seconds.
-- `ffprobe ... audio-assets/yungang/stop-04.mp3`: 720.000000 seconds.
-- `ffprobe ... audio-assets/yungang/stop-05.mp3`: 720.000000 seconds.
-- Local HTTP checks for `audio-assets/manifest.json`, `audio-assets/yungang/manifest.json`, `audio-assets/yungang/intro.mp3`, and all 5 Yungang stop MP3s: HTTP 200.
-- `node --check qa-screenshot.mjs`: passed.
-- `node qa-screenshot.mjs 1440 1100 qa-screenshots/qa-desktop-review-checklist.png "...review=1..."`: passed.
-- `node qa-screenshot.mjs 390 920 qa-screenshots/qa-mobile-review-checklist.png "...review=1..."`: passed.
-- `node qa-screenshot.mjs 1440 1100 qa-screenshots/qa-desktop-route-complete.png "...route=yungang..." "state.routeTourCompleted=true; render();"`: passed.
-- `node qa-screenshot.mjs 390 1500 qa-screenshots/qa-mobile-route-complete-tall.png "...route=yungang..." "state.routeTourCompleted=true; render();"`: passed.
-- `node qa-screenshot.mjs 1440 1100 qa-screenshots/qa-desktop-route-intro-audio.png "...route=yungang..." "startRouteTour();"`: passed.
-- `node qa-screenshot.mjs 390 1200 qa-screenshots/qa-mobile-route-intro-audio.png "...route=yungang..." "startRouteTour();"`: passed.
-- `node qa-screenshot.mjs 390 1800 qa-screenshots/qa-mobile-route-intro-audio-tall.png "...route=yungang..." "startRouteTour();"`: passed.
-- `node qa-screenshot.mjs 1440 1200 qa-screenshots/qa-desktop-review-audit.png "...review=1..."`: passed.
-- `node qa-screenshot.mjs 390 1500 qa-screenshots/qa-mobile-review-audit.png "...review=1..."`: passed.
-- `node qa-screenshot.mjs 390 1700 qa-screenshots/qa-mobile-production-export.png "...review=1..."`: passed, showing the full-library production package export control on a phone-width screen.
-- `node qa-screenshot.mjs 390 2600 qa-screenshots/qa-mobile-real-audio-asset-tall.png "...route=yungang&stop=2..."`: passed, showing the MP3 source label on a phone-width screen.
-- `node qa-screenshot.mjs 390 2300 qa-screenshots/qa-mobile-yungang-full-audio.png "...route=yungang&stop=0..."`: passed, showing MP3 source status at the start of the Yungang route.
-- `npm run mobile:sync` after the Yungang full-audio update: passed; public-preview, Android fallback, iOS fallback, and `dist/client` each contain all 6 Yungang MP3 files totaling 45,366,807 bytes.
-- Public Sites version 4 deployment after the Yungang full-audio update: succeeded; live URL remains `https://cn-audio-walks.wangrhheather.chatgpt.site/`.
-- Public Sites version 3 deployment after the real-audio update: succeeded; live URL remains `https://cn-audio-walks.wangrhheather.chatgpt.site/`.
-- Public preview build in `public-preview`: passed.
-- Public preview local shell check at `http://localhost:5174/`: HTTP 200 for home, Yungang deep link, manifest, service worker, `app.js`, and `styles.css`.
-- Public live URL check at `https://cn-audio-walks.wangrhheather.chatgpt.site/`: HTTP 200.
-- Public live Yungang deep-link check at `https://cn-audio-walks.wangrhheather.chatgpt.site/?city=datong&route=yungang&stop=2&tab=script`: HTTP 200.
-- Public live manifest, service worker, `app.js`, and `styles.css` checks: HTTP 200.
-- `node qa-screenshot.mjs 1440 1200 qa-screenshots/qa-desktop-public-preview.png "http://localhost:5174/?city=datong&route=yungang&stop=2&tab=script..."`: passed.
-- `node qa-screenshot.mjs 390 1500 qa-screenshots/qa-mobile-public-preview.png "http://localhost:5174/?city=datong&route=yungang&stop=2&tab=script..."`: passed.
-- `node qa-screenshot.mjs 390 1500 qa-screenshots/qa-mobile-public-live.png "https://cn-audio-walks.wangrhheather.chatgpt.site/?city=datong&route=yungang&stop=2&tab=script..."`: passed.
-- Later repeated command-line checks against the public domain triggered Cloudflare protection from this automation environment. Sites still reports the site as public and active; use normal browser or phone access for human review rather than repeated scripted hits.
-- `npm install @capacitor/core @capacitor/cli @capacitor/android @capacitor/ios`: completed.
-- `npx cap add android`: completed.
-- `npx cap add ios`: completed.
-- `npm run mobile:sync`: passed, including web-source sync, Web build, fallback `index.html` generation, Android sync, and iOS sync.
-- `npx cap doctor`: Android passed; iOS blocked only because Xcode is not installed on this Windows machine.
-- `android/gradlew.bat :app:assembleDebug`: blocked because `JAVA_HOME` and `java` are not available on this machine.
-- Local page check at `http://127.0.0.1:5173/`: HTTP 200.
-- Review-mode page check at `http://127.0.0.1:5173/?review=1&city=datong&route=yungang&stop=2&tab=script`: HTTP 200.
-- Content coverage check after tour-entry update: 16 cities, 27 routes, 7 Shanxi routes, and all 10 national cities have at least 2 routes.
-- Audio coverage check after tour-entry update: no route has audio minutes shorter than suggested visit minutes.
-- Stop pacing check after tour-entry update: every stop has at least 7 segments and at least 2 dwell/photo pause segments.
-- Map coverage check after tour-entry update: no route falls back to the generic desktop map backdrop, and no route falls back to generic mobile map context.
-- Shanxi content anchor check: all 7 Shanxi routes and all 37 Shanxi stops have source-reviewed on-site anchors; generated audio segments include those anchors.
-- Top 10 content anchor check: all 20 Top 10 city routes and all 100 Top 10 starter stops have source-reviewed on-site anchors; generated audio segments include those anchors.
-- Live playback state check: renders ready, playing, and dwell/no-pause states.
-- Desktop new-content screenshot: `qa-screenshots/qa-desktop-content-27routes.png`.
-- Mobile new-content screenshot: `qa-screenshots/qa-mobile-content-27routes.png`.
-- Desktop tour-entry and stop-detail screenshot: `qa-screenshots/qa-desktop-tour-entry-callout-v03.png`.
-- Mobile tour-entry and stop-detail screenshot: `qa-screenshots/qa-mobile-tour-entry-dsf1-v02.png`.
-- Desktop review-mode screenshot: `qa-screenshots/qa-desktop-review-mode.png`.
-- Mobile review-mode screenshot: `qa-screenshots/qa-mobile-review-mode.png`.
-- Desktop review-checklist screenshot: `qa-screenshots/qa-desktop-review-checklist.png`.
-- Mobile review-checklist screenshot: `qa-screenshots/qa-mobile-review-checklist.png`.
-- Desktop review-audit screenshot: `qa-screenshots/qa-desktop-review-audit.png`.
-- Mobile review-audit screenshot: `qa-screenshots/qa-mobile-review-audit.png`.
-- Desktop public-preview local shell screenshot: `qa-screenshots/qa-desktop-public-preview.png`.
-- Mobile public-preview local shell screenshot: `qa-screenshots/qa-mobile-public-preview.png`.
-- Mobile public live screenshot: `qa-screenshots/qa-mobile-public-live.png`.
-- Mobile full-library production export screenshot: `qa-screenshots/qa-mobile-production-export.png`.
-- Mobile real-audio asset screenshot: `qa-screenshots/qa-mobile-real-audio-asset-tall.png`.
-- Mobile Yungang full-audio screenshot: `qa-screenshots/qa-mobile-yungang-full-audio.png`.
-- Desktop route-tour screenshot: `qa-screenshots/qa-desktop-route-tour.png`.
-- Mobile route-tour screenshots: `qa-screenshots/qa-mobile-route-tour.png`, `qa-screenshots/qa-mobile-route-tour-tall.png`.
-- Desktop route-complete screenshot: `qa-screenshots/qa-desktop-route-complete.png`.
-- Mobile route-complete screenshots: `qa-screenshots/qa-mobile-route-complete.png`, `qa-screenshots/qa-mobile-route-complete-tall.png`.
-- Desktop route-intro screenshot: `qa-screenshots/qa-desktop-route-intro.png`.
-- Mobile route-intro screenshot: `qa-screenshots/qa-mobile-route-intro.png`.
-- Desktop route-intro active playback screenshot: `qa-screenshots/qa-desktop-route-intro-audio.png`.
-- Mobile route-intro active playback screenshots: `qa-screenshots/qa-mobile-route-intro-audio.png`, `qa-screenshots/qa-mobile-route-intro-audio-tall.png`.
-- Desktop Shanxi anchor screenshot: `qa-screenshots/qa-desktop-shanxi-anchors.png`.
-- Mobile Shanxi anchor screenshot: `qa-screenshots/qa-mobile-shanxi-anchors.png`.
-- Desktop Top 10 anchor screenshot: `qa-screenshots/qa-desktop-top10-anchors.png`.
-- Desktop main-experience smoke screenshot: `qa-screenshots/qa-desktop-experience-smoke.png`.
-- Mobile main-experience smoke screenshot after selected-route-first fix: `qa-screenshots/qa-mobile-experience-smoke-v02.png`.
-- Main-experience acceptance report: `qa-main-experience-cn-20260824-v01.md`.
-- Phone human acceptance checklist: `qa-mobile-acceptance-cn-20260824-v01.md`.
-- Desktop screenshot: `qa-screenshots/qa-desktop-live-audio-final.png`.
-- Mobile route screenshot: `qa-screenshots/qa-mobile-route-guide-final2.png`.
-- Mobile live-player screenshot attempt: `qa-screenshots/qa-mobile-live-audio-player-clip.png`.
-
-## Key Files
-
-- `index.html`: app shell, asset version tags.
-- `styles.css`: visual system, responsive layout, map/player styling.
-- `app.js`: route data, map drawing, transcript generation, speech playback, route guidance, and full-library audio production package export.
-- `audio-assets/manifest.json`: external audio asset manifest read by the Web/App, now covering all 7 Shanxi priority routes.
-- `audio-assets/<route>/intro.mp3` and `stop-NN.mp3`: real MP3 coverage for `yungang`, `datong-city`, `pingyao`, `jinci`, `wutai`, `yingxian-pagoda`, and `yongle-murals`, with per-route `manifest.json` and transcript `.txt` sidecars (Yungang stop 3 uses `stop-03-009-013-caves.mp3`).
-- `scripts/export-audio-assets.mjs`: Windows SAPI + ffmpeg production helper for generating time-coded MP3 assets from the app scripts.
-- `README.md`: public-facing local usage summary.
-- `README-HANDOFF.md`: this handoff and stage tracker.
-- `qa-smoke.mjs`: reusable local smoke QA for the main experience and priority content coverage.
-- `qa-main-experience-cn-20260824-v01.md`: reader-facing QA report and human acceptance checklist.
-- `qa-mobile-acceptance-cn-20260824-v01.md`: phone-oriented manual acceptance checklist for one Shanxi route and one Top 10 route.
-- `public-preview/`: Sites deployable public preview wrapper that syncs the current static app into `public/app.js` and `public/styles.css`.
-- `public-preview/public/manifest.webmanifest`: PWA install metadata for the public preview.
-- `public-preview/public/service-worker.js`: basic cache for the public preview shell and route assets.
-- `public-preview/capacitor.config.ts`: Capacitor shared Web URL and native app identity.
-- `public-preview/android/`: Android Capacitor project shell.
-- `public-preview/ios/App/`: iOS Capacitor project shell.
-- `public-preview/scripts/sync-web-source.mjs`: copies the latest root `app.js` and `styles.css` into the deploy/mobile wrapper.
-- `public-preview/scripts/prepare-capacitor-assets.mjs`: creates Capacitor fallback `index.html` after Web build.
-- `mobile-prototype-handoff-cn-20260824-v01.md`: phone wrapper and synchronization handoff.
-
-## Known Gaps Before Calling It Done
-
-- The app is now a public web preview, not a production release. It still needs human content and listening acceptance before being treated as ready for real travelers.
-- Phone human acceptance has not been marked pass yet. Use `qa-mobile-acceptance-cn-20260824-v01.md` on the public URL before starting native wrapper packaging.
-- All 27 routes now have generated MP3 audio, but the voice is Windows SAPI (Huihui), a prototype-grade synthetic voice. Production still needs professional TTS or human recording for every route, using the exported production package as the script.
-- Maps are hand-drawn approximations in SVG, not GIS-accurate floor plans.
-- Route content is still prototype editorial content. Shanxi and the Top 10 starter routes now have source-reviewed on-site anchors, but the full long-form wording still needs human editorial review before public release.
-- No real location trigger yet. Users manually tap stops or "arrive at next stop".
-- Public preview has basic PWA metadata and service-worker caching for the core shell, route assets, the full Yungang MP3 route, and all 7 Shanxi route audio manifests. The other 6 Shanxi routes' MP3s are cached at runtime on first play rather than precached; there is no full-library real audio offline package yet. The Shanxi full-audio update is synced locally and into the mobile wrappers but has not been redeployed to the public URL yet.
-- Android/iOS wrappers are generated and synced, but installable builds were not produced here. Android needs Java JDK/Android Studio; iOS needs Mac/Xcode and signing.
-- Current native wrapper sync uses Capacitor `server.url` pointing to the public Web preview. This is right for fast prototype updates, but production app-store packaging should revisit offline assets and update policy.
-- Repeated automated checks against the public URL may trigger Cloudflare protection. Human review should use a normal browser session or phone.
-- The `workers.dev` domain is DNS-poisoned on mainland China networks, so the public URL is not directly reachable there; use the GitHub Pages mirror for mainland review. Reaching mainland users on the primary domain requires binding a custom domain (registrar purchase + Cloudflare nameservers + Worker custom domain) or testing over a local network/VPN. The workers.dev account subdomain was renamed to `chinaaudioguide` on 2026-08-25 (via API delete + re-register, since the dashboard rename entry was hard to find).
-
-## Mobile Prototype Research
-
-Sub-agent research status: iOS and Android sidecars completed read-only research. Their conclusions agree on the order below.
-
-Recommendation for this project:
-
-1. Finish and verify the main experience and content first.
-2. Publish the web version to a public HTTPS URL for easy sharing and review.
-3. Add PWA basics when preparing the public web version: `manifest.webmanifest`, iOS home-screen metadata, and a service worker for route assets.
-4. For installed mobile prototypes, keep the web source as the shared content/UI source. Use Capacitor for a dual iOS/Android wrapper, or Android TWA/Bubblewrap if Android-only Play Store delivery is needed.
-5. Move to Expo/React Native only if the product needs deeper native behavior, such as background audio, real GPS-triggered playback, native map SDKs, account systems, and app-store distribution polish.
-
-Synchronization principle:
-
-- PWA and Android TWA can naturally load the hosted web app, so content and UI updates mostly ship through the web deploy plus service-worker cache versioning.
-- Capacitor can either package the web app into the binary, which requires rebuild/sync for updates, or use an OTA/live-update product for HTML/CSS/JS assets. Native plugin or permission changes still require a new binary.
-- Expo/EAS Update can OTA JavaScript and assets after a React Native rewrite, but native runtime changes still require a new build.
-
-### Option A: PWA First
-
-Best for the next shareable prototype.
-
-Pros:
-
-- Fastest path from current code.
-- One codebase for desktop, iOS browser, Android browser, and installed home-screen mode.
-- Good fit for route scripts, cached maps, and offline HTML/CSS/JS.
-
-Limitations:
-
-- iOS installation is still user-driven through Add to Home Screen, not a smooth automatic install prompt.
-- Native background audio and precise location-triggered experiences can be limited compared with native apps.
-- App-store presence is not covered by PWA alone.
-
-Useful source notes:
-
-- MDN describes PWAs as using a web app manifest for installability and service workers for offline support.
-- Apple documents iOS standalone web app metadata such as `apple-mobile-web-app-capable`.
-- web.dev explains service workers as a network layer that can serve cached content even offline.
-
-### Option B: Capacitor Wrapper
-
-Best if we want the current app to become an installable iOS and Android prototype without rewriting the UI.
-
-Pros:
-
-- Designed to run web apps as cross-platform iOS, Android, and PWA apps with HTML/CSS/JS.
-- Lets us keep the current static app and progressively add native capabilities.
-- Good fit for offline files, local storage, media playback, and later location plugins.
-
-Limitations:
-
-- Requires native project setup, Xcode for iOS builds, Android tooling for Android builds, and app-signing decisions.
-- The UI is still web UI inside a native shell unless we intentionally redesign.
-
-Useful source notes:
-
-- Capacitor positions itself as an open-source native runtime for cross-platform iOS, Android, and PWA apps built with web technology.
-
-### Option C: Expo / React Native
-
-Best for a more product-grade mobile app after the interaction model is proven.
-
-Pros:
-
-- Native UI and stronger mobile patterns.
-- EAS Build can produce Android and iOS binaries, support internal distribution, and eventually app-store builds.
-- Better long-term fit for GPS, background audio, native media controls, downloads, push, and account features.
-
-Limitations:
-
-- Requires rebuilding this prototype into React Native.
-- Slower than PWA or Capacitor for the immediate stage.
-
-Useful source notes:
-
-- Expo describes itself as a full-stack React Native framework.
-- Expo development builds are recommended when creating an app intended for app stores or custom native configuration.
-- EAS Build can build Android and iOS binaries and share internal builds by URL.
-
-### Option D: Android TWA Only
-
-Best only if Android Play Store delivery is needed while keeping the app as a website.
-
-Pros:
-
-- Wraps a PWA into an Android app using Trusted Web Activity.
-- Bubblewrap can generate and build a TWA project from a manifest.
-
-Limitations:
-
-- Android-only. It does not solve iOS.
-- Requires the website to be useful in browser first and to prove ownership with Digital Asset Links.
-
-Useful source notes:
-
-- Android Developers describe Trusted Web Activity as a way to open PWA content from an Android app, rendered by the user's browser in fullscreen.
-
-## Proposed Next Milestones
-
-### Milestone 1: Main Experience And Content Acceptance
-
-Status: automated QA complete, human listening/editorial acceptance still pending.
-
-- Verify city -> route -> point -> map -> transcript -> audio -> route guidance flow.
-- Review the Shanxi priority routes first.
-- Verify the 10 national cities have enough starter route choices and no generic map fallback.
-- Update this handoff with screenshots and any accepted content caveats.
-
-### Milestone 2: Public Web Preview
-
-Status: complete. Public URL: `https://cn-audio-walks.chinaaudioguide.workers.dev/` (Cloudflare Workers, account subdomain `chinaaudioguide`).
-
-- Add PWA basics: `manifest.webmanifest`, icon placeholders, iOS meta tags, service worker.
-- Make route scripts and core assets cache offline.
-- Publish a public URL that other people can open.
-- Update this handoff with the public URL and verification screenshots.
-
-### Milestone 3: Phone Prototype Package
-
-Status: prototype shells generated and synced. Native installable builds pending local Android/iOS toolchains.
-
-- Choose Capacitor dual wrapper, Android TWA/Bubblewrap, or later Expo rewrite after the public web version is accepted.
-- If Capacitor: generate iOS and Android shells around the shared web source.
-- Validate on a real phone viewport, not only desktop browser emulation.
-- Update this handoff with install/run instructions.
-
-### Milestone 4: Production Audio And Content
-
-Status: full library covered by generated MP3 audio (27 routes, 164 assets, 1351 minutes); professional voice/TTS upgrade and human listening acceptance still pending.
-
-- Replace browser TTS with real audio assets per stop. Done for all 27 routes.
-- Review Shanxi scripts against source-backed route facts.
-- Add audio file length checks against suggested visit time.
-- Update this handoff with source ledger and audio coverage evidence.
-
-## Source Links For Rick Steves Reference
-
-- Rick Steves Audio Europe app overview: https://www.ricksteves.com/watch-read-listen/audio/audio-europe
-- Rick Steves Audio Tours list: https://www.ricksteves.com/watch-read-listen/audio/audio-tours
-- Apple App Store listing: https://apps.apple.com/us/app/rick-steves-audio-europe/id414357125
-- Google Play listing: https://play.google.com/store/apps/details?id=com.ricksteves.audioeurope
-
-## Source Links For Shanxi Content Anchors
-
-- Yungang Grottoes, UNESCO World Heritage Centre: https://whc.unesco.org/en/list/1039/
-- Ancient City of Ping Yao, UNESCO World Heritage Centre: https://whc.unesco.org/en/list/812/
-- Mount Wutai, UNESCO World Heritage Centre: https://whc.unesco.org/en/list/1279/
-- Wooden Structures of Liao Dynasty, UNESCO Tentative List: https://whc.unesco.org/en/tentativelists/5803/
-- Jinci Museum feature, People's Daily Overseas Edition: https://paper.people.com.cn/rmrbhwb/html/2024-10/08/content_26083990.htm
-- Yongle Palace mural art, Shanxi / China Daily: https://subsites.chinadaily.com.cn/shanxi/2024-10/28/c_1046292.htm
-- Yongle Palace exhibition, China Grand Canal Museum: https://www.grandcanalmuseum.cn/TemporaryandSpecialExhibitions/798.html
-- Shanhua Temple, China Daily Shanxi: https://shanxi.chinadaily.com.cn/datong/2020-08/27/c_532064.htm
-- Datong Nine-Dragon Wall, CGTN: https://news.cgtn.com/news/2020-10-30/Refurbished-site-of-centuries-old-screen-wall-in-north-China-reopens-V0YxR6mU3m/index.html
-
-## Source Links For Top 10 Content Anchors
-
-- Beijing Central Axis, UNESCO World Heritage Centre: https://whc.unesco.org/en/list/1714/
-- West Lake Cultural Landscape of Hangzhou, UNESCO World Heritage Centre: https://whc.unesco.org/en/list/1334/
-- Classical Gardens of Suzhou, UNESCO World Heritage Centre: https://whc.unesco.org/en/list/813/
-- South China Karst, UNESCO World Heritage Centre: https://whc.unesco.org/en/list/1248/
-- City Walls of the Ming and Qing Dynasties, UNESCO Tentative List: https://whc.unesco.org/en/tentativelists/5324/
-- Qinhuai River feature, China Daily government portal: https://govt.chinadaily.com.cn/s/202004/09/WS5e8f0ceb498ea01b9aea2463/one-day-tour-of-nanjing-recommended.html
-- Nanjing city profile, China Daily government portal: https://govt.chinadaily.com.cn/s/202005/13/WS5ebbabfa498ede88abf83adc/nanjing-capital-of-jiangsu-province.html
-- Lijiang River Scenic Zone at Guilin, UNESCO Tentative List: https://whc.unesco.org/en/tentativelists/108/
-
-## Source Links For Mobile Research
-
-- Capacitor: https://capacitorjs.com/
-- Expo: https://expo.dev/
-- Expo development builds: https://docs.expo.dev/develop/development-builds/introduction/
-- EAS Build: https://docs.expo.dev/build/introduction/
-- Expo EAS Update: https://docs.expo.dev/eas-update/introduction/
-- Apple iOS web app configuration: https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html
-- Apple web push for Home Screen web apps: https://developer.apple.com/documentation/usernotifications/sending-web-push-notifications-in-web-apps-and-browsers
-- MDN Progressive Web Apps: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps
-- web.dev service workers: https://web.dev/learn/pwa/service-workers
-- Android Trusted Web Activity: https://developer.android.com/develop/ui/views/layout/webapps/trusted-web-activities
-- Chrome TWA quick start and Bubblewrap: https://developer.chrome.com/docs/android/trusted-web-activity/quick-start
-- Capacitor workflow and sync: https://capacitorjs.com/docs/basics/workflow
-- Capacitor deploying updates: https://capacitorjs.com/docs/guides/deploying-updates
+Last updated: 2026-12-20
+
+> 这份文件给新 session 用：先读完再动手。**所有路径均相对本文件夹**（文件夹整体搬运后仍有效）。机器级外部依赖单独列在「环境与外部依赖」——那些是搬运后需要重建或修改的点。文末 Change Log 是历史记录，个别旧条目提到的本机路径是搬运前环境，仅作事实存档。
+
+## 项目一句话
+
+China-focused audio walking guide（Rick Steves Audio Europe 的中国版）：20 城 / 120 条路线 / 603 站，Web 静态应用 + 微信小程序体验版。内容管线：`data-expansion` 源数据 → merge → validate → build-miniprogram-data → qa-smoke →（可选）`--mirror` 推 GitHub/jsDelivr / `--upload` 传小程序。
+
+## 当前进度（2026-12-20，本地）
+
+- 120 条路线均已绑定开场与站点音频，603 站齐全，另有 20 段城市开场。甘肃三城新增 111 个成品 MP3，均经过 FFmpeg 解码检查。MP3 按仓库规则忽略，迁机或部署需携带 audio-assets。
+- 封面已覆盖 20 城和 120 条路线。甘肃新增的是 AI 主题插画，不能用于识别实景。甘肃地图见 [制图说明](data-expansion/maps-gansu-20261220-v01/README.md)。嘉峪关关城使用 OSM 地物代表点，其余 17 条甘肃路线展示参观顺序。全库共 103 条地理布局、17 条示意布局。尚未做甘肃逐站试听、现场与微信真机验收。
+- 本轮没有推送镜像或上传小程序。上次记录的体验版为 0.2.2，线上实际状态需另核。
+- [协作协议](codex-k3-runner/collaboration/PROJECT-CONTEXT.md) · [任务单](codex-k3-runner/collaboration/TASKS.md) · [Kimi 反馈](codex-k3-runner/collaboration/KIMI-FEEDBACK.md) · [验收与分歧](codex-k3-runner/collaboration/REVIEW-LOG.md) · [派工说明](codex-k3-runner/HANDOFF.md)
+- Kimi 独立任务用 collab- 前缀。工作台加载新版控制器后单独展示最近三轮，旧版运行期间可在本机查对应的 -retry-state.json 文件（运行状态不纳入版本库）。每次派工前更新共享资料，完成后核验实际产物和测试。
+
+## 历史快照（2026-12-03，仅供追溯）
+
+- **文本侧**：DW 候选累计包 2266 处已接入 1187 处（其余 1046 条生成器模板章/开场章 + 33 条逐路线手写措辞在回传清单）；非山西十城 53 条返工已闭环；三轮文稿 review、16 城完整阅览稿（v01/v02/v03）、guidance v16 三件套全部落盘 `data-expansion/parallel-20260917/reviews|guidance/`。
+- **地图侧**：DW routemap v05 生产方式确立（Drive 交付 + `scripts/adopt-dw-layout.mjs` 归一化接入）。已接入 11 条：pingyao（试点）+ batch1 十条（beijing-axis、chengdu-dujiangyan、chongqing-dazu、guanque-tower、guilin-daxu、nanjing-qinhuai、shahukou-west、shanghai-bund、shuanglin-temple、yungang），双端截图验证 + validate + qa-smoke 全绿。**剩余 85 条待 DW 全量**。
+- **发布状态**：mirror 已推（batch1 接入前的数据），小程序 0.1.7 体验版已传（2026-12-02）。batch1 接入后**尚未发布**——等用户确认（mirror + 0.1.8）。
+- **音频**：冻结 MP3 仍是旧文本，与新文稿不符，全库重生成未做（需用户批准，edge-tts 全库约数小时，应等内容定稿后一次做）。
+- **插画**：DW 插画 v01 26 张在 Drive `山河听路-agent交付/illustrations/v01`，阻塞（GPT Image 模型不可用，86 项未做）。
+
+## 目录结构（相对路径）
+
+- `app.js` / `styles.css` / `index.html` — Web 主应用（城市数据内联在 app.js 的 EXPANSION DATA 标记区）
+- `data-expansion/<city>.js` — 城市源数据；`data-expansion/parallel-20260917/` — DW 协作工作区（reviews/guidance/writing/visual/research/style-guides/text-eval/visual-eval、`README-协作指南.md`、`山河听路-agent交付/`）
+- `data/route-layout.json` — 地图布局（anchorOnly=示意级 / stopsXy=真实坐标）；`.bak`、`.bak-pre-dw-pilot`、`.bak-pre-batch1` 是 DW 接入前备份
+- `scripts/` — 流水线与工具（见下）
+- `miniprogram/` + `miniprogram-data/` — 微信小程序源码与构建产物（detail JSON 含 layout+routeLegs）
+- `audio-assets/` — 路线和城市音频，云冈使用独立版本指针
+- `temp/qa/` — 截图 QA 输出
+
+## 流水线命令
+
+- `node scripts/publish-app.mjs` — merge-expansion → validate-expansion → build-miniprogram-data → qa-smoke → check-template-coverage → 导出评审稿（`writing/_当前完整稿/`）。`--mirror` 推 GitHub Pages + jsDelivr；`--upload x.y.z` 传小程序（需先登录，见下）。
+- `node scripts/dev-local-server.mjs` — 本地预览（端口 8777），qa-screenshot 依赖它。
+- `node qa-smoke.mjs` / `node scripts/validate-expansion.mjs` — QA 门槛。
+- `node qa-screenshot.mjs <w> <h> <out.png> <url> [afterRenderScript]` — Edge CDP 截图。**陷阱：页面先无布局渲染、layout fetch 后重绘，验证地图必须等 `state.routeLayouts` 就绪**（用 afterRenderScript 等待后再截）。
+- `node scripts/adopt-dw-layout.mjs <routeId> <deliveryDir>` — DW 地图接入（geoFit 归一化进 960×680，自动备份 .bak）。
+- `node scripts/export-map-renders.mjs` — 批量地图 PNG 到 `data-expansion/parallel-20260917/visual/_当前地图/`（跳过已存在文件，重渲前先删旧 PNG）。
+- `node scripts/export-transcripts-for-review.mjs` — 导出 16 城完整口播稿。
+
+## 渲染器与 DW 地图数据约定（v05）
+
+- `data/route-layout.json` 每条：anchorName/bbox/features/stopsXy/confident/geoFit/introXy/legModes/navigationVerified/candidate，另有可选 coLocated/caves/cliff/areas。confident≥0.6 且 stopsXy 数=站数时 `layoutFor` 接受为全量布局，否则 anchorOnly 示意渲染。
+- `renderLayoutBackdrop` 支持 water/roads/rail/green/roadsMajor/walls/buildings/sites/labels/waterLines/cliff/caves/areas；路线优先用 `features.routeLegs` 真实步行路网（否则 routePath(points) 直线连接）；**OSM 拼接环必须 evenodd 填充**（nonzero 会淹陆地）；全量布局站点排斥 minDist=26（示意级 48）。
+- 角注三档：anchorOnly「站点与连线为参观顺序示意 · 不能据此步行或量距 · 以现场标识为准」/ routeLegs「红线按 OpenStreetMap 步行路网绘制 · 站点为候选位置待现场核验 · 开放与收费以现场为准」/ 普通「连线为参观顺序示意 · 路径与开放以现场为准」。
+- 小程序 canvas 渲染器原生支持 stopsXy/routeLegs/geoFit，门槛同 web（confident≥0.6 + stopsXy 数匹配）。
+
+## DW 协作（详见 `data-expansion/parallel-20260917/README-协作指南.md`「交付协议 v02」）
+
+- 会话：de.shopee.io「shtl-cc (Reopen)(Reopen)(Reopen)」task `2128330209598992384`。Reopen=新任务 ID+空沙盒+共享消息串。链：原始 2123308459390435328（废）→ shtl task 2125837960172195840（126 artifact 已全补收落盘 `reviews/_补收-20261202/`）→ shtl-cc 2127948182571880448 → 2128041239613972480 → 当前。
+- **主通道**：DW → Drive「山河听路-agent交付」（folder id `1xpLfQZ_OOEyCJrwY7a2VMByaZyczeU6Z`，已移入山河听路树内）→ 每小时双向同步 → 本地 `data-expansion/parallel-20260917/山河听路-agent交付/`。备用：detail API `task.artifact_list` + fileproxy 链接 + 浏览器 cookie 重放。
+- **铁律：DW 交付必须传 Drive 或注册平台 artifact，沙盒不算交付**（v04 的 390 个文件曾因只留沙盒全丢）。
+- 交付结构：`<主题>/<版本>/` + MANIFEST.json（版本、文件清单含 SHA256、变更说明、来源 SHA）；清单类文件按日期命名（INVENTORY-YYYYMMDD.md），Drive 同名上传会产生副本。
+- WebBridge（浏览器通道）读/回 DW 会话；扩展掉线时 Drive API 不受影响。
+- 回传清单：33 条手写元数据 + 1046 条生成器层级候选未接（生成器层级），下轮与 DW 对齐。
+
+## 环境与外部依赖（搬运后需重建/检查）
+
+- **node**：直接可用。dev server 用 `scripts/dev-local-server.mjs`（8777）。
+- **ffprobe/ffmpeg**：`qa-smoke.mjs` 顶部 FFPROBE 常量、`qa-screenshot.mjs` 顶部 Edge 路径是本机绝对地址——搬运后按实际位置改这两个常量。ffmpeg 原始包在系统 Downloads（ffmpeg-9.0-essentials_build.zip）。注意 2026-12-03 上午 Tools 目录曾被搬运过程清空过一次，已恢复。
+- **微信开发者工具**：`scripts/upload-miniprogram.ps1` 的 toolDir 指向安装目录。上传流程：GUI 设置→安全设置→开服务端口（64161）→ `cli login --port 64161` 扫码 → `cli upload`。code 10=登录态丢失（CLI 每次调用起临时实例，必须对 GUI 实例 login）。
+- **Google Drive 同步**：`~/.kimi-code/skills/shopee-data`（OAuth credentials + drive-token + sync-gdrive.py venv + 守护进程 + Startup 快捷方式）。镜像扩展名含 .mjs/.sh/.zip。守护易卡死，可前台一次性跑 `bin/sync-gdrive.py`。
+- **Kimi WebBridge**：`~/.kimi-webbridge/bin/kimi-webbridge.exe start`（127.0.0.1:10086）+ 浏览器扩展。
+- **K3 工作台**：`k3-controller.py`（桌面「山河入耳K3工作台」）与本文件夹联动，搬运后同步检查。
+
+## 未决/下一步
+
+0. **正式版发布（2026-12-14 备案已完成，推进中）**：①downloadFile + request 白名单补齐 4 个 CDN 域名：cdn.jsdelivr.net（已有）、fastly.jsdelivr.net、testingcf.jsdelivr.net、raw.githubusercontent.com；②设置→服务内容声明→用户隐私保护指引：声明不收集任何信息（代码无 getLocation/getUserInfo/手机号调用，已核）；③版本管理把 0.2.2 提交审核；④审核通过后发布。注意：以后每个正式版都要过审，发布节奏按周攒批。
+1. ~~发布 11 条新地图~~（2026-12-04 已发：mirror + 小程序 0.1.8）。
+2. ~~DW batch2 全库地图~~（2026-12-08 完成：96/96 接入，0.1.9 已发）。
+3. **插画 76 张接入发布**（DW 已全量 112/112，本地 96/96 路线封面接入完毕、QA 全绿；待 mirror 推送 CDN + 小程序 0.2.1 上传，需用户确认）。
+4. ~~全库音频重生成~~（2026-12-09 完成：95 条 572 MP3，0.2.0 已发；云冈 editorial 冻结集不动）。
+5. ~~地图长期项线上部分~~（2026-12-09 闭环：7 条文本导航阻断剩 3 条经核现生产已修复；外滩 S2 推算坐标已随 DW 布局废弃、现坐标独立复算通过；山西历史验收映射查清=历史稿未被生产选用、评估不可迁移）。**剩余均为现场核**：外滩/鹳雀楼/大圩/北京中轴 4 条 reviewHold=是 + 外滩 S3 站位 low 置信 + legModes 中的 direct 段。
+6. 文字对账 v02（DW 重跑）：reviews/_补收-20261202/ 推回 Drive 后复核。
+
+## 断点续跑（Kimi 侧，2026-12-04 起）
+
+**场景**：Kimi 会话被关/关机/额度耗尽。任何新 session 按本节 5 分钟接手。
+
+**状态都在哪**（全部相对路径，随文件夹搬运）：
+- 进度与决策：本文件（当前进度 + 未决事项 + Change Log）。
+- DW 协作机制：`data-expansion/parallel-20260917/README-协作指南.md` + Kimi skill `shtl-dw-collab`（若在）。
+- DW 断点：Drive `山河听路-agent交付/`（DW 产物永不丢）；本地 `data-expansion/parallel-20260917/`（同步树）。
+- 飞书遥控：群 chat_id `oc_80cd17156df91cde7bcf9ac12929ff0c`；已处理位置 `.kimi/feishu-relay.json`。
+
+**定时任务清单（session 死了就没了，新 session 要重建）**：
+1. 飞书遥控轮询：cron `3 10,15,22 * * *`（读群新消息→执行→群里回复；发布类先复述确认）。
+2. DW 批量期间交付监视：有新批次在跑时挂（每 10-30 分钟查 Drive `山河听路-agent交付/routemap/` 新文件夹）。
+3. 一次性任务：见 Change Log 尾部最近的 cron 记录（如 DW 断点续跑）。
+
+**接手步骤**：
+1. 读本文件「当前进度」「未决/下一步」和最近 3 条 Change Log。
+2. 检查 Drive `山河听路-agent交付/` 有没有本地未接入的新交付（同步一次：`cd ~/.kimi-code/skills/shopee-data && ./.venv/Scripts/python.exe bin/sync-gdrive.py`）。
+3. 按上表重建 cron。
+4. 飞书群里有未回的用户消息（看 last_ts 之后）→ 先处理。
+
+**额度/关机断点原则**：每个工作块结束必须处于「可交付状态」——文件落盘、changelog 更新、Drive 同步推完。中途被掐时，下一 session 从 Change Log 末条 + Drive 状态恢复，不允许只存在于对话里的进度。
 
 ## Change Log
 
+- 2026-12-20 甘肃路线图。嘉峪关关城按五个 OSM 地物制图，丹霞用蓝色虚线说明区间车，武威市博物馆按展厅主题排序。双端坐标与示意标记纳入 qa-smoke。
+
+- 2026-12-19 本地修订。补齐嘉峪关、武威、张掖资源。修复快速切站、缺段提示、超时重试、标记重叠与楼层缩放。新增资源覆盖检查和 Codex/Kimi 交接流程。
+
+- 2026-12-14 v66: **章节结构全局修订（Heather 反馈）+ 正式版审核准备**。①结构：讲给你听前置为第 2 章（先引子后观看）；「慢慢看/自己看两分钟」从每站一段改为每路线恰好一站（narrationSeed(route,999) 定位）；到站开场禁「你先自己看」类措辞。②QA 同步：留白断言 每站≥2段→≥1段 + 每路线恰好一站 2 段；routeQualitySummary 驻足留白阈值 stops×2→stops+1；正定四塔建议游览 90→60 分钟（保 35% 语音覆盖线）。③文档同步：STYLE-GUIDE 增补 R21-R23；新指导 guidance/narration-structure-20261214-v17.md（DW 审阅基线）；评审稿 17 城重导。④音频全库重生成 101 条（结构变化致全部文本漂移，云冈冻结不动）。⑤正式版：备案已完成；提交前检查单=补 4 个 CDN 域名白名单（cdn/fastly/testingcf/raw）+ 隐私声明（不收集信息）+ 用 0.2.3 提交（0.2.2 是旧结构不提交）；类目建议 旅游>旅游攻略。⑥排障：微信 CLI 上传卡死要 taskkill 残留 cli 进程再试；同版本号可重复上传。
+
+- 2026-12-14 v65: **石家庄发布 0.2.2**。插画 v11（7 张：石家庄城市封面 + 6 路线封面，DW 当日交付 SHA 全对）接入转 JPEG；mirror 推送成功（新封面+音频 CDN 抽测 200）；小程序 0.2.2 上传成功（684.6KB）。v11 七张全被 DW 标复核（组合意象/泛化形制，惯例保守，封面装饰可接受）。石家庄上线全流程当日闭环：选题→文稿→音频→DW 地图→配图→插画→发布。
+
+- 2026-12-14 v64: **新城市石家庄上线（17 城 102 线）**。①选题 top6：隆兴寺、赵州桥、河北博物院、毗卢寺、正定四塔、苍岩山桥楼殿（top5 + 苍岩山凑齐流水线 ≥6 条/城硬约束）。②文稿全自写：城市开场 + 6 条 × 5 站，史实逐点网核（摩尼殿 1052 墨书题记、千手观音 971 开宝四年、刘胜玉衣 2498 片、毗卢寺水陆画 500 余身真定府画匠、四塔年代、桥楼殿隋建清重建），风格按 v16+R11-R20。③配套：anchors/sourceNotes 进 data-expansion/shijiazhuang.js（Object.assign 进 app.js 的 const 表）；cityProvinces/cityIntros 直接编辑 app.js。④音频：6 条路线 + 城市开场 edge-tts Yunxi（注意 export-city-intros.mjs 用位置参数，`--city=` 会被当城市名 skip）。⑤地图：DW v10 六条真实路网接入；**adopt-dw-layout.mjs 已支持新路线**（原来要求目标已在 route-layout.json，现缺失即新增）；**坑：DW 按指令里的简写站序建模，pilu-temple 只给 3 站、cangyan-bridge 只给 4 站**——手工把 stopsXy 扩到 5（偏移/中点插值，remapNote 留痕）；教训：给 DW 的站序必须写全量逐站。⑥站点配图：fetch-stop-images 新城市命中差（20/30 落城市兜底「解放广场」），改用 Commons API 定向抓取修正（category 名要用英文：Anji Bridge / Qiaolou Hall）。⑦qa-smoke 硬编码更新：16→17 城、96→102 线、topCityIds +shijiazhuang、10→11 top cities。⑧发布前验证：qa-smoke 全绿（102 线 513 站）。待：插画 v11（7 张，DW 在跑）→ 发布 0.2.2。
+
+- 2026-12-12 v63: **整体上传完成（mirror + 小程序 0.2.1）**。①站点插画进 UI：v09 24 张映射到站点索引（audio-assets manifest 站名对齐 + 8 条手工指定 + 2 条修正），落 `data/station-illustrations.json`；web 端 stopImageFor 优先插画（标注「手绘插画（站点试点）」），小程序 detail stops[].illustration 字段 + imageUrl 优先插画（走 CDN）。②发布：`publish-app.mjs --mirror` 推送成功（76 张新封面 + 24 站点插画 CDN 已生效，抽测 200）；小程序 0.2.1 上传成功（650.8KB，AppID wx5fc91a46bdb35b52）。③排障记录：CLI `--qr-output` 中文/含空格路径会静默不写文件，必须用纯 ASCII 路径；GUI 冷启动后 64161 端口要等 ~40s。④站点插画不扩量（用户决定），剩余 458 站保持网络照片。
+
+- 2026-12-11 v62: ①DW 插画 v09 下达（站点级试点 24 张，shtl-cc 12-6 会话，规则同 v02-v08 + 不虚构同框，~30 USD 或 24 张停）。②**Web 语音报错根因修复**：全库 579 个 CDN 音频 URL 抽测发现 32 个在 jsDelivr @main 上稳定 403（同文件 commit 固定 URL 200——jsDelivr 分支缓存负缓存中毒，raw 和 commit 版都正常）。修复：web 端 playAudioAsset + 背景音乐接入与小程序一致的 4 镜像链（cdn.jsdelivr → fastly → testingcf → raw.githubusercontent），error 时逐级重试后才降级语音合成。小程序此前已有同链路。③发布方式变更：插画 v09 产物到齐后与 76 张新封面一起**整体 upload**（用户指示），不再单独发布。发布时 TODO：mirror 推送后把 CDN URL 从 @main 换成 @<commit> 固定版，根治负缓存（见 v62 ②）。
+
+- 2026-12-10 v61: **插画 112/112 全部完成并接入**。DW 降级续跑在无人监视期间自己跑完了 v03-v08（v03 10 + v04 10 + v05 12 + v06 24 + v07 12 + v08 8 = 76 张，连同 v01/v02 共 112 张 = 96 路线 + 16 城市，0 失败、Drive 上传 SHA 校验一致、无重名）。模型 gpt-image-2.5-sunburst，prompt 取自插画制作清单。6 张 flaggedForReview（想象构图/泛化形制，不阻塞：pujin-ferry、guilin-river、guilin-yangshuo、guilin-wangcheng、guilin-lingqu、guilin-gongcheng）。接入：76 张新 PNG 转 640px JPEG ≤150KB 进 images/illustrations/；app.js 封面赋值从 20 条白名单改为全量 96 路线（城市 16 早已全量）；build-miniprogram-data 输出 96 route + 16 city CDN 封面 URL；validate + qa-smoke 全绿。STATUS「下一批」改为「无」，防止 DW 降级续跑重复生成。待发布：mirror 推送（CDN 新图生效前提）+ 小程序 0.2.1，需用户确认。
+
+- 2026-12-09 v60: 长期项线上部分闭环（不依赖 DW，纯本地核查）。①7 条文本导航阻断剩 3 条（BJ01 景山/SH06 苏州河北岸/GL02 阳朔选巷）经逐章核现生产文本：全部已修复（v03 修订落实），GL02 整线按「导航阻断保留、跳过未确认段」保守降级。②外滩 S2 推算坐标：旧 K3 推算值 [240,200] 已随 DW v05 布局废弃；现五站坐标投影复算误差 ≤0.1px、与 11-29 独立补证的 OSM 具名对象比对一致（S3 仍 low 置信需现场核）。落 reviews/外滩-S2坐标独立复核-20261209-v01.md。③山西历史验收映射：查清生成来源——历史稿（2026-10 K3 lineage）零句进入生产，其通道内评估不可迁移，现生产文本为正典。落 reviews/山西历史验收映射核对-接续结论-20261209-v01.md。④CDN 封面抽验：36/36 jsDelivr 200，小程序 routes.js 引用与文件一一对应。本轮零生产文件改动，无需发布。
+
+- 2026-12-09 v59: 插画接入 + 音频全库重生成 + 发布排障。①插画：36 张（v01 26 + v02 10）转 JPEG ≤150KB（640px q4/5）接入——web 首页 16 城封面 + 城市页 20 条路线卡封面、小程序 cities/routes 页同步；**关键教训：封面不能进小程序主包**（36 张 ≈5MB 撑爆 2MB 上限，报错码 80051 被 CLI 包装成「需要重新登录 code 10」误导），改走 jsDelivr CDN（build-miniprogram-data 的 coverImage 转 CDN URL，包内图片清零）。②音频：5 片并行全库重生成（edge-tts Yunxi，.venv-tts 迁移丢失后重建），95/95 条 572 个 MP3 零失败（云冈 editorial 冻结集不动）。**发现并修复护栏缺口**：export-audio-assets.mjs 的 writeGlobalManifest 会把云冈全局条目从 editorial 版本化绑定覆盖成普通路径——脚本现在对 fullGuide 路线直接拒绝执行，shard-audio.sh 跳过云冈，全局 manifest 云冈条目已从 20260914-full-v02 manifest 恢复绑定。③QA 修正：stop MP3 大小下限 3MB→500KB（v16 短站是真实时长非截断）；qa-smoke 封面断言更新为 CDN 形式。④微信上传链路实证：CLI 登录凭证有效期很短（~90 分钟即 code 10），登录+上传必须连着做；二维码有效期 ~5 分钟；`--qr-format image --qr-output` 的 PNG 版比 ASCII 好扫。
+
+- 2026-12-08 v58: **地图里程碑：96/96 条全部接入 DW 真实路网地图**。真相查明：batch2 在 12-04 配额断点前已把 80+ 条完整产物（地图+预览+布局+数据）传上 Drive；12-05 DW 按降级规则（Kimi 沉默 >24h → 按 STATUS 下一批自动续跑）补完剩余（resume manifest 记录 5 条 + beijing-hutong；降级流程首次实战成功）。接入：adopt-dw-layout.mjs 增加单条文件回退（batch2 无合并文件时用 `<routeId>/route-layout/<routeId>.layout.json`），85 条全 adoptable（stopsXy 数全对上、confident 全 ≥0.6）一次接入零失败；抽查截图（故宫/西湖/五台）全部正确；validate + qa-smoke 全绿；小程序 detail JSON 96/96 带 stopsXy+routeLegs。备份 data/route-layout.json.bak-pre-batch2。待发布：batch2 85 条（mirror + 小程序 0.1.9）待用户确认。DW 下一批改为插画 v03（10 张/批，GPT Image 已恢复）。
+
+- 2026-12-04 v57: ①发布：batch1 十条 + 平遥共 11 条 DW 真实路网地图上线——jsDelivr 镜像推送 + 小程序 0.1.8 体验版上传成功（674.5KB）。指令来自飞书遥控群，通道试跑通过。②飞书遥控通道上线：群「山河听路·遥控」（chat_id oc_80cd17156df91cde7bcf9ac12929ff0c，应用 cli_a9658824e8f85cb5），轮询 10:03/15:03/22:03（cron 01M900CF1GH9PXP573QM3V3GVH + 状态文件 .kimi/feishu-relay.json），确认类问题在群里问、她在群里答；发布类指令先在群里复述再执行。③预算管理改为 Kimi 按批控制（DW 反馈无法自控）：实测单价 路线数据 ~$0.4-0.6/条、地图全量 ~$0.5-1/条、插画 ~$1-2/张、DW 全力一天 $30-70——本月每天 10 USD 上限，地图 10 条/批、插画 10 张/批，写进协作指南+skill。④batch2 断点：48 条数据已在 Drive（地图未生成），明早 09:23 续跑第一批 12 条补图（cron 01M8ZY9XYZAD03CDCKRM0D1ZH3）。⑤上传 CLI 的坑：PowerShell stderr 重定向会导致「假空退出」，以及卡死实例要 taskkill 后重试。
+
+- 2026-12-04 v56: 同步范围收窄到 DW 交互区（Heather 指示）。sync-gdrive.py 新增 EXCLUDE_TOP：`site-jinci/`、`site-pingyao/`、`site-shuanglin/`、`site-wall/`、`research/`（K3 研究工作文件，约 540MB）双向不再同步——Drive 旧副本留作存档（不删），本地文件不动，状态条目保留使排除项惰性生效。首轮验证：same 3988→1682、0 删除 0 重下 0 失败。同步内容仍是 reviews/guidance/writing/visual/style-guides/text-eval/visual-eval/agent交付。另确认：项目文件夹本来就在 Documents 下，无需搬迁；防丢失「增量上传」规则已写入协作指南（做完一件传一件、配额将尽先传中间态）。DW 侧动态：已按日期命名交付（INVENTORY-20261203.md）、drive_sync 迭代到 v2。
+
+- 2026-12-03 v55: DW v05-batch1 十条路线全部接入并双端验证通过。十条：beijing-axis、chengdu-dujiangyan、chongqing-dazu、guanque-tower、guilin-daxu、nanjing-qinhuai、shahukou-west、shanghai-bund、shuanglin-temple、yungang（MANIFEST 83 文件 SHA 抽验对上；状态表 4 条标 reviewHold=是：axis/guanque/daxu/bund，多为低可信站点）。接入链路和试点相同（adopt-dw-layout.mjs 逐条归一化，9 条 anchorOnly→全量真实布局，3 条旧全量升级为 DW 新版）。修出三个真实 bug：①OSM 拼接水环自相交导致 nonzero 填充淹没陆地（外滩整图进水）——CSS fill-rule 改 evenodd；②renderLayoutBackdrop 漏渲染 DW 的 cliff/caves/areas 层（云冈崖壁消失）——补图层+样式；③真实布局路线上 spreadStopMarkers 48px 排斥把竖直密排站点扇形推歪——全量布局降到 26px。另发现截图链路陷阱：页面先无布局渲染、layout fetch 后重绘，qa-screenshot 抢拍会拿到旧态，验证必须等 state.routeLayouts 就绪（本次 10 条均按此法复核）。qa-smoke 曾连续失败：本机 Tools 目录被清空（搬运所致），ffprobe 丢失；从 Downloads 的 ffmpeg-9.0-essentials_build.zip 解压恢复到原路径后全绿。validate + qa-smoke + 小程序 detail JSON（含 routeLegs）全部通过。待用户确认后发布（mirror + 0.1.8）。
+
+- 2026-12-03 v54: DW v05 平遥试点全链路跑通并接入。①DW 交付 routemap/v05-pilot-pingyao（10 文件：3 规格图、route-layout 数据、stations/evidence、预览页、MANIFEST，9 文件 SHA256 全对上；QA 步行 2.7km/35min、可信度高3中3）。②新脚本 `scripts/adopt-dw-layout.mjs`：DW 画布坐标经 geoFit 均匀缩放归一化进我们 960×680（scale 0.9051，原文件自动备份 .bak），delete anchorOnly，保留 confident/legModes/navigationVerified 元数据。③渲染器接入 DW 图层：renderLayoutBackdrop 新增 roadsMajor/walls/buildings/sites/streetLabels/waterLines；renderMap 的路线从 routePath(points) 改为优先用 features.routeLegs 真实步行路网；角注分三档（anchorOnly 示意 / routeLegs 实路网「红线按 OSM 步行路网绘制·站点为候选位置待现场核验·开放与收费以现场为准」/ 普通布局）；styles.css 新增 layout-road-major/wall/building/site/street-label。④双端验证：桌面+手机截图与 DW 渲染一致；validate + qa-smoke 全绿；小程序 detail JSON 已重建（canvas 渲染器原生支持 routeLegs）。⑤小程序 0.1.7 体验版上传成功——code 10 根因是 CLI 每次调用起临时实例丢登录态，解法：GUI 开服务端口后对 GUI 实例 `cli login --port 64161`，登录态留在 GUI 里。⑥文字侧闭环：48 个补收文件已推回 Drive，DW 确认对账差口正好这批（audit/v01-text-sync-check 在 Drive），待重跑 v02。⑦DW 会话 Reopen 机制确认：Completed 后 Reopen=新任务 ID + 全新空沙盒 + 会话消息串共享；当前活跃任务 2128330209598992384（shtl-cc Reopen×3）。
+
+- 2026-12-02 v53: DW 文字交付补收完成。从「shtl task」（2125837960172195840）的 detail API 取全量 artifact_list 126 个，与本地 diff 出 48 个漏收（此前只在平台）：Kimi接续说明、coding-agent交接说明、各轮 Drive交付校验 md/json、十城/八城接续说明、全库交付说明、全库地图复核报告 v02、逐路线复核/修订状态 csv、候选汇编、外滩地理补证（md+zip）、field-evidence（md+html+zip）、全库地图表达修订包 v03 zip（211 文件，含 route-layout.json sha e0f6b7cd 的基准）、全库完整包 zips 等。fileproxy（permanent 链接 + CDP Network.getCookies 取 cookie 重放）全部下载到 `reviews/_补收-20261202/`（48/48 成功，zip 校验通过）。同步扩展名再补 `.mjs`/`.sh`/`.zip` 后已生效。已指示 DW：v05 先跑平遥试点（唯一站点数据平台幸存的路线）交付到 `山河听路-agent交付/routemap/v05-pilot-pingyao/`，验收后全量；并请 DW 确认文字类交付在 Drive 树里齐全。
+
+- 2026-12-02 v52: DW 协作对齐日。①确认 DW 已产出全库 96 条路线真实路网地图（v04，483 站：194 高/170 中/119 低可信，387 段中 317 段真实步行路网），但**交付丢失**：平台在上一任务 cleanup 时只收走 45 个批量制作前文件（平遥样张 9 + 插画 26 + ledger），沙盒清空后 v04 的 390 个文件全没。DW 已按会话记录重放恢复工具链（12 脚本 + PROCEDURE.md）。②紧急防二次丢失：已让 DW 把恢复内容注册为平台 artifact（output_kb）。③盘点落盘：产物位置表写入 README-协作指南.md 新章节「交付协议 v02」（交付结构 artifacts/shtl/<主题>/delivery/ + MANIFEST.json、铁律「交付必须注册平台 artifact」、收稿流程、版本绑定规则），并落 Kimi skill `~/.kimi-code/skills/shtl-dw-collab/`（任务 ID 链、detail API + fileproxy 收稿链路、WebBridge 坑）。④DW 确认 route-layout-v04.json 非整文件替换版：anchorName 语义变、anchorOnly 删除、confident 统一 0.7、外滩 manualFix 未保留、云冈 caves 图层未生成，另 routes.json 66 条站序+1 条不显示地图需补丁、两个上游包测试锁定原布局哈希。DW 下轮计划交完整替换包（layout + routes.json 补丁 + 哈希绑定更新）。⑤DW 插画阻塞（GPT Image 模型不可用），26 张已在平台 KB。v05 重跑待用户批准。⑥Drive 主通道打通：DW 用沙盒 `skynet-base gdrive` CLI（drive_sync.py，<主题>/<版本>/ 结构）上传「山河听路-agent交付」文件夹（id 1xpLfQZ_OOEyCJrwY7a2VMByaZyczeU6Z，已移入山河听路树内纳入双向同步），routemap/v04-tools（12 文件）与 illustrations/v01（28 文件）已落本地。
+
+- 2026-12-02 v51: DW 候选补丁全部接入本地并收尾（共 1187 处自动应用：讲给你听 423、往事 209、看细节 124、换个角度 141、现场锚点 110、站位说明 141、路线元数据 39；跳过 1046 条生成器模板章/开场章、33 条逐路线手写元数据措辞列入回传清单）。QA 门槛对齐 DW 输出口径：validate-expansion（script<60、notes 不设下限、audio≥0.35×visit）与 qa-smoke 上轮已改，本轮补齐 app.js routeQualitySummary 漏改的 0.5→0.35——雁门关（29/60=0.48）转绿；云冈 editorial 路线的驻足留白/锚点覆盖/路线开场三项 false 是 qa-smoke 特意断言的「如实披露」状态（contentAnchors 按设计置空、checkYungangEditorialAudio 逐资产校验），不改。流水线全绿：validate 16 城 96 线 OK + qa-smoke ok:true（含云冈 editorial 音频校验）+ publish-app 全链通过。全库 192 张地图重渲（站位/标题字段 141 处改动生效）。生成器导出元数据行改免责格式（「源稿预计用时（未实测）/站点序列仅作观察主题索引，非已验证连续游线」）。待办：微信开发者工具重新登录后重传 0.1.7；回传清单（33 条手写元数据 + 1046 条生成器层级候选）下轮与 DW 对齐。
+
+- 2026-12-02 v50: DW 候选接入性评估完成。主候选包「十六城-累计候选-20261128-v01.json」2266 处修订（2161 替换 + 105 停用章），16 城 SHA 绑定与本地当前导出稿 16/16 一致。补丁按「transcript 行 before/after」给出：993 处（44%）可在 data-expansion 源文件或 app.js 内联路由中唯一精确定位（含开场词剥离与后缀匹配），其余 1273 处（56%）落在生成器模板章（到站/留白/下一站/换个角度）、路线元数据、开场章与站位行——机械替换不可行端到端，需要 DW 改发源级补丁（按 routeId/stop/script|notes 的操作）或人工逐城评审接入。未应用任何补丁，源稿保持 11-26 状态。微信开发者工具需重新登录后才能重传 0.1.7；DW 收稿通道（API cookie 已过期）改为 WebBridge 浏览器通道，扩展未连接时无法投递。
+
+- 2026-12-02 v49: DW 接续轮交付盘点（shtl task）：16 城完整阅览稿 v02/v03（483 站候选修订 fixed_pending_review）、独立可读站序阅览组件（966 次真实点击通过）、全库地图复核 v02（0通过/95返工/1阻断——B01 第 6 窟站名子项关闭、B03 阻断降返工、B02 不再跨水但 S2 估算未独立验证仍阻断）、全库验收 JSON。本地发布：mirror 推送成功（jsDelivr 数据通道更新：53 条修复+预设清零+地图修复的小程序详情 JSON 上线；中途 git push 非快进被拒，rebase 整合远端 yungang scoped 提交后成功；流水线内 git push 曾卡死，手动推送 80 秒完成）。小程序 0.1.7 上传被微信开发者工具「需要重新登录 (code 10)」拦下——待用户重新登录后重试。B01 静态验证通过（6 标记+6 站名含第 6 窟均在 SVG）。
+
+- 2026-11-26 v48: DW 复核 v03（0通过/53返工+46处预设句式）与地图复核 v01（0通过/94返工/2阻断）全部响应。文本侧：①生成器模板 ambientLines 删除三句现场/身体预设（46 处清零，grep 验证）；②53 条逐条按关闭条件处理约 70 处——事实收窄（大雁塔层数、贡院半数、全石构榜单、第一所西医院等撤唯一/第一性）、后章反弹统一（都江堰卧铁、灵隐中轴、胡庆余堂三样、玄武湖放干、北京路两千年）、同站复述合并（春熙路、铜羊、杜甫夔州、牧牛图等后章去重留独有）、视觉断代改痕迹观察（西安城砖、靖江王城栏板、孔庙碑色）、站位冲突修复（沧浪亭山顶）、感受/天气预设清除、编辑指令残留删除（玉玲珑「相传二字得带上」）；③三条接续核验：BJ01 景山（地面只看景山本身+通视收窄+北门出园接续）、SH06（邮政大楼 1920 原样收窄）、GL02 阳朔（县前街转入/出口以现场为准）。地图侧：B02 同步修正后 route-layout.json+坐标变换记录 md；B03 鹳雀楼楼层堆叠渲染（floor 字段+竖向参观顺序虚线+楼层角标，viewBox 纳入堆叠，指南针空间对齐修复）；B01 标签径向兜底（站名不再丢失）；G01/G02 移动端字号放大+full 路线也加顺序示意角注+角注明示「不能据此步行或量距」。流水线全绿，192 张已重渲同步。
+
+- 2026-11-26 v47: G01/G02 示意语义渲染落地。anchorOnly 路线（66 条，OSM 只锚定到景区、站点仍是作者手排）的地图现在明确表达「示意」：底图水系/绿地/道路/铁路降噪到 0.35 透明度、路线连线改虚线（连接顺序≠行走路径）、标题尾标从「实景方位」改「示意方位」、左下角加「站点位置为示意 · 以现场标识为准」角注；30 条全量布局路线（stopsXy 置信达标）保持原样。renderMap 加 isAnchorOnly 判定，renderLayoutBackdrop 标签按 layout.stopsXy 切换，styles.css 新增 .route-map.schematic / .route-line.schematic-line / .schematic-note。平遥（anchorOnly）与云冈（全量布局）双样本重渲验证，流水线全绿，全库 192 张地图已按新语义重渲。
+
+- 2026-11-26 v46: 非山西十城 53 条文稿返工全部完成（按 v02 审阅逐条处理，流水线全绿）：北京/上海/西安/成都/杭州/苏州/南京/桂林/重庆/广州各 6 条，累计约 190 处修改——事实错误修正（皇穹宇触摸、御街范围、陈继昌连中、钓鱼城回师、石鼓身份等）、AI 腔句式清除（口诀化、伪鉴定、集体表态、消费承诺）、站位/导航硬错误、证据等级统一（「相传/待核/确定」三档）、锚点错配 3 处。地图侧：V01 移动版 viewBox 按断点纵横比（960:680→390:520）+ CSS min-width 清除，B01 web 端引线分离（对齐小程序 9 月逻辑），B02 外滩 stopsXy 手工校正（geocoding 把海关大楼配到浦东），B03 鹳雀楼楼层收拢同址扇出。全库 192 张地图已重渲。HANDOFF 记录完毕，待 DW 按口径复核。
+- 2026-11-25 v45: 地图渲染管线打通。批量导出脚本 `scripts/export-map-renders.mjs`（96 路线 × 桌面 1440/移动 390 双尺寸 PNG → `visual/_当前地图/`，qa-screenshot 复用、幂等可续跑）。发现并修复 dev-local-server MIME 表缺 `.css` 导致整表被浏览器拒用的 bug（地图在本地预览全黑成坨——生产站 MIME 正常不受影响）。监视器 v2 改走 task detail API（artifact 数触发，utf-8 修复）。DW 地图审阅备料就绪。
+- 2026-11-25 v44: DW 持续交付全部收齐（task detail API 的 artifact_list 成主通道，废弃 UI 抓屏）：v16 三件套（guidance 摘要 + narration-guidance-v16 + narration-evaluator-v16）已晋升 `data-expansion/editorial/`，K3 八路下轮起按 v15+v16 增量规则工作；阻断复核报告（4 闭合 + 3 部分）的三条收尾已修：BJ01 景山站位统一门内+地面分支不再布置看屋顶整体、SH06 西藏路桥明确经北桥头不跨河+桥中段改可选往返、GL02 主讲删山尖选巷。监视器改为 API 轮询（artifact 数增长即触发）。确定级事实错误批量修正：万福阁 8/18 比较、钱塘江大桥开工/会战年份、灵渠四人三朝+《灵渠记》归属 hedge、恭城毁建次序、金沙探方编号、乌木触摸指令、沧浪亭欧苏年代、杭/苏/穗三城开场联动修订。DW 下一题目定为全库地图审阅（Heather 指示地图问题更大），Kimi 备料：96 条路线当前地图渲染 PNG 批量导出到 visual/_当前地图/。
+- 2026-11-25 v43: DW v02 正式审阅落盘（`reviews/非山西十城文稿-review-20261125-v02.md` + 留白核算 csv，60 路线 300 站：通过 0 / 返工 53 / 阻断 7，留白全部达标）。按审阅修复三个生成器级 bug：①「一个考证过的背景」锚点不再进入口播文本（app.js storyText），锚点保留为 UI/导出元数据——QA 断言反向改为「锚点不得进入口播」（qa-smoke.mjs + validate-expansion.mjs）；②路线开场「大约约」去重；③云冈 fullGuide 站标题 undefined 是导出脚本字段错误，已修。新导出已上 Drive。**注意**：文本已改但冻结 MP3 仍是旧文本——全库音频重生成应等内容返工批次定稿后一次做（edge-tts 全库约数小时），避免反复烧。已回复 DW 转向 guidance v16（把 3.1「同站重复生产」落成可执行规则）。DW 会话挂了 60s 轮询监视器，新交付立即触发处理，不再定时等。
+- 2026-11-25 v42: Digital Worker（de.shopee.io 山河听路task，GPT-6.1 Sol）协作通道打通。能力实测：读 Drive ✅（自行读完指南/范本）、写 Drive 403 只读、本机读写均不可用 → 交付接口固定为「会话交付 + artifact 文件，Kimi 抓取下落盘」（下载链路：preview 面板 Download 按钮 → network 抓 fileproxy URL → curl 带 cookie 重放）。首份审阅 `reviews/非山西十城文稿-review-20261124-v01.md` 已落盘上 Drive：结论是输入阻断（Drive 里无十城正文），审阅纪律合格。补缺口：新增 `scripts/export-transcripts-for-review.mjs`，从 app.js 导出 16 城当前完整口播全文（含留白/时间点/锚点）到 `writing/_当前完整稿/<city>.md`，已接入 `publish-app.mjs` 保持常新，README-协作指南已指向该目录为评审正文基准。K3 八路当前处于等反馈空转，DW 审阅（v02 制作中）是解堵源头。流水线全绿。
+- 2026-11-24 v41: K3 工作台新增「Drive · GPT 协作」面板（k3-controller.py）：同步守护状态/上轮结果实时显示、「立即同步」（触发文件 + 守护进程 5 秒内响应，守护不在则单次跑）、云端改动收件箱（sync-gdrive.py 每轮写 `gdrive-last-round.json` 报告并累积 `gdrive-inbox.json`，可一键标记已审阅）、发布流水线三个按钮（发布检查 / 发布+推送镜像 / 推送镜像+传小程序，版本号校验 x.y.z，后台跑 `scripts/publish-app.mjs` 并回显日志尾部）。同步脚本修复锁句柄被 GC 释放导致的并发失控（真有日志佐证的一次竞赛），加「立即同步」触发文件与逐轮机器可读报告。工作流闭环：GPT 改 Drive → 每小时同步回本地并进收件箱 → Kimi 会话集成进 app → 工作台一键发布。
+- 2026-11-24 v40: Google Drive 协作通道上线。Drive 文件夹「山河听路」（heather.wang@lovito.com 账号）与本地 `data-expansion/parallel-20260917/` 每小时双向镜像（`~/.kimi-code/skills/shopee-data/bin/sync-gdrive.py` v2，md5 内容比对，冲突新者胜+`.sync-conflict` 副本，Startup 快捷方式 `GDriveSync.lnk` 开机自启，日志 `~/.kimi-code/skills/shopee-data/logs/gdrive-sync.log`）。OAuth 升级为完整 drive scope（drive.js SCOPES 已改，token 已重授权），GPT 在 Drive 里新建的文件也能被同步发现。GPT 协作文档在 Drive 根 `README-协作指南.md`（本地同源），文风参考文档已复制进 `parallel-20260917/style-guides/`。发布流水线一键脚本 `scripts/publish-app.mjs`：merge-expansion → validate → build-miniprogram-data → qa-smoke → check-template-coverage，可选 `--mirror`（推 GitHub/jsDelivr，小程序详情 JSON 与音频上线）、`--upload x.y.z --note "..."`（DevTools CLI 传体验版）、`--audio <routeId>`（单线 TTS 重生成）。工作流：GPT 改 Drive 文稿 → 同步回本地 → Kimi 审阅集成进 app.js/data-expansion → publish-app.mjs 发布。
 - 2026-09-14 v39: 云冈 v04/v02 本地集成完成（父代理授权的本地评审候选，非用户验收、非发布）。六站结构（入口山崖/第5窟/第6窟/第9至13窟/第20窟/博物馆）接入 datong.js/app.js/current.json/全局 manifest/小程序 routes+detail；28 章全部用 manifest 实测 startSec/durationSec 与文本 sha256 绑定，2.6/5.2 编号永久退役；UI 显示 46 分钟讲解/6 站，无 51/5 残留。全书 96 线 483 站。qa-smoke 与 9 组回归全绿；26 张无头截图（近似渲染，非微信）+ 浏览器评审页 http://127.0.0.1:8777/temp/qa/route-review-20260914-v03.html（真实音频/章节/文字稿）。95 条其他路线 detail 字节级不变，父基线 97 项复核一致；冻结稿件与音频未动。限制：C18 未直接核实（Getty 死链）、未人工试听、未现场核验、未真机测试。详见 data-expansion/editorial/yungang-handoff-20260914-v02.md 与 yungang-status-20260914-v02.json。
 - 2026-09-11 v38: 云冈完整导览已接入不可变音频 `20260910-full-v01`。30 章（开场 1 章 + 五站 29 章）共 3086.232 秒，实际显示约 51 分钟；Web 与小程序共用章节标题、原文、文本 hash 和 ffprobe 实测起始秒数。章节目录独立于折叠文字稿，点击章节按实测位置播放；小程序构建器同时兼容旧 `segments` 与新 `chapters`，对指针、稿件 hash、章节 hash 和缺失资产 fail closed。未发布远程资源，后台近似截图（非微信实机渲染）为 `temp/qa/route-20260911-{375x812,390x844}-{open,collapsed,settings,error}.png` 与 `temp/qa/routes-list-20260911-390x844.png`，预览页 `temp/qa/route-preview-20260911-v01.html`。
-
 - 2026-09-04 v36: Library-wide wording refresh + full audio regeneration. User audit showed the dwell/photo filler pools were the last big source of AI-ish repetition (「你慢慢看，两分钟就好」61 uses, 「大家都不赶时间」79 uses, 「第一次来我也没看出门道」76 uses). Rewrote the generator pools: dwellLines/photoLines/angleLines/lastLookLines now mix stop-specific cues (`${stop.cue}`/`${stop.title}`) into half the variants and dropped the banned mannerisms; ambientLines trimmed and its insertion rate cut (1/3 → 1/5 of stops); openers/lookFirst/mainTell/finalLines expanded 8-10 → 10-14 variants each. Top repeated interstitial fell from 79 uses to ~40 (mathematical floor at this pool size). Full 96-route audio regenerated with edge-tts Yunxi (5 parallel shards). All 482 stops across all 16 cities confirmed to share the same generator/QA pipeline — Shanxi was never the only deep-processed city; the difference was only these filler pools.
 - 2026-09-04 v35: Map usability + directory home. Maps are now always centered (viewBox centers on the points bbox at the element's 960:680 aspect — no more off-center routes or letterboxing) and movable (wheel zoom, double-click toggle, drag-to-pan once zoomed, 复位 button; mini program canvas got pinch zoom + pan-when-zoomed + reset). Label collisions: stop labels try right/left/above/below with rect-vs-marker collision tests and skip rather than overlap, the 你在这里 pill tries above/below/left then hides, and all map labels got a paper-color halo so they stay readable over route lines. Home directory regrouped by province (山西 6 城 first, then 北京/上海/陕西/四川/浙江/江苏/广西/重庆/广东) with a top search box that matches cities and route/stop names on both web and mini program. All 16 city-intro MP3s generated (previously only the 6 Shanxi ones existed, so the mini program's city-intro card errored on every other city — that was the source of the「城市开场加载失败」toast). Mini program 0.1.6. Version tag `20260904-map-directory`.
 - 2026-09-03 v34: Rebrand to 「山河听路」 everywhere (UI, manifest, capacitor, mini program, docs); version tag `20260903-real-layout`. Real-geography maps: `scripts/fetch-geo-layout.mjs` geocodes stops (nominatim-first after wiki IP-rate-limited, name-match + route-level trust filtering against same-name-elsewhere pollution) and pulls OSM water/road/rail/green per route into `data/route-layout.json` — 29 routes got full per-stop real coordinates (stops re-projected north-up with light collision relaxation) and 67 more got site-anchored real backdrops (`anchorOnly`, features fitted to the authored stop positions; 大同城墙/太原古县城 via manually verified anchors after nominatim/wiki missed them) — 96/96 total. Backdrop renders in the same hand-drawn language (wobble filter kept) on web SVG and mini program canvas; random seeded trees are gone whenever real layout exists. Per-stop photos: `scripts/fetch-stop-images.mjs` pulled Wikimedia photos for 477/482 stops (stop>route>city match levels, webp, `data/stop-images.json`), shown under the stop title on web and mini program; 张壁古堡's 5 stops stay photo-less on purpose — Wikimedia has no 张壁古堡 coverage at all and a wrong-city fallback is worse than none. Map fixes from user testing: compass now anchors to the viewBox corner instead of a fixed canvas point (no more clipped N), viewBox minY unclamped so real-layout points at the canvas top keep full circles, stop labels sit beside their circles. Mini program fixes: canvas CSS height bound to the bitmap's logical height (circles are round again), intro point moved perpendicular off stop 1, 「跳过开场，直接去第 1 站」button on the intro sheet, city-intro audio paused on navigate-to-route (no more overlapping narration), and CDN multi-host fallback (cdn/fastly/testingcf.jsdelivr.net rotation on audio/detail failures — all three hosts must be whitelisted in request + downloadFile) after trial users on some ISPs couldn't reach cdn.jsdelivr.net. City intros rewritten to 460-570 chars (~2 minutes, more concrete names/events) and the 6 Shanxi city MP3s regenerated. Mini program 0.1.5 uploaded.

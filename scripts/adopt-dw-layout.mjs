@@ -69,4 +69,4 @@ if (!prev) console.log(`note: ${routeId} is a NEW route (no prior entry) — add
 container[routeId] = adopted;
 writeFileSync(targetPath, JSON.stringify(ours, null, 2), "utf8");
 console.log(`adopted ${routeId}: scale=${s.toFixed(4)} stops=${adopted.stopsXy.length} legs=${(adopted.features?.routeLegs || []).length} ` +
-  `(was anchorOnly=${Boolean(prev.anchorOnly)}, stopsXy=${prev.stopsXy ? "set" : "null"})`);
+  `(was anchorOnly=${Boolean(prev?.anchorOnly)}, stopsXy=${prev?.stopsXy ? "set" : "null"})`);

@@ -8,7 +8,7 @@
   </view>
 </view>
 
-<view class="map-hint">{{mapGeoFit ? "地理数据 © OpenStreetMap contributors · 编号听点为约略位置，以现场标识为准" : "路线示意 · 以现场标识为准"}}</view>
+<view class="map-hint">{{mapGeoFit ? "地理数据 © OpenStreetMap contributors · 编号听点为约略位置，以现场标识为准" : "路线示意 · 以现场标识为准"}}{{detail.layout.note ? " · " + detail.layout.note : ""}}</view>
 <view class="intro-link" wx:if="{{mapSchematic}}" bindtap="playIntro">{{route.audio && route.audio.intro ? (playing && introSelected ? "正在听路线开场" : "听路线开场 · " + introDurationLabel) : "阅读路线开场"}}</view>
 
 <canvas type="2d" id="routeMap" class="route-map" style="height: {{mapHeight}}px" bindtap="onMapTap" bindtouchstart="onMapTouchStart" bindtouchmove="onMapTouchMove" bindtouchend="onMapTouchEnd" bindtouchcancel="onMapTouchEnd"></canvas>
