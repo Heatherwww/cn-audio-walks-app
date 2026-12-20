@@ -7,7 +7,7 @@
         "0": {
           "src": "audio-assets/yungang/20260914-full-v02/stop-01.mp3",
           "durationSeconds": 320.4,
-          "label": "大同 · 云冈石窟半日线 · 第 1 站",
+          "label": "",
           "voice": "zh-CN-YunxiNeural",
           "assetVersion": "20260914-full-v02",
           "sha256": "9f4186f65b1a263f039a3dc352758ca107c27094e685cd3fcf8f6d7d44b01d81"
@@ -15,7 +15,7 @@
         "1": {
           "src": "audio-assets/yungang/20260914-full-v02/stop-02.mp3",
           "durationSeconds": 153.648,
-          "label": "大同 · 云冈石窟半日线 · 第 2 站",
+          "label": "",
           "voice": "zh-CN-YunxiNeural",
           "assetVersion": "20260914-full-v02",
           "sha256": "fc61c896daa4c3f8d4f98d731db54eca9f4680c2d356e7c82106bd07277746df"
@@ -23,7 +23,7 @@
         "2": {
           "src": "audio-assets/yungang/20260914-full-v02/stop-03.mp3",
           "durationSeconds": 653.856,
-          "label": "大同 · 云冈石窟半日线 · 第 3 站",
+          "label": "",
           "voice": "zh-CN-YunxiNeural",
           "assetVersion": "20260914-full-v02",
           "sha256": "1d4fdc4dd19b48fdcbfe0dbf7934e6342cfaf64d13d979bef0886a7ccb43d229"
@@ -31,7 +31,7 @@
         "3": {
           "src": "audio-assets/yungang/20260914-full-v02/stop-04-009-013-caves.mp3",
           "durationSeconds": 605.16,
-          "label": "大同 · 云冈石窟半日线 · 第 4 站",
+          "label": "",
           "voice": "zh-CN-YunxiNeural",
           "assetVersion": "20260914-full-v02",
           "sha256": "593f741886b57b2635eb7819a0aaebc4caacd33a89c46ba86762bb7133ecca61"
@@ -39,7 +39,7 @@
         "4": {
           "src": "audio-assets/yungang/20260914-full-v02/stop-05.mp3",
           "durationSeconds": 669.338,
-          "label": "大同 · 云冈石窟半日线 · 第 5 站",
+          "label": "",
           "voice": "zh-CN-YunxiNeural",
           "assetVersion": "20260914-full-v02",
           "sha256": "a63af984ab3cb0154272573d2bf5d86614ec8040194934ac0a385a0d4851f90f"
@@ -47,7 +47,7 @@
         "5": {
           "src": "audio-assets/yungang/20260914-full-v02/stop-06-museum.mp3",
           "durationSeconds": 329.544,
-          "label": "大同 · 云冈石窟半日线 · 第 6 站",
+          "label": "",
           "voice": "zh-CN-YunxiNeural",
           "assetVersion": "20260914-full-v02",
           "sha256": "ac4e38c6ec0a445575d7cad412bdd24d36872421b31deab56af36f8a4edb8770"
@@ -56,42 +56,41 @@
       "intro": {
         "src": "audio-assets/yungang/20260914-full-v02/intro.mp3",
         "durationSeconds": 59.472,
-        "label": "大同 · 云冈石窟半日线 · 路线开场",
+        "label": "",
         "voice": "zh-CN-YunxiNeural",
         "assetVersion": "20260914-full-v02",
         "sha256": "c9f2426d06768b8385db84e2e6544a07af37989dcd5c28fe982ed0323340495a"
-      },
-      "audioVersion": "20260914-full-v02"
+      }
     },
     "datong-city": {
       "stops": {
         "0": {
           "src": "audio-assets/datong-city/stop-01.mp3",
-          "durationSeconds": 362,
+          "durationSeconds": 230,
           "label": "大同 · 辽金古城线 · 第 1 站 · 华严寺山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/datong-city/stop-02.mp3",
-          "durationSeconds": 368,
+          "durationSeconds": 210,
           "label": "大同 · 辽金古城线 · 第 2 站 · 大雄宝殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/datong-city/stop-03.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 221,
           "label": "大同 · 辽金古城线 · 第 3 站 · 薄伽教藏殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/datong-city/stop-04.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 332,
           "label": "大同 · 辽金古城线 · 第 4 站 · 九龙壁外侧",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/datong-city/stop-05.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 207,
           "label": "大同 · 辽金古城线 · 第 5 站 · 善化寺",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -107,37 +106,37 @@
       "stops": {
         "0": {
           "src": "audio-assets/pingyao/stop-01.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 222,
           "label": "晋中 · 平遥古城票号线 · 第 1 站 · 下西门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/pingyao/stop-02.mp3",
-          "durationSeconds": 350,
+          "durationSeconds": 207,
           "label": "晋中 · 平遥古城票号线 · 第 2 站 · 古城墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/pingyao/stop-03.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 217,
           "label": "晋中 · 平遥古城票号线 · 第 3 站 · 日升昌票号",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/pingyao/stop-04.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 350,
           "label": "晋中 · 平遥古城票号线 · 第 4 站 · 明清街",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/pingyao/stop-05.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 207,
           "label": "晋中 · 平遥古城票号线 · 第 5 站 · 平遥县衙",
           "voice": "zh-CN-YunxiNeural"
         },
         "5": {
           "src": "audio-assets/pingyao/stop-06.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 219,
           "label": "晋中 · 平遥古城票号线 · 第 6 站 · 城隍庙街",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -153,37 +152,37 @@
       "stops": {
         "0": {
           "src": "audio-assets/jinci/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 226,
           "label": "太原 · 晋祠水源木构线 · 第 1 站 · 晋祠胜境",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/jinci/stop-02.mp3",
-          "durationSeconds": 363,
+          "durationSeconds": 208,
           "label": "太原 · 晋祠水源木构线 · 第 2 站 · 水镜台",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/jinci/stop-03.mp3",
-          "durationSeconds": 356,
+          "durationSeconds": 206,
           "label": "太原 · 晋祠水源木构线 · 第 3 站 · 献殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/jinci/stop-04.mp3",
-          "durationSeconds": 368,
+          "durationSeconds": 217,
           "label": "太原 · 晋祠水源木构线 · 第 4 站 · 鱼沼飞梁",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/jinci/stop-05.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 213,
           "label": "太原 · 晋祠水源木构线 · 第 5 站 · 圣母殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "5": {
           "src": "audio-assets/jinci/stop-06.mp3",
-          "durationSeconds": 362,
+          "durationSeconds": 342,
           "label": "太原 · 晋祠水源木构线 · 第 6 站 · 难老泉",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -199,31 +198,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/wutai/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 353,
           "label": "忻州 · 台怀镇寺院慢行线 · 第 1 站 · 显通寺外",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/wutai/stop-02.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 244,
           "label": "忻州 · 台怀镇寺院慢行线 · 第 2 站 · 显通寺中轴",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/wutai/stop-03.mp3",
-          "durationSeconds": 358,
+          "durationSeconds": 212,
           "label": "忻州 · 台怀镇寺院慢行线 · 第 3 站 · 寺间小路",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/wutai/stop-04.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 227,
           "label": "忻州 · 台怀镇寺院慢行线 · 第 4 站 · 塔院寺白塔",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/wutai/stop-05.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 217,
           "label": "忻州 · 台怀镇寺院慢行线 · 第 5 站 · 塔院寺出口",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -239,31 +238,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/yingxian-pagoda/stop-01.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 217,
           "label": "朔州 · 应县木塔佛宫寺线 · 第 1 站 · 佛宫寺牌坊",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/yingxian-pagoda/stop-02.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 343,
           "label": "朔州 · 应县木塔佛宫寺线 · 第 2 站 · 山门与天王殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/yingxian-pagoda/stop-03.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 238,
           "label": "朔州 · 应县木塔佛宫寺线 · 第 3 站 · 木塔台基",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/yingxian-pagoda/stop-04.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 242,
           "label": "朔州 · 应县木塔佛宫寺线 · 第 4 站 · 一层佛像与藻井",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/yingxian-pagoda/stop-05.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 233,
           "label": "朔州 · 应县木塔佛宫寺线 · 第 5 站 · 塔后回望点",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -279,38 +278,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/yongle-murals/stop-01.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 235,
           "label": "运城 · 永乐宫壁画中轴线 · 第 1 站 · 永乐宫山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/yongle-murals/stop-02.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 239,
           "label": "运城 · 永乐宫壁画中轴线 · 第 2 站 · 无极门与龙虎殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/yongle-murals/stop-03.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 351,
           "label": "运城 · 永乐宫壁画中轴线 · 第 3 站 · 三清殿外",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/yongle-murals/stop-04.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 241,
           "label": "运城 · 永乐宫壁画中轴线 · 第 4 站 · 三清殿壁画",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/yongle-murals/stop-05.mp3",
-          "durationSeconds": 409,
+          "durationSeconds": 259,
           "label": "运城 · 永乐宫壁画中轴线 · 第 5 站 · 纯阳殿与重阳殿",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/yongle-murals/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 78,
         "label": "运城 · 永乐宫壁画中轴线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -319,38 +318,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/beijing-axis/stop-01.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 377,
           "label": "北京 · 北京中轴线漫步 · 第 1 站 · 前门箭楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/beijing-axis/stop-02.mp3",
-          "durationSeconds": 403,
+          "durationSeconds": 236,
           "label": "北京 · 北京中轴线漫步 · 第 2 站 · 天安门广场南缘",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/beijing-axis/stop-03.mp3",
-          "durationSeconds": 384,
+          "durationSeconds": 235,
           "label": "北京 · 北京中轴线漫步 · 第 3 站 · 天安门城楼外",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/beijing-axis/stop-04.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 246,
           "label": "北京 · 北京中轴线漫步 · 第 4 站 · 景山南门",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/beijing-axis/stop-05.mp3",
-          "durationSeconds": 403,
+          "durationSeconds": 268,
           "label": "北京 · 北京中轴线漫步 · 第 5 站 · 鼓楼",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/beijing-axis/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 66,
         "label": "北京 · 北京中轴线漫步 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -359,31 +358,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/beijing-hutong/stop-01.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 247,
           "label": "北京 · 什刹海胡同生活线 · 第 1 站 · 银锭桥",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/beijing-hutong/stop-02.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 227,
           "label": "北京 · 什刹海胡同生活线 · 第 2 站 · 什刹海岸边",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/beijing-hutong/stop-03.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 221,
           "label": "北京 · 什刹海胡同生活线 · 第 3 站 · 烟袋斜街",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/beijing-hutong/stop-04.mp3",
-          "durationSeconds": 407,
+          "durationSeconds": 230,
           "label": "北京 · 什刹海胡同生活线 · 第 4 站 · 鼓楼东侧胡同口",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/beijing-hutong/stop-05.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 362,
           "label": "北京 · 什刹海胡同生活线 · 第 5 站 · 南锣鼓巷北口",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -399,31 +398,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanghai-bund/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 229,
           "label": "上海 · 外滩建筑听走线 · 第 1 站 · 外白渡桥",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shanghai-bund/stop-02.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 219,
           "label": "上海 · 外滩建筑听走线 · 第 2 站 · 外滩源街角",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shanghai-bund/stop-03.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 229,
           "label": "上海 · 外滩建筑听走线 · 第 3 站 · 海关大楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shanghai-bund/stop-04.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 229,
           "label": "上海 · 外滩建筑听走线 · 第 4 站 · 汇丰银行大楼外",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shanghai-bund/stop-05.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 362,
           "label": "上海 · 外滩建筑听走线 · 第 5 站 · 和平饭店",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -439,31 +438,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanghai-shikumen/stop-01.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 239,
           "label": "上海 · 新天地石库门街区线 · 第 1 站 · 新天地石库门立面",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shanghai-shikumen/stop-02.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 246,
           "label": "上海 · 新天地石库门街区线 · 第 2 站 · 中共一大会址外",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shanghai-shikumen/stop-03.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 228,
           "label": "上海 · 新天地石库门街区线 · 第 3 站 · 太仓路街角",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shanghai-shikumen/stop-04.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 362,
           "label": "上海 · 新天地石库门街区线 · 第 4 站 · 复兴公园边",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shanghai-shikumen/stop-05.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 258,
           "label": "上海 · 新天地石库门街区线 · 第 5 站 · 思南路洋房街口",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -479,31 +478,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/xian-wall/stop-01.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 246,
           "label": "西安 · 南门到碑林古城线 · 第 1 站 · 永宁门瓮城",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xian-wall/stop-02.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 237,
           "label": "西安 · 南门到碑林古城线 · 第 2 站 · 城墙步道",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xian-wall/stop-03.mp3",
-          "durationSeconds": 358,
+          "durationSeconds": 347,
           "label": "西安 · 南门到碑林古城线 · 第 3 站 · 书院门街口",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xian-wall/stop-04.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 240,
           "label": "西安 · 南门到碑林古城线 · 第 4 站 · 关中书院外",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xian-wall/stop-05.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 234,
           "label": "西安 · 南门到碑林古城线 · 第 5 站 · 碑林博物馆入口",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -519,38 +518,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/xian-muslim-quarter/stop-01.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 228,
           "label": "西安 · 钟鼓楼到回民街线 · 第 1 站 · 钟楼环岛外侧",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xian-muslim-quarter/stop-02.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 366,
           "label": "西安 · 钟鼓楼到回民街线 · 第 2 站 · 鼓楼前广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xian-muslim-quarter/stop-03.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 230,
           "label": "西安 · 钟鼓楼到回民街线 · 第 3 站 · 北院门街口",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xian-muslim-quarter/stop-04.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 224,
           "label": "西安 · 钟鼓楼到回民街线 · 第 4 站 · 高家大院外",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xian-muslim-quarter/stop-05.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 234,
           "label": "西安 · 钟鼓楼到回民街线 · 第 5 站 · 化觉巷清真大寺外",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/xian-muslim-quarter/intro.mp3",
-        "durationSeconds": 71,
+        "durationSeconds": 74,
         "label": "西安 · 钟鼓楼到回民街线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -559,31 +558,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/chengdu-tea/stop-01.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 225,
           "label": "成都 · 人民公园到锦里慢走线 · 第 1 站 · 人民公园入口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chengdu-tea/stop-02.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 234,
           "label": "成都 · 人民公园到锦里慢走线 · 第 2 站 · 鹤鸣茶社",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chengdu-tea/stop-03.mp3",
-          "durationSeconds": 364,
+          "durationSeconds": 359,
           "label": "成都 · 人民公园到锦里慢走线 · 第 3 站 · 宽窄巷子口",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chengdu-tea/stop-04.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 224,
           "label": "成都 · 人民公园到锦里慢走线 · 第 4 站 · 武侯祠外",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chengdu-tea/stop-05.mp3",
-          "durationSeconds": 357,
+          "durationSeconds": 208,
           "label": "成都 · 人民公园到锦里慢走线 · 第 5 站 · 锦里街口",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -599,31 +598,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/chengdu-wenshu-taikoo/stop-01.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 229,
           "label": "成都 · 文殊院到太古里线 · 第 1 站 · 文殊院山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chengdu-wenshu-taikoo/stop-02.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 222,
           "label": "成都 · 文殊院到太古里线 · 第 2 站 · 香园茶铺外",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chengdu-wenshu-taikoo/stop-03.mp3",
-          "durationSeconds": 361,
+          "durationSeconds": 345,
           "label": "成都 · 文殊院到太古里线 · 第 3 站 · 文殊坊街口",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chengdu-wenshu-taikoo/stop-04.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 225,
           "label": "成都 · 文殊院到太古里线 · 第 4 站 · 春熙路街口",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chengdu-wenshu-taikoo/stop-05.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 236,
           "label": "成都 · 文殊院到太古里线 · 第 5 站 · 大慈寺太古里",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -639,31 +638,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/hangzhou-westlake/stop-01.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 224,
           "label": "杭州 · 西湖北线文人线 · 第 1 站 · 断桥",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/hangzhou-westlake/stop-02.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 224,
           "label": "杭州 · 西湖北线文人线 · 第 2 站 · 白堤湖岸",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/hangzhou-westlake/stop-03.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 226,
           "label": "杭州 · 西湖北线文人线 · 第 3 站 · 平湖秋月",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/hangzhou-westlake/stop-04.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 346,
           "label": "杭州 · 西湖北线文人线 · 第 4 站 · 西泠印社",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/hangzhou-westlake/stop-05.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 237,
           "label": "杭州 · 西湖北线文人线 · 第 5 站 · 苏堤北口",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -679,31 +678,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/hangzhou-canal/stop-01.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 351,
           "label": "杭州 · 拱宸桥运河街区线 · 第 1 站 · 拱宸桥桥头",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/hangzhou-canal/stop-02.mp3",
-          "durationSeconds": 371,
-          "label": "杭州 · 拱宸桥运河街区线 · 第 2 站 · 桥中央回望",
+          "durationSeconds": 234,
+          "label": "杭州 · 拱宸桥运河街区线 · 第 2 站 · 桥头回望",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/hangzhou-canal/stop-03.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 220,
           "label": "杭州 · 拱宸桥运河街区线 · 第 3 站 · 桥西历史街区",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/hangzhou-canal/stop-04.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 224,
           "label": "杭州 · 拱宸桥运河街区线 · 第 4 站 · 手工艺博物馆群外",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/hangzhou-canal/stop-05.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 218,
           "label": "杭州 · 拱宸桥运河街区线 · 第 5 站 · 小河直街",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -719,38 +718,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/suzhou-garden/stop-01.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 203,
           "label": "苏州 · 拙政园到平江路线 · 第 1 站 · 拙政园入口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/suzhou-garden/stop-02.mp3",
-          "durationSeconds": 353,
+          "durationSeconds": 208,
           "label": "苏州 · 拙政园到平江路线 · 第 2 站 · 拙政园水面",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/suzhou-garden/stop-03.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 220,
           "label": "苏州 · 拙政园到平江路线 · 第 3 站 · 苏州博物馆外",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/suzhou-garden/stop-04.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 221,
           "label": "苏州 · 拙政园到平江路线 · 第 4 站 · 狮子林外墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/suzhou-garden/stop-05.mp3",
-          "durationSeconds": 358,
+          "durationSeconds": 341,
           "label": "苏州 · 拙政园到平江路线 · 第 5 站 · 平江路水巷",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/suzhou-garden/intro.mp3",
-        "durationSeconds": 64,
+        "durationSeconds": 71,
         "label": "苏州 · 拙政园到平江路线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -759,38 +758,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/suzhou-shantang/stop-01.mp3",
-          "durationSeconds": 357,
+          "durationSeconds": 207,
           "label": "苏州 · 虎丘到山塘街线 · 第 1 站 · 虎丘山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/suzhou-shantang/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 224,
           "label": "苏州 · 虎丘到山塘街线 · 第 2 站 · 剑池外侧",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/suzhou-shantang/stop-03.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 223,
           "label": "苏州 · 虎丘到山塘街线 · 第 3 站 · 云岩寺塔视点",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/suzhou-shantang/stop-04.mp3",
-          "durationSeconds": 359,
+          "durationSeconds": 214,
           "label": "苏州 · 虎丘到山塘街线 · 第 4 站 · 山塘街西端",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/suzhou-shantang/stop-05.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 346,
           "label": "苏州 · 虎丘到山塘街线 · 第 5 站 · 山塘水巷桥边",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/suzhou-shantang/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 75,
         "label": "苏州 · 虎丘到山塘街线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -799,38 +798,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/nanjing-wall/stop-01.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 240,
           "label": "南京 · 台城到总统府城市层线 · 第 1 站 · 台城城墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/nanjing-wall/stop-02.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 208,
           "label": "南京 · 台城到总统府城市层线 · 第 2 站 · 玄武湖边",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/nanjing-wall/stop-03.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 350,
           "label": "南京 · 台城到总统府城市层线 · 第 3 站 · 鸡鸣寺黄墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/nanjing-wall/stop-04.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 215,
           "label": "南京 · 台城到总统府城市层线 · 第 4 站 · 长江路街区",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/nanjing-wall/stop-05.mp3",
-          "durationSeconds": 399,
+          "durationSeconds": 228,
           "label": "南京 · 台城到总统府城市层线 · 第 5 站 · 总统府外",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/nanjing-wall/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 79,
         "label": "南京 · 台城到总统府城市层线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -839,38 +838,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/nanjing-qinhuai/stop-01.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 333,
           "label": "南京 · 夫子庙秦淮河线 · 第 1 站 · 夫子庙牌坊",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/nanjing-qinhuai/stop-02.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 217,
           "label": "南京 · 夫子庙秦淮河线 · 第 2 站 · 大成殿外",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/nanjing-qinhuai/stop-03.mp3",
-          "durationSeconds": 368,
+          "durationSeconds": 211,
           "label": "南京 · 夫子庙秦淮河线 · 第 3 站 · 秦淮河岸",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/nanjing-qinhuai/stop-04.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 220,
           "label": "南京 · 夫子庙秦淮河线 · 第 4 站 · 乌衣巷口",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/nanjing-qinhuai/stop-05.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 221,
           "label": "南京 · 夫子庙秦淮河线 · 第 5 站 · 老门东街口",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/nanjing-qinhuai/intro.mp3",
-        "durationSeconds": 68,
+        "durationSeconds": 75,
         "label": "南京 · 夫子庙秦淮河线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -879,38 +878,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guilin-river/stop-01.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 369,
           "label": "桂林 · 象鼻山到王城山水线 · 第 1 站 · 象鼻山观景处",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guilin-river/stop-02.mp3",
-          "durationSeconds": 360,
+          "durationSeconds": 232,
           "label": "桂林 · 象鼻山到王城山水线 · 第 2 站 · 杉湖双塔",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guilin-river/stop-03.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 245,
           "label": "桂林 · 象鼻山到王城山水线 · 第 3 站 · 榕湖桥边",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guilin-river/stop-04.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 212,
           "label": "桂林 · 象鼻山到王城山水线 · 第 4 站 · 东西巷",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guilin-river/stop-05.mp3",
-          "durationSeconds": 362,
+          "durationSeconds": 213,
           "label": "桂林 · 象鼻山到王城山水线 · 第 5 站 · 靖江王城外",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guilin-river/intro.mp3",
-        "durationSeconds": 68,
+        "durationSeconds": 78,
         "label": "桂林 · 象鼻山到王城山水线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -919,38 +918,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guilin-yangshuo/stop-01.mp3",
-          "durationSeconds": 362,
+          "durationSeconds": 216,
           "label": "桂林 · 阳朔西街山水线 · 第 1 站 · 阳朔西街口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guilin-yangshuo/stop-02.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 231,
           "label": "桂林 · 阳朔西街山水线 · 第 2 站 · 西街中段",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guilin-yangshuo/stop-03.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 216,
           "label": "桂林 · 阳朔西街山水线 · 第 3 站 · 通江小路",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guilin-yangshuo/stop-04.mp3",
-          "durationSeconds": 361,
+          "durationSeconds": 338,
           "label": "桂林 · 阳朔西街山水线 · 第 4 站 · 漓江岸边",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guilin-yangshuo/stop-05.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 216,
           "label": "桂林 · 阳朔西街山水线 · 第 5 站 · 江岸回望点",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guilin-yangshuo/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 79,
         "label": "桂林 · 阳朔西街山水线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -959,38 +958,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/chongqing-hill/stop-01.mp3",
-          "durationSeconds": 388,
+          "durationSeconds": 228,
           "label": "重庆 · 山城步道到洪崖洞线 · 第 1 站 · 山城步道入口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chongqing-hill/stop-02.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 223,
           "label": "重庆 · 山城步道到洪崖洞线 · 第 2 站 · 步道观景点",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chongqing-hill/stop-03.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 338,
           "label": "重庆 · 山城步道到洪崖洞线 · 第 3 站 · 十八梯",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chongqing-hill/stop-04.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 224,
           "label": "重庆 · 山城步道到洪崖洞线 · 第 4 站 · 解放碑",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chongqing-hill/stop-05.mp3",
-          "durationSeconds": 388,
+          "durationSeconds": 225,
           "label": "重庆 · 山城步道到洪崖洞线 · 第 5 站 · 洪崖洞外侧",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/chongqing-hill/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 74,
         "label": "重庆 · 山城步道到洪崖洞线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -999,38 +998,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/chongqing-ciqikou/stop-01.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 363,
           "label": "重庆 · 磁器口古镇码头线 · 第 1 站 · 磁器口牌坊",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chongqing-ciqikou/stop-02.mp3",
-          "durationSeconds": 359,
+          "durationSeconds": 228,
           "label": "重庆 · 磁器口古镇码头线 · 第 2 站 · 正街坡道",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chongqing-ciqikou/stop-03.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 219,
           "label": "重庆 · 磁器口古镇码头线 · 第 3 站 · 宝轮寺外",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chongqing-ciqikou/stop-04.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 214,
           "label": "重庆 · 磁器口古镇码头线 · 第 4 站 · 下行街巷",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chongqing-ciqikou/stop-05.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 250,
           "label": "重庆 · 磁器口古镇码头线 · 第 5 站 · 嘉陵江码头",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/chongqing-ciqikou/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 74,
         "label": "重庆 · 磁器口古镇码头线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1039,38 +1038,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guangzhou-xiguan/stop-01.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 243,
           "label": "广州 · 西关到沙面骑楼线 · 第 1 站 · 荔枝湾",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guangzhou-xiguan/stop-02.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 217,
           "label": "广州 · 西关到沙面骑楼线 · 第 2 站 · 泮塘老街",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guangzhou-xiguan/stop-03.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 227,
           "label": "广州 · 西关到沙面骑楼线 · 第 3 站 · 永庆坊",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guangzhou-xiguan/stop-04.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 245,
           "label": "广州 · 西关到沙面骑楼线 · 第 4 站 · 骑楼街段",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guangzhou-xiguan/stop-05.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 362,
           "label": "广州 · 西关到沙面骑楼线 · 第 5 站 · 沙面岛外侧",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guangzhou-xiguan/intro.mp3",
-        "durationSeconds": 65,
+        "durationSeconds": 72,
         "label": "广州 · 西关到沙面骑楼线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1079,38 +1078,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guangzhou-yuexiu/stop-01.mp3",
-          "durationSeconds": 388,
+          "durationSeconds": 239,
           "label": "广州 · 越秀山到纪念堂线 · 第 1 站 · 镇海楼外",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guangzhou-yuexiu/stop-02.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 374,
           "label": "广州 · 越秀山到纪念堂线 · 第 2 站 · 五羊雕像",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guangzhou-yuexiu/stop-03.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 230,
           "label": "广州 · 越秀山到纪念堂线 · 第 3 站 · 越秀山下行路",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guangzhou-yuexiu/stop-04.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 216,
           "label": "广州 · 越秀山到纪念堂线 · 第 4 站 · 中山纪念堂外广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guangzhou-yuexiu/stop-05.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 222,
           "label": "广州 · 越秀山到纪念堂线 · 第 5 站 · 纪念堂侧看点",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guangzhou-yuexiu/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 75,
         "label": "广州 · 越秀山到纪念堂线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1119,32 +1118,32 @@
       "stops": {
         "0": {
           "src": "audio-assets/datong-wall/stop-01.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 236,
           "label": "大同 · 大同古城墙步行线 · 第 1 站 · 永泰门瓮城",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/datong-wall/stop-02.mp3",
-          "durationSeconds": 368,
-          "label": "大同 · 大同古城墙步行线 · 第 2 站 · 城墙顶步道南段",
+          "durationSeconds": 208,
+          "label": "大同 · 大同古城墙步行线 · 第 2 站 · 城墙步道",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/datong-wall/stop-03.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 221,
           "label": "大同 · 大同古城墙步行线 · 第 3 站 · 东南角楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/datong-wall/stop-04.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 337,
           "label": "大同 · 大同古城墙步行线 · 第 4 站 · 雁塔（文峰塔）",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/datong-wall/stop-05.mp3",
-          "durationSeconds": 373,
-          "label": "大同 · 大同古城墙步行线 · 第 5 站 · 和阳门下城",
+          "durationSeconds": 214,
+          "label": "大同 · 大同古城墙步行线 · 第 5 站 · 和阳门周边",
           "voice": "zh-CN-YunxiNeural"
         }
       },
@@ -1159,38 +1158,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/datong-axis/stop-01.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 235,
           "label": "大同 · 古城中轴街巷线 · 第 1 站 · 四牌楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/datong-axis/stop-02.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 212,
           "label": "大同 · 古城中轴街巷线 · 第 2 站 · 鼓楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/datong-axis/stop-03.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 203,
           "label": "大同 · 古城中轴街巷线 · 第 3 站 · 纯阳宫",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/datong-axis/stop-04.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 217,
           "label": "大同 · 古城中轴街巷线 · 第 4 站 · 代王府中轴",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/datong-axis/stop-05.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 339,
           "label": "大同 · 古城中轴街巷线 · 第 5 站 · 九龙壁",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/datong-axis/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 72,
         "label": "大同 · 古城中轴街巷线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1199,38 +1198,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/xuankong-temple/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 211,
           "label": "大同 · 恒山悬空寺线 · 第 1 站 · 入口观景平台",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xuankong-temple/stop-02.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 220,
           "label": "大同 · 恒山悬空寺线 · 第 2 站 · 金龙峡栈道",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xuankong-temple/stop-03.mp3",
-          "durationSeconds": 363,
+          "durationSeconds": 214,
           "label": "大同 · 恒山悬空寺线 · 第 3 站 · 寺下仰望点",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xuankong-temple/stop-04.mp3",
-          "durationSeconds": 369,
-          "label": "大同 · 恒山悬空寺线 · 第 4 站 · 登临寺内·三教殿",
+          "durationSeconds": 209,
+          "label": "大同 · 恒山悬空寺线 · 第 4 站 · 廊道与三教殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xuankong-temple/stop-05.mp3",
-          "durationSeconds": 373,
-          "label": "大同 · 恒山悬空寺线 · 第 5 站 · 出口平台回望",
+          "durationSeconds": 337,
+          "label": "大同 · 恒山悬空寺线 · 第 5 站 · 回望悬空寺",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/xuankong-temple/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 71,
         "label": "大同 · 恒山悬空寺线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1239,38 +1238,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/datong-museum/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 207,
           "label": "大同 · 大同市博物馆半日线 · 第 1 站 · 入口广场与建筑外观",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/datong-museum/stop-02.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 355,
           "label": "大同 · 大同市博物馆半日线 · 第 2 站 · 序厅·沧桑代地",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/datong-museum/stop-03.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 209,
           "label": "大同 · 大同市博物馆半日线 · 第 3 站 · 魏都平城·司马金龙墓文物",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/datong-museum/stop-04.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 211,
           "label": "大同 · 大同市博物馆半日线 · 第 4 站 · 辽金西京展厅",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/datong-museum/stop-05.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 215,
           "label": "大同 · 大同市博物馆半日线 · 第 5 站 · 明清重镇与出口",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/datong-museum/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 73,
         "label": "大同 · 大同市博物馆半日线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1279,31 +1278,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shuanglin-temple/stop-01.mp3",
-          "durationSeconds": 403,
+          "durationSeconds": 230,
           "label": "晋中 · 双林寺彩塑线 · 第 1 站 · 堡墙山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shuanglin-temple/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 342,
           "label": "晋中 · 双林寺彩塑线 · 第 2 站 · 天王殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shuanglin-temple/stop-03.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 225,
           "label": "晋中 · 双林寺彩塑线 · 第 3 站 · 释迦殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shuanglin-temple/stop-04.mp3",
-          "durationSeconds": 403,
+          "durationSeconds": 237,
           "label": "晋中 · 双林寺彩塑线 · 第 4 站 · 千佛殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shuanglin-temple/stop-05.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 213,
           "label": "晋中 · 双林寺彩塑线 · 第 5 站 · 菩萨殿",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1319,31 +1318,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/zhenguo-temple/stop-01.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 226,
           "label": "晋中 · 镇国寺五代木构线 · 第 1 站 · 寺前广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/zhenguo-temple/stop-02.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 213,
           "label": "晋中 · 镇国寺五代木构线 · 第 2 站 · 天王殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/zhenguo-temple/stop-03.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 256,
           "label": "晋中 · 镇国寺五代木构线 · 第 3 站 · 万佛殿外",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/zhenguo-temple/stop-04.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 230,
           "label": "晋中 · 镇国寺五代木构线 · 第 4 站 · 万佛殿内",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/zhenguo-temple/stop-05.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 340,
           "label": "晋中 · 镇国寺五代木构线 · 第 5 站 · 三佛楼",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1359,38 +1358,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/qiao-compound/stop-01.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 236,
           "label": "晋中 · 乔家大院晋商宅院线 · 第 1 站 · 百寿图照壁",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/qiao-compound/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 225,
           "label": "晋中 · 乔家大院晋商宅院线 · 第 2 站 · 青石甬道",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/qiao-compound/stop-03.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 213,
           "label": "晋中 · 乔家大院晋商宅院线 · 第 3 站 · 老院正房",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/qiao-compound/stop-04.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 356,
           "label": "晋中 · 乔家大院晋商宅院线 · 第 4 站 · 三雕与馆藏旧物",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/qiao-compound/stop-05.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 232,
           "label": "晋中 · 乔家大院晋商宅院线 · 第 5 站 · 花园",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/qiao-compound/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 68,
         "label": "晋中 · 乔家大院晋商宅院线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1399,38 +1398,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/wang-compound/stop-01.mp3",
-          "durationSeconds": 401,
+          "durationSeconds": 361,
           "label": "晋中 · 王家大院依山堡院线 · 第 1 站 · 高家崖东堡门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/wang-compound/stop-02.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 210,
           "label": "晋中 · 王家大院依山堡院线 · 第 2 站 · 敦厚宅",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/wang-compound/stop-03.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 217,
           "label": "晋中 · 王家大院依山堡院线 · 第 3 站 · 凝瑞居",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/wang-compound/stop-04.mp3",
-          "durationSeconds": 384,
+          "durationSeconds": 222,
           "label": "晋中 · 王家大院依山堡院线 · 第 4 站 · 过街石桥",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/wang-compound/stop-05.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 221,
           "label": "晋中 · 王家大院依山堡院线 · 第 5 站 · 红门堡堡墙",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/wang-compound/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 69,
         "label": "晋中 · 王家大院依山堡院线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1439,31 +1438,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/zhangbi-fortress/stop-01.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 249,
           "label": "晋中 · 张壁古堡明堡暗道线 · 第 1 站 · 南堡门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/zhangbi-fortress/stop-02.mp3",
-          "durationSeconds": 388,
+          "durationSeconds": 221,
           "label": "晋中 · 张壁古堡明堡暗道线 · 第 2 站 · 堡内主街",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/zhangbi-fortress/stop-03.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 339,
           "label": "晋中 · 张壁古堡明堡暗道线 · 第 3 站 · 空王佛行祠",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/zhangbi-fortress/stop-04.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 223,
           "label": "晋中 · 张壁古堡明堡暗道线 · 第 4 站 · 古地道入口",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/zhangbi-fortress/stop-05.mp3",
-          "durationSeconds": 384,
+          "durationSeconds": 225,
           "label": "晋中 · 张壁古堡明堡暗道线 · 第 5 站 · 北门瓮城",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1479,31 +1478,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanxi-museum/stop-01.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 218,
           "label": "太原 · 山西博物院晋魂线 · 第 1 站 · 序厅",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shanxi-museum/stop-02.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 236,
           "label": "太原 · 山西博物院晋魂线 · 第 2 站 · 文明摇篮展厅",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shanxi-museum/stop-03.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 369,
           "label": "太原 · 山西博物院晋魂线 · 第 3 站 · 晋国霸业展厅",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shanxi-museum/stop-04.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 221,
           "label": "太原 · 山西博物院晋魂线 · 第 4 站 · 民族熔炉展厅",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shanxi-museum/stop-05.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 236,
           "label": "太原 · 山西博物院晋魂线 · 第 5 站 · 土木华章展厅",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1519,31 +1518,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/yongzuo-shuangta/stop-01.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 356,
           "label": "太原 · 永祚寺双塔线 · 第 1 站 · 双塔公园望塔",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/yongzuo-shuangta/stop-02.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 253,
           "label": "太原 · 永祚寺双塔线 · 第 2 站 · 永祚寺山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/yongzuo-shuangta/stop-03.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 217,
           "label": "太原 · 永祚寺双塔线 · 第 3 站 · 大雄宝殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/yongzuo-shuangta/stop-04.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 229,
           "label": "太原 · 永祚寺双塔线 · 第 4 站 · 塔院与宣文塔",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/yongzuo-shuangta/stop-05.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 229,
           "label": "太原 · 永祚寺双塔线 · 第 5 站 · 东南角回望",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1559,31 +1558,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/tianlongshan/stop-01.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 244,
           "label": "太原 · 天龙山石窟线 · 第 1 站 · 天龙寺前",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/tianlongshan/stop-02.mp3",
-          "durationSeconds": 399,
+          "durationSeconds": 239,
           "label": "太原 · 天龙山石窟线 · 第 2 站 · 东峰第2、3窟",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/tianlongshan/stop-03.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 219,
           "label": "太原 · 天龙山石窟线 · 第 3 站 · 西峰崖面远望",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/tianlongshan/stop-04.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 369,
           "label": "太原 · 天龙山石窟线 · 第 4 站 · 第8窟",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/tianlongshan/stop-05.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 231,
           "label": "太原 · 天龙山石窟线 · 第 5 站 · 漫山阁",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1599,38 +1598,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/fucheng-walk/stop-01.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 244,
           "label": "太原 · 府城儒释道步行线 · 第 1 站 · 纯阳宫木牌坊",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/fucheng-walk/stop-02.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 352,
           "label": "太原 · 府城儒释道步行线 · 第 2 站 · 九宫八卦院",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/fucheng-walk/stop-03.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 252,
           "label": "太原 · 府城儒释道步行线 · 第 3 站 · 上官巷",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/fucheng-walk/stop-04.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 232,
           "label": "太原 · 府城儒释道步行线 · 第 4 站 · 崇善寺大悲殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/fucheng-walk/stop-05.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 236,
           "label": "太原 · 府城儒释道步行线 · 第 5 站 · 文庙大成殿",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/fucheng-walk/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 69,
         "label": "太原 · 府城儒释道步行线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1639,31 +1638,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/guxiancheng/stop-01.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 228,
           "label": "太原 · 太原古县城十字街线 · 第 1 站 · 南城门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guxiancheng/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 231,
           "label": "太原 · 太原古县城十字街线 · 第 2 站 · 十字街口",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guxiancheng/stop-03.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 255,
           "label": "太原 · 太原古县城十字街线 · 第 3 站 · 县衙",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guxiancheng/stop-04.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 222,
           "label": "太原 · 太原古县城十字街线 · 第 4 站 · 城隍庙",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guxiancheng/stop-05.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 356,
           "label": "太原 · 太原古县城十字街线 · 第 5 站 · 城墙东门段",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1679,38 +1678,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/foguang-temple/stop-01.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 216,
           "label": "忻州 · 佛光寺东大殿线 · 第 1 站 · 山门外坡道",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/foguang-temple/stop-02.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 227,
           "label": "忻州 · 佛光寺东大殿线 · 第 2 站 · 下院经幢与文殊殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/foguang-temple/stop-03.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 225,
           "label": "忻州 · 佛光寺东大殿线 · 第 3 站 · 高台与东大殿外观",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/foguang-temple/stop-04.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 211,
           "label": "忻州 · 佛光寺东大殿线 · 第 4 站 · 殿内唐塑与题记",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/foguang-temple/stop-05.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 363,
           "label": "忻州 · 佛光寺东大殿线 · 第 5 站 · 祖师塔回望",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/foguang-temple/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 70,
         "label": "忻州 · 佛光寺东大殿线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1719,31 +1718,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/nanchan-temple/stop-01.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 226,
           "label": "忻州 · 南禅寺最早木构线 · 第 1 站 · 李家庄村口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/nanchan-temple/stop-02.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 213,
           "label": "忻州 · 南禅寺最早木构线 · 第 2 站 · 山门与四合院",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/nanchan-temple/stop-03.mp3",
-          "durationSeconds": 361,
+          "durationSeconds": 207,
           "label": "忻州 · 南禅寺最早木构线 · 第 3 站 · 大殿正面",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/nanchan-temple/stop-04.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 340,
           "label": "忻州 · 南禅寺最早木构线 · 第 4 站 · 檐下斗拱与梁架",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/nanchan-temple/stop-05.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 218,
           "label": "忻州 · 南禅寺最早木构线 · 第 5 站 · 佛坛唐塑",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1759,31 +1758,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/xinzhou-ancient-city/stop-01.mp3",
-          "durationSeconds": 364,
+          "durationSeconds": 207,
           "label": "忻州 · 忻州古城秀容线 · 第 1 站 · 景贤门外",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xinzhou-ancient-city/stop-02.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 342,
           "label": "忻州 · 忻州古城秀容线 · 第 2 站 · 南北大街",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xinzhou-ancient-city/stop-03.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 215,
           "label": "忻州 · 忻州古城秀容线 · 第 3 站 · 书院坡道",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xinzhou-ancient-city/stop-04.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 215,
           "label": "忻州 · 忻州古城秀容线 · 第 4 站 · 秀容书院",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xinzhou-ancient-city/stop-05.mp3",
-          "durationSeconds": 360,
+          "durationSeconds": 215,
           "label": "忻州 · 忻州古城秀容线 · 第 5 站 · 书院高处俯瞰",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1799,38 +1798,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/yanmenguan-pass/stop-01.mp3",
-          "durationSeconds": 362,
+          "durationSeconds": 329,
           "label": "忻州 · 雁门关长城线 · 第 1 站 · 南门与边贸街",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/yanmenguan-pass/stop-02.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 215,
           "label": "忻州 · 雁门关长城线 · 第 2 站 · 瓮城门",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/yanmenguan-pass/stop-03.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 220,
           "label": "忻州 · 雁门关长城线 · 第 3 站 · 天险门与雁楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/yanmenguan-pass/stop-04.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 215,
           "label": "忻州 · 雁门关长城线 · 第 4 站 · 关署与镇边祠",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/yanmenguan-pass/stop-05.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 214,
           "label": "忻州 · 雁门关长城线 · 第 5 站 · 雁塔回望",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/yanmenguan-pass/intro.mp3",
-        "durationSeconds": 73,
+        "durationSeconds": 72,
         "label": "忻州 · 雁门关长城线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1839,31 +1838,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/daixian-ancient-city/stop-01.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 214,
           "label": "忻州 · 代州古城三宝线 · 第 1 站 · 代州文庙前院",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/daixian-ancient-city/stop-02.mp3",
-          "durationSeconds": 357,
+          "durationSeconds": 206,
           "label": "忻州 · 代州古城三宝线 · 第 2 站 · 大成殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/daixian-ancient-city/stop-03.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 228,
           "label": "忻州 · 代州古城三宝线 · 第 3 站 · 边靖楼下",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/daixian-ancient-city/stop-04.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 344,
           "label": "忻州 · 代州古城三宝线 · 第 4 站 · 边靖楼北望",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/daixian-ancient-city/stop-05.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 226,
           "label": "忻州 · 代州古城三宝线 · 第 5 站 · 阿育王塔",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1879,31 +1878,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/chongfu-temple/stop-01.mp3",
-          "durationSeconds": 399,
+          "durationSeconds": 243,
           "label": "朔州 · 崇福寺金代艺术线 · 第 1 站 · 崇福广场与山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chongfu-temple/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 350,
           "label": "朔州 · 崇福寺金代艺术线 · 第 2 站 · 金刚殿与钟鼓楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chongfu-temple/stop-03.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 227,
           "label": "朔州 · 崇福寺金代艺术线 · 第 3 站 · 千佛阁与大雄宝殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chongfu-temple/stop-04.mp3",
-          "durationSeconds": 404,
+          "durationSeconds": 235,
           "label": "朔州 · 崇福寺金代艺术线 · 第 4 站 · 弥陀殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chongfu-temple/stop-05.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 210,
           "label": "朔州 · 崇福寺金代艺术线 · 第 5 站 · 观音殿与回望",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1919,38 +1918,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/shuozhou-old-city/stop-01.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 246,
           "label": "朔州 · 朔州老城马邑线 · 第 1 站 · 古城墙公园",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shuozhou-old-city/stop-02.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 214,
           "label": "朔州 · 朔州老城马邑线 · 第 2 站 · 老城十字街",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shuozhou-old-city/stop-03.mp3",
-          "durationSeconds": 407,
+          "durationSeconds": 236,
           "label": "朔州 · 朔州老城马邑线 · 第 3 站 · 马邑博物馆",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shuozhou-old-city/stop-04.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 339,
           "label": "朔州 · 朔州老城马邑线 · 第 4 站 · 尉迟敬德庙",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shuozhou-old-city/stop-05.mp3",
-          "durationSeconds": 361,
+          "durationSeconds": 207,
           "label": "朔州 · 朔州老城马邑线 · 第 5 站 · 崇福寺门前广场",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/shuozhou-old-city/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 71,
         "label": "朔州 · 朔州老城马邑线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1959,31 +1958,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/jingtu-temple/stop-01.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 225,
           "label": "朔州 · 应县净土寺辽金遗珠线 · 第 1 站 · 木塔东门街口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/jingtu-temple/stop-02.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 216,
           "label": "朔州 · 应县净土寺辽金遗珠线 · 第 2 站 · 净土寺山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/jingtu-temple/stop-03.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 221,
           "label": "朔州 · 应县净土寺辽金遗珠线 · 第 3 站 · 大雄宝殿外",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/jingtu-temple/stop-04.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 369,
           "label": "朔州 · 应县净土寺辽金遗珠线 · 第 4 站 · 天宫楼阁藻井",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/jingtu-temple/stop-05.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 220,
           "label": "朔州 · 应县净土寺辽金遗珠线 · 第 5 站 · 辽代石狮与回望",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -1999,31 +1998,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/guangwu-great-wall/stop-01.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 221,
           "label": "朔州 · 山阴广武长城古城线 · 第 1 站 · 旧广武城城门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guangwu-great-wall/stop-02.mp3",
-          "durationSeconds": 406,
+          "durationSeconds": 243,
           "label": "朔州 · 山阴广武长城古城线 · 第 2 站 · 城内四街八巷",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guangwu-great-wall/stop-03.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 240,
           "label": "朔州 · 山阴广武长城古城线 · 第 3 站 · 广武汉墓群远眺",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guangwu-great-wall/stop-04.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 351,
           "label": "朔州 · 山阴广武长城古城线 · 第 4 站 · 新广武城",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guangwu-great-wall/stop-05.mp3",
-          "durationSeconds": 414,
+          "durationSeconds": 248,
           "label": "朔州 · 山阴广武长城古城线 · 第 5 站 · 广武明长城月亮门",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2039,31 +2038,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shahukou-west/stop-01.mp3",
-          "durationSeconds": 384,
+          "durationSeconds": 227,
           "label": "朔州 · 右玉杀虎口西口线 · 第 1 站 · 右玉县博物馆",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shahukou-west/stop-02.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 238,
           "label": "朔州 · 右玉杀虎口西口线 · 第 2 站 · 杀虎口关楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shahukou-west/stop-03.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 213,
           "label": "朔州 · 右玉杀虎口西口线 · 第 3 站 · 西口古道",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shahukou-west/stop-04.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 350,
           "label": "朔州 · 右玉杀虎口西口线 · 第 4 站 · 杀虎堡",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shahukou-west/stop-05.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 235,
           "label": "朔州 · 右玉杀虎口西口线 · 第 5 站 · 广义桥",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2079,38 +2078,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/haizhou-guandi/stop-01.mp3",
-          "durationSeconds": 406,
+          "durationSeconds": 270,
           "label": "运城 · 解州关帝庙帝王规制线 · 第 1 站 · 端门与琉璃影壁",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/haizhou-guandi/stop-02.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 347,
           "label": "运城 · 解州关帝庙帝王规制线 · 第 2 站 · 雉门与午门",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/haizhou-guandi/stop-03.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 230,
           "label": "运城 · 解州关帝庙帝王规制线 · 第 3 站 · 御书楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/haizhou-guandi/stop-04.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 220,
           "label": "运城 · 解州关帝庙帝王规制线 · 第 4 站 · 崇宁殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/haizhou-guandi/stop-05.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 224,
           "label": "运城 · 解州关帝庙帝王规制线 · 第 5 站 · 春秋楼",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/haizhou-guandi/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 76,
         "label": "运城 · 解州关帝庙帝王规制线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2119,38 +2118,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/pujiu-temple/stop-01.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 233,
           "label": "运城 · 普救寺西厢故事线 · 第 1 站 · 山门前塬头远望",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/pujiu-temple/stop-02.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 231,
           "label": "运城 · 普救寺西厢故事线 · 第 2 站 · 大钟楼与台阶",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/pujiu-temple/stop-03.mp3",
-          "durationSeconds": 401,
+          "durationSeconds": 237,
           "label": "运城 · 普救寺西厢故事线 · 第 3 站 · 莺莺塔",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/pujiu-temple/stop-04.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 348,
           "label": "运城 · 普救寺西厢故事线 · 第 4 站 · 梨花深院与西轩",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/pujiu-temple/stop-05.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 211,
           "label": "运城 · 普救寺西厢故事线 · 第 5 站 · 塔后高台回望",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/pujiu-temple/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 80,
         "label": "运城 · 普救寺西厢故事线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2159,38 +2158,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guanque-tower/stop-01.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 249,
           "label": "运城 · 鹳雀楼登高远望线 · 第 1 站 · 入口广场远望",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guanque-tower/stop-02.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 219,
           "label": "运城 · 鹳雀楼登高远望线 · 第 2 站 · 楼前仰视高台",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guanque-tower/stop-03.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 224,
           "label": "运城 · 鹳雀楼登高远望线 · 第 3 站 · 台基与一层",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guanque-tower/stop-04.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 347,
           "label": "运城 · 鹳雀楼登高远望线 · 第 4 站 · 中层看仿唐构件",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guanque-tower/stop-05.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 218,
           "label": "运城 · 鹳雀楼登高远望线 · 第 5 站 · 顶层西望黄河",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guanque-tower/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 77,
         "label": "运城 · 鹳雀楼登高远望线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2199,38 +2198,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/pujin-ferry/stop-01.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 362,
           "label": "运城 · 蒲津渡铁牛与蒲州故城线 · 第 1 站 · 蒲州故城西门外",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/pujin-ferry/stop-02.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 250,
           "label": "运城 · 蒲津渡铁牛与蒲州故城线 · 第 2 站 · 遗址陈列区",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/pujin-ferry/stop-03.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 234,
           "label": "运城 · 蒲津渡铁牛与蒲州故城线 · 第 3 站 · 开元铁牛群",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/pujin-ferry/stop-04.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 221,
           "label": "运城 · 蒲津渡铁牛与蒲州故城线 · 第 4 站 · 铁人、铁山与七星柱",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/pujin-ferry/stop-05.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 223,
           "label": "运城 · 蒲津渡铁牛与蒲州故城线 · 第 5 站 · 黄河故道边",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/pujin-ferry/intro.mp3",
-        "durationSeconds": 74,
+        "durationSeconds": 81,
         "label": "运城 · 蒲津渡铁牛与蒲州故城线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2239,38 +2238,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/feiyun-tower/stop-01.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 235,
           "label": "运城 · 万荣东岳庙飞云楼线 · 第 1 站 · 街对面远望飞云楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/feiyun-tower/stop-02.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 223,
           "label": "运城 · 万荣东岳庙飞云楼线 · 第 2 站 · 楼底看通天柱",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/feiyun-tower/stop-03.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 216,
           "label": "运城 · 万荣东岳庙飞云楼线 · 第 3 站 · 绕楼看斗栱与十字歇山顶",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/feiyun-tower/stop-04.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 210,
           "label": "运城 · 万荣东岳庙飞云楼线 · 第 4 站 · 午门与献殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/feiyun-tower/stop-05.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 349,
           "label": "运城 · 万荣东岳庙飞云楼线 · 第 5 站 · 献殿前回望",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/feiyun-tower/intro.mp3",
-        "durationSeconds": 75,
+        "durationSeconds": 82,
         "label": "运城 · 万荣东岳庙飞云楼线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2279,31 +2278,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/beijing-forbidden-city/stop-01.mp3",
-          "durationSeconds": 402,
+          "durationSeconds": 261,
           "label": "北京 · 故宫中轴精华线 · 第 1 站 · 午门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/beijing-forbidden-city/stop-02.mp3",
-          "durationSeconds": 417,
+          "durationSeconds": 273,
           "label": "北京 · 故宫中轴精华线 · 第 2 站 · 太和殿广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/beijing-forbidden-city/stop-03.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 238,
           "label": "北京 · 故宫中轴精华线 · 第 3 站 · 乾清门",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/beijing-forbidden-city/stop-04.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 367,
           "label": "北京 · 故宫中轴精华线 · 第 4 站 · 御花园",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/beijing-forbidden-city/stop-05.mp3",
-          "durationSeconds": 409,
+          "durationSeconds": 248,
           "label": "北京 · 故宫中轴精华线 · 第 5 站 · 神武门",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2319,31 +2318,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/beijing-temple-of-heaven/stop-01.mp3",
-          "durationSeconds": 411,
+          "durationSeconds": 267,
           "label": "北京 · 天坛祭天线 · 第 1 站 · 昭亨门与坛墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/beijing-temple-of-heaven/stop-02.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 237,
           "label": "北京 · 天坛祭天线 · 第 2 站 · 圜丘坛",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/beijing-temple-of-heaven/stop-03.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 237,
           "label": "北京 · 天坛祭天线 · 第 3 站 · 皇穹宇与回音壁",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/beijing-temple-of-heaven/stop-04.mp3",
-          "durationSeconds": 402,
+          "durationSeconds": 230,
           "label": "北京 · 天坛祭天线 · 第 4 站 · 丹陛桥",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/beijing-temple-of-heaven/stop-05.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 376,
           "label": "北京 · 天坛祭天线 · 第 5 站 · 祈年殿",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2359,31 +2358,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/beijing-summer-palace/stop-01.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 380,
           "label": "北京 · 颐和园湖山线 · 第 1 站 · 东宫门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/beijing-summer-palace/stop-02.mp3",
-          "durationSeconds": 397,
+          "durationSeconds": 254,
           "label": "北京 · 颐和园湖山线 · 第 2 站 · 仁寿殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/beijing-summer-palace/stop-03.mp3",
-          "durationSeconds": 405,
+          "durationSeconds": 252,
           "label": "北京 · 颐和园湖山线 · 第 3 站 · 长廊",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/beijing-summer-palace/stop-04.mp3",
-          "durationSeconds": 397,
+          "durationSeconds": 234,
           "label": "北京 · 颐和园湖山线 · 第 4 站 · 排云殿与佛香阁",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/beijing-summer-palace/stop-05.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 234,
           "label": "北京 · 颐和园湖山线 · 第 5 站 · 石舫",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2399,31 +2398,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/beijing-lama-confucius/stop-01.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 254,
           "label": "北京 · 雍和宫国子监线 · 第 1 站 · 雍和宫牌楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/beijing-lama-confucius/stop-02.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 229,
           "label": "北京 · 雍和宫国子监线 · 第 2 站 · 法轮殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/beijing-lama-confucius/stop-03.mp3",
-          "durationSeconds": 410,
+          "durationSeconds": 246,
           "label": "北京 · 雍和宫国子监线 · 第 3 站 · 万福阁",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/beijing-lama-confucius/stop-04.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 246,
           "label": "北京 · 雍和宫国子监线 · 第 4 站 · 国子监街与孔庙",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/beijing-lama-confucius/stop-05.mp3",
-          "durationSeconds": 402,
+          "durationSeconds": 367,
           "label": "北京 · 雍和宫国子监线 · 第 5 站 · 国子监辟雍",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2439,31 +2438,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanghai-yuyuan/stop-01.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 233,
           "label": "上海 · 豫园老城厢园林线 · 第 1 站 · 三穗堂前",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shanghai-yuyuan/stop-02.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 241,
           "label": "上海 · 豫园老城厢园林线 · 第 2 站 · 大假山",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shanghai-yuyuan/stop-03.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 256,
           "label": "上海 · 豫园老城厢园林线 · 第 3 站 · 点春堂",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shanghai-yuyuan/stop-04.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 359,
           "label": "上海 · 豫园老城厢园林线 · 第 4 站 · 玉玲珑",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shanghai-yuyuan/stop-05.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 242,
           "label": "上海 · 豫园老城厢园林线 · 第 5 站 · 九曲桥与湖心亭",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2479,31 +2478,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanghai-longhua/stop-01.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 223,
           "label": "上海 · 龙华寺塔千年线 · 第 1 站 · 龙华塔前",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shanghai-longhua/stop-02.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 236,
           "label": "上海 · 龙华寺塔千年线 · 第 2 站 · 山门与弥勒殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shanghai-longhua/stop-03.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 366,
           "label": "上海 · 龙华寺塔千年线 · 第 3 站 · 天王殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shanghai-longhua/stop-04.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 222,
           "label": "上海 · 龙华寺塔千年线 · 第 4 站 · 大雄宝殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shanghai-longhua/stop-05.mp3",
-          "durationSeconds": 384,
+          "durationSeconds": 245,
           "label": "上海 · 龙华寺塔千年线 · 第 5 站 · 三圣殿与藏经楼",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2519,38 +2518,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanghai-wukang/stop-01.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 243,
           "label": "上海 · 武康路建筑漫步线 · 第 1 站 · 武康大楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shanghai-wukang/stop-02.mp3",
-          "durationSeconds": 400,
+          "durationSeconds": 247,
           "label": "上海 · 武康路建筑漫步线 · 第 2 站 · 黄兴旧居",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shanghai-wukang/stop-03.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 235,
           "label": "上海 · 武康路建筑漫步线 · 第 3 站 · 武康庭",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shanghai-wukang/stop-04.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 247,
           "label": "上海 · 武康路建筑漫步线 · 第 4 站 · 罗密欧阳台",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shanghai-wukang/stop-05.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 374,
           "label": "上海 · 武康路建筑漫步线 · 第 5 站 · 巴金故居",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/shanghai-wukang/intro.mp3",
-        "durationSeconds": 75,
+        "durationSeconds": 74,
         "label": "上海 · 武康路建筑漫步线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2559,31 +2558,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanghai-suzhou-creek/stop-01.mp3",
-          "durationSeconds": 402,
+          "durationSeconds": 262,
           "label": "上海 · 苏州河北岸工业遗产线 · 第 1 站 · 四行仓库",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/shanghai-suzhou-creek/stop-02.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 229,
           "label": "上海 · 苏州河北岸工业遗产线 · 第 2 站 · 浙江路桥",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/shanghai-suzhou-creek/stop-03.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 249,
           "label": "上海 · 苏州河北岸工业遗产线 · 第 3 站 · 上海总商会旧址",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/shanghai-suzhou-creek/stop-04.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 369,
           "label": "上海 · 苏州河北岸工业遗产线 · 第 4 站 · 河滨大楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/shanghai-suzhou-creek/stop-05.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 236,
           "label": "上海 · 苏州河北岸工业遗产线 · 第 5 站 · 上海邮政博物馆",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2599,38 +2598,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/xian-dayan-pagoda/stop-01.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 372,
           "label": "西安 · 大雁塔到大唐不夜城线 · 第 1 站 · 大雁塔北广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xian-dayan-pagoda/stop-02.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 224,
           "label": "西安 · 大雁塔到大唐不夜城线 · 第 2 站 · 大慈恩寺山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xian-dayan-pagoda/stop-03.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 220,
           "label": "西安 · 大雁塔到大唐不夜城线 · 第 3 站 · 大雁塔塔基前",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xian-dayan-pagoda/stop-04.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 225,
           "label": "西安 · 大雁塔到大唐不夜城线 · 第 4 站 · 玄奘三藏院",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xian-dayan-pagoda/stop-05.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 233,
           "label": "西安 · 大雁塔到大唐不夜城线 · 第 5 站 · 大雁塔南广场",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/xian-dayan-pagoda/intro.mp3",
-        "durationSeconds": 73,
+        "durationSeconds": 76,
         "label": "西安 · 大雁塔到大唐不夜城线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2639,31 +2638,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/xian-xiaoyan-temple/stop-01.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 372,
           "label": "西安 · 小雁塔到西安博物院线 · 第 1 站 · 荐福寺山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xian-xiaoyan-temple/stop-02.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 222,
           "label": "西安 · 小雁塔到西安博物院线 · 第 2 站 · 雁塔晨钟钟楼",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xian-xiaoyan-temple/stop-03.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 215,
           "label": "西安 · 小雁塔到西安博物院线 · 第 3 站 · 大雄宝殿前",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xian-xiaoyan-temple/stop-04.mp3",
-          "durationSeconds": 400,
+          "durationSeconds": 236,
           "label": "西安 · 小雁塔到西安博物院线 · 第 4 站 · 小雁塔塔下",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xian-xiaoyan-temple/stop-05.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 225,
           "label": "西安 · 小雁塔到西安博物院线 · 第 5 站 · 西安博物院主馆入口",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2679,31 +2678,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/xian-daming-palace/stop-01.mp3",
-          "durationSeconds": 367,
+          "durationSeconds": 224,
           "label": "西安 · 大明宫遗址中轴线 · 第 1 站 · 丹凤门遗址博物馆外",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xian-daming-palace/stop-02.mp3",
-          "durationSeconds": 362,
+          "durationSeconds": 219,
           "label": "西安 · 大明宫遗址中轴线 · 第 2 站 · 御道广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xian-daming-palace/stop-03.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 229,
           "label": "西安 · 大明宫遗址中轴线 · 第 3 站 · 含元殿遗址",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xian-daming-palace/stop-04.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 347,
           "label": "西安 · 大明宫遗址中轴线 · 第 4 站 · 太液池边",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xian-daming-palace/stop-05.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 223,
           "label": "西安 · 大明宫遗址中轴线 · 第 5 站 · 麟德殿遗址",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2719,31 +2718,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/xian-qinglong-temple/stop-01.mp3",
-          "durationSeconds": 364,
+          "durationSeconds": 345,
           "label": "西安 · 乐游原青龙寺线 · 第 1 站 · 乐游原高地入口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/xian-qinglong-temple/stop-02.mp3",
-          "durationSeconds": 368,
+          "durationSeconds": 234,
           "label": "西安 · 乐游原青龙寺线 · 第 2 站 · 空海纪念碑",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/xian-qinglong-temple/stop-03.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 230,
           "label": "西安 · 乐游原青龙寺线 · 第 3 站 · 青龙寺殿堂基址区",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/xian-qinglong-temple/stop-04.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 231,
           "label": "西安 · 乐游原青龙寺线 · 第 4 站 · 惠果空海纪念堂",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/xian-qinglong-temple/stop-05.mp3",
-          "durationSeconds": 362,
+          "durationSeconds": 230,
           "label": "西安 · 乐游原青龙寺线 · 第 5 站 · 原上回望点",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2759,31 +2758,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/chengdu-dufu/stop-01.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 370,
           "label": "成都 · 杜甫草堂诗圣线 · 第 1 站 · 草堂正门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chengdu-dufu/stop-02.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 226,
           "label": "成都 · 杜甫草堂诗圣线 · 第 2 站 · 大廨",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chengdu-dufu/stop-03.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 226,
           "label": "成都 · 杜甫草堂诗圣线 · 第 3 站 · 诗史堂",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chengdu-dufu/stop-04.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 230,
           "label": "成都 · 杜甫草堂诗圣线 · 第 4 站 · 柴门与工部祠",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chengdu-dufu/stop-05.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 228,
           "label": "成都 · 杜甫草堂诗圣线 · 第 5 站 · 茅屋故居",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2799,31 +2798,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/chengdu-jinsha/stop-01.mp3",
-          "durationSeconds": 379,
+          "durationSeconds": 228,
           "label": "成都 · 金沙遗址古蜀线 · 第 1 站 · 遗迹馆",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chengdu-jinsha/stop-02.mp3",
-          "durationSeconds": 360,
+          "durationSeconds": 208,
           "label": "成都 · 金沙遗址古蜀线 · 第 2 站 · 陈列馆前广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chengdu-jinsha/stop-03.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 368,
           "label": "成都 · 金沙遗址古蜀线 · 第 3 站 · 太阳神鸟金饰",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chengdu-jinsha/stop-04.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 223,
           "label": "成都 · 金沙遗址古蜀线 · 第 4 站 · 大金面具与青铜立人",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chengdu-jinsha/stop-05.mp3",
-          "durationSeconds": 368,
+          "durationSeconds": 218,
           "label": "成都 · 金沙遗址古蜀线 · 第 5 站 · 乌木林",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2839,31 +2838,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/chengdu-qingyang/stop-01.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 241,
           "label": "成都 · 青羊宫川西道观线 · 第 1 站 · 山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chengdu-qingyang/stop-02.mp3",
-          "durationSeconds": 363,
+          "durationSeconds": 218,
           "label": "成都 · 青羊宫川西道观线 · 第 2 站 · 混元殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chengdu-qingyang/stop-03.mp3",
-          "durationSeconds": 368,
+          "durationSeconds": 215,
           "label": "成都 · 青羊宫川西道观线 · 第 3 站 · 八卦亭",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chengdu-qingyang/stop-04.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 349,
           "label": "成都 · 青羊宫川西道观线 · 第 4 站 · 三清殿铜羊",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chengdu-qingyang/stop-05.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 222,
           "label": "成都 · 青羊宫川西道观线 · 第 5 站 · 斗姥殿",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2879,31 +2878,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/chengdu-dujiangyan/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 362,
           "label": "成都 · 都江堰无坝引水线 · 第 1 站 · 堰功道",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chengdu-dujiangyan/stop-02.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 229,
           "label": "成都 · 都江堰无坝引水线 · 第 2 站 · 伏龙观",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chengdu-dujiangyan/stop-03.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 226,
           "label": "成都 · 都江堰无坝引水线 · 第 3 站 · 宝瓶口",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chengdu-dujiangyan/stop-04.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 222,
           "label": "成都 · 都江堰无坝引水线 · 第 4 站 · 飞沙堰",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chengdu-dujiangyan/stop-05.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 226,
           "label": "成都 · 都江堰无坝引水线 · 第 5 站 · 鱼嘴",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2919,31 +2918,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/hangzhou-lingyin/stop-01.mp3",
-          "durationSeconds": 397,
+          "durationSeconds": 254,
           "label": "杭州 · 灵隐寺飞来峰线 · 第 1 站 · 理公塔下",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/hangzhou-lingyin/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 355,
           "label": "杭州 · 灵隐寺飞来峰线 · 第 2 站 · 冷泉溪造像群",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/hangzhou-lingyin/stop-03.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 249,
           "label": "杭州 · 灵隐寺飞来峰线 · 第 3 站 · 天王殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/hangzhou-lingyin/stop-04.mp3",
-          "durationSeconds": 399,
+          "durationSeconds": 236,
           "label": "杭州 · 灵隐寺飞来峰线 · 第 4 站 · 大雄宝殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/hangzhou-lingyin/stop-05.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 231,
           "label": "杭州 · 灵隐寺飞来峰线 · 第 5 站 · 永福寺",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -2959,38 +2958,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/hangzhou-hefang/stop-01.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 249,
           "label": "杭州 · 南宋御街清河坊线 · 第 1 站 · 鼓楼下",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/hangzhou-hefang/stop-02.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 236,
           "label": "杭州 · 南宋御街清河坊线 · 第 2 站 · 南宋御街",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/hangzhou-hefang/stop-03.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 251,
           "label": "杭州 · 南宋御街清河坊线 · 第 3 站 · 河坊街四拐角",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/hangzhou-hefang/stop-04.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 231,
           "label": "杭州 · 南宋御街清河坊线 · 第 4 站 · 胡庆余堂外墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/hangzhou-hefang/stop-05.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 377,
           "label": "杭州 · 南宋御街清河坊线 · 第 5 站 · 胡雪岩故居门前",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/hangzhou-hefang/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 72,
         "label": "杭州 · 南宋御街清河坊线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -2999,31 +2998,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/hangzhou-liangzhu/stop-01.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 366,
           "label": "杭州 · 良渚古城遗址线 · 第 1 站 · 南入口陆城门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/hangzhou-liangzhu/stop-02.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 241,
           "label": "杭州 · 良渚古城遗址线 · 第 2 站 · 南城墙遗址",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/hangzhou-liangzhu/stop-03.mp3",
-          "durationSeconds": 401,
+          "durationSeconds": 251,
           "label": "杭州 · 良渚古城遗址线 · 第 3 站 · 莫角山宫殿区",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/hangzhou-liangzhu/stop-04.mp3",
-          "durationSeconds": 388,
+          "durationSeconds": 233,
           "label": "杭州 · 良渚古城遗址线 · 第 4 站 · 反山王陵",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/hangzhou-liangzhu/stop-05.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 224,
           "label": "杭州 · 良渚古城遗址线 · 第 5 站 · 反山展示馆",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -3039,31 +3038,31 @@
       "stops": {
         "0": {
           "src": "audio-assets/hangzhou-qiantang/stop-01.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 232,
           "label": "杭州 · 六和塔钱塘江大桥线 · 第 1 站 · 六和塔下",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/hangzhou-qiantang/stop-02.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 360,
           "label": "杭州 · 六和塔钱塘江大桥线 · 第 2 站 · 塔上望江",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/hangzhou-qiantang/stop-03.mp3",
-          "durationSeconds": 407,
+          "durationSeconds": 274,
           "label": "杭州 · 六和塔钱塘江大桥线 · 第 3 站 · 大桥北桥头",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/hangzhou-qiantang/stop-04.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 243,
           "label": "杭州 · 六和塔钱塘江大桥线 · 第 4 站 · 桥面人行道",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/hangzhou-qiantang/stop-05.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 247,
           "label": "杭州 · 六和塔钱塘江大桥线 · 第 5 站 · 闸口白塔",
           "voice": "zh-CN-YunxiNeural"
         }
@@ -3079,38 +3078,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/suzhou-liuyuan/stop-01.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 215,
           "label": "苏州 · 留园深院线 · 第 1 站 · 入口曲廊",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/suzhou-liuyuan/stop-02.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 224,
           "label": "苏州 · 留园深院线 · 第 2 站 · 涵碧山房前水面",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/suzhou-liuyuan/stop-03.mp3",
-          "durationSeconds": 364,
+          "durationSeconds": 354,
           "label": "苏州 · 留园深院线 · 第 3 站 · 五峰仙馆",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/suzhou-liuyuan/stop-04.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 226,
           "label": "苏州 · 留园深院线 · 第 4 站 · 冠云峰庭院",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/suzhou-liuyuan/stop-05.mp3",
-          "durationSeconds": 357,
+          "durationSeconds": 215,
           "label": "苏州 · 留园深院线 · 第 5 站 · 又一村",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/suzhou-liuyuan/intro.mp3",
-        "durationSeconds": 66,
+        "durationSeconds": 77,
         "label": "苏州 · 留园深院线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3119,38 +3118,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/suzhou-hanshan/stop-01.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 222,
           "label": "苏州 · 寒山寺枫桥听钟线 · 第 1 站 · 照壁与山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/suzhou-hanshan/stop-02.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 346,
           "label": "苏州 · 寒山寺枫桥听钟线 · 第 2 站 · 大雄宝殿前",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/suzhou-hanshan/stop-03.mp3",
-          "durationSeconds": 350,
+          "durationSeconds": 220,
           "label": "苏州 · 寒山寺枫桥听钟线 · 第 3 站 · 碑廊",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/suzhou-hanshan/stop-04.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 216,
           "label": "苏州 · 寒山寺枫桥听钟线 · 第 4 站 · 钟楼与普明宝塔",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/suzhou-hanshan/stop-05.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 228,
           "label": "苏州 · 寒山寺枫桥听钟线 · 第 5 站 · 枫桥与铁铃关",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/suzhou-hanshan/intro.mp3",
-        "durationSeconds": 71,
+        "durationSeconds": 77,
         "label": "苏州 · 寒山寺枫桥听钟线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3159,38 +3158,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/suzhou-panmen/stop-01.mp3",
-          "durationSeconds": 372,
+          "durationSeconds": 221,
           "label": "苏州 · 盘门水陆城门线 · 第 1 站 · 陆门城楼下",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/suzhou-panmen/stop-02.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 223,
           "label": "苏州 · 盘门水陆城门线 · 第 2 站 · 瓮城内",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/suzhou-panmen/stop-03.mp3",
-          "durationSeconds": 357,
+          "durationSeconds": 208,
           "label": "苏州 · 盘门水陆城门线 · 第 3 站 · 水城门",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/suzhou-panmen/stop-04.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 231,
           "label": "苏州 · 盘门水陆城门线 · 第 4 站 · 瑞光塔下",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/suzhou-panmen/stop-05.mp3",
-          "durationSeconds": 370,
-          "label": "苏州 · 盘门水陆城门线 · 第 5 站 · 吴门桥上",
+          "durationSeconds": 342,
+          "label": "苏州 · 盘门水陆城门线 · 第 5 站 · 吴门桥桥头",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/suzhou-panmen/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 76,
         "label": "苏州 · 盘门水陆城门线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3199,38 +3198,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/suzhou-canglang/stop-01.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 234,
           "label": "苏州 · 沧浪亭借景线 · 第 1 站 · 园外水岸",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/suzhou-canglang/stop-02.mp3",
-          "durationSeconds": 370,
+          "durationSeconds": 217,
           "label": "苏州 · 沧浪亭借景线 · 第 2 站 · 复廊漏窗",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/suzhou-canglang/stop-03.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 358,
           "label": "苏州 · 沧浪亭借景线 · 第 3 站 · 沧浪石亭",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/suzhou-canglang/stop-04.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 236,
           "label": "苏州 · 沧浪亭借景线 · 第 4 站 · 明道堂前",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/suzhou-canglang/stop-05.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 226,
           "label": "苏州 · 沧浪亭借景线 · 第 5 站 · 五百名贤祠外",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/suzhou-canglang/intro.mp3",
-        "durationSeconds": 71,
+        "durationSeconds": 78,
         "label": "苏州 · 沧浪亭借景线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3239,38 +3238,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/nanjing-mingxiaoling/stop-01.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 239,
           "label": "南京 · 明孝陵神道线 · 第 1 站 · 大金门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/nanjing-mingxiaoling/stop-02.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 232,
           "label": "南京 · 明孝陵神道线 · 第 2 站 · 四方城",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/nanjing-mingxiaoling/stop-03.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 365,
           "label": "南京 · 明孝陵神道线 · 第 3 站 · 石象路",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/nanjing-mingxiaoling/stop-04.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 221,
           "label": "南京 · 明孝陵神道线 · 第 4 站 · 翁仲路",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/nanjing-mingxiaoling/stop-05.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 212,
           "label": "南京 · 明孝陵神道线 · 第 5 站 · 方城明楼",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/nanjing-mingxiaoling/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 76,
         "label": "南京 · 明孝陵神道线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3279,38 +3278,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/nanjing-linggu/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 218,
           "label": "南京 · 灵谷寺无梁殿线 · 第 1 站 · 红山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/nanjing-linggu/stop-02.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 236,
           "label": "南京 · 灵谷寺无梁殿线 · 第 2 站 · 无梁殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/nanjing-linggu/stop-03.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 241,
           "label": "南京 · 灵谷寺无梁殿线 · 第 3 站 · 松风阁前草坪",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/nanjing-linggu/stop-04.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 361,
           "label": "南京 · 灵谷寺无梁殿线 · 第 4 站 · 灵谷塔下",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/nanjing-linggu/stop-05.mp3",
-          "durationSeconds": 388,
+          "durationSeconds": 231,
           "label": "南京 · 灵谷寺无梁殿线 · 第 5 站 · 灵谷寺院",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/nanjing-linggu/intro.mp3",
-        "durationSeconds": 68,
+        "durationSeconds": 75,
         "label": "南京 · 灵谷寺无梁殿线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3319,38 +3318,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/nanjing-yihe/stop-01.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 245,
           "label": "南京 · 颐和路民国街区线 · 第 1 站 · 江苏路广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/nanjing-yihe/stop-02.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 215,
           "label": "南京 · 颐和路民国街区线 · 第 2 站 · 颐和路梧桐街段",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/nanjing-yihe/stop-03.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 345,
           "label": "南京 · 颐和路民国街区线 · 第 3 站 · 颐和路第十二片区",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/nanjing-yihe/stop-04.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 227,
           "label": "南京 · 颐和路民国街区线 · 第 4 站 · 牯岭路口",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/nanjing-yihe/stop-05.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 220,
           "label": "南京 · 颐和路民国街区线 · 第 5 站 · 西桥巷口",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/nanjing-yihe/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 78,
         "label": "南京 · 颐和路民国街区线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3359,38 +3358,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/nanjing-chaotiangong/stop-01.mp3",
-          "durationSeconds": 373,
+          "durationSeconds": 227,
           "label": "南京 · 朝天宫府学线 · 第 1 站 · 万仞宫墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/nanjing-chaotiangong/stop-02.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 233,
           "label": "南京 · 朝天宫府学线 · 第 2 站 · 棂星门",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/nanjing-chaotiangong/stop-03.mp3",
-          "durationSeconds": 371,
+          "durationSeconds": 236,
           "label": "南京 · 朝天宫府学线 · 第 3 站 · 大成门",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/nanjing-chaotiangong/stop-04.mp3",
-          "durationSeconds": 384,
+          "durationSeconds": 350,
           "label": "南京 · 朝天宫府学线 · 第 4 站 · 大成殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/nanjing-chaotiangong/stop-05.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 215,
           "label": "南京 · 朝天宫府学线 · 第 5 站 · 崇圣殿",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/nanjing-chaotiangong/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 76,
         "label": "南京 · 朝天宫府学线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3399,38 +3398,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guilin-wangcheng/stop-01.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 234,
           "label": "桂林 · 靖江王城中轴线 · 第 1 站 · 王城正阳门外",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guilin-wangcheng/stop-02.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 228,
           "label": "桂林 · 靖江王城中轴线 · 第 2 站 · 承运殿台基",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guilin-wangcheng/stop-03.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 231,
           "label": "桂林 · 靖江王城中轴线 · 第 3 站 · 独秀峰读书岩",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guilin-wangcheng/stop-04.mp3",
-          "durationSeconds": 389,
+          "durationSeconds": 237,
           "label": "桂林 · 靖江王城中轴线 · 第 4 站 · 广西贡院旧址",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guilin-wangcheng/stop-05.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 353,
           "label": "桂林 · 靖江王城中轴线 · 第 5 站 · 王城城根回望点",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guilin-wangcheng/intro.mp3",
-        "durationSeconds": 73,
+        "durationSeconds": 79,
         "label": "桂林 · 靖江王城中轴线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3439,38 +3438,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guilin-lingqu/stop-01.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 232,
           "label": "桂林 · 兴安灵渠古运河线 · 第 1 站 · 铧嘴分水口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guilin-lingqu/stop-02.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 230,
           "label": "桂林 · 兴安灵渠古运河线 · 第 2 站 · 大小天平坝",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guilin-lingqu/stop-03.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 228,
           "label": "桂林 · 兴安灵渠古运河线 · 第 3 站 · 秦堤与飞来石",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guilin-lingqu/stop-04.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 232,
           "label": "桂林 · 兴安灵渠古运河线 · 第 4 站 · 四贤祠",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guilin-lingqu/stop-05.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 361,
           "label": "桂林 · 兴安灵渠古运河线 · 第 5 站 · 灵渠水街",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guilin-lingqu/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 79,
         "label": "桂林 · 兴安灵渠古运河线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3479,38 +3478,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guilin-daxu/stop-01.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 214,
           "label": "桂林 · 大圩古镇老街线 · 第 1 站 · 大圩老街东口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guilin-daxu/stop-02.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 217,
           "label": "桂林 · 大圩古镇老街线 · 第 2 站 · 万寿桥",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guilin-daxu/stop-03.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 348,
           "label": "桂林 · 大圩古镇老街线 · 第 3 站 · 老街中段作坊",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guilin-daxu/stop-04.mp3",
-          "durationSeconds": 377,
-          "label": "桂林 · 大圩古镇老街线 · 第 4 站 · 孙中山登岸处巷口",
+          "durationSeconds": 216,
+          "label": "桂林 · 大圩古镇老街线 · 第 4 站 · 老街码头巷口",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guilin-daxu/stop-05.mp3",
-          "durationSeconds": 364,
+          "durationSeconds": 216,
           "label": "桂林 · 大圩古镇老街线 · 第 5 站 · 漓江古码头",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guilin-daxu/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 71,
         "label": "桂林 · 大圩古镇老街线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3519,38 +3518,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guilin-gongcheng/stop-01.mp3",
-          "durationSeconds": 381,
+          "durationSeconds": 342,
           "label": "桂林 · 恭城文武庙古建筑线 · 第 1 站 · 文庙棂星门与泮池",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guilin-gongcheng/stop-02.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 220,
           "label": "桂林 · 恭城文武庙古建筑线 · 第 2 站 · 文庙大成殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guilin-gongcheng/stop-03.mp3",
-          "durationSeconds": 366,
+          "durationSeconds": 219,
           "label": "桂林 · 恭城文武庙古建筑线 · 第 3 站 · 崇圣祠回望",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guilin-gongcheng/stop-04.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 220,
           "label": "桂林 · 恭城文武庙古建筑线 · 第 4 站 · 武庙",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guilin-gongcheng/stop-05.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 239,
           "label": "桂林 · 恭城文武庙古建筑线 · 第 5 站 · 周渭祠与湖南会馆",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guilin-gongcheng/intro.mp3",
-        "durationSeconds": 74,
+        "durationSeconds": 80,
         "label": "桂林 · 恭城文武庙古建筑线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3559,38 +3558,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/chongqing-dazu/stop-01.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 359,
           "label": "重庆 · 大足宝顶山石刻线 · 第 1 站 · 大佛湾入口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chongqing-dazu/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 218,
           "label": "重庆 · 大足宝顶山石刻线 · 第 2 站 · 华严三圣",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chongqing-dazu/stop-03.mp3",
-          "durationSeconds": 400,
+          "durationSeconds": 240,
           "label": "重庆 · 大足宝顶山石刻线 · 第 3 站 · 千手观音",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chongqing-dazu/stop-04.mp3",
-          "durationSeconds": 394,
+          "durationSeconds": 234,
           "label": "重庆 · 大足宝顶山石刻线 · 第 4 站 · 释迦涅槃圣迹图",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chongqing-dazu/stop-05.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 230,
           "label": "重庆 · 大足宝顶山石刻线 · 第 5 站 · 牧牛图",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/chongqing-dazu/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 78,
         "label": "重庆 · 大足宝顶山石刻线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3599,38 +3598,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/chongqing-diaoyucheng/stop-01.mp3",
-          "durationSeconds": 377,
+          "durationSeconds": 367,
           "label": "重庆 · 合川钓鱼城遗址线 · 第 1 站 · 护国门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chongqing-diaoyucheng/stop-02.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 232,
           "label": "重庆 · 合川钓鱼城遗址线 · 第 2 站 · 城墙跑马道",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chongqing-diaoyucheng/stop-03.mp3",
-          "durationSeconds": 378,
+          "durationSeconds": 220,
           "label": "重庆 · 合川钓鱼城遗址线 · 第 3 站 · 九口锅遗址",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chongqing-diaoyucheng/stop-04.mp3",
-          "durationSeconds": 385,
+          "durationSeconds": 254,
           "label": "重庆 · 合川钓鱼城遗址线 · 第 4 站 · 忠义祠与范家堰",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chongqing-diaoyucheng/stop-05.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 225,
           "label": "重庆 · 合川钓鱼城遗址线 · 第 5 站 · 水军码头",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/chongqing-diaoyucheng/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 79,
         "label": "重庆 · 合川钓鱼城遗址线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3639,38 +3638,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/chongqing-huguang/stop-01.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 237,
           "label": "重庆 · 湖广会馆到东水门线 · 第 1 站 · 东水门城门与城墙",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chongqing-huguang/stop-02.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 385,
           "label": "重庆 · 湖广会馆到东水门线 · 第 2 站 · 会馆山门与禹王宫",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chongqing-huguang/stop-03.mp3",
-          "durationSeconds": 375,
+          "durationSeconds": 212,
           "label": "重庆 · 湖广会馆到东水门线 · 第 3 站 · 齐安公所",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chongqing-huguang/stop-04.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 221,
           "label": "重庆 · 湖广会馆到东水门线 · 第 4 站 · 广东公所",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chongqing-huguang/stop-05.mp3",
-          "durationSeconds": 395,
+          "durationSeconds": 225,
           "label": "重庆 · 湖广会馆到东水门线 · 第 5 站 · 移民博物馆与望江台",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/chongqing-huguang/intro.mp3",
-        "durationSeconds": 77,
+        "durationSeconds": 84,
         "label": "重庆 · 湖广会馆到东水门线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3679,38 +3678,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/chongqing-baidicheng/stop-01.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 359,
           "label": "重庆 · 白帝城夔门线 · 第 1 站 · 风雨廊桥与白帝山岛",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/chongqing-baidicheng/stop-02.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 227,
           "label": "重庆 · 白帝城夔门线 · 第 2 站 · 白帝庙山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/chongqing-baidicheng/stop-03.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 234,
           "label": "重庆 · 白帝城夔门线 · 第 3 站 · 托孤堂与明良殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/chongqing-baidicheng/stop-04.mp3",
-          "durationSeconds": 374,
+          "durationSeconds": 236,
           "label": "重庆 · 白帝城夔门线 · 第 4 站 · 碑林与诗城",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/chongqing-baidicheng/stop-05.mp3",
-          "durationSeconds": 376,
+          "durationSeconds": 234,
           "label": "重庆 · 白帝城夔门线 · 第 5 站 · 夔门观景台",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/chongqing-baidicheng/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 80,
         "label": "重庆 · 白帝城夔门线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3719,38 +3718,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guangzhou-chen-clan/stop-01.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 230,
           "label": "广州 · 陈家祠民间工艺线 · 第 1 站 · 前广场看全祠",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guangzhou-chen-clan/stop-02.mp3",
-          "durationSeconds": 397,
+          "durationSeconds": 269,
           "label": "广州 · 陈家祠民间工艺线 · 第 2 站 · 头门门面",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guangzhou-chen-clan/stop-03.mp3",
-          "durationSeconds": 388,
+          "durationSeconds": 224,
           "label": "广州 · 陈家祠民间工艺线 · 第 3 站 · 聚贤堂",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guangzhou-chen-clan/stop-04.mp3",
-          "durationSeconds": 380,
+          "durationSeconds": 352,
           "label": "广州 · 陈家祠民间工艺线 · 第 4 站 · 后进大厅屋脊",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guangzhou-chen-clan/stop-05.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 231,
           "label": "广州 · 陈家祠民间工艺线 · 第 5 站 · 东厅工艺展厅",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guangzhou-chen-clan/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 78,
         "label": "广州 · 陈家祠民间工艺线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3759,38 +3758,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guangzhou-twin-temples/stop-01.mp3",
-          "durationSeconds": 396,
+          "durationSeconds": 235,
           "label": "广州 · 光孝六榕双寺线 · 第 1 站 · 光孝寺山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guangzhou-twin-temples/stop-02.mp3",
-          "durationSeconds": 382,
+          "durationSeconds": 230,
           "label": "广州 · 光孝六榕双寺线 · 第 2 站 · 光孝寺大雄宝殿",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guangzhou-twin-temples/stop-03.mp3",
-          "durationSeconds": 387,
+          "durationSeconds": 223,
           "label": "广州 · 光孝六榕双寺线 · 第 3 站 · 瘗发塔与菩提树",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guangzhou-twin-temples/stop-04.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 228,
           "label": "广州 · 光孝六榕双寺线 · 第 4 站 · 六榕寺山门",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guangzhou-twin-temples/stop-05.mp3",
-          "durationSeconds": 390,
+          "durationSeconds": 346,
           "label": "广州 · 光孝六榕双寺线 · 第 5 站 · 六榕寺花塔",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guangzhou-twin-temples/intro.mp3",
-        "durationSeconds": 71,
+        "durationSeconds": 77,
         "label": "广州 · 光孝六榕双寺线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3799,38 +3798,38 @@
       "stops": {
         "0": {
           "src": "audio-assets/guangzhou-nanyue-beijinglu/stop-01.mp3",
-          "durationSeconds": 391,
+          "durationSeconds": 249,
           "label": "广州 · 南越王墓到北京路线 · 第 1 站 · 王墓展区入口",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guangzhou-nanyue-beijinglu/stop-02.mp3",
-          "durationSeconds": 398,
+          "durationSeconds": 237,
           "label": "广州 · 南越王墓到北京路线 · 第 2 站 · 墓室原址",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guangzhou-nanyue-beijinglu/stop-03.mp3",
-          "durationSeconds": 392,
+          "durationSeconds": 354,
           "label": "广州 · 南越王墓到北京路线 · 第 3 站 · 文帝行玺与丝缕玉衣",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guangzhou-nanyue-beijinglu/stop-04.mp3",
-          "durationSeconds": 397,
+          "durationSeconds": 242,
           "label": "广州 · 南越王墓到北京路线 · 第 4 站 · 王宫展区曲流石渠",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guangzhou-nanyue-beijinglu/stop-05.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 264,
           "label": "广州 · 南越王墓到北京路线 · 第 5 站 · 北京路千年古道",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guangzhou-nanyue-beijinglu/intro.mp3",
-        "durationSeconds": 78,
+        "durationSeconds": 85,
         "label": "广州 · 南越王墓到北京路线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -3839,42 +3838,1002 @@
       "stops": {
         "0": {
           "src": "audio-assets/guangzhou-shishi-yanjiang/stop-01.mp3",
-          "durationSeconds": 412,
+          "durationSeconds": 381,
           "label": "广州 · 石室到沿江西路线 · 第 1 站 · 石室前广场",
           "voice": "zh-CN-YunxiNeural"
         },
         "1": {
           "src": "audio-assets/guangzhou-shishi-yanjiang/stop-02.mp3",
-          "durationSeconds": 383,
+          "durationSeconds": 233,
           "label": "广州 · 石室到沿江西路线 · 第 2 站 · 石室东侧看飞扶壁",
           "voice": "zh-CN-YunxiNeural"
         },
         "2": {
           "src": "audio-assets/guangzhou-shishi-yanjiang/stop-03.mp3",
-          "durationSeconds": 386,
+          "durationSeconds": 223,
           "label": "广州 · 石室到沿江西路线 · 第 3 站 · 一德路骑楼街段",
           "voice": "zh-CN-YunxiNeural"
         },
         "3": {
           "src": "audio-assets/guangzhou-shishi-yanjiang/stop-04.mp3",
-          "durationSeconds": 408,
+          "durationSeconds": 275,
           "label": "广州 · 石室到沿江西路线 · 第 4 站 · 爱群大厦门前",
           "voice": "zh-CN-YunxiNeural"
         },
         "4": {
           "src": "audio-assets/guangzhou-shishi-yanjiang/stop-05.mp3",
-          "durationSeconds": 393,
+          "durationSeconds": 226,
           "label": "广州 · 石室到沿江西路线 · 第 5 站 · 粤海关大钟楼前",
           "voice": "zh-CN-YunxiNeural"
         }
       },
       "intro": {
         "src": "audio-assets/guangzhou-shishi-yanjiang/intro.mp3",
-        "durationSeconds": 74,
+        "durationSeconds": 81,
         "label": "广州 · 石室到沿江西路线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "longxing-temple": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/longxing-temple/stop-01.mp3",
+          "durationSeconds": 240,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 1 站 · 天王殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/longxing-temple/stop-02.mp3",
+          "durationSeconds": 255,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 2 站 · 摩尼殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/longxing-temple/stop-03.mp3",
+          "durationSeconds": 366,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 3 站 · 摩尼殿内·倒坐观音",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/longxing-temple/stop-04.mp3",
+          "durationSeconds": 231,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 4 站 · 转轮藏阁",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/longxing-temple/stop-05.mp3",
+          "durationSeconds": 258,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 5 站 · 大悲阁·千手观音",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/longxing-temple/intro.mp3",
+        "durationSeconds": 69,
+        "label": "石家庄 · 隆兴寺宋构彩塑线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "zhaozhou-bridge": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/zhaozhou-bridge/stop-01.mp3",
+          "durationSeconds": 237,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 1 站 · 桥头北端",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/zhaozhou-bridge/stop-02.mp3",
+          "durationSeconds": 232,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 2 站 · 桥面",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/zhaozhou-bridge/stop-03.mp3",
+          "durationSeconds": 365,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 3 站 · 栏板龙雕",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/zhaozhou-bridge/stop-04.mp3",
+          "durationSeconds": 232,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 4 站 · 南岸看拱",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/zhaozhou-bridge/stop-05.mp3",
+          "durationSeconds": 234,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 5 站 · 桥南展馆",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/zhaozhou-bridge/intro.mp3",
+        "durationSeconds": 66,
+        "label": "石家庄 · 赵州桥千年石拱线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "hebei-museum": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/hebei-museum/stop-01.mp3",
+          "durationSeconds": 242,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 1 站 · 南门序厅",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/hebei-museum/stop-02.mp3",
+          "durationSeconds": 254,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 2 站 · 满城汉墓·金缕玉衣",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/hebei-museum/stop-03.mp3",
+          "durationSeconds": 233,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 3 站 · 长信宫灯",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/hebei-museum/stop-04.mp3",
+          "durationSeconds": 372,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 4 站 · 古中山国·王厝大鼎与四龙四凤",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/hebei-museum/stop-05.mp3",
+          "durationSeconds": 253,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 5 站 · 曲阳石雕·散乐浮雕",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/hebei-museum/intro.mp3",
+        "durationSeconds": 71,
+        "label": "石家庄 · 河北博物院两个中山国线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "pilu-temple": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/pilu-temple/stop-01.mp3",
+          "durationSeconds": 365,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 1 站 · 山门前院",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/pilu-temple/stop-02.mp3",
+          "durationSeconds": 226,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 2 站 · 前殿释迦殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/pilu-temple/stop-03.mp3",
+          "durationSeconds": 230,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 3 站 · 毗卢殿外",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/pilu-temple/stop-04.mp3",
+          "durationSeconds": 257,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 4 站 · 毗卢殿壁画",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/pilu-temple/stop-05.mp3",
+          "durationSeconds": 251,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 5 站 · 毗卢殿后檐",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/pilu-temple/intro.mp3",
+        "durationSeconds": 69,
+        "label": "石家庄 · 毗卢寺水陆壁画线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "zhengding-towers": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/zhengding-towers/stop-01.mp3",
+          "durationSeconds": 243,
+          "label": "石家庄 · 正定四塔古城线 · 第 1 站 · 天宁寺凌霄塔",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/zhengding-towers/stop-02.mp3",
+          "durationSeconds": 254,
+          "label": "石家庄 · 正定四塔古城线 · 第 2 站 · 开元寺须弥塔与钟楼",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/zhengding-towers/stop-03.mp3",
+          "durationSeconds": 242,
+          "label": "石家庄 · 正定四塔古城线 · 第 3 站 · 临济寺澄灵塔",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/zhengding-towers/stop-04.mp3",
+          "durationSeconds": 375,
+          "label": "石家庄 · 正定四塔古城线 · 第 4 站 · 广惠寺华塔",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/zhengding-towers/stop-05.mp3",
+          "durationSeconds": 251,
+          "label": "石家庄 · 正定四塔古城线 · 第 5 站 · 南城门长乐门",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/zhengding-towers/intro.mp3",
+        "durationSeconds": 70,
+        "label": "石家庄 · 正定四塔古城线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "cangyan-bridge": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/cangyan-bridge/stop-01.mp3",
+          "durationSeconds": 238,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 1 站 · 福庆寺山门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/cangyan-bridge/stop-02.mp3",
+          "durationSeconds": 219,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 2 站 · 一线天蹬道",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/cangyan-bridge/stop-03.mp3",
+          "durationSeconds": 236,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 3 站 · 仰望桥楼殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/cangyan-bridge/stop-04.mp3",
+          "durationSeconds": 361,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 4 站 · 登临桥楼殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/cangyan-bridge/stop-05.mp3",
+          "durationSeconds": 230,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 5 站 · 公主祠",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/cangyan-bridge/intro.mp3",
+        "durationSeconds": 67,
+        "label": "石家庄 · 苍岩山桥楼殿线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "jiayuguan-fort": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/jiayuguan-fort/stop-01.mp3",
+          "durationSeconds": 216,
+          "label": "嘉峪关 · 嘉峪关关城线 · 第 1 站 · 东闸门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/jiayuguan-fort/stop-02.mp3",
+          "durationSeconds": 351,
+          "label": "嘉峪关 · 嘉峪关关城线 · 第 2 站 · 光化门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/jiayuguan-fort/stop-03.mp3",
+          "durationSeconds": 220,
+          "label": "嘉峪关 · 嘉峪关关城线 · 第 3 站 · 瓮城",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/jiayuguan-fort/stop-04.mp3",
+          "durationSeconds": 219,
+          "label": "嘉峪关 · 嘉峪关关城线 · 第 4 站 · 内城·游击将军府",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/jiayuguan-fort/stop-05.mp3",
+          "durationSeconds": 233,
+          "label": "嘉峪关 · 嘉峪关关城线 · 第 5 站 · 嘉峪关门·出关",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/jiayuguan-fort/intro.mp3",
+        "durationSeconds": 63,
+        "label": "嘉峪关 · 嘉峪关关城线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "xuanbi-wall": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/xuanbi-wall/stop-01.mp3",
+          "durationSeconds": 230,
+          "label": "嘉峪关 · 悬壁长城线 · 第 1 站 · 景区入口",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/xuanbi-wall/stop-02.mp3",
+          "durationSeconds": 217,
+          "label": "嘉峪关 · 悬壁长城线 · 第 2 站 · 城墙脚下",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/xuanbi-wall/stop-03.mp3",
+          "durationSeconds": 219,
+          "label": "嘉峪关 · 悬壁长城线 · 第 3 站 · 半山马面",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/xuanbi-wall/stop-04.mp3",
+          "durationSeconds": 225,
+          "label": "嘉峪关 · 悬壁长城线 · 第 4 站 · 山顶敌台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/xuanbi-wall/stop-05.mp3",
+          "durationSeconds": 344,
+          "label": "嘉峪关 · 悬壁长城线 · 第 5 站 · 山脚回望",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/xuanbi-wall/intro.mp3",
+        "durationSeconds": 62,
+        "label": "嘉峪关 · 悬壁长城线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "diyidun-taolaihe": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/diyidun-taolaihe/stop-01.mp3",
+          "durationSeconds": 229,
+          "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 1 站 · 第一墩观景台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/diyidun-taolaihe/stop-02.mp3",
+          "durationSeconds": 346,
+          "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 2 站 · 墩台近前",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/diyidun-taolaihe/stop-03.mp3",
+          "durationSeconds": 216,
+          "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 3 站 · 峡谷栈道",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/diyidun-taolaihe/stop-04.mp3",
+          "durationSeconds": 220,
+          "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 4 站 · 讨赖河边",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/diyidun-taolaihe/stop-05.mp3",
+          "durationSeconds": 223,
+          "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 5 站 · 崖顶回望",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/diyidun-taolaihe/intro.mp3",
+        "durationSeconds": 68,
+        "label": "嘉峪关 · 长城第一墩·讨赖河线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "weijin-tombs": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/weijin-tombs/stop-01.mp3",
+          "durationSeconds": 226,
+          "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 1 站 · 景区陈列室",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/weijin-tombs/stop-02.mp3",
+          "durationSeconds": 238,
+          "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 2 站 · 驿使图展版",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/weijin-tombs/stop-03.mp3",
+          "durationSeconds": 224,
+          "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 3 站 · 农牧砖画",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/weijin-tombs/stop-04.mp3",
+          "durationSeconds": 342,
+          "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 4 站 · 墓群戈壁",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/weijin-tombs/stop-05.mp3",
+          "durationSeconds": 230,
+          "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 5 站 · 六号墓墓室",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/weijin-tombs/intro.mp3",
+        "durationSeconds": 66,
+        "label": "嘉峪关 · 新城魏晋壁画墓线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "heishan-petroglyphs": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/heishan-petroglyphs/stop-01.mp3",
+          "durationSeconds": 223,
+          "label": "嘉峪关 · 黑山岩画线 · 第 1 站 · 岩画区入口",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/heishan-petroglyphs/stop-02.mp3",
+          "durationSeconds": 223,
+          "label": "嘉峪关 · 黑山岩画线 · 第 2 站 · 谷地寻画",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/heishan-petroglyphs/stop-03.mp3",
+          "durationSeconds": 229,
+          "label": "嘉峪关 · 黑山岩画线 · 第 3 站 · 人物舞蹈岩画",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/heishan-petroglyphs/stop-04.mp3",
+          "durationSeconds": 224,
+          "label": "嘉峪关 · 黑山岩画线 · 第 4 站 · 山顶观景台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/heishan-petroglyphs/stop-05.mp3",
+          "durationSeconds": 347,
+          "label": "嘉峪关 · 黑山岩画线 · 第 5 站 · 出口",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/heishan-petroglyphs/intro.mp3",
+        "durationSeconds": 63,
+        "label": "嘉峪关 · 黑山岩画线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "jiayuguan-steel": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/jiayuguan-steel/stop-01.mp3",
+          "durationSeconds": 218,
+          "label": "嘉峪关 · 戈壁钢城线 · 第 1 站 · 雄关广场",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/jiayuguan-steel/stop-02.mp3",
+          "durationSeconds": 224,
+          "label": "嘉峪关 · 戈壁钢城线 · 第 2 站 · 老城街区",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/jiayuguan-steel/stop-03.mp3",
+          "durationSeconds": 228,
+          "label": "嘉峪关 · 戈壁钢城线 · 第 3 站 · 讨赖河生态带",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/jiayuguan-steel/stop-04.mp3",
+          "durationSeconds": 343,
+          "label": "嘉峪关 · 戈壁钢城线 · 第 4 站 · 河畔夕阳点",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/jiayuguan-steel/stop-05.mp3",
+          "durationSeconds": 215,
+          "label": "嘉峪关 · 戈壁钢城线 · 第 5 站 · 夜市方向",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/jiayuguan-steel/intro.mp3",
+        "durationSeconds": 66,
+        "label": "嘉峪关 · 戈壁钢城线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "tiantishan-grottoes": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/tiantishan-grottoes/stop-01.mp3",
+          "durationSeconds": 243,
+          "label": "武威 · 天梯山石窟鼻祖线 · 第 1 站 · 石窟山门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/tiantishan-grottoes/stop-02.mp3",
+          "durationSeconds": 236,
+          "label": "武威 · 天梯山石窟鼻祖线 · 第 2 站 · 崖壁步道",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/tiantishan-grottoes/stop-03.mp3",
+          "durationSeconds": 369,
+          "label": "武威 · 天梯山石窟鼻祖线 · 第 3 站 · 大佛窟",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/tiantishan-grottoes/stop-04.mp3",
+          "durationSeconds": 234,
+          "label": "武威 · 天梯山石窟鼻祖线 · 第 4 站 · 残窟区",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/tiantishan-grottoes/stop-05.mp3",
+          "durationSeconds": 227,
+          "label": "武威 · 天梯山石窟鼻祖线 · 第 5 站 · 陈列馆",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/tiantishan-grottoes/intro.mp3",
+        "durationSeconds": 65,
+        "label": "武威 · 天梯山石窟鼻祖线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "leitai-han-tomb": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/leitai-han-tomb/stop-01.mp3",
+          "durationSeconds": 361,
+          "label": "武威 · 雷台汉墓铜奔马线 · 第 1 站 · 雷台观前",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/leitai-han-tomb/stop-02.mp3",
+          "durationSeconds": 223,
+          "label": "武威 · 雷台汉墓铜奔马线 · 第 2 站 · 墓道",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/leitai-han-tomb/stop-03.mp3",
+          "durationSeconds": 226,
+          "label": "武威 · 雷台汉墓铜奔马线 · 第 3 站 · 中室",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/leitai-han-tomb/stop-04.mp3",
+          "durationSeconds": 238,
+          "label": "武威 · 雷台汉墓铜奔马线 · 第 4 站 · 铜车马陈列",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/leitai-han-tomb/stop-05.mp3",
+          "durationSeconds": 222,
+          "label": "武威 · 雷台汉墓铜奔马线 · 第 5 站 · 墓道出口",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/leitai-han-tomb/intro.mp3",
+        "durationSeconds": 66,
+        "label": "武威 · 雷台汉墓铜奔马线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "wuwei-wenmiao": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/wuwei-wenmiao/stop-01.mp3",
+          "durationSeconds": 355,
+          "label": "武威 · 武威文庙西夏碑线 · 第 1 站 · 棂星门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/wuwei-wenmiao/stop-02.mp3",
+          "durationSeconds": 223,
+          "label": "武威 · 武威文庙西夏碑线 · 第 2 站 · 大成殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/wuwei-wenmiao/stop-03.mp3",
+          "durationSeconds": 225,
+          "label": "武威 · 武威文庙西夏碑线 · 第 3 站 · 碑廊",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/wuwei-wenmiao/stop-04.mp3",
+          "durationSeconds": 250,
+          "label": "武威 · 武威文庙西夏碑线 · 第 4 站 · 西夏碑",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/wuwei-wenmiao/stop-05.mp3",
+          "durationSeconds": 233,
+          "label": "武威 · 武威文庙西夏碑线 · 第 5 站 · 凉州陈列",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/wuwei-wenmiao/intro.mp3",
+        "durationSeconds": 64,
+        "label": "武威 · 武威文庙西夏碑线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "luoshi-temple": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/luoshi-temple/stop-01.mp3",
+          "durationSeconds": 229,
+          "label": "武威 · 鸠摩罗什寺线 · 第 1 站 · 罗什寺山门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/luoshi-temple/stop-02.mp3",
+          "durationSeconds": 221,
+          "label": "武威 · 鸠摩罗什寺线 · 第 2 站 · 大殿前",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/luoshi-temple/stop-03.mp3",
+          "durationSeconds": 230,
+          "label": "武威 · 鸠摩罗什寺线 · 第 3 站 · 罗什塔",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/luoshi-temple/stop-04.mp3",
+          "durationSeconds": 217,
+          "label": "武威 · 鸠摩罗什寺线 · 第 4 站 · 碑廊",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/luoshi-temple/stop-05.mp3",
+          "durationSeconds": 359,
+          "label": "武威 · 鸠摩罗什寺线 · 第 5 站 · 殿前广场",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/luoshi-temple/intro.mp3",
+        "durationSeconds": 64,
+        "label": "武威 · 鸠摩罗什寺线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "baita-temple": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/baita-temple/stop-01.mp3",
+          "durationSeconds": 237,
+          "label": "武威 · 白塔寺凉州会盟线 · 第 1 站 · 白塔寺山门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/baita-temple/stop-02.mp3",
+          "durationSeconds": 353,
+          "label": "武威 · 白塔寺凉州会盟线 · 第 2 站 · 塔林遗址",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/baita-temple/stop-03.mp3",
+          "durationSeconds": 233,
+          "label": "武威 · 白塔寺凉州会盟线 · 第 3 站 · 萨班灵骨塔遗址",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/baita-temple/stop-04.mp3",
+          "durationSeconds": 229,
+          "label": "武威 · 白塔寺凉州会盟线 · 第 4 站 · 陈列馆",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/baita-temple/stop-05.mp3",
+          "durationSeconds": 220,
+          "label": "武威 · 白塔寺凉州会盟线 · 第 5 站 · 遗址广场",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/baita-temple/intro.mp3",
+        "durationSeconds": 68,
+        "label": "武威 · 白塔寺凉州会盟线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "wuwei-museum": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/wuwei-museum/stop-01.mp3",
+          "durationSeconds": 222,
+          "label": "武威 · 武威市博物馆线 · 第 1 站 · 序厅",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/wuwei-museum/stop-02.mp3",
+          "durationSeconds": 356,
+          "label": "武威 · 武威市博物馆线 · 第 2 站 · 五凉展厅",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/wuwei-museum/stop-03.mp3",
+          "durationSeconds": 229,
+          "label": "武威 · 武威市博物馆线 · 第 3 站 · 西夏展厅",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/wuwei-museum/stop-04.mp3",
+          "durationSeconds": 237,
+          "label": "武威 · 武威市博物馆线 · 第 4 站 · 天梯山文物展厅",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/wuwei-museum/stop-05.mp3",
+          "durationSeconds": 232,
+          "label": "武威 · 武威市博物馆线 · 第 5 站 · 搬迁档案区",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/wuwei-museum/intro.mp3",
+        "durationSeconds": 66,
+        "label": "武威 · 武威市博物馆线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "zhangye-giant-buddha": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/zhangye-giant-buddha/stop-01.mp3",
+          "durationSeconds": 227,
+          "label": "张掖 · 大佛寺西夏卧佛线 · 第 1 站 · 山门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/zhangye-giant-buddha/stop-02.mp3",
+          "durationSeconds": 235,
+          "label": "张掖 · 大佛寺西夏卧佛线 · 第 2 站 · 大佛殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/zhangye-giant-buddha/stop-03.mp3",
+          "durationSeconds": 343,
+          "label": "张掖 · 大佛寺西夏卧佛线 · 第 3 站 · 殿内壁画与佛首",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/zhangye-giant-buddha/stop-04.mp3",
+          "durationSeconds": 226,
+          "label": "张掖 · 大佛寺西夏卧佛线 · 第 4 站 · 土塔与藏经殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/zhangye-giant-buddha/stop-05.mp3",
+          "durationSeconds": 233,
+          "label": "张掖 · 大佛寺西夏卧佛线 · 第 5 站 · 山西会馆",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/zhangye-giant-buddha/intro.mp3",
+        "durationSeconds": 66,
+        "label": "张掖 · 大佛寺西夏卧佛线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "mati-temple": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/mati-temple/stop-01.mp3",
+          "durationSeconds": 357,
+          "label": "张掖 · 马蹄寺石窟群线 · 第 1 站 · 景区入口观景台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/mati-temple/stop-02.mp3",
+          "durationSeconds": 222,
+          "label": "张掖 · 马蹄寺石窟群线 · 第 2 站 · 三十三天石窟下",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/mati-temple/stop-03.mp3",
+          "durationSeconds": 222,
+          "label": "张掖 · 马蹄寺石窟群线 · 第 3 站 · 窟内石阶",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/mati-temple/stop-04.mp3",
+          "durationSeconds": 228,
+          "label": "张掖 · 马蹄寺石窟群线 · 第 4 站 · 顶层平台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/mati-temple/stop-05.mp3",
+          "durationSeconds": 223,
+          "label": "张掖 · 马蹄寺石窟群线 · 第 5 站 · 马蹄殿",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/mati-temple/intro.mp3",
+        "durationSeconds": 67,
+        "label": "张掖 · 马蹄寺石窟群线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "zhangye-danxia": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/zhangye-danxia/stop-01.mp3",
+          "durationSeconds": 234,
+          "label": "张掖 · 七彩丹霞线（临泽） · 第 1 站 · 北门游客中心",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/zhangye-danxia/stop-02.mp3",
+          "durationSeconds": 218,
+          "label": "张掖 · 七彩丹霞线（临泽） · 第 2 站 · 仙缘台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/zhangye-danxia/stop-03.mp3",
+          "durationSeconds": 342,
+          "label": "张掖 · 七彩丹霞线（临泽） · 第 3 站 · 云海台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/zhangye-danxia/stop-04.mp3",
+          "durationSeconds": 220,
+          "label": "张掖 · 七彩丹霞线（临泽） · 第 4 站 · 锦绣台",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/zhangye-danxia/stop-05.mp3",
+          "durationSeconds": 230,
+          "label": "张掖 · 七彩丹霞线（临泽） · 第 5 站 · 七彩虹霞台",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/zhangye-danxia/intro.mp3",
+        "durationSeconds": 62,
+        "label": "张掖 · 七彩丹霞线（临泽） · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "zhangye-drum-tower": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/zhangye-drum-tower/stop-01.mp3",
+          "durationSeconds": 232,
+          "label": "张掖 · 镇远楼甘州古城线 · 第 1 站 · 镇远楼",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/zhangye-drum-tower/stop-02.mp3",
+          "durationSeconds": 217,
+          "label": "张掖 · 镇远楼甘州古城线 · 第 2 站 · 老街巷",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/zhangye-drum-tower/stop-03.mp3",
+          "durationSeconds": 220,
+          "label": "张掖 · 镇远楼甘州古城线 · 第 3 站 · 老面馆",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/zhangye-drum-tower/stop-04.mp3",
+          "durationSeconds": 213,
+          "label": "张掖 · 镇远楼甘州古城线 · 第 4 站 · 甘泉公园外",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/zhangye-drum-tower/stop-05.mp3",
+          "durationSeconds": 332,
+          "label": "张掖 · 镇远楼甘州古城线 · 第 5 站 · 夜市",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/zhangye-drum-tower/intro.mp3",
+        "durationSeconds": 64,
+        "label": "张掖 · 镇远楼甘州古城线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "muta-xilai": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/muta-xilai/stop-01.mp3",
+          "durationSeconds": 213,
+          "label": "张掖 · 木塔寺西来寺线 · 第 1 站 · 万寿寺木塔下",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/muta-xilai/stop-02.mp3",
+          "durationSeconds": 214,
+          "label": "张掖 · 木塔寺西来寺线 · 第 2 站 · 塔院",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/muta-xilai/stop-03.mp3",
+          "durationSeconds": 216,
+          "label": "张掖 · 木塔寺西来寺线 · 第 3 站 · 西来寺山门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/muta-xilai/stop-04.mp3",
+          "durationSeconds": 341,
+          "label": "张掖 · 木塔寺西来寺线 · 第 4 站 · 西来寺大殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/muta-xilai/stop-05.mp3",
+          "durationSeconds": 223,
+          "label": "张掖 · 木塔寺西来寺线 · 第 5 站 · 藏经楼前",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/muta-xilai/intro.mp3",
+        "durationSeconds": 63,
+        "label": "张掖 · 木塔寺西来寺线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "heishuiguo-ruins": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/heishuiguo-ruins/stop-01.mp3",
+          "durationSeconds": 221,
+          "label": "张掖 · 黑水国遗址线 · 第 1 站 · 遗址入口",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/heishuiguo-ruins/stop-02.mp3",
+          "durationSeconds": 217,
+          "label": "张掖 · 黑水国遗址线 · 第 2 站 · 城垣遗址",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/heishuiguo-ruins/stop-03.mp3",
+          "durationSeconds": 215,
+          "label": "张掖 · 黑水国遗址线 · 第 3 站 · 城内台地",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/heishuiguo-ruins/stop-04.mp3",
+          "durationSeconds": 350,
+          "label": "张掖 · 黑水国遗址线 · 第 4 站 · 烽燧",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/heishuiguo-ruins/stop-05.mp3",
+          "durationSeconds": 229,
+          "label": "张掖 · 黑水国遗址线 · 第 5 站 · 南城垣高点",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/heishuiguo-ruins/intro.mp3",
+        "durationSeconds": 65,
+        "label": "张掖 · 黑水国遗址线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
     }
   },
-  "updatedAt": "2026-09-09T05:17:15.850Z"
+  "updatedAt": "2026-12-19T12:24:59.344Z"
 }

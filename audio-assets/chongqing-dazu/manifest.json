@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:59:31.915Z",
+  "generatedAt": "2026-12-14T12:17:09.464Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chongqing",
   "cityName": "重庆",
@@ -14,9 +14,9 @@
       "file": "chongqing-dazu/intro.mp3",
       "src": "audio-assets/chongqing-dazu/intro.mp3",
       "transcript": "chongqing-dazu/intro.txt",
-      "plannedSeconds": 71.65,
-      "durationSeconds": 72,
-      "sizeBytes": 860830
+      "plannedSeconds": 78.4,
+      "durationSeconds": 78,
+      "sizeBytes": 942019
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "chongqing-dazu/stop-01.mp3",
       "src": "audio-assets/chongqing-dazu/stop-01.mp3",
       "transcript": "chongqing-dazu/stop-01.txt",
-      "plannedSeconds": 396.05,
-      "durationSeconds": 396,
-      "sizeBytes": 4753807
+      "plannedSeconds": 359.3,
+      "durationSeconds": 359,
+      "sizeBytes": 4312755
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chongqing-dazu/stop-02.mp3",
       "src": "audio-assets/chongqing-dazu/stop-02.mp3",
       "transcript": "chongqing-dazu/stop-02.txt",
-      "plannedSeconds": 381.8,
-      "durationSeconds": 382,
-      "sizeBytes": 4582653
+      "plannedSeconds": 217.80000000000004,
+      "durationSeconds": 218,
+      "sizeBytes": 2614692
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "chongqing-dazu/stop-03.mp3",
       "src": "audio-assets/chongqing-dazu/stop-03.mp3",
       "transcript": "chongqing-dazu/stop-03.txt",
-      "plannedSeconds": 400.05,
-      "durationSeconds": 400,
-      "sizeBytes": 4801768
+      "plannedSeconds": 239.8,
+      "durationSeconds": 240,
+      "sizeBytes": 2878633
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "chongqing-dazu/stop-04.mp3",
       "src": "audio-assets/chongqing-dazu/stop-04.mp3",
       "transcript": "chongqing-dazu/stop-04.txt",
-      "plannedSeconds": 394.29999999999995,
-      "durationSeconds": 394,
-      "sizeBytes": 4732804
+      "plannedSeconds": 233.55,
+      "durationSeconds": 234,
+      "sizeBytes": 2803714
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "chongqing-dazu/stop-05.mp3",
       "src": "audio-assets/chongqing-dazu/stop-05.mp3",
       "transcript": "chongqing-dazu/stop-05.txt",
-      "plannedSeconds": 382.55,
-      "durationSeconds": 383,
-      "sizeBytes": 4591743
+      "plannedSeconds": 229.55,
+      "durationSeconds": 230,
+      "sizeBytes": 2755753
     }
   ]
 }

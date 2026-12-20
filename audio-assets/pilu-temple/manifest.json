@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-14T13:06:33.160Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "shijiazhuang",
+  "cityName": "石家庄",
+  "routeId": "pilu-temple",
+  "routeTitle": "毗卢寺水陆壁画线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "石家庄 · 毗卢寺水陆壁画线 · 路线开场",
+      "file": "pilu-temple/intro.mp3",
+      "src": "audio-assets/pilu-temple/intro.mp3",
+      "transcript": "pilu-temple/intro.txt",
+      "plannedSeconds": 68.9,
+      "durationSeconds": 69,
+      "sizeBytes": 827916
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "石家庄 · 毗卢寺水陆壁画线 · 第 1 站 · 山门前院",
+      "file": "pilu-temple/stop-01.mp3",
+      "src": "audio-assets/pilu-temple/stop-01.mp3",
+      "transcript": "pilu-temple/stop-01.txt",
+      "plannedSeconds": 364.79999999999995,
+      "durationSeconds": 365,
+      "sizeBytes": 4378584
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "石家庄 · 毗卢寺水陆壁画线 · 第 2 站 · 前殿释迦殿",
+      "file": "pilu-temple/stop-02.mp3",
+      "src": "audio-assets/pilu-temple/stop-02.mp3",
+      "transcript": "pilu-temple/stop-02.txt",
+      "plannedSeconds": 226.05,
+      "durationSeconds": 226,
+      "sizeBytes": 2713748
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "石家庄 · 毗卢寺水陆壁画线 · 第 3 站 · 毗卢殿外",
+      "file": "pilu-temple/stop-03.mp3",
+      "src": "audio-assets/pilu-temple/stop-03.mp3",
+      "transcript": "pilu-temple/stop-03.txt",
+      "plannedSeconds": 230.04999999999995,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "石家庄 · 毗卢寺水陆壁画线 · 第 4 站 · 毗卢殿壁画",
+      "file": "pilu-temple/stop-04.mp3",
+      "src": "audio-assets/pilu-temple/stop-04.mp3",
+      "transcript": "pilu-temple/stop-04.txt",
+      "plannedSeconds": 256.79999999999995,
+      "durationSeconds": 257,
+      "sizeBytes": 3082702
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "石家庄 · 毗卢寺水陆壁画线 · 第 5 站 · 毗卢殿后檐",
+      "file": "pilu-temple/stop-05.mp3",
+      "src": "audio-assets/pilu-temple/stop-05.mp3",
+      "transcript": "pilu-temple/stop-05.txt",
+      "plannedSeconds": 251.04999999999995,
+      "durationSeconds": 251,
+      "sizeBytes": 3013738
+    }
+  ]
+}

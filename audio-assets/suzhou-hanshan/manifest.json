@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:27:23.602Z",
+  "generatedAt": "2026-12-18T06:33:20.979Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -14,9 +14,9 @@
       "file": "suzhou-hanshan/intro.mp3",
       "src": "audio-assets/suzhou-hanshan/intro.mp3",
       "transcript": "suzhou-hanshan/intro.txt",
-      "plannedSeconds": 70.65,
-      "durationSeconds": 71,
-      "sizeBytes": 848919
+      "plannedSeconds": 77.40000000000002,
+      "durationSeconds": 77,
+      "sizeBytes": 929794
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "suzhou-hanshan/stop-01.mp3",
       "src": "audio-assets/suzhou-hanshan/stop-01.mp3",
       "transcript": "suzhou-hanshan/stop-01.txt",
-      "plannedSeconds": 364.79999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4378584
+      "plannedSeconds": 221.55,
+      "durationSeconds": 222,
+      "sizeBytes": 2659831
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "suzhou-hanshan/stop-02.mp3",
       "src": "audio-assets/suzhou-hanshan/stop-02.mp3",
       "transcript": "suzhou-hanshan/stop-02.txt",
-      "plannedSeconds": 364.54999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4375763
+      "plannedSeconds": 345.54999999999995,
+      "durationSeconds": 346,
+      "sizeBytes": 4147870
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "suzhou-hanshan/stop-03.mp3",
       "src": "audio-assets/suzhou-hanshan/stop-03.mp3",
       "transcript": "suzhou-hanshan/stop-03.txt",
-      "plannedSeconds": 350.04999999999995,
-      "durationSeconds": 350,
-      "sizeBytes": 4201787
+      "plannedSeconds": 220.30000000000004,
+      "durationSeconds": 220,
+      "sizeBytes": 2644785
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "suzhou-hanshan/stop-04.mp3",
       "src": "audio-assets/suzhou-hanshan/stop-04.mp3",
       "transcript": "suzhou-hanshan/stop-04.txt",
-      "plannedSeconds": 375.3,
-      "durationSeconds": 375,
-      "sizeBytes": 4504599
+      "plannedSeconds": 216.3,
+      "durationSeconds": 216,
+      "sizeBytes": 2596824
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "suzhou-hanshan/stop-05.mp3",
       "src": "audio-assets/suzhou-hanshan/stop-05.mp3",
       "transcript": "suzhou-hanshan/stop-05.txt",
-      "plannedSeconds": 372.55,
-      "durationSeconds": 373,
-      "sizeBytes": 4471684
+      "plannedSeconds": 228.05,
+      "durationSeconds": 228,
+      "sizeBytes": 2737885
     }
   ]
 }

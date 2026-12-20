@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:23:32.587Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "zhangye",
+  "cityName": "张掖",
+  "routeId": "zhangye-giant-buddha",
+  "routeTitle": "大佛寺西夏卧佛线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "张掖 · 大佛寺西夏卧佛线 · 路线开场",
+      "file": "zhangye-giant-buddha/intro.mp3",
+      "src": "audio-assets/zhangye-giant-buddha/intro.mp3",
+      "transcript": "zhangye-giant-buddha/intro.txt",
+      "plannedSeconds": 65.65,
+      "durationSeconds": 66,
+      "sizeBytes": 789046
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "张掖 · 大佛寺西夏卧佛线 · 第 1 站 · 山门",
+      "file": "zhangye-giant-buddha/stop-01.mp3",
+      "src": "audio-assets/zhangye-giant-buddha/stop-01.mp3",
+      "transcript": "zhangye-giant-buddha/stop-01.txt",
+      "plannedSeconds": 226.55000000000004,
+      "durationSeconds": 227,
+      "sizeBytes": 2719704
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "张掖 · 大佛寺西夏卧佛线 · 第 2 站 · 大佛殿",
+      "file": "zhangye-giant-buddha/stop-02.mp3",
+      "src": "audio-assets/zhangye-giant-buddha/stop-02.mp3",
+      "transcript": "zhangye-giant-buddha/stop-02.txt",
+      "plannedSeconds": 235.05,
+      "durationSeconds": 235,
+      "sizeBytes": 2821895
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "张掖 · 大佛寺西夏卧佛线 · 第 3 站 · 殿内壁画与佛首",
+      "file": "zhangye-giant-buddha/stop-03.mp3",
+      "src": "audio-assets/zhangye-giant-buddha/stop-03.mp3",
+      "transcript": "zhangye-giant-buddha/stop-03.txt",
+      "plannedSeconds": 342.54999999999995,
+      "durationSeconds": 343,
+      "sizeBytes": 4111822
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "张掖 · 大佛寺西夏卧佛线 · 第 4 站 · 土塔与藏经殿",
+      "file": "zhangye-giant-buddha/stop-04.mp3",
+      "src": "audio-assets/zhangye-giant-buddha/stop-04.mp3",
+      "transcript": "zhangye-giant-buddha/stop-04.txt",
+      "plannedSeconds": 226.29999999999998,
+      "durationSeconds": 226,
+      "sizeBytes": 2716883
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "张掖 · 大佛寺西夏卧佛线 · 第 5 站 · 山西会馆",
+      "file": "zhangye-giant-buddha/stop-05.mp3",
+      "src": "audio-assets/zhangye-giant-buddha/stop-05.mp3",
+      "transcript": "zhangye-giant-buddha/stop-05.txt",
+      "plannedSeconds": 232.55,
+      "durationSeconds": 233,
+      "sizeBytes": 2791802
+    }
+  ]
+}

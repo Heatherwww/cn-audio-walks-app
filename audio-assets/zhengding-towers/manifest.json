@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-18T06:51:46.170Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "shijiazhuang",
+  "cityName": "石家庄",
+  "routeId": "zhengding-towers",
+  "routeTitle": "正定四塔古城线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "石家庄 · 正定四塔古城线 · 路线开场",
+      "file": "zhengding-towers/intro.mp3",
+      "src": "audio-assets/zhengding-towers/intro.mp3",
+      "transcript": "zhengding-towers/intro.txt",
+      "plannedSeconds": 69.9,
+      "durationSeconds": 70,
+      "sizeBytes": 839828
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "石家庄 · 正定四塔古城线 · 第 1 站 · 天宁寺凌霄塔",
+      "file": "zhengding-towers/stop-01.mp3",
+      "src": "audio-assets/zhengding-towers/stop-01.mp3",
+      "transcript": "zhengding-towers/stop-01.txt",
+      "plannedSeconds": 243.29999999999998,
+      "durationSeconds": 243,
+      "sizeBytes": 2920638
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "石家庄 · 正定四塔古城线 · 第 2 站 · 开元寺须弥塔与钟楼",
+      "file": "zhengding-towers/stop-02.mp3",
+      "src": "audio-assets/zhengding-towers/stop-02.mp3",
+      "transcript": "zhengding-towers/stop-02.txt",
+      "plannedSeconds": 254.04999999999995,
+      "durationSeconds": 254,
+      "sizeBytes": 3049787
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "石家庄 · 正定四塔古城线 · 第 3 站 · 临济寺澄灵塔",
+      "file": "zhengding-towers/stop-03.mp3",
+      "src": "audio-assets/zhengding-towers/stop-03.mp3",
+      "transcript": "zhengding-towers/stop-03.txt",
+      "plannedSeconds": 241.54999999999998,
+      "durationSeconds": 242,
+      "sizeBytes": 2899635
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "石家庄 · 正定四塔古城线 · 第 4 站 · 广惠寺华塔",
+      "file": "zhengding-towers/stop-04.mp3",
+      "src": "audio-assets/zhengding-towers/stop-04.mp3",
+      "transcript": "zhengding-towers/stop-04.txt",
+      "plannedSeconds": 375.3,
+      "durationSeconds": 375,
+      "sizeBytes": 4504599
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "石家庄 · 正定四塔古城线 · 第 5 站 · 南城门长乐门",
+      "file": "zhengding-towers/stop-05.mp3",
+      "src": "audio-assets/zhengding-towers/stop-05.mp3",
+      "transcript": "zhengding-towers/stop-05.txt",
+      "plannedSeconds": 251.29999999999995,
+      "durationSeconds": 251,
+      "sizeBytes": 3016873
+    }
+  ]
+}

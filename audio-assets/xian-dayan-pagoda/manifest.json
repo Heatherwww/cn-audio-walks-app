@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:57:48.352Z",
+  "generatedAt": "2026-12-18T06:42:36.045Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -14,9 +14,9 @@
       "file": "xian-dayan-pagoda/intro.mp3",
       "src": "audio-assets/xian-dayan-pagoda/intro.mp3",
       "transcript": "xian-dayan-pagoda/intro.txt",
-      "plannedSeconds": 73.40000000000002,
-      "durationSeconds": 73,
-      "sizeBytes": 881833
+      "plannedSeconds": 76.15,
+      "durationSeconds": 76,
+      "sizeBytes": 915061
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "xian-dayan-pagoda/stop-01.mp3",
       "src": "audio-assets/xian-dayan-pagoda/stop-01.mp3",
       "transcript": "xian-dayan-pagoda/stop-01.txt",
-      "plannedSeconds": 394.55,
-      "durationSeconds": 395,
-      "sizeBytes": 4735626
+      "plannedSeconds": 371.8,
+      "durationSeconds": 372,
+      "sizeBytes": 4462594
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "xian-dayan-pagoda/stop-02.mp3",
       "src": "audio-assets/xian-dayan-pagoda/stop-02.mp3",
       "transcript": "xian-dayan-pagoda/stop-02.txt",
-      "plannedSeconds": 366.29999999999995,
-      "durationSeconds": 366,
-      "sizeBytes": 4396765
+      "plannedSeconds": 224.3,
+      "durationSeconds": 224,
+      "sizeBytes": 2692746
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "xian-dayan-pagoda/stop-03.mp3",
       "src": "audio-assets/xian-dayan-pagoda/stop-03.mp3",
       "transcript": "xian-dayan-pagoda/stop-03.txt",
-      "plannedSeconds": 365.29999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4384853
+      "plannedSeconds": 220.29999999999998,
+      "durationSeconds": 220,
+      "sizeBytes": 2644785
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "xian-dayan-pagoda/stop-04.mp3",
       "src": "audio-assets/xian-dayan-pagoda/stop-04.mp3",
       "transcript": "xian-dayan-pagoda/stop-04.txt",
-      "plannedSeconds": 376.05,
-      "durationSeconds": 376,
-      "sizeBytes": 4513689
+      "plannedSeconds": 224.55000000000004,
+      "durationSeconds": 225,
+      "sizeBytes": 2695880
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "xian-dayan-pagoda/stop-05.mp3",
       "src": "audio-assets/xian-dayan-pagoda/stop-05.mp3",
       "transcript": "xian-dayan-pagoda/stop-05.txt",
-      "plannedSeconds": 378.04999999999995,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 233.3,
+      "durationSeconds": 233,
+      "sizeBytes": 2800893
     }
   ]
 }

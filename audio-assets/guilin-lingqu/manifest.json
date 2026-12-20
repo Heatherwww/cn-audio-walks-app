@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:53:30.348Z",
+  "generatedAt": "2026-12-14T12:37:28.204Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guilin",
   "cityName": "桂林",
@@ -14,9 +14,9 @@
       "file": "guilin-lingqu/intro.mp3",
       "src": "audio-assets/guilin-lingqu/intro.mp3",
       "transcript": "guilin-lingqu/intro.txt",
-      "plannedSeconds": 69.40000000000002,
-      "durationSeconds": 69,
-      "sizeBytes": 833872
+      "plannedSeconds": 79.15,
+      "durationSeconds": 79,
+      "sizeBytes": 950796
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guilin-lingqu/stop-01.mp3",
       "src": "audio-assets/guilin-lingqu/stop-01.mp3",
       "transcript": "guilin-lingqu/stop-01.txt",
-      "plannedSeconds": 385.55,
-      "durationSeconds": 386,
-      "sizeBytes": 4627792
+      "plannedSeconds": 232.04999999999998,
+      "durationSeconds": 232,
+      "sizeBytes": 2785846
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guilin-lingqu/stop-02.mp3",
       "src": "audio-assets/guilin-lingqu/stop-02.mp3",
       "transcript": "guilin-lingqu/stop-02.txt",
-      "plannedSeconds": 378.04999999999995,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 229.54999999999998,
+      "durationSeconds": 230,
+      "sizeBytes": 2755753
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guilin-lingqu/stop-03.mp3",
       "src": "audio-assets/guilin-lingqu/stop-03.mp3",
       "transcript": "guilin-lingqu/stop-03.txt",
-      "plannedSeconds": 376.05,
-      "durationSeconds": 376,
-      "sizeBytes": 4513689
+      "plannedSeconds": 227.55,
+      "durationSeconds": 228,
+      "sizeBytes": 2731616
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guilin-lingqu/stop-04.mp3",
       "src": "audio-assets/guilin-lingqu/stop-04.mp3",
       "transcript": "guilin-lingqu/stop-04.txt",
-      "plannedSeconds": 386.79999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4642839
+      "plannedSeconds": 232.05000000000004,
+      "durationSeconds": 232,
+      "sizeBytes": 2785846
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guilin-lingqu/stop-05.mp3",
       "src": "audio-assets/guilin-lingqu/stop-05.mp3",
       "transcript": "guilin-lingqu/stop-05.txt",
-      "plannedSeconds": 383.04999999999995,
-      "durationSeconds": 383,
-      "sizeBytes": 4597699
+      "plannedSeconds": 360.54999999999995,
+      "durationSeconds": 361,
+      "sizeBytes": 4327802
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:09:38.206Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "jiayuguan",
+  "cityName": "嘉峪关",
+  "routeId": "diyidun-taolaihe",
+  "routeTitle": "长城第一墩·讨赖河线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "嘉峪关 · 长城第一墩·讨赖河线 · 路线开场",
+      "file": "diyidun-taolaihe/intro.mp3",
+      "src": "audio-assets/diyidun-taolaihe/intro.mp3",
+      "transcript": "diyidun-taolaihe/intro.txt",
+      "plannedSeconds": 67.64999999999999,
+      "durationSeconds": 68,
+      "sizeBytes": 812870
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 1 站 · 第一墩观景台",
+      "file": "diyidun-taolaihe/stop-01.mp3",
+      "src": "audio-assets/diyidun-taolaihe/stop-01.mp3",
+      "transcript": "diyidun-taolaihe/stop-01.txt",
+      "plannedSeconds": 228.8,
+      "durationSeconds": 229,
+      "sizeBytes": 2746662
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 2 站 · 墩台近前",
+      "file": "diyidun-taolaihe/stop-02.mp3",
+      "src": "audio-assets/diyidun-taolaihe/stop-02.mp3",
+      "transcript": "diyidun-taolaihe/stop-02.txt",
+      "plannedSeconds": 345.79999999999995,
+      "durationSeconds": 346,
+      "sizeBytes": 4150692
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 3 站 · 峡谷栈道",
+      "file": "diyidun-taolaihe/stop-03.mp3",
+      "src": "audio-assets/diyidun-taolaihe/stop-03.mp3",
+      "transcript": "diyidun-taolaihe/stop-03.txt",
+      "plannedSeconds": 216.05,
+      "durationSeconds": 216,
+      "sizeBytes": 2593689
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 4 站 · 讨赖河边",
+      "file": "diyidun-taolaihe/stop-04.mp3",
+      "src": "audio-assets/diyidun-taolaihe/stop-04.mp3",
+      "transcript": "diyidun-taolaihe/stop-04.txt",
+      "plannedSeconds": 219.8,
+      "durationSeconds": 220,
+      "sizeBytes": 2638829
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "嘉峪关 · 长城第一墩·讨赖河线 · 第 5 站 · 崖顶回望",
+      "file": "diyidun-taolaihe/stop-05.mp3",
+      "src": "audio-assets/diyidun-taolaihe/stop-05.mp3",
+      "transcript": "diyidun-taolaihe/stop-05.txt",
+      "plannedSeconds": 223.3,
+      "durationSeconds": 223,
+      "sizeBytes": 2680834
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:46:25.680Z",
+  "generatedAt": "2026-12-14T12:59:10.434Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,9 @@
       "file": "nanjing-chaotiangong/intro.mp3",
       "src": "audio-assets/nanjing-chaotiangong/intro.mp3",
       "transcript": "nanjing-chaotiangong/intro.txt",
-      "plannedSeconds": 69.15000000000002,
-      "durationSeconds": 69,
-      "sizeBytes": 831051
+      "plannedSeconds": 75.9,
+      "durationSeconds": 76,
+      "sizeBytes": 911926
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "nanjing-chaotiangong/stop-01.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-01.mp3",
       "transcript": "nanjing-chaotiangong/stop-01.txt",
-      "plannedSeconds": 373.3,
-      "durationSeconds": 373,
-      "sizeBytes": 4480775
+      "plannedSeconds": 226.55,
+      "durationSeconds": 227,
+      "sizeBytes": 2719704
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "nanjing-chaotiangong/stop-02.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-02.mp3",
       "transcript": "nanjing-chaotiangong/stop-02.txt",
-      "plannedSeconds": 393.79999999999995,
-      "durationSeconds": 394,
-      "sizeBytes": 4726848
+      "plannedSeconds": 232.79999999999998,
+      "durationSeconds": 233,
+      "sizeBytes": 2794623
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "nanjing-chaotiangong/stop-03.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-03.mp3",
       "transcript": "nanjing-chaotiangong/stop-03.txt",
-      "plannedSeconds": 370.79999999999995,
-      "durationSeconds": 371,
-      "sizeBytes": 4450682
+      "plannedSeconds": 235.55,
+      "durationSeconds": 236,
+      "sizeBytes": 2827851
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "nanjing-chaotiangong/stop-04.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-04.mp3",
       "transcript": "nanjing-chaotiangong/stop-04.txt",
-      "plannedSeconds": 384.05,
-      "durationSeconds": 384,
-      "sizeBytes": 4609611
+      "plannedSeconds": 350.29999999999995,
+      "durationSeconds": 350,
+      "sizeBytes": 4204608
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "nanjing-chaotiangong/stop-05.mp3",
       "src": "audio-assets/nanjing-chaotiangong/stop-05.mp3",
       "transcript": "nanjing-chaotiangong/stop-05.txt",
-      "plannedSeconds": 377.05,
-      "durationSeconds": 377,
-      "sizeBytes": 4525601
+      "plannedSeconds": 215.30000000000004,
+      "durationSeconds": 215,
+      "sizeBytes": 2584599
     }
   ]
 }

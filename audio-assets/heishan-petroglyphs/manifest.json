@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:09:49.367Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "jiayuguan",
+  "cityName": "嘉峪关",
+  "routeId": "heishan-petroglyphs",
+  "routeTitle": "黑山岩画线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "嘉峪关 · 黑山岩画线 · 路线开场",
+      "file": "heishan-petroglyphs/intro.mp3",
+      "src": "audio-assets/heishan-petroglyphs/intro.mp3",
+      "transcript": "heishan-petroglyphs/intro.txt",
+      "plannedSeconds": 62.65000000000001,
+      "durationSeconds": 63,
+      "sizeBytes": 752997
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "嘉峪关 · 黑山岩画线 · 第 1 站 · 岩画区入口",
+      "file": "heishan-petroglyphs/stop-01.mp3",
+      "src": "audio-assets/heishan-petroglyphs/stop-01.mp3",
+      "transcript": "heishan-petroglyphs/stop-01.txt",
+      "plannedSeconds": 223.04999999999998,
+      "durationSeconds": 223,
+      "sizeBytes": 2677699
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "嘉峪关 · 黑山岩画线 · 第 2 站 · 谷地寻画",
+      "file": "heishan-petroglyphs/stop-02.mp3",
+      "src": "audio-assets/heishan-petroglyphs/stop-02.mp3",
+      "transcript": "heishan-petroglyphs/stop-02.txt",
+      "plannedSeconds": 223.3,
+      "durationSeconds": 223,
+      "sizeBytes": 2680834
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "嘉峪关 · 黑山岩画线 · 第 3 站 · 人物舞蹈岩画",
+      "file": "heishan-petroglyphs/stop-03.mp3",
+      "src": "audio-assets/heishan-petroglyphs/stop-03.mp3",
+      "transcript": "heishan-petroglyphs/stop-03.txt",
+      "plannedSeconds": 228.54999999999998,
+      "durationSeconds": 229,
+      "sizeBytes": 2743841
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "嘉峪关 · 黑山岩画线 · 第 4 站 · 山顶观景台",
+      "file": "heishan-petroglyphs/stop-04.mp3",
+      "src": "audio-assets/heishan-petroglyphs/stop-04.mp3",
+      "transcript": "heishan-petroglyphs/stop-04.txt",
+      "plannedSeconds": 223.79999999999998,
+      "durationSeconds": 224,
+      "sizeBytes": 2686790
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "嘉峪关 · 黑山岩画线 · 第 5 站 · 出口",
+      "file": "heishan-petroglyphs/stop-05.mp3",
+      "src": "audio-assets/heishan-petroglyphs/stop-05.mp3",
+      "transcript": "heishan-petroglyphs/stop-05.txt",
+      "plannedSeconds": 346.5499999999999,
+      "durationSeconds": 347,
+      "sizeBytes": 4159782
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:23:15.624Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "zhangye",
+  "cityName": "张掖",
+  "routeId": "zhangye-danxia",
+  "routeTitle": "七彩丹霞线（临泽）",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "张掖 · 七彩丹霞线（临泽） · 路线开场",
+      "file": "zhangye-danxia/intro.mp3",
+      "src": "audio-assets/zhangye-danxia/intro.mp3",
+      "transcript": "zhangye-danxia/intro.txt",
+      "plannedSeconds": 62.400000000000006,
+      "durationSeconds": 62,
+      "sizeBytes": 749862
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "张掖 · 七彩丹霞线（临泽） · 第 1 站 · 北门游客中心",
+      "file": "zhangye-danxia/stop-01.mp3",
+      "src": "audio-assets/zhangye-danxia/stop-01.mp3",
+      "transcript": "zhangye-danxia/stop-01.txt",
+      "plannedSeconds": 233.8,
+      "durationSeconds": 234,
+      "sizeBytes": 2806848
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "张掖 · 七彩丹霞线（临泽） · 第 2 站 · 仙缘台",
+      "file": "zhangye-danxia/stop-02.mp3",
+      "src": "audio-assets/zhangye-danxia/stop-02.mp3",
+      "transcript": "zhangye-danxia/stop-02.txt",
+      "plannedSeconds": 217.79999999999998,
+      "durationSeconds": 218,
+      "sizeBytes": 2614692
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "张掖 · 七彩丹霞线（临泽） · 第 3 站 · 云海台",
+      "file": "zhangye-danxia/stop-03.mp3",
+      "src": "audio-assets/zhangye-danxia/stop-03.mp3",
+      "transcript": "zhangye-danxia/stop-03.txt",
+      "plannedSeconds": 341.55,
+      "durationSeconds": 342,
+      "sizeBytes": 4099596
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "张掖 · 七彩丹霞线（临泽） · 第 4 站 · 锦绣台",
+      "file": "zhangye-danxia/stop-04.mp3",
+      "src": "audio-assets/zhangye-danxia/stop-04.mp3",
+      "transcript": "zhangye-danxia/stop-04.txt",
+      "plannedSeconds": 219.8,
+      "durationSeconds": 220,
+      "sizeBytes": 2638829
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "张掖 · 七彩丹霞线（临泽） · 第 5 站 · 七彩虹霞台",
+      "file": "zhangye-danxia/stop-05.mp3",
+      "src": "audio-assets/zhangye-danxia/stop-05.mp3",
+      "transcript": "zhangye-danxia/stop-05.txt",
+      "plannedSeconds": 230.05,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
+    }
+  ]
+}

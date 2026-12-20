@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:09:18.061Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "jiayuguan",
+  "cityName": "嘉峪关",
+  "routeId": "jiayuguan-steel",
+  "routeTitle": "戈壁钢城线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "嘉峪关 · 戈壁钢城线 · 路线开场",
+      "file": "jiayuguan-steel/intro.mp3",
+      "src": "audio-assets/jiayuguan-steel/intro.mp3",
+      "transcript": "jiayuguan-steel/intro.txt",
+      "plannedSeconds": 66.15,
+      "durationSeconds": 66,
+      "sizeBytes": 795002
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "嘉峪关 · 戈壁钢城线 · 第 1 站 · 雄关广场",
+      "file": "jiayuguan-steel/stop-01.mp3",
+      "src": "audio-assets/jiayuguan-steel/stop-01.mp3",
+      "transcript": "jiayuguan-steel/stop-01.txt",
+      "plannedSeconds": 217.8,
+      "durationSeconds": 218,
+      "sizeBytes": 2614692
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "嘉峪关 · 戈壁钢城线 · 第 2 站 · 老城街区",
+      "file": "jiayuguan-steel/stop-02.mp3",
+      "src": "audio-assets/jiayuguan-steel/stop-02.mp3",
+      "transcript": "jiayuguan-steel/stop-02.txt",
+      "plannedSeconds": 223.55000000000004,
+      "durationSeconds": 224,
+      "sizeBytes": 2683655
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "嘉峪关 · 戈壁钢城线 · 第 3 站 · 讨赖河生态带",
+      "file": "jiayuguan-steel/stop-03.mp3",
+      "src": "audio-assets/jiayuguan-steel/stop-03.mp3",
+      "transcript": "jiayuguan-steel/stop-03.txt",
+      "plannedSeconds": 227.55,
+      "durationSeconds": 228,
+      "sizeBytes": 2731616
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "嘉峪关 · 戈壁钢城线 · 第 4 站 · 河畔夕阳点",
+      "file": "jiayuguan-steel/stop-04.mp3",
+      "src": "audio-assets/jiayuguan-steel/stop-04.mp3",
+      "transcript": "jiayuguan-steel/stop-04.txt",
+      "plannedSeconds": 343.04999999999995,
+      "durationSeconds": 343,
+      "sizeBytes": 4117777
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "嘉峪关 · 戈壁钢城线 · 第 5 站 · 夜市方向",
+      "file": "jiayuguan-steel/stop-05.mp3",
+      "src": "audio-assets/jiayuguan-steel/stop-05.mp3",
+      "transcript": "jiayuguan-steel/stop-05.txt",
+      "plannedSeconds": 214.80000000000004,
+      "durationSeconds": 215,
+      "sizeBytes": 2578643
+    }
+  ]
+}

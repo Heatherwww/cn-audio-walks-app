@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:46:58.980Z",
+  "generatedAt": "2026-12-14T13:06:03.088Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,9 @@
       "file": "nanjing-yihe/intro.mp3",
       "src": "audio-assets/nanjing-yihe/intro.mp3",
       "transcript": "nanjing-yihe/intro.txt",
-      "plannedSeconds": 71.65,
-      "durationSeconds": 72,
-      "sizeBytes": 860830
+      "plannedSeconds": 78.4,
+      "durationSeconds": 78,
+      "sizeBytes": 942019
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "nanjing-yihe/stop-01.mp3",
       "src": "audio-assets/nanjing-yihe/stop-01.mp3",
       "transcript": "nanjing-yihe/stop-01.txt",
-      "plannedSeconds": 384.54999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4615880
+      "plannedSeconds": 244.54999999999995,
+      "durationSeconds": 245,
+      "sizeBytes": 2935684
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "nanjing-yihe/stop-02.mp3",
       "src": "audio-assets/nanjing-yihe/stop-02.mp3",
       "transcript": "nanjing-yihe/stop-02.txt",
-      "plannedSeconds": 375.29999999999995,
-      "durationSeconds": 375,
-      "sizeBytes": 4504599
+      "plannedSeconds": 215.30000000000004,
+      "durationSeconds": 215,
+      "sizeBytes": 2584599
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "nanjing-yihe/stop-03.mp3",
       "src": "audio-assets/nanjing-yihe/stop-03.mp3",
       "transcript": "nanjing-yihe/stop-03.txt",
-      "plannedSeconds": 387.04999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4645660
+      "plannedSeconds": 345.05,
+      "durationSeconds": 345,
+      "sizeBytes": 4141601
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "nanjing-yihe/stop-04.mp3",
       "src": "audio-assets/nanjing-yihe/stop-04.mp3",
       "transcript": "nanjing-yihe/stop-04.txt",
-      "plannedSeconds": 387.05,
-      "durationSeconds": 387,
-      "sizeBytes": 4645660
+      "plannedSeconds": 226.79999999999998,
+      "durationSeconds": 227,
+      "sizeBytes": 2722839
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "nanjing-yihe/stop-05.mp3",
       "src": "audio-assets/nanjing-yihe/stop-05.mp3",
       "transcript": "nanjing-yihe/stop-05.txt",
-      "plannedSeconds": 372.79999999999995,
-      "durationSeconds": 373,
-      "sizeBytes": 4474819
+      "plannedSeconds": 219.55000000000004,
+      "durationSeconds": 220,
+      "sizeBytes": 2635694
     }
   ]
 }

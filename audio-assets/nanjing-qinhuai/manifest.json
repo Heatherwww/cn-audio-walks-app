@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:38:13.258Z",
+  "generatedAt": "2026-12-14T12:59:01.760Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,9 @@
       "file": "nanjing-qinhuai/intro.mp3",
       "src": "audio-assets/nanjing-qinhuai/intro.mp3",
       "transcript": "nanjing-qinhuai/intro.txt",
-      "plannedSeconds": 67.9,
-      "durationSeconds": 68,
-      "sizeBytes": 816004
+      "plannedSeconds": 74.65,
+      "durationSeconds": 75,
+      "sizeBytes": 896879
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "nanjing-qinhuai/stop-01.mp3",
       "src": "audio-assets/nanjing-qinhuai/stop-01.mp3",
       "transcript": "nanjing-qinhuai/stop-01.txt",
-      "plannedSeconds": 382.04999999999995,
-      "durationSeconds": 382,
-      "sizeBytes": 4585787
+      "plannedSeconds": 332.54999999999995,
+      "durationSeconds": 333,
+      "sizeBytes": 3991763
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "nanjing-qinhuai/stop-02.mp3",
       "src": "audio-assets/nanjing-qinhuai/stop-02.mp3",
       "transcript": "nanjing-qinhuai/stop-02.txt",
-      "plannedSeconds": 383.2999999999999,
-      "durationSeconds": 383,
-      "sizeBytes": 4600834
+      "plannedSeconds": 216.8,
+      "durationSeconds": 217,
+      "sizeBytes": 2602780
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "nanjing-qinhuai/stop-03.mp3",
       "src": "audio-assets/nanjing-qinhuai/stop-03.mp3",
       "transcript": "nanjing-qinhuai/stop-03.txt",
-      "plannedSeconds": 368.29999999999995,
-      "durationSeconds": 368,
-      "sizeBytes": 4420589
+      "plannedSeconds": 211.05,
+      "durationSeconds": 211,
+      "sizeBytes": 2533817
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "nanjing-qinhuai/stop-04.mp3",
       "src": "audio-assets/nanjing-qinhuai/stop-04.mp3",
       "transcript": "nanjing-qinhuai/stop-04.txt",
-      "plannedSeconds": 374.8,
-      "durationSeconds": 375,
-      "sizeBytes": 4498643
+      "plannedSeconds": 219.55,
+      "durationSeconds": 220,
+      "sizeBytes": 2635694
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "nanjing-qinhuai/stop-05.mp3",
       "src": "audio-assets/nanjing-qinhuai/stop-05.mp3",
       "transcript": "nanjing-qinhuai/stop-05.txt",
-      "plannedSeconds": 389.04999999999995,
-      "durationSeconds": 389,
-      "sizeBytes": 4669797
+      "plannedSeconds": 221.3,
+      "durationSeconds": 221,
+      "sizeBytes": 2656697
     }
   ]
 }

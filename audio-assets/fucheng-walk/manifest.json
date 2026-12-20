@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:22:22.036Z",
+  "generatedAt": "2026-12-14T12:27:12.254Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -14,9 +14,9 @@
       "file": "fucheng-walk/intro.mp3",
       "src": "audio-assets/fucheng-walk/intro.mp3",
       "transcript": "fucheng-walk/intro.txt",
-      "plannedSeconds": 70.40000000000002,
-      "durationSeconds": 70,
-      "sizeBytes": 845784
+      "plannedSeconds": 68.9,
+      "durationSeconds": 69,
+      "sizeBytes": 827916
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "fucheng-walk/stop-01.mp3",
       "src": "audio-assets/fucheng-walk/stop-01.mp3",
       "transcript": "fucheng-walk/stop-01.txt",
-      "plannedSeconds": 386.79999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4642839
+      "plannedSeconds": 243.8,
+      "durationSeconds": 244,
+      "sizeBytes": 2926594
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "fucheng-walk/stop-02.mp3",
       "src": "audio-assets/fucheng-walk/stop-02.mp3",
       "transcript": "fucheng-walk/stop-02.txt",
-      "plannedSeconds": 385.54999999999995,
-      "durationSeconds": 386,
-      "sizeBytes": 4627792
+      "plannedSeconds": 352.04999999999995,
+      "durationSeconds": 352,
+      "sizeBytes": 4225611
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "fucheng-walk/stop-03.mp3",
       "src": "audio-assets/fucheng-walk/stop-03.mp3",
       "transcript": "fucheng-walk/stop-03.txt",
-      "plannedSeconds": 394.54999999999995,
-      "durationSeconds": 395,
-      "sizeBytes": 4735626
+      "plannedSeconds": 251.79999999999998,
+      "durationSeconds": 252,
+      "sizeBytes": 3022829
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "fucheng-walk/stop-04.mp3",
       "src": "audio-assets/fucheng-walk/stop-04.mp3",
       "transcript": "fucheng-walk/stop-04.txt",
-      "plannedSeconds": 395.8,
-      "durationSeconds": 396,
-      "sizeBytes": 4750672
+      "plannedSeconds": 231.8,
+      "durationSeconds": 232,
+      "sizeBytes": 2782711
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "fucheng-walk/stop-05.mp3",
       "src": "audio-assets/fucheng-walk/stop-05.mp3",
       "transcript": "fucheng-walk/stop-05.txt",
-      "plannedSeconds": 396.2999999999999,
-      "durationSeconds": 396,
-      "sizeBytes": 4756628
+      "plannedSeconds": 236.29999999999998,
+      "durationSeconds": 236,
+      "sizeBytes": 2836628
     }
   ]
 }

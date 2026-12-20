@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:16:29.928Z",
+  "generatedAt": "2026-12-14T12:47:43.381Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -14,9 +14,9 @@
       "file": "hangzhou-westlake/intro.mp3",
       "src": "audio-assets/hangzhou-westlake/intro.mp3",
       "transcript": "hangzhou-westlake/intro.txt",
-      "plannedSeconds": 66.15,
+      "plannedSeconds": 65.9,
       "durationSeconds": 66,
-      "sizeBytes": 795002
+      "sizeBytes": 791867
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "hangzhou-westlake/stop-01.mp3",
       "src": "audio-assets/hangzhou-westlake/stop-01.mp3",
       "transcript": "hangzhou-westlake/stop-01.txt",
-      "plannedSeconds": 379.5499999999999,
-      "durationSeconds": 380,
-      "sizeBytes": 4555694
+      "plannedSeconds": 223.55,
+      "durationSeconds": 224,
+      "sizeBytes": 2683655
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "hangzhou-westlake/stop-02.mp3",
       "src": "audio-assets/hangzhou-westlake/stop-02.mp3",
       "transcript": "hangzhou-westlake/stop-02.txt",
-      "plannedSeconds": 374.54999999999995,
-      "durationSeconds": 375,
-      "sizeBytes": 4495822
+      "plannedSeconds": 223.8,
+      "durationSeconds": 224,
+      "sizeBytes": 2686790
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "hangzhou-westlake/stop-03.mp3",
       "src": "audio-assets/hangzhou-westlake/stop-03.mp3",
       "transcript": "hangzhou-westlake/stop-03.txt",
-      "plannedSeconds": 368.8,
-      "durationSeconds": 369,
-      "sizeBytes": 4426858
+      "plannedSeconds": 226.29999999999998,
+      "durationSeconds": 226,
+      "sizeBytes": 2716883
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "hangzhou-westlake/stop-04.mp3",
       "src": "audio-assets/hangzhou-westlake/stop-04.mp3",
       "transcript": "hangzhou-westlake/stop-04.txt",
-      "plannedSeconds": 366.8,
-      "durationSeconds": 367,
-      "sizeBytes": 4402721
+      "plannedSeconds": 346.3,
+      "durationSeconds": 346,
+      "sizeBytes": 4156648
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "hangzhou-westlake/stop-05.mp3",
       "src": "audio-assets/hangzhou-westlake/stop-05.mp3",
       "transcript": "hangzhou-westlake/stop-05.txt",
-      "plannedSeconds": 372.54999999999995,
-      "durationSeconds": 373,
-      "sizeBytes": 4471684
+      "plannedSeconds": 236.54999999999995,
+      "durationSeconds": 237,
+      "sizeBytes": 2839763
     }
   ]
 }

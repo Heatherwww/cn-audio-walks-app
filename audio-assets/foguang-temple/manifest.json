@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:50:32.779Z",
+  "generatedAt": "2026-12-14T12:27:12.831Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -14,9 +14,9 @@
       "file": "foguang-temple/intro.mp3",
       "src": "audio-assets/foguang-temple/intro.mp3",
       "transcript": "foguang-temple/intro.txt",
-      "plannedSeconds": 71.9,
-      "durationSeconds": 72,
-      "sizeBytes": 863965
+      "plannedSeconds": 69.65000000000002,
+      "durationSeconds": 70,
+      "sizeBytes": 837007
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "foguang-temple/stop-01.mp3",
       "src": "audio-assets/foguang-temple/stop-01.mp3",
       "transcript": "foguang-temple/stop-01.txt",
-      "plannedSeconds": 378.05,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 215.80000000000004,
+      "durationSeconds": 216,
+      "sizeBytes": 2590868
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "foguang-temple/stop-02.mp3",
       "src": "audio-assets/foguang-temple/stop-02.mp3",
       "transcript": "foguang-temple/stop-02.txt",
-      "plannedSeconds": 386.54999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4639704
+      "plannedSeconds": 227.30000000000004,
+      "durationSeconds": 227,
+      "sizeBytes": 2728795
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "foguang-temple/stop-03.mp3",
       "src": "audio-assets/foguang-temple/stop-03.mp3",
       "transcript": "foguang-temple/stop-03.txt",
-      "plannedSeconds": 394.29999999999995,
-      "durationSeconds": 394,
-      "sizeBytes": 4732804
+      "plannedSeconds": 225.05,
+      "durationSeconds": 225,
+      "sizeBytes": 2701836
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "foguang-temple/stop-04.mp3",
       "src": "audio-assets/foguang-temple/stop-04.mp3",
       "transcript": "foguang-temple/stop-04.txt",
-      "plannedSeconds": 375.54999999999995,
-      "durationSeconds": 376,
-      "sizeBytes": 4507733
+      "plannedSeconds": 211.04999999999998,
+      "durationSeconds": 211,
+      "sizeBytes": 2533817
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "foguang-temple/stop-05.mp3",
       "src": "audio-assets/foguang-temple/stop-05.mp3",
       "transcript": "foguang-temple/stop-05.txt",
-      "plannedSeconds": 369.3,
-      "durationSeconds": 369,
-      "sizeBytes": 4432814
+      "plannedSeconds": 363.3,
+      "durationSeconds": 363,
+      "sizeBytes": 4360716
     }
   ]
 }

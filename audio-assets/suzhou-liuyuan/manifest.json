@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:25:49.167Z",
+  "generatedAt": "2026-12-18T06:32:30.801Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -14,9 +14,9 @@
       "file": "suzhou-liuyuan/intro.mp3",
       "src": "audio-assets/suzhou-liuyuan/intro.mp3",
       "transcript": "suzhou-liuyuan/intro.txt",
-      "plannedSeconds": 65.9,
-      "durationSeconds": 66,
-      "sizeBytes": 791867
+      "plannedSeconds": 76.65,
+      "durationSeconds": 77,
+      "sizeBytes": 921017
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "suzhou-liuyuan/stop-01.mp3",
       "src": "audio-assets/suzhou-liuyuan/stop-01.mp3",
       "transcript": "suzhou-liuyuan/stop-01.txt",
-      "plannedSeconds": 366.3,
-      "durationSeconds": 366,
-      "sizeBytes": 4396765
+      "plannedSeconds": 215.04999999999998,
+      "durationSeconds": 215,
+      "sizeBytes": 2581777
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "suzhou-liuyuan/stop-02.mp3",
       "src": "audio-assets/suzhou-liuyuan/stop-02.mp3",
       "transcript": "suzhou-liuyuan/stop-02.txt",
-      "plannedSeconds": 372.05,
-      "durationSeconds": 372,
-      "sizeBytes": 4465728
+      "plannedSeconds": 223.8,
+      "durationSeconds": 224,
+      "sizeBytes": 2686790
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "suzhou-liuyuan/stop-03.mp3",
       "src": "audio-assets/suzhou-liuyuan/stop-03.mp3",
       "transcript": "suzhou-liuyuan/stop-03.txt",
-      "plannedSeconds": 363.8,
-      "durationSeconds": 364,
-      "sizeBytes": 4366672
+      "plannedSeconds": 353.80000000000007,
+      "durationSeconds": 354,
+      "sizeBytes": 4246613
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "suzhou-liuyuan/stop-04.mp3",
       "src": "audio-assets/suzhou-liuyuan/stop-04.mp3",
       "transcript": "suzhou-liuyuan/stop-04.txt",
-      "plannedSeconds": 373.3,
-      "durationSeconds": 373,
-      "sizeBytes": 4480775
+      "plannedSeconds": 225.8,
+      "durationSeconds": 226,
+      "sizeBytes": 2710613
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "suzhou-liuyuan/stop-05.mp3",
       "src": "audio-assets/suzhou-liuyuan/stop-05.mp3",
       "transcript": "suzhou-liuyuan/stop-05.txt",
-      "plannedSeconds": 357.0499999999999,
-      "durationSeconds": 357,
-      "sizeBytes": 4285797
+      "plannedSeconds": 215.05,
+      "durationSeconds": 215,
+      "sizeBytes": 2581777
     }
   ]
 }

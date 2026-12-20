@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:24:34.118Z",
+  "generatedAt": "2026-12-14T13:05:38.970Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -14,9 +14,9 @@
       "file": "pujiu-temple/intro.mp3",
       "src": "audio-assets/pujiu-temple/intro.mp3",
       "transcript": "pujiu-temple/intro.txt",
-      "plannedSeconds": 71.9,
-      "durationSeconds": 72,
-      "sizeBytes": 863965
+      "plannedSeconds": 80.15,
+      "durationSeconds": 80,
+      "sizeBytes": 963022
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "pujiu-temple/stop-01.mp3",
       "src": "audio-assets/pujiu-temple/stop-01.mp3",
       "transcript": "pujiu-temple/stop-01.txt",
-      "plannedSeconds": 383.04999999999995,
-      "durationSeconds": 383,
-      "sizeBytes": 4597699
+      "plannedSeconds": 232.8,
+      "durationSeconds": 233,
+      "sizeBytes": 2794623
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "pujiu-temple/stop-02.mp3",
       "src": "audio-assets/pujiu-temple/stop-02.mp3",
       "transcript": "pujiu-temple/stop-02.txt",
-      "plannedSeconds": 379.29999999999995,
-      "durationSeconds": 379,
-      "sizeBytes": 4552873
+      "plannedSeconds": 231.3,
+      "durationSeconds": 231,
+      "sizeBytes": 2776755
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "pujiu-temple/stop-03.mp3",
       "src": "audio-assets/pujiu-temple/stop-03.mp3",
       "transcript": "pujiu-temple/stop-03.txt",
-      "plannedSeconds": 401.3,
-      "durationSeconds": 401,
-      "sizeBytes": 4816814
+      "plannedSeconds": 236.55000000000004,
+      "durationSeconds": 237,
+      "sizeBytes": 2839763
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "pujiu-temple/stop-04.mp3",
       "src": "audio-assets/pujiu-temple/stop-04.mp3",
       "transcript": "pujiu-temple/stop-04.txt",
-      "plannedSeconds": 383.3,
-      "durationSeconds": 383,
-      "sizeBytes": 4600834
+      "plannedSeconds": 348.3,
+      "durationSeconds": 348,
+      "sizeBytes": 4180785
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "pujiu-temple/stop-05.mp3",
       "src": "audio-assets/pujiu-temple/stop-05.mp3",
       "transcript": "pujiu-temple/stop-05.txt",
-      "plannedSeconds": 369.54999999999995,
-      "durationSeconds": 370,
-      "sizeBytes": 4435635
+      "plannedSeconds": 210.8,
+      "durationSeconds": 211,
+      "sizeBytes": 2530682
     }
   ]
 }

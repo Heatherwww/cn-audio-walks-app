@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:08:54.639Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "jiayuguan",
+  "cityName": "嘉峪关",
+  "routeId": "xuanbi-wall",
+  "routeTitle": "悬壁长城线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "嘉峪关 · 悬壁长城线 · 路线开场",
+      "file": "xuanbi-wall/intro.mp3",
+      "src": "audio-assets/xuanbi-wall/intro.mp3",
+      "transcript": "xuanbi-wall/intro.txt",
+      "plannedSeconds": 62.40000000000001,
+      "durationSeconds": 62,
+      "sizeBytes": 749862
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "嘉峪关 · 悬壁长城线 · 第 1 站 · 景区入口",
+      "file": "xuanbi-wall/stop-01.mp3",
+      "src": "audio-assets/xuanbi-wall/stop-01.mp3",
+      "transcript": "xuanbi-wall/stop-01.txt",
+      "plannedSeconds": 230.05,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "嘉峪关 · 悬壁长城线 · 第 2 站 · 城墙脚下",
+      "file": "xuanbi-wall/stop-02.mp3",
+      "src": "audio-assets/xuanbi-wall/stop-02.mp3",
+      "transcript": "xuanbi-wall/stop-02.txt",
+      "plannedSeconds": 217.05,
+      "durationSeconds": 217,
+      "sizeBytes": 2605601
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "嘉峪关 · 悬壁长城线 · 第 3 站 · 半山马面",
+      "file": "xuanbi-wall/stop-03.mp3",
+      "src": "audio-assets/xuanbi-wall/stop-03.mp3",
+      "transcript": "xuanbi-wall/stop-03.txt",
+      "plannedSeconds": 218.8,
+      "durationSeconds": 219,
+      "sizeBytes": 2626604
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "嘉峪关 · 悬壁长城线 · 第 4 站 · 山顶敌台",
+      "file": "xuanbi-wall/stop-04.mp3",
+      "src": "audio-assets/xuanbi-wall/stop-04.mp3",
+      "transcript": "xuanbi-wall/stop-04.txt",
+      "plannedSeconds": 225.29999999999998,
+      "durationSeconds": 225,
+      "sizeBytes": 2704657
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "嘉峪关 · 悬壁长城线 · 第 5 站 · 山脚回望",
+      "file": "xuanbi-wall/stop-05.mp3",
+      "src": "audio-assets/xuanbi-wall/stop-05.mp3",
+      "transcript": "xuanbi-wall/stop-05.txt",
+      "plannedSeconds": 344.29999999999995,
+      "durationSeconds": 344,
+      "sizeBytes": 4132824
+    }
+  ]
+}

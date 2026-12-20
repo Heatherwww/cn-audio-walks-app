@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:23:43.419Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "wuwei",
+  "cityName": "武威",
+  "routeId": "wuwei-museum",
+  "routeTitle": "武威市博物馆线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "武威 · 武威市博物馆线 · 路线开场",
+      "file": "wuwei-museum/intro.mp3",
+      "src": "audio-assets/wuwei-museum/intro.mp3",
+      "transcript": "wuwei-museum/intro.txt",
+      "plannedSeconds": 65.65,
+      "durationSeconds": 66,
+      "sizeBytes": 789046
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "武威 · 武威市博物馆线 · 第 1 站 · 序厅",
+      "file": "wuwei-museum/stop-01.mp3",
+      "src": "audio-assets/wuwei-museum/stop-01.mp3",
+      "transcript": "wuwei-museum/stop-01.txt",
+      "plannedSeconds": 221.80000000000004,
+      "durationSeconds": 222,
+      "sizeBytes": 2662653
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "武威 · 武威市博物馆线 · 第 2 站 · 五凉展厅",
+      "file": "wuwei-museum/stop-02.mp3",
+      "src": "audio-assets/wuwei-museum/stop-02.mp3",
+      "transcript": "wuwei-museum/stop-02.txt",
+      "plannedSeconds": 355.55,
+      "durationSeconds": 356,
+      "sizeBytes": 4267616
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "武威 · 武威市博物馆线 · 第 3 站 · 西夏展厅",
+      "file": "wuwei-museum/stop-03.mp3",
+      "src": "audio-assets/wuwei-museum/stop-03.mp3",
+      "transcript": "wuwei-museum/stop-03.txt",
+      "plannedSeconds": 228.8,
+      "durationSeconds": 229,
+      "sizeBytes": 2746662
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "武威 · 武威市博物馆线 · 第 4 站 · 天梯山文物展厅",
+      "file": "wuwei-museum/stop-04.mp3",
+      "src": "audio-assets/wuwei-museum/stop-04.mp3",
+      "transcript": "wuwei-museum/stop-04.txt",
+      "plannedSeconds": 237.05000000000004,
+      "durationSeconds": 237,
+      "sizeBytes": 2845719
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "武威 · 武威市博物馆线 · 第 5 站 · 搬迁档案区",
+      "file": "wuwei-museum/stop-05.mp3",
+      "src": "audio-assets/wuwei-museum/stop-05.mp3",
+      "transcript": "wuwei-museum/stop-05.txt",
+      "plannedSeconds": 231.55000000000004,
+      "durationSeconds": 232,
+      "sizeBytes": 2779890
+    }
+  ]
+}

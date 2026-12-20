@@ -376,6 +376,12 @@ async function main() {
   const options = parseArgs(process.argv.slice(2));
   const api = loadAppApi();
   const { city, route } = routeById(api, options.route);
+  // Yungang audio is the frozen editorial set (audio-assets/yungang/<version>/ +
+  // current.json pointer with sha256-bound chapters). Plain regeneration would
+  // overwrite the global manifest's versioned binding (qa-smoke checks it).
+  if (route.fullGuide) {
+    throw new Error(`${route.id}: editorial-frozen route — do not regenerate with this script (see audio-assets/yungang/current.json)`);
+  }
   const outputRoot = resolve(options.out);
   const routeDir = join(outputRoot, route.id);
   const tempRoot = await mkdtemp(join(tmpdir(), "cn-audio-export-"));

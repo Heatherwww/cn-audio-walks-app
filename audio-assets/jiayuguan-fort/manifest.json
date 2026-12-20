@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:09:25.609Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "jiayuguan",
+  "cityName": "嘉峪关",
+  "routeId": "jiayuguan-fort",
+  "routeTitle": "嘉峪关关城线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "嘉峪关 · 嘉峪关关城线 · 路线开场",
+      "file": "jiayuguan-fort/intro.mp3",
+      "src": "audio-assets/jiayuguan-fort/intro.mp3",
+      "transcript": "jiayuguan-fort/intro.txt",
+      "plannedSeconds": 63.15000000000001,
+      "durationSeconds": 63,
+      "sizeBytes": 758953
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "嘉峪关 · 嘉峪关关城线 · 第 1 站 · 东闸门",
+      "file": "jiayuguan-fort/stop-01.mp3",
+      "src": "audio-assets/jiayuguan-fort/stop-01.mp3",
+      "transcript": "jiayuguan-fort/stop-01.txt",
+      "plannedSeconds": 215.54999999999998,
+      "durationSeconds": 216,
+      "sizeBytes": 2587733
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "嘉峪关 · 嘉峪关关城线 · 第 2 站 · 光化门",
+      "file": "jiayuguan-fort/stop-02.mp3",
+      "src": "audio-assets/jiayuguan-fort/stop-02.mp3",
+      "transcript": "jiayuguan-fort/stop-02.txt",
+      "plannedSeconds": 350.79999999999995,
+      "durationSeconds": 351,
+      "sizeBytes": 4210878
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "嘉峪关 · 嘉峪关关城线 · 第 3 站 · 瓮城",
+      "file": "jiayuguan-fort/stop-03.mp3",
+      "src": "audio-assets/jiayuguan-fort/stop-03.mp3",
+      "transcript": "jiayuguan-fort/stop-03.txt",
+      "plannedSeconds": 219.55000000000007,
+      "durationSeconds": 220,
+      "sizeBytes": 2635694
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "嘉峪关 · 嘉峪关关城线 · 第 4 站 · 内城·游击将军府",
+      "file": "jiayuguan-fort/stop-04.mp3",
+      "src": "audio-assets/jiayuguan-fort/stop-04.mp3",
+      "transcript": "jiayuguan-fort/stop-04.txt",
+      "plannedSeconds": 219.05,
+      "durationSeconds": 219,
+      "sizeBytes": 2629738
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "嘉峪关 · 嘉峪关关城线 · 第 5 站 · 嘉峪关门·出关",
+      "file": "jiayuguan-fort/stop-05.mp3",
+      "src": "audio-assets/jiayuguan-fort/stop-05.mp3",
+      "transcript": "jiayuguan-fort/stop-05.txt",
+      "plannedSeconds": 233.3,
+      "durationSeconds": 233,
+      "sizeBytes": 2800893
+    }
+  ]
+}

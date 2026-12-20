@@ -133,7 +133,8 @@ Page({
             };
           };
           res.data.stops.forEach((s) => {
-            s.imageUrl = s.image ? app.cdnUrl(s.image) : "";
+            s.imageUrl = s.illustration ? app.cdnUrl(s.illustration) : (s.image ? app.cdnUrl(s.image) : "");
+            s.imageIsIllustration = Boolean(s.illustration);
             s.segments = (s.segments || []).map(withTime);
           });
           res.data.intro = (res.data.intro || []).map(withTime);
@@ -190,6 +191,7 @@ Page({
   },
 
   onUnload() {
+    clearTimeout(this.narrationTimer);
     if (this.detailRetryTimer) clearTimeout(this.detailRetryTimer);
     this.narration && this.narration.destroy();
     this.music && this.music.destroy();
@@ -1050,7 +1052,19 @@ Page({
     return app.cdnUrl(asset.src);
   },
 
+  watchNarration() {
+    clearTimeout(this.narrationTimer);
+    this.narrationTimer = setTimeout(() => {
+      if (this.data.playing && this.currentPath) {
+        this.narration.stop();
+        this.onNarrationError({ errMsg: "加载超时" });
+      }
+    }, 20000);
+  },
+
   onNarrationError(res) {
+    clearTimeout(this.narrationTimer);
+    if (!this.currentPath) return;
     // CDN host unreachable on this network: rotate to the next jsDelivr mirror
     // host and retry the same file once per host.
     const maxAttempts = (app.globalData.cdnBases || []).length || 1;
@@ -1060,7 +1074,10 @@ Page({
       // any pending chapter target survives and is applied there.
       this.sourceReady = false;
       this.narration.src = app.cdnUrl(this.currentPath);
-      if (this.data.playing) this.narration.play();
+      if (this.data.playing) {
+        this.narration.play();
+        this.watchNarration();
+      }
       return;
     }
     const code = res && (res.errCode || res.errMsg) ? ` (${res.errCode || res.errMsg})` : "";
@@ -1092,7 +1109,17 @@ Page({
   },
 
   playAsset(asset, mode) {
-    if (!asset) return;
+    clearTimeout(this.narrationTimer);
+    if (!asset || !asset.src) {
+      this.pendingSeekSec = this.currentPath = this.pausedAssetPath = null;
+      this.sourceReady = false;
+      this.narration.stop();
+      this.setData({ playing: false, tourMode: false, progressSec: 0, progressPct: 0,
+        progressLabel: "0:00", durationSec: 0, durationLabel: "",
+        audioError: this.data.tourMode ? "本段暂无音频，整线播放已停止，请阅读讲解稿" : "本段暂无音频，请阅读讲解稿" });
+      this.syncMusic();
+      return;
+    }
     this.pendingSeekSec = null;
     this.sourceReady = false;
     this.pausedAssetPath = null;
@@ -1103,6 +1130,7 @@ Page({
     this.narration.src = this.audioUrl(asset);
     this.narration.playbackRate = this.data.rate;
     this.narration.play();
+    this.watchNarration();
     this.setData({
       playing: true,
       playingMode: mode,
@@ -1135,7 +1163,7 @@ Page({
       return;
     }
     const asset = this.currentAsset();
-    if (!asset) return;
+    if (!asset) return this.playAsset(null, this.data.playingMode);
     // resume the same paused asset in place; only an explicit ended/error or a
     // new selection (clears pausedAssetPath) restarts from 0
     const canResume =
@@ -1145,6 +1173,7 @@ Page({
       this.narration.src;
     if (canResume) {
       this.narration.play();
+      this.watchNarration();
       this.setData({ playing: true, audioError: "" });
       this.syncMusic();
       return;
@@ -1158,7 +1187,7 @@ Page({
     this.updateActiveChapter();
     const audio = this.data.route.audio;
     const asset = audio && audio.stops ? audio.stops[String(index)] : null;
-    if (asset) this.playAsset(asset, "stop");
+    this.playAsset(asset, "stop");
   },
 
   skipToFirstStop() {
@@ -1170,7 +1199,7 @@ Page({
     this.setData({ introSelected: true, playingMode: "intro" });
     this.renderMapCanvas();
     this.updateActiveChapter();
-    if (audio && audio.intro) this.playAsset(audio.intro, "intro");
+    this.playAsset(audio && audio.intro, "intro");
   },
 
   toggleIntroSelect() {
@@ -1197,7 +1226,7 @@ Page({
     this.setData({ stopIndex: next, introSelected: false, playingMode: "stop" });
     this.renderMapCanvas();
     this.updateActiveChapter();
-    if (tourMode && asset) {
+    if (tourMode) {
       this.playAsset(asset, "stop");
       return;
     }
@@ -1228,7 +1257,7 @@ Page({
       const asset = audio && audio.stops ? audio.stops[String(stopIndex)] : null;
       this.setData({ introSelected: false, playingMode: "stop" });
       this.renderMapCanvas();
-      if (this.data.tourMode && asset) {
+      if (this.data.tourMode) {
         this.playAsset(asset, "stop");
       } else {
         this.needRestart = true;
@@ -1266,6 +1295,7 @@ Page({
   onTick() {
     const current = Math.floor(this.narration.currentTime || 0);
     if (current === this.data.progressSec) return;
+    if (this.data.playing) this.watchNarration();
     const duration = this.data.durationSec || 1;
     this.setData({
       progressSec: current,
@@ -1283,7 +1313,7 @@ Page({
     const { minute, seconds: rawSeconds } = event.currentTarget.dataset;
     const seconds = rawSeconds != null ? Number(rawSeconds) : Number(minute) * 60;
     const asset = this.currentAsset();
-    if (!asset) return;
+    if (!asset) return this.playAsset(null, this.data.playingMode);
     // Same asset already bound to the audio context: seek in place. Never
     // reload it, and never wait for a canplay that may not fire again.
     if (!this.needRestart && this.currentPath === asset.src && this.narration.src) {

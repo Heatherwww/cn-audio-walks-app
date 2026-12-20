@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:23:27.209Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "wuwei",
+  "cityName": "武威",
+  "routeId": "baita-temple",
+  "routeTitle": "白塔寺凉州会盟线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "武威 · 白塔寺凉州会盟线 · 路线开场",
+      "file": "baita-temple/intro.mp3",
+      "src": "audio-assets/baita-temple/intro.mp3",
+      "transcript": "baita-temple/intro.txt",
+      "plannedSeconds": 67.64999999999999,
+      "durationSeconds": 68,
+      "sizeBytes": 812870
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "武威 · 白塔寺凉州会盟线 · 第 1 站 · 白塔寺山门",
+      "file": "baita-temple/stop-01.mp3",
+      "src": "audio-assets/baita-temple/stop-01.mp3",
+      "transcript": "baita-temple/stop-01.txt",
+      "plannedSeconds": 236.55,
+      "durationSeconds": 237,
+      "sizeBytes": 2839763
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "武威 · 白塔寺凉州会盟线 · 第 2 站 · 塔林遗址",
+      "file": "baita-temple/stop-02.mp3",
+      "src": "audio-assets/baita-temple/stop-02.mp3",
+      "transcript": "baita-temple/stop-02.txt",
+      "plannedSeconds": 352.55,
+      "durationSeconds": 353,
+      "sizeBytes": 4231880
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "武威 · 白塔寺凉州会盟线 · 第 3 站 · 萨班灵骨塔遗址",
+      "file": "baita-temple/stop-03.mp3",
+      "src": "audio-assets/baita-temple/stop-03.mp3",
+      "transcript": "baita-temple/stop-03.txt",
+      "plannedSeconds": 233.3,
+      "durationSeconds": 233,
+      "sizeBytes": 2800893
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "武威 · 白塔寺凉州会盟线 · 第 4 站 · 陈列馆",
+      "file": "baita-temple/stop-04.mp3",
+      "src": "audio-assets/baita-temple/stop-04.mp3",
+      "transcript": "baita-temple/stop-04.txt",
+      "plannedSeconds": 229.3,
+      "durationSeconds": 229,
+      "sizeBytes": 2752618
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "武威 · 白塔寺凉州会盟线 · 第 5 站 · 遗址广场",
+      "file": "baita-temple/stop-05.mp3",
+      "src": "audio-assets/baita-temple/stop-05.mp3",
+      "transcript": "baita-temple/stop-05.txt",
+      "plannedSeconds": 219.8,
+      "durationSeconds": 220,
+      "sizeBytes": 2638829
+    }
+  ]
+}

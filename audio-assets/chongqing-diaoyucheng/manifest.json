@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:58:44.158Z",
+  "generatedAt": "2026-12-14T12:17:09.717Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chongqing",
   "cityName": "重庆",
@@ -14,9 +14,9 @@
       "file": "chongqing-diaoyucheng/intro.mp3",
       "src": "audio-assets/chongqing-diaoyucheng/intro.mp3",
       "transcript": "chongqing-diaoyucheng/intro.txt",
-      "plannedSeconds": 72.15,
-      "durationSeconds": 72,
-      "sizeBytes": 866786
+      "plannedSeconds": 78.65,
+      "durationSeconds": 79,
+      "sizeBytes": 944840
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "chongqing-diaoyucheng/stop-01.mp3",
       "src": "audio-assets/chongqing-diaoyucheng/stop-01.mp3",
       "transcript": "chongqing-diaoyucheng/stop-01.txt",
-      "plannedSeconds": 377.04999999999995,
-      "durationSeconds": 377,
-      "sizeBytes": 4525601
+      "plannedSeconds": 367.29999999999995,
+      "durationSeconds": 367,
+      "sizeBytes": 4408677
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chongqing-diaoyucheng/stop-02.mp3",
       "src": "audio-assets/chongqing-diaoyucheng/stop-02.mp3",
       "transcript": "chongqing-diaoyucheng/stop-02.txt",
-      "plannedSeconds": 398.04999999999995,
-      "durationSeconds": 398,
-      "sizeBytes": 4777630
+      "plannedSeconds": 232.3,
+      "durationSeconds": 232,
+      "sizeBytes": 2788667
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "chongqing-diaoyucheng/stop-03.mp3",
       "src": "audio-assets/chongqing-diaoyucheng/stop-03.mp3",
       "transcript": "chongqing-diaoyucheng/stop-03.txt",
-      "plannedSeconds": 378.05000000000007,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 220.05,
+      "durationSeconds": 220,
+      "sizeBytes": 2641650
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "chongqing-diaoyucheng/stop-04.mp3",
       "src": "audio-assets/chongqing-diaoyucheng/stop-04.mp3",
       "transcript": "chongqing-diaoyucheng/stop-04.txt",
-      "plannedSeconds": 384.8,
-      "durationSeconds": 385,
-      "sizeBytes": 4618702
+      "plannedSeconds": 253.79999999999998,
+      "durationSeconds": 254,
+      "sizeBytes": 3046653
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "chongqing-diaoyucheng/stop-05.mp3",
       "src": "audio-assets/chongqing-diaoyucheng/stop-05.mp3",
       "transcript": "chongqing-diaoyucheng/stop-05.txt",
-      "plannedSeconds": 390.8,
-      "durationSeconds": 391,
-      "sizeBytes": 4690799
+      "plannedSeconds": 224.55000000000004,
+      "durationSeconds": 225,
+      "sizeBytes": 2695880
     }
   ]
 }

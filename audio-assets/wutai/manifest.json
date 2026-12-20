@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:43:51.500Z",
+  "generatedAt": "2026-12-18T06:37:57.898Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -14,9 +14,9 @@
       "file": "wutai/intro.mp3",
       "src": "audio-assets/wutai/intro.mp3",
       "transcript": "wutai/intro.txt",
-      "plannedSeconds": 65.4,
+      "plannedSeconds": 65.15,
       "durationSeconds": 65,
-      "sizeBytes": 785911
+      "sizeBytes": 783090
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "wutai/stop-01.mp3",
       "src": "audio-assets/wutai/stop-01.mp3",
       "transcript": "wutai/stop-01.txt",
-      "plannedSeconds": 377.30000000000007,
-      "durationSeconds": 377,
-      "sizeBytes": 4528736
+      "plannedSeconds": 352.55,
+      "durationSeconds": 353,
+      "sizeBytes": 4231880
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "wutai/stop-02.mp3",
       "src": "audio-assets/wutai/stop-02.mp3",
       "transcript": "wutai/stop-02.txt",
-      "plannedSeconds": 386.29999999999995,
-      "durationSeconds": 386,
-      "sizeBytes": 4636883
+      "plannedSeconds": 243.55,
+      "durationSeconds": 244,
+      "sizeBytes": 2923773
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "wutai/stop-03.mp3",
       "src": "audio-assets/wutai/stop-03.mp3",
       "transcript": "wutai/stop-03.txt",
-      "plannedSeconds": 358.0499999999999,
-      "durationSeconds": 358,
-      "sizeBytes": 4297709
+      "plannedSeconds": 211.8,
+      "durationSeconds": 212,
+      "sizeBytes": 2542594
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "wutai/stop-04.mp3",
       "src": "audio-assets/wutai/stop-04.mp3",
       "transcript": "wutai/stop-04.txt",
-      "plannedSeconds": 364.54999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4375763
+      "plannedSeconds": 226.79999999999995,
+      "durationSeconds": 227,
+      "sizeBytes": 2722839
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "wutai/stop-05.mp3",
       "src": "audio-assets/wutai/stop-05.mp3",
       "transcript": "wutai/stop-05.txt",
-      "plannedSeconds": 369.55,
-      "durationSeconds": 370,
-      "sizeBytes": 4435635
+      "plannedSeconds": 217.04999999999998,
+      "durationSeconds": 217,
+      "sizeBytes": 2605601
     }
   ]
 }

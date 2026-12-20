@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:51:04.436Z",
+  "generatedAt": "2026-12-18T06:28:18.770Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shanghai",
   "cityName": "上海",
@@ -25,9 +25,9 @@
       "file": "shanghai-suzhou-creek/stop-01.mp3",
       "src": "audio-assets/shanghai-suzhou-creek/stop-01.mp3",
       "transcript": "shanghai-suzhou-creek/stop-01.txt",
-      "plannedSeconds": 402.29999999999995,
-      "durationSeconds": 402,
-      "sizeBytes": 4828726
+      "plannedSeconds": 261.55,
+      "durationSeconds": 262,
+      "sizeBytes": 3139753
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "shanghai-suzhou-creek/stop-02.mp3",
       "src": "audio-assets/shanghai-suzhou-creek/stop-02.mp3",
       "transcript": "shanghai-suzhou-creek/stop-02.txt",
-      "plannedSeconds": 381.05,
-      "durationSeconds": 381,
-      "sizeBytes": 4573875
+      "plannedSeconds": 228.8,
+      "durationSeconds": 229,
+      "sizeBytes": 2746662
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "shanghai-suzhou-creek/stop-03.mp3",
       "src": "audio-assets/shanghai-suzhou-creek/stop-03.mp3",
       "transcript": "shanghai-suzhou-creek/stop-03.txt",
-      "plannedSeconds": 385.29999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4624657
+      "plannedSeconds": 249.04999999999998,
+      "durationSeconds": 249,
+      "sizeBytes": 2989601
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "shanghai-suzhou-creek/stop-04.mp3",
       "src": "audio-assets/shanghai-suzhou-creek/stop-04.mp3",
       "transcript": "shanghai-suzhou-creek/stop-04.txt",
-      "plannedSeconds": 393.29999999999995,
-      "durationSeconds": 393,
-      "sizeBytes": 4720893
+      "plannedSeconds": 369.04999999999995,
+      "durationSeconds": 369,
+      "sizeBytes": 4429679
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "shanghai-suzhou-creek/stop-05.mp3",
       "src": "audio-assets/shanghai-suzhou-creek/stop-05.mp3",
       "transcript": "shanghai-suzhou-creek/stop-05.txt",
-      "plannedSeconds": 384.79999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4618702
+      "plannedSeconds": 236.05,
+      "durationSeconds": 236,
+      "sizeBytes": 2833807
     }
   ]
 }

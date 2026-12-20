@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T22:24:31.033Z",
+  "generatedAt": "2026-12-14T12:27:44.214Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -14,9 +14,9 @@
       "file": "guangzhou-chen-clan/intro.mp3",
       "src": "audio-assets/guangzhou-chen-clan/intro.mp3",
       "transcript": "guangzhou-chen-clan/intro.txt",
-      "plannedSeconds": 71.9,
-      "durationSeconds": 72,
-      "sizeBytes": 863965
+      "plannedSeconds": 78.4,
+      "durationSeconds": 78,
+      "sizeBytes": 942019
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guangzhou-chen-clan/stop-01.mp3",
       "src": "audio-assets/guangzhou-chen-clan/stop-01.mp3",
       "transcript": "guangzhou-chen-clan/stop-01.txt",
-      "plannedSeconds": 391.8,
-      "durationSeconds": 392,
-      "sizeBytes": 4702711
+      "plannedSeconds": 230.04999999999998,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guangzhou-chen-clan/stop-02.mp3",
       "src": "audio-assets/guangzhou-chen-clan/stop-02.mp3",
       "transcript": "guangzhou-chen-clan/stop-02.txt",
-      "plannedSeconds": 396.55,
-      "durationSeconds": 397,
-      "sizeBytes": 4759763
+      "plannedSeconds": 269.3,
+      "durationSeconds": 269,
+      "sizeBytes": 3232853
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guangzhou-chen-clan/stop-03.mp3",
       "src": "audio-assets/guangzhou-chen-clan/stop-03.mp3",
       "transcript": "guangzhou-chen-clan/stop-03.txt",
-      "plannedSeconds": 388.30000000000007,
-      "durationSeconds": 388,
-      "sizeBytes": 4660706
+      "plannedSeconds": 224.3,
+      "durationSeconds": 224,
+      "sizeBytes": 2692746
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guangzhou-chen-clan/stop-04.mp3",
       "src": "audio-assets/guangzhou-chen-clan/stop-04.mp3",
       "transcript": "guangzhou-chen-clan/stop-04.txt",
-      "plannedSeconds": 380.04999999999995,
-      "durationSeconds": 380,
-      "sizeBytes": 4561650
+      "plannedSeconds": 351.55000000000007,
+      "durationSeconds": 352,
+      "sizeBytes": 4219655
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guangzhou-chen-clan/stop-05.mp3",
       "src": "audio-assets/guangzhou-chen-clan/stop-05.mp3",
       "transcript": "guangzhou-chen-clan/stop-05.txt",
-      "plannedSeconds": 390.29999999999995,
-      "durationSeconds": 390,
-      "sizeBytes": 4684844
+      "plannedSeconds": 231.05,
+      "durationSeconds": 231,
+      "sizeBytes": 2773621
     }
   ]
 }

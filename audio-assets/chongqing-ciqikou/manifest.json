@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:58:42.284Z",
+  "generatedAt": "2026-12-14T12:17:14.491Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chongqing",
   "cityName": "重庆",
@@ -14,9 +14,9 @@
       "file": "chongqing-ciqikou/intro.mp3",
       "src": "audio-assets/chongqing-ciqikou/intro.mp3",
       "transcript": "chongqing-ciqikou/intro.txt",
-      "plannedSeconds": 67.4,
-      "durationSeconds": 67,
-      "sizeBytes": 810048
+      "plannedSeconds": 74.15,
+      "durationSeconds": 74,
+      "sizeBytes": 890924
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "chongqing-ciqikou/stop-01.mp3",
       "src": "audio-assets/chongqing-ciqikou/stop-01.mp3",
       "transcript": "chongqing-ciqikou/stop-01.txt",
-      "plannedSeconds": 380.79999999999995,
-      "durationSeconds": 381,
-      "sizeBytes": 4570741
+      "plannedSeconds": 362.79999999999995,
+      "durationSeconds": 363,
+      "sizeBytes": 4354760
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chongqing-ciqikou/stop-02.mp3",
       "src": "audio-assets/chongqing-ciqikou/stop-02.mp3",
       "transcript": "chongqing-ciqikou/stop-02.txt",
-      "plannedSeconds": 359.30000000000007,
-      "durationSeconds": 359,
-      "sizeBytes": 4312755
+      "plannedSeconds": 227.55,
+      "durationSeconds": 228,
+      "sizeBytes": 2731616
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "chongqing-ciqikou/stop-03.mp3",
       "src": "audio-assets/chongqing-ciqikou/stop-03.mp3",
       "transcript": "chongqing-ciqikou/stop-03.txt",
-      "plannedSeconds": 381.54999999999995,
-      "durationSeconds": 382,
-      "sizeBytes": 4579831
+      "plannedSeconds": 219.05000000000004,
+      "durationSeconds": 219,
+      "sizeBytes": 2629738
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "chongqing-ciqikou/stop-04.mp3",
       "src": "audio-assets/chongqing-ciqikou/stop-04.mp3",
       "transcript": "chongqing-ciqikou/stop-04.txt",
-      "plannedSeconds": 371.3,
-      "durationSeconds": 371,
-      "sizeBytes": 4456638
+      "plannedSeconds": 214.3,
+      "durationSeconds": 214,
+      "sizeBytes": 2572687
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "chongqing-ciqikou/stop-05.mp3",
       "src": "audio-assets/chongqing-ciqikou/stop-05.mp3",
       "transcript": "chongqing-ciqikou/stop-05.txt",
-      "plannedSeconds": 380.05,
-      "durationSeconds": 380,
-      "sizeBytes": 4561650
+      "plannedSeconds": 249.55,
+      "durationSeconds": 250,
+      "sizeBytes": 2995870
     }
   ]
 }

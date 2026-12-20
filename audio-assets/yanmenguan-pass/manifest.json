@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:12:43.258Z",
+  "generatedAt": "2026-12-18T06:46:58.686Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -14,9 +14,9 @@
       "file": "yanmenguan-pass/intro.mp3",
       "src": "audio-assets/yanmenguan-pass/intro.mp3",
       "transcript": "yanmenguan-pass/intro.txt",
-      "plannedSeconds": 72.65,
-      "durationSeconds": 73,
-      "sizeBytes": 873056
+      "plannedSeconds": 72.4,
+      "durationSeconds": 72,
+      "sizeBytes": 869921
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "yanmenguan-pass/stop-01.mp3",
       "src": "audio-assets/yanmenguan-pass/stop-01.mp3",
       "transcript": "yanmenguan-pass/stop-01.txt",
-      "plannedSeconds": 362.05000000000007,
-      "durationSeconds": 362,
-      "sizeBytes": 4345670
+      "plannedSeconds": 329.05000000000007,
+      "durationSeconds": 329,
+      "sizeBytes": 3949758
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "yanmenguan-pass/stop-02.mp3",
       "src": "audio-assets/yanmenguan-pass/stop-02.mp3",
       "transcript": "yanmenguan-pass/stop-02.txt",
-      "plannedSeconds": 366.8,
-      "durationSeconds": 367,
-      "sizeBytes": 4402721
+      "plannedSeconds": 215.30000000000004,
+      "durationSeconds": 215,
+      "sizeBytes": 2584599
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "yanmenguan-pass/stop-03.mp3",
       "src": "audio-assets/yanmenguan-pass/stop-03.mp3",
       "transcript": "yanmenguan-pass/stop-03.txt",
-      "plannedSeconds": 386.54999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4639704
+      "plannedSeconds": 220.05,
+      "durationSeconds": 220,
+      "sizeBytes": 2641650
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "yanmenguan-pass/stop-04.mp3",
       "src": "audio-assets/yanmenguan-pass/stop-04.mp3",
       "transcript": "yanmenguan-pass/stop-04.txt",
-      "plannedSeconds": 369.8,
-      "durationSeconds": 370,
-      "sizeBytes": 4438770
+      "plannedSeconds": 215.05,
+      "durationSeconds": 215,
+      "sizeBytes": 2581777
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "yanmenguan-pass/stop-05.mp3",
       "src": "audio-assets/yanmenguan-pass/stop-05.mp3",
       "transcript": "yanmenguan-pass/stop-05.txt",
-      "plannedSeconds": 365.05,
-      "durationSeconds": 365,
-      "sizeBytes": 4381719
+      "plannedSeconds": 214.29999999999998,
+      "durationSeconds": 214,
+      "sizeBytes": 2572687
     }
   ]
 }

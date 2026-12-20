@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:19:21.967Z",
+  "generatedAt": "2026-12-18T06:33:08.869Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -14,9 +14,9 @@
       "file": "shuozhou-old-city/intro.mp3",
       "src": "audio-assets/shuozhou-old-city/intro.mp3",
       "transcript": "shuozhou-old-city/intro.txt",
-      "plannedSeconds": 71.65,
-      "durationSeconds": 72,
-      "sizeBytes": 860830
+      "plannedSeconds": 71.15,
+      "durationSeconds": 71,
+      "sizeBytes": 854875
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "shuozhou-old-city/stop-01.mp3",
       "src": "audio-assets/shuozhou-old-city/stop-01.mp3",
       "transcript": "shuozhou-old-city/stop-01.txt",
-      "plannedSeconds": 386.8,
-      "durationSeconds": 387,
-      "sizeBytes": 4642839
+      "plannedSeconds": 245.55,
+      "durationSeconds": 246,
+      "sizeBytes": 2947596
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "shuozhou-old-city/stop-02.mp3",
       "src": "audio-assets/shuozhou-old-city/stop-02.mp3",
       "transcript": "shuozhou-old-city/stop-02.txt",
-      "plannedSeconds": 371.04999999999995,
-      "durationSeconds": 371,
-      "sizeBytes": 4453817
+      "plannedSeconds": 214.05000000000004,
+      "durationSeconds": 214,
+      "sizeBytes": 2569866
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "shuozhou-old-city/stop-03.mp3",
       "src": "audio-assets/shuozhou-old-city/stop-03.mp3",
       "transcript": "shuozhou-old-city/stop-03.txt",
-      "plannedSeconds": 407.3,
-      "durationSeconds": 407,
-      "sizeBytes": 4888599
+      "plannedSeconds": 235.55,
+      "durationSeconds": 236,
+      "sizeBytes": 2827851
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "shuozhou-old-city/stop-04.mp3",
       "src": "audio-assets/shuozhou-old-city/stop-04.mp3",
       "transcript": "shuozhou-old-city/stop-04.txt",
-      "plannedSeconds": 378.0499999999999,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 338.79999999999995,
+      "durationSeconds": 339,
+      "sizeBytes": 4066682
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "shuozhou-old-city/stop-05.mp3",
       "src": "audio-assets/shuozhou-old-city/stop-05.mp3",
       "transcript": "shuozhou-old-city/stop-05.txt",
-      "plannedSeconds": 360.54999999999995,
-      "durationSeconds": 361,
-      "sizeBytes": 4327802
+      "plannedSeconds": 206.54999999999998,
+      "durationSeconds": 207,
+      "sizeBytes": 2479586
     }
   ]
 }

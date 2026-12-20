@@ -3,13 +3,13 @@
   <view class="route-title">{{route.title}}</view>
   <view class="route-path">{{route.start}} → {{route.end}}</view>
   <view class="route-meta">
-    <text class="route-meta-item">{{route.audioMinutes}} 分钟讲解</text>
+    <text class="route-meta-item">{{route.audio ? route.audioMinutes + " 分钟讲解" : "图文导览 · 暂无音频"}}</text>
     <text class="route-meta-item">{{route.stops.length}} 站</text>
   </view>
 </view>
 
 <view class="map-hint">{{mapGeoFit ? "地理数据 © OpenStreetMap contributors · 编号听点为约略位置，以现场标识为准" : "路线示意 · 以现场标识为准"}}</view>
-<view class="intro-link" wx:if="{{mapSchematic}}" bindtap="playIntro">{{introSelected ? "正在听路线开场" : "听路线开场 · " + introDurationLabel}}</view>
+<view class="intro-link" wx:if="{{mapSchematic}}" bindtap="playIntro">{{route.audio && route.audio.intro ? (playing && introSelected ? "正在听路线开场" : "听路线开场 · " + introDurationLabel) : "阅读路线开场"}}</view>
 
 <canvas type="2d" id="routeMap" class="route-map" style="height: {{mapHeight}}px" bindtap="onMapTap" bindtouchstart="onMapTouchStart" bindtouchmove="onMapTouchMove" bindtouchend="onMapTouchEnd" bindtouchcancel="onMapTouchEnd"></canvas>
 <view wx:if="{{mapZoomed}}" class="map-reset-btn" bindtap="resetMapView">复位地图</view>
@@ -54,7 +54,7 @@
     </view>
 
     <view class="chapter-list" wx:if="{{detailReady && detail.stops[stopIndex].segments[0].title}}">
-      <view class="chapter-list-head"><text>章节目录</text><text class="chapter-list-note">点击播放</text></view>
+      <view class="chapter-list-head"><text>章节目录</text><text class="chapter-list-note" wx:if="{{route.audio}}">点击播放</text></view>
       <view wx:for="{{detail.stops[stopIndex].segments}}" wx:for-item="chapter" wx:key="index" class="chapter-item {{activeChapterSec === chapter.seconds ? 'chapter-item-active' : ''}}" data-seconds="{{chapter.seconds}}" bindtap="seekToSegment">
         <text class="chapter-item-time">{{chapter.timeLabel}}</text>
         <text class="chapter-item-title">{{chapter.displayTitle || chapter.title}}</text>
@@ -84,7 +84,7 @@
   </block>
 </view>
 
-<view class="player-dock" wx:if="{{route}}">
+<view class="player-dock" wx:if="{{route && route.audio}}">
   <view class="dock-panel" wx:if="{{settingsOpen}}">
     <view class="panel-row">
       <text class="panel-label">倍速</text>

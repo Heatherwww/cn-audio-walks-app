@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:10:21.617Z",
+  "generatedAt": "2026-12-18T06:27:59.361Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -25,9 +25,9 @@
       "file": "shuanglin-temple/stop-01.mp3",
       "src": "audio-assets/shuanglin-temple/stop-01.mp3",
       "transcript": "shuanglin-temple/stop-01.txt",
-      "plannedSeconds": 402.79999999999995,
-      "durationSeconds": 403,
-      "sizeBytes": 4834682
+      "plannedSeconds": 230.04999999999998,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "shuanglin-temple/stop-02.mp3",
       "src": "audio-assets/shuanglin-temple/stop-02.mp3",
       "transcript": "shuanglin-temple/stop-02.txt",
-      "plannedSeconds": 382.29999999999995,
-      "durationSeconds": 382,
-      "sizeBytes": 4588608
+      "plannedSeconds": 341.79999999999995,
+      "durationSeconds": 342,
+      "sizeBytes": 4102731
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "shuanglin-temple/stop-03.mp3",
       "src": "audio-assets/shuanglin-temple/stop-03.mp3",
       "transcript": "shuanglin-temple/stop-03.txt",
-      "plannedSeconds": 385.29999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4624657
+      "plannedSeconds": 224.79999999999998,
+      "durationSeconds": 225,
+      "sizeBytes": 2698702
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "shuanglin-temple/stop-04.mp3",
       "src": "audio-assets/shuanglin-temple/stop-04.mp3",
       "transcript": "shuanglin-temple/stop-04.txt",
-      "plannedSeconds": 402.55,
-      "durationSeconds": 403,
-      "sizeBytes": 4831861
+      "plannedSeconds": 237.3,
+      "durationSeconds": 237,
+      "sizeBytes": 2848853
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "shuanglin-temple/stop-05.mp3",
       "src": "audio-assets/shuanglin-temple/stop-05.mp3",
       "transcript": "shuanglin-temple/stop-05.txt",
-      "plannedSeconds": 379.05,
-      "durationSeconds": 379,
-      "sizeBytes": 4549738
+      "plannedSeconds": 212.54999999999998,
+      "durationSeconds": 213,
+      "sizeBytes": 2551684
     }
   ]
 }

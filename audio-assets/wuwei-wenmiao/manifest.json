@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:22:54.261Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "wuwei",
+  "cityName": "武威",
+  "routeId": "wuwei-wenmiao",
+  "routeTitle": "武威文庙西夏碑线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "武威 · 武威文庙西夏碑线 · 路线开场",
+      "file": "wuwei-wenmiao/intro.mp3",
+      "src": "audio-assets/wuwei-wenmiao/intro.mp3",
+      "transcript": "wuwei-wenmiao/intro.txt",
+      "plannedSeconds": 64.15,
+      "durationSeconds": 64,
+      "sizeBytes": 770865
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "武威 · 武威文庙西夏碑线 · 第 1 站 · 棂星门",
+      "file": "wuwei-wenmiao/stop-01.mp3",
+      "src": "audio-assets/wuwei-wenmiao/stop-01.mp3",
+      "transcript": "wuwei-wenmiao/stop-01.txt",
+      "plannedSeconds": 354.79999999999995,
+      "durationSeconds": 355,
+      "sizeBytes": 4258839
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "武威 · 武威文庙西夏碑线 · 第 2 站 · 大成殿",
+      "file": "wuwei-wenmiao/stop-02.mp3",
+      "src": "audio-assets/wuwei-wenmiao/stop-02.mp3",
+      "transcript": "wuwei-wenmiao/stop-02.txt",
+      "plannedSeconds": 223.30000000000004,
+      "durationSeconds": 223,
+      "sizeBytes": 2680834
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "武威 · 武威文庙西夏碑线 · 第 3 站 · 碑廊",
+      "file": "wuwei-wenmiao/stop-03.mp3",
+      "src": "audio-assets/wuwei-wenmiao/stop-03.mp3",
+      "transcript": "wuwei-wenmiao/stop-03.txt",
+      "plannedSeconds": 224.8,
+      "durationSeconds": 225,
+      "sizeBytes": 2698702
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "武威 · 武威文庙西夏碑线 · 第 4 站 · 西夏碑",
+      "file": "wuwei-wenmiao/stop-04.mp3",
+      "src": "audio-assets/wuwei-wenmiao/stop-04.mp3",
+      "transcript": "wuwei-wenmiao/stop-04.txt",
+      "plannedSeconds": 249.80000000000004,
+      "durationSeconds": 250,
+      "sizeBytes": 2998692
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "武威 · 武威文庙西夏碑线 · 第 5 站 · 凉州陈列",
+      "file": "wuwei-wenmiao/stop-05.mp3",
+      "src": "audio-assets/wuwei-wenmiao/stop-05.mp3",
+      "transcript": "wuwei-wenmiao/stop-05.txt",
+      "plannedSeconds": 232.54999999999998,
+      "durationSeconds": 233,
+      "sizeBytes": 2791802
+    }
+  ]
+}

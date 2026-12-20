@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:58:21.015Z",
+  "generatedAt": "2026-12-18T06:42:30.747Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -25,9 +25,9 @@
       "file": "xian-daming-palace/stop-01.mp3",
       "src": "audio-assets/xian-daming-palace/stop-01.mp3",
       "transcript": "xian-daming-palace/stop-01.txt",
-      "plannedSeconds": 367.04999999999995,
-      "durationSeconds": 367,
-      "sizeBytes": 4405856
+      "plannedSeconds": 224.05000000000004,
+      "durationSeconds": 224,
+      "sizeBytes": 2689611
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "xian-daming-palace/stop-02.mp3",
       "src": "audio-assets/xian-daming-palace/stop-02.mp3",
       "transcript": "xian-daming-palace/stop-02.txt",
-      "plannedSeconds": 361.8,
-      "durationSeconds": 362,
-      "sizeBytes": 4342848
+      "plannedSeconds": 219.29999999999998,
+      "durationSeconds": 219,
+      "sizeBytes": 2632873
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "xian-daming-palace/stop-03.mp3",
       "src": "audio-assets/xian-daming-palace/stop-03.mp3",
       "transcript": "xian-daming-palace/stop-03.txt",
-      "plannedSeconds": 377.29999999999995,
-      "durationSeconds": 377,
-      "sizeBytes": 4528736
+      "plannedSeconds": 229.04999999999998,
+      "durationSeconds": 229,
+      "sizeBytes": 2749797
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "xian-daming-palace/stop-04.mp3",
       "src": "audio-assets/xian-daming-palace/stop-04.mp3",
       "transcript": "xian-daming-palace/stop-04.txt",
-      "plannedSeconds": 370.04999999999995,
-      "durationSeconds": 370,
-      "sizeBytes": 4441591
+      "plannedSeconds": 347.04999999999995,
+      "durationSeconds": 347,
+      "sizeBytes": 4165738
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "xian-daming-palace/stop-05.mp3",
       "src": "audio-assets/xian-daming-palace/stop-05.mp3",
       "transcript": "xian-daming-palace/stop-05.txt",
-      "plannedSeconds": 372.54999999999995,
-      "durationSeconds": 373,
-      "sizeBytes": 4471684
+      "plannedSeconds": 223.05000000000004,
+      "durationSeconds": 223,
+      "sizeBytes": 2677699
     }
   ]
 }

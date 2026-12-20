@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:46:30.400Z",
+  "generatedAt": "2026-12-14T12:59:33.379Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,9 @@
       "file": "nanjing-linggu/intro.mp3",
       "src": "audio-assets/nanjing-linggu/intro.mp3",
       "transcript": "nanjing-linggu/intro.txt",
-      "plannedSeconds": 68.15,
-      "durationSeconds": 68,
-      "sizeBytes": 818826
+      "plannedSeconds": 74.89999999999999,
+      "durationSeconds": 75,
+      "sizeBytes": 900014
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "nanjing-linggu/stop-01.mp3",
       "src": "audio-assets/nanjing-linggu/stop-01.mp3",
       "transcript": "nanjing-linggu/stop-01.txt",
-      "plannedSeconds": 376.5499999999999,
-      "durationSeconds": 377,
-      "sizeBytes": 4519645
+      "plannedSeconds": 217.55,
+      "durationSeconds": 218,
+      "sizeBytes": 2611870
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "nanjing-linggu/stop-02.mp3",
       "src": "audio-assets/nanjing-linggu/stop-02.mp3",
       "transcript": "nanjing-linggu/stop-02.txt",
-      "plannedSeconds": 389.54999999999995,
-      "durationSeconds": 390,
-      "sizeBytes": 4675753
+      "plannedSeconds": 236.3,
+      "durationSeconds": 236,
+      "sizeBytes": 2836628
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "nanjing-linggu/stop-03.mp3",
       "src": "audio-assets/nanjing-linggu/stop-03.mp3",
       "transcript": "nanjing-linggu/stop-03.txt",
-      "plannedSeconds": 398.04999999999995,
-      "durationSeconds": 398,
-      "sizeBytes": 4777630
+      "plannedSeconds": 240.54999999999998,
+      "durationSeconds": 241,
+      "sizeBytes": 2887724
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "nanjing-linggu/stop-04.mp3",
       "src": "audio-assets/nanjing-linggu/stop-04.mp3",
       "transcript": "nanjing-linggu/stop-04.txt",
-      "plannedSeconds": 389.79999999999995,
-      "durationSeconds": 390,
-      "sizeBytes": 4678888
+      "plannedSeconds": 360.54999999999995,
+      "durationSeconds": 361,
+      "sizeBytes": 4327802
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "nanjing-linggu/stop-05.mp3",
       "src": "audio-assets/nanjing-linggu/stop-05.mp3",
       "transcript": "nanjing-linggu/stop-05.txt",
-      "plannedSeconds": 388.04999999999995,
-      "durationSeconds": 388,
-      "sizeBytes": 4657885
+      "plannedSeconds": 230.8,
+      "durationSeconds": 231,
+      "sizeBytes": 2770799
     }
   ]
 }

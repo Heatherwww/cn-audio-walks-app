@@ -4,7 +4,8 @@ const PROVINCES = {
   datong: "山西", jinzhong: "山西", taiyuan: "山西", xinzhou: "山西", shuozhou: "山西", yuncheng: "山西",
   beijing: "北京", shanghai: "上海", xian: "陕西", chengdu: "四川",
   hangzhou: "浙江", suzhou: "江苏", nanjing: "江苏",
-  guilin: "广西", chongqing: "重庆", guangzhou: "广东"
+  guilin: "广西", chongqing: "重庆", guangzhou: "广东", shijiazhuang: "河北",
+  wuwei: "甘肃", zhangye: "甘肃", jiayuguan: "甘肃"
 };
 
 function buildDirectory() {

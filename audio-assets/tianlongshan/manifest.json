@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:12:55.298Z",
+  "generatedAt": "2026-12-18T06:38:19.438Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -14,9 +14,9 @@
       "file": "tianlongshan/intro.mp3",
       "src": "audio-assets/tianlongshan/intro.mp3",
       "transcript": "tianlongshan/intro.txt",
-      "plannedSeconds": 69.65000000000002,
+      "plannedSeconds": 70.15000000000002,
       "durationSeconds": 70,
-      "sizeBytes": 837007
+      "sizeBytes": 842963
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "tianlongshan/stop-01.mp3",
       "src": "audio-assets/tianlongshan/stop-01.mp3",
       "transcript": "tianlongshan/stop-01.txt",
-      "plannedSeconds": 386.29999999999995,
-      "durationSeconds": 386,
-      "sizeBytes": 4636883
+      "plannedSeconds": 244.29999999999998,
+      "durationSeconds": 244,
+      "sizeBytes": 2932863
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "tianlongshan/stop-02.mp3",
       "src": "audio-assets/tianlongshan/stop-02.mp3",
       "transcript": "tianlongshan/stop-02.txt",
-      "plannedSeconds": 399.29999999999995,
-      "durationSeconds": 399,
-      "sizeBytes": 4792677
+      "plannedSeconds": 238.8,
+      "durationSeconds": 239,
+      "sizeBytes": 2866721
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "tianlongshan/stop-03.mp3",
       "src": "audio-assets/tianlongshan/stop-03.mp3",
       "transcript": "tianlongshan/stop-03.txt",
-      "plannedSeconds": 371.29999999999995,
-      "durationSeconds": 371,
-      "sizeBytes": 4456638
+      "plannedSeconds": 218.54999999999998,
+      "durationSeconds": 219,
+      "sizeBytes": 2623782
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "tianlongshan/stop-04.mp3",
       "src": "audio-assets/tianlongshan/stop-04.mp3",
       "transcript": "tianlongshan/stop-04.txt",
-      "plannedSeconds": 384.8,
-      "durationSeconds": 385,
-      "sizeBytes": 4618702
+      "plannedSeconds": 369.04999999999995,
+      "durationSeconds": 369,
+      "sizeBytes": 4429679
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "tianlongshan/stop-05.mp3",
       "src": "audio-assets/tianlongshan/stop-05.mp3",
       "transcript": "tianlongshan/stop-05.txt",
-      "plannedSeconds": 387.04999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4645660
+      "plannedSeconds": 231.30000000000004,
+      "durationSeconds": 231,
+      "sizeBytes": 2776755
     }
   ]
 }

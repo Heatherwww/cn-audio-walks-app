@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:52:59.670Z",
+  "generatedAt": "2026-12-14T12:42:26.287Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guilin",
   "cityName": "桂林",
@@ -14,9 +14,9 @@
       "file": "guilin-wangcheng/intro.mp3",
       "src": "audio-assets/guilin-wangcheng/intro.mp3",
       "transcript": "guilin-wangcheng/intro.txt",
-      "plannedSeconds": 72.65,
-      "durationSeconds": 73,
-      "sizeBytes": 873056
+      "plannedSeconds": 79.15,
+      "durationSeconds": 79,
+      "sizeBytes": 950796
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guilin-wangcheng/stop-01.mp3",
       "src": "audio-assets/guilin-wangcheng/stop-01.mp3",
       "transcript": "guilin-wangcheng/stop-01.txt",
-      "plannedSeconds": 395.55,
-      "durationSeconds": 396,
-      "sizeBytes": 4747851
+      "plannedSeconds": 234.05000000000004,
+      "durationSeconds": 234,
+      "sizeBytes": 2809670
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guilin-wangcheng/stop-02.mp3",
       "src": "audio-assets/guilin-wangcheng/stop-02.mp3",
       "transcript": "guilin-wangcheng/stop-02.txt",
-      "plannedSeconds": 379.8,
-      "durationSeconds": 380,
-      "sizeBytes": 4558829
+      "plannedSeconds": 228.29999999999998,
+      "durationSeconds": 228,
+      "sizeBytes": 2740706
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guilin-wangcheng/stop-03.mp3",
       "src": "audio-assets/guilin-wangcheng/stop-03.mp3",
       "transcript": "guilin-wangcheng/stop-03.txt",
-      "plannedSeconds": 386.5499999999999,
-      "durationSeconds": 387,
-      "sizeBytes": 4639704
+      "plannedSeconds": 230.54999999999998,
+      "durationSeconds": 231,
+      "sizeBytes": 2767665
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guilin-wangcheng/stop-04.mp3",
       "src": "audio-assets/guilin-wangcheng/stop-04.mp3",
       "transcript": "guilin-wangcheng/stop-04.txt",
-      "plannedSeconds": 389.04999999999995,
-      "durationSeconds": 389,
-      "sizeBytes": 4669797
+      "plannedSeconds": 236.80000000000004,
+      "durationSeconds": 237,
+      "sizeBytes": 2842584
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guilin-wangcheng/stop-05.mp3",
       "src": "audio-assets/guilin-wangcheng/stop-05.mp3",
       "transcript": "guilin-wangcheng/stop-05.txt",
-      "plannedSeconds": 384.54999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4615880
+      "plannedSeconds": 352.8,
+      "durationSeconds": 353,
+      "sizeBytes": 4234702
     }
   ]
 }

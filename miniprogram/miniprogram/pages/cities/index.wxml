@@ -14,6 +14,7 @@
   <view class="section-label">搜索「{{query}}」 · {{resultCities.length}} 个城市 · {{resultRoutes.length}} 条路线</view>
   <view class="city-grid" wx:if="{{resultCities.length}}">
     <view wx:for="{{resultCities}}" wx:key="id" class="card city-tile" data-id="{{item.id}}" bindtap="openCity">
+      <image wx:if="{{item.coverImage}}" class="city-cover" src="{{item.coverImage}}" mode="aspectFill" />
       <view class="city-name">{{item.name}}</view>
       <view class="city-meta">{{item.province}} · {{item.subtitle}}</view>
       <view class="city-stats">{{item.routeCount}} 条路线 · {{item.stopCount}} 个点位</view>
@@ -35,6 +36,7 @@
     <view class="section-label">{{item.name}} · {{item.cities.length}} 个城市</view>
     <view class="city-grid">
       <view wx:for="{{item.cities}}" wx:for-item="city" wx:key="id" class="card city-tile" data-id="{{city.id}}" bindtap="openCity">
+        <image wx:if="{{city.coverImage}}" class="city-cover" src="{{city.coverImage}}" mode="aspectFill" />
         <view class="city-name">{{city.name}}</view>
         <view class="city-meta">{{city.subtitle}}</view>
         <view class="city-stats">{{city.routeCount}} 条路线 · {{city.stopCount}} 个点位</view>

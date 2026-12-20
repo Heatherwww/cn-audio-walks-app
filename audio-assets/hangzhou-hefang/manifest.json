@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:16:38.502Z",
+  "generatedAt": "2026-12-14T12:47:41.234Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -14,9 +14,9 @@
       "file": "hangzhou-hefang/intro.mp3",
       "src": "audio-assets/hangzhou-hefang/intro.mp3",
       "transcript": "hangzhou-hefang/intro.txt",
-      "plannedSeconds": 70.15,
-      "durationSeconds": 70,
-      "sizeBytes": 842963
+      "plannedSeconds": 72.4,
+      "durationSeconds": 72,
+      "sizeBytes": 869921
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "hangzhou-hefang/stop-01.mp3",
       "src": "audio-assets/hangzhou-hefang/stop-01.mp3",
       "transcript": "hangzhou-hefang/stop-01.txt",
-      "plannedSeconds": 396.3,
-      "durationSeconds": 396,
-      "sizeBytes": 4756628
+      "plannedSeconds": 249.3,
+      "durationSeconds": 249,
+      "sizeBytes": 2992736
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "hangzhou-hefang/stop-02.mp3",
       "src": "audio-assets/hangzhou-hefang/stop-02.mp3",
       "transcript": "hangzhou-hefang/stop-02.txt",
-      "plannedSeconds": 391.54999999999995,
-      "durationSeconds": 392,
-      "sizeBytes": 4699890
+      "plannedSeconds": 235.55,
+      "durationSeconds": 236,
+      "sizeBytes": 2827851
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "hangzhou-hefang/stop-03.mp3",
       "src": "audio-assets/hangzhou-hefang/stop-03.mp3",
       "transcript": "hangzhou-hefang/stop-03.txt",
-      "plannedSeconds": 391.04999999999995,
-      "durationSeconds": 391,
-      "sizeBytes": 4693621
+      "plannedSeconds": 251.29999999999995,
+      "durationSeconds": 251,
+      "sizeBytes": 3016873
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "hangzhou-hefang/stop-04.mp3",
       "src": "audio-assets/hangzhou-hefang/stop-04.mp3",
       "transcript": "hangzhou-hefang/stop-04.txt",
-      "plannedSeconds": 395.29999999999995,
-      "durationSeconds": 395,
-      "sizeBytes": 4744716
+      "plannedSeconds": 230.55,
+      "durationSeconds": 231,
+      "sizeBytes": 2767665
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "hangzhou-hefang/stop-05.mp3",
       "src": "audio-assets/hangzhou-hefang/stop-05.mp3",
       "transcript": "hangzhou-hefang/stop-05.txt",
-      "plannedSeconds": 384.79999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4618702
+      "plannedSeconds": 376.54999999999995,
+      "durationSeconds": 377,
+      "sizeBytes": 4519645
     }
   ]
 }

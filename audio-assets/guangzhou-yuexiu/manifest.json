@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T22:18:31.138Z",
+  "generatedAt": "2026-12-14T12:32:48.059Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -14,9 +14,9 @@
       "file": "guangzhou-yuexiu/intro.mp3",
       "src": "audio-assets/guangzhou-yuexiu/intro.mp3",
       "transcript": "guangzhou-yuexiu/intro.txt",
-      "plannedSeconds": 68.65,
-      "durationSeconds": 69,
-      "sizeBytes": 825095
+      "plannedSeconds": 75.4,
+      "durationSeconds": 75,
+      "sizeBytes": 905970
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guangzhou-yuexiu/stop-01.mp3",
       "src": "audio-assets/guangzhou-yuexiu/stop-01.mp3",
       "transcript": "guangzhou-yuexiu/stop-01.txt",
-      "plannedSeconds": 387.79999999999995,
-      "durationSeconds": 388,
-      "sizeBytes": 4654750
+      "plannedSeconds": 239.05,
+      "durationSeconds": 239,
+      "sizeBytes": 2869856
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guangzhou-yuexiu/stop-02.mp3",
       "src": "audio-assets/guangzhou-yuexiu/stop-02.mp3",
       "transcript": "guangzhou-yuexiu/stop-02.txt",
-      "plannedSeconds": 381.05,
-      "durationSeconds": 381,
-      "sizeBytes": 4573875
+      "plannedSeconds": 373.55000000000007,
+      "durationSeconds": 374,
+      "sizeBytes": 4483596
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guangzhou-yuexiu/stop-03.mp3",
       "src": "audio-assets/guangzhou-yuexiu/stop-03.mp3",
       "transcript": "guangzhou-yuexiu/stop-03.txt",
-      "plannedSeconds": 380.29999999999995,
-      "durationSeconds": 380,
-      "sizeBytes": 4564785
+      "plannedSeconds": 229.55,
+      "durationSeconds": 230,
+      "sizeBytes": 2755753
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guangzhou-yuexiu/stop-04.mp3",
       "src": "audio-assets/guangzhou-yuexiu/stop-04.mp3",
       "transcript": "guangzhou-yuexiu/stop-04.txt",
-      "plannedSeconds": 386.04999999999995,
-      "durationSeconds": 386,
-      "sizeBytes": 4633748
+      "plannedSeconds": 215.55,
+      "durationSeconds": 216,
+      "sizeBytes": 2587733
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guangzhou-yuexiu/stop-05.mp3",
       "src": "audio-assets/guangzhou-yuexiu/stop-05.mp3",
       "transcript": "guangzhou-yuexiu/stop-05.txt",
-      "plannedSeconds": 376.80000000000007,
-      "durationSeconds": 377,
-      "sizeBytes": 4522780
+      "plannedSeconds": 221.55,
+      "durationSeconds": 222,
+      "sizeBytes": 2659831
     }
   ]
 }

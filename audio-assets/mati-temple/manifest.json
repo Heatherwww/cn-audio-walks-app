@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:23:17.807Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "zhangye",
+  "cityName": "张掖",
+  "routeId": "mati-temple",
+  "routeTitle": "马蹄寺石窟群线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "张掖 · 马蹄寺石窟群线 · 路线开场",
+      "file": "mati-temple/intro.mp3",
+      "src": "audio-assets/mati-temple/intro.mp3",
+      "transcript": "mati-temple/intro.txt",
+      "plannedSeconds": 66.65,
+      "durationSeconds": 67,
+      "sizeBytes": 800958
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "张掖 · 马蹄寺石窟群线 · 第 1 站 · 景区入口观景台",
+      "file": "mati-temple/stop-01.mp3",
+      "src": "audio-assets/mati-temple/stop-01.mp3",
+      "transcript": "mati-temple/stop-01.txt",
+      "plannedSeconds": 357.05000000000007,
+      "durationSeconds": 357,
+      "sizeBytes": 4285797
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "张掖 · 马蹄寺石窟群线 · 第 2 站 · 三十三天石窟下",
+      "file": "mati-temple/stop-02.mp3",
+      "src": "audio-assets/mati-temple/stop-02.mp3",
+      "transcript": "mati-temple/stop-02.txt",
+      "plannedSeconds": 221.54999999999998,
+      "durationSeconds": 222,
+      "sizeBytes": 2659831
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "张掖 · 马蹄寺石窟群线 · 第 3 站 · 窟内石阶",
+      "file": "mati-temple/stop-03.mp3",
+      "src": "audio-assets/mati-temple/stop-03.mp3",
+      "transcript": "mati-temple/stop-03.txt",
+      "plannedSeconds": 222.05,
+      "durationSeconds": 222,
+      "sizeBytes": 2665787
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "张掖 · 马蹄寺石窟群线 · 第 4 站 · 顶层平台",
+      "file": "mati-temple/stop-04.mp3",
+      "src": "audio-assets/mati-temple/stop-04.mp3",
+      "transcript": "mati-temple/stop-04.txt",
+      "plannedSeconds": 228.05,
+      "durationSeconds": 228,
+      "sizeBytes": 2737885
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "张掖 · 马蹄寺石窟群线 · 第 5 站 · 马蹄殿",
+      "file": "mati-temple/stop-05.mp3",
+      "src": "audio-assets/mati-temple/stop-05.mp3",
+      "transcript": "mati-temple/stop-05.txt",
+      "plannedSeconds": 223.30000000000004,
+      "durationSeconds": 223,
+      "sizeBytes": 2680834
+    }
+  ]
+}

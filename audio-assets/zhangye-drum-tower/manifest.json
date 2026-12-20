@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:23:24.410Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "zhangye",
+  "cityName": "张掖",
+  "routeId": "zhangye-drum-tower",
+  "routeTitle": "镇远楼甘州古城线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "张掖 · 镇远楼甘州古城线 · 路线开场",
+      "file": "zhangye-drum-tower/intro.mp3",
+      "src": "audio-assets/zhangye-drum-tower/intro.mp3",
+      "transcript": "zhangye-drum-tower/intro.txt",
+      "plannedSeconds": 63.65000000000001,
+      "durationSeconds": 64,
+      "sizeBytes": 764909
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "张掖 · 镇远楼甘州古城线 · 第 1 站 · 镇远楼",
+      "file": "zhangye-drum-tower/stop-01.mp3",
+      "src": "audio-assets/zhangye-drum-tower/stop-01.mp3",
+      "transcript": "zhangye-drum-tower/stop-01.txt",
+      "plannedSeconds": 232.29999999999998,
+      "durationSeconds": 232,
+      "sizeBytes": 2788667
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "张掖 · 镇远楼甘州古城线 · 第 2 站 · 老街巷",
+      "file": "zhangye-drum-tower/stop-02.mp3",
+      "src": "audio-assets/zhangye-drum-tower/stop-02.mp3",
+      "transcript": "zhangye-drum-tower/stop-02.txt",
+      "plannedSeconds": 217.05,
+      "durationSeconds": 217,
+      "sizeBytes": 2605601
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "张掖 · 镇远楼甘州古城线 · 第 3 站 · 老面馆",
+      "file": "zhangye-drum-tower/stop-03.mp3",
+      "src": "audio-assets/zhangye-drum-tower/stop-03.mp3",
+      "transcript": "zhangye-drum-tower/stop-03.txt",
+      "plannedSeconds": 219.55,
+      "durationSeconds": 220,
+      "sizeBytes": 2635694
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "张掖 · 镇远楼甘州古城线 · 第 4 站 · 甘泉公园外",
+      "file": "zhangye-drum-tower/stop-04.mp3",
+      "src": "audio-assets/zhangye-drum-tower/stop-04.mp3",
+      "transcript": "zhangye-drum-tower/stop-04.txt",
+      "plannedSeconds": 212.80000000000004,
+      "durationSeconds": 213,
+      "sizeBytes": 2554819
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "张掖 · 镇远楼甘州古城线 · 第 5 站 · 夜市",
+      "file": "zhangye-drum-tower/stop-05.mp3",
+      "src": "audio-assets/zhangye-drum-tower/stop-05.mp3",
+      "transcript": "zhangye-drum-tower/stop-05.txt",
+      "plannedSeconds": 332.05,
+      "durationSeconds": 332,
+      "sizeBytes": 3985807
+    }
+  ]
+}

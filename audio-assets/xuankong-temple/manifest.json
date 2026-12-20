@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T10:49:31.225Z",
+  "generatedAt": "2026-12-18T06:47:02.984Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -14,9 +14,9 @@
       "file": "xuankong-temple/intro.mp3",
       "src": "audio-assets/xuankong-temple/intro.mp3",
       "transcript": "xuankong-temple/intro.txt",
-      "plannedSeconds": 71.65,
-      "durationSeconds": 72,
-      "sizeBytes": 860830
+      "plannedSeconds": 70.65,
+      "durationSeconds": 71,
+      "sizeBytes": 848919
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "xuankong-temple/stop-01.mp3",
       "src": "audio-assets/xuankong-temple/stop-01.mp3",
       "transcript": "xuankong-temple/stop-01.txt",
-      "plannedSeconds": 377.04999999999995,
-      "durationSeconds": 377,
-      "sizeBytes": 4525601
+      "plannedSeconds": 210.79999999999998,
+      "durationSeconds": 211,
+      "sizeBytes": 2530682
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "xuankong-temple/stop-02.mp3",
       "src": "audio-assets/xuankong-temple/stop-02.mp3",
       "transcript": "xuankong-temple/stop-02.txt",
-      "plannedSeconds": 367.3,
-      "durationSeconds": 367,
-      "sizeBytes": 4408677
+      "plannedSeconds": 219.55000000000004,
+      "durationSeconds": 220,
+      "sizeBytes": 2635694
     },
     {
       "kind": "stop",
@@ -47,31 +47,31 @@
       "file": "xuankong-temple/stop-03.mp3",
       "src": "audio-assets/xuankong-temple/stop-03.mp3",
       "transcript": "xuankong-temple/stop-03.txt",
-      "plannedSeconds": 362.79999999999995,
-      "durationSeconds": 363,
-      "sizeBytes": 4354760
+      "plannedSeconds": 214.04999999999998,
+      "durationSeconds": 214,
+      "sizeBytes": 2569866
     },
     {
       "kind": "stop",
       "stopIndex": 3,
-      "label": "大同 · 恒山悬空寺线 · 第 4 站 · 登临寺内·三教殿",
+      "label": "大同 · 恒山悬空寺线 · 第 4 站 · 廊道与三教殿",
       "file": "xuankong-temple/stop-04.mp3",
       "src": "audio-assets/xuankong-temple/stop-04.mp3",
       "transcript": "xuankong-temple/stop-04.txt",
-      "plannedSeconds": 369.29999999999995,
-      "durationSeconds": 369,
-      "sizeBytes": 4432814
+      "plannedSeconds": 209.05,
+      "durationSeconds": 209,
+      "sizeBytes": 2509679
     },
     {
       "kind": "stop",
       "stopIndex": 4,
-      "label": "大同 · 恒山悬空寺线 · 第 5 站 · 出口平台回望",
+      "label": "大同 · 恒山悬空寺线 · 第 5 站 · 回望悬空寺",
       "file": "xuankong-temple/stop-05.mp3",
       "src": "audio-assets/xuankong-temple/stop-05.mp3",
       "transcript": "xuankong-temple/stop-05.txt",
-      "plannedSeconds": 372.54999999999995,
-      "durationSeconds": 373,
-      "sizeBytes": 4471684
+      "plannedSeconds": 336.55,
+      "durationSeconds": 337,
+      "sizeBytes": 4039724
     }
   ]
 }

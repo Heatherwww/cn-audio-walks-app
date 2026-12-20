@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:24:27.264Z",
+  "generatedAt": "2026-12-14T13:06:18.191Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -14,9 +14,9 @@
       "file": "pujin-ferry/intro.mp3",
       "src": "audio-assets/pujin-ferry/intro.mp3",
       "transcript": "pujin-ferry/intro.txt",
-      "plannedSeconds": 74.4,
-      "durationSeconds": 74,
-      "sizeBytes": 894058
+      "plannedSeconds": 80.90000000000002,
+      "durationSeconds": 81,
+      "sizeBytes": 971799
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "pujin-ferry/stop-01.mp3",
       "src": "audio-assets/pujin-ferry/stop-01.mp3",
       "transcript": "pujin-ferry/stop-01.txt",
-      "plannedSeconds": 373.3,
-      "durationSeconds": 373,
-      "sizeBytes": 4480775
+      "plannedSeconds": 361.79999999999995,
+      "durationSeconds": 362,
+      "sizeBytes": 4342848
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "pujin-ferry/stop-02.mp3",
       "src": "audio-assets/pujin-ferry/stop-02.mp3",
       "transcript": "pujin-ferry/stop-02.txt",
-      "plannedSeconds": 386.79999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4642839
+      "plannedSeconds": 250.05,
+      "durationSeconds": 250,
+      "sizeBytes": 3001826
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "pujin-ferry/stop-03.mp3",
       "src": "audio-assets/pujin-ferry/stop-03.mp3",
       "transcript": "pujin-ferry/stop-03.txt",
-      "plannedSeconds": 386.3,
-      "durationSeconds": 386,
-      "sizeBytes": 4636883
+      "plannedSeconds": 234.05,
+      "durationSeconds": 234,
+      "sizeBytes": 2809670
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "pujin-ferry/stop-04.mp3",
       "src": "audio-assets/pujin-ferry/stop-04.mp3",
       "transcript": "pujin-ferry/stop-04.txt",
-      "plannedSeconds": 372.2999999999999,
-      "durationSeconds": 372,
-      "sizeBytes": 4468863
+      "plannedSeconds": 221.04999999999998,
+      "durationSeconds": 221,
+      "sizeBytes": 2653875
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "pujin-ferry/stop-05.mp3",
       "src": "audio-assets/pujin-ferry/stop-05.mp3",
       "transcript": "pujin-ferry/stop-05.txt",
-      "plannedSeconds": 387.29999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4648795
+      "plannedSeconds": 222.8,
+      "durationSeconds": 223,
+      "sizeBytes": 2674878
     }
   ]
 }

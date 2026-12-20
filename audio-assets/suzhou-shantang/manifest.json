@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:27:08.415Z",
+  "generatedAt": "2026-12-18T06:38:05.020Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -14,9 +14,9 @@
       "file": "suzhou-shantang/intro.mp3",
       "src": "audio-assets/suzhou-shantang/intro.mp3",
       "transcript": "suzhou-shantang/intro.txt",
-      "plannedSeconds": 68.9,
-      "durationSeconds": 69,
-      "sizeBytes": 827916
+      "plannedSeconds": 75.4,
+      "durationSeconds": 75,
+      "sizeBytes": 905970
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "suzhou-shantang/stop-01.mp3",
       "src": "audio-assets/suzhou-shantang/stop-01.mp3",
       "transcript": "suzhou-shantang/stop-01.txt",
-      "plannedSeconds": 357.29999999999995,
-      "durationSeconds": 357,
-      "sizeBytes": 4288618
+      "plannedSeconds": 206.54999999999998,
+      "durationSeconds": 207,
+      "sizeBytes": 2479586
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "suzhou-shantang/stop-02.mp3",
       "src": "audio-assets/suzhou-shantang/stop-02.mp3",
       "transcript": "suzhou-shantang/stop-02.txt",
-      "plannedSeconds": 382.29999999999995,
-      "durationSeconds": 382,
-      "sizeBytes": 4588608
+      "plannedSeconds": 224.3,
+      "durationSeconds": 224,
+      "sizeBytes": 2692746
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "suzhou-shantang/stop-03.mp3",
       "src": "audio-assets/suzhou-shantang/stop-03.mp3",
       "transcript": "suzhou-shantang/stop-03.txt",
-      "plannedSeconds": 375.3,
-      "durationSeconds": 375,
-      "sizeBytes": 4504599
+      "plannedSeconds": 223.05,
+      "durationSeconds": 223,
+      "sizeBytes": 2677699
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "suzhou-shantang/stop-04.mp3",
       "src": "audio-assets/suzhou-shantang/stop-04.mp3",
       "transcript": "suzhou-shantang/stop-04.txt",
-      "plannedSeconds": 358.79999999999995,
-      "durationSeconds": 359,
-      "sizeBytes": 4306799
+      "plannedSeconds": 213.55,
+      "durationSeconds": 214,
+      "sizeBytes": 2563596
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "suzhou-shantang/stop-05.mp3",
       "src": "audio-assets/suzhou-shantang/stop-05.mp3",
       "transcript": "suzhou-shantang/stop-05.txt",
-      "plannedSeconds": 364.55,
-      "durationSeconds": 365,
-      "sizeBytes": 4375763
+      "plannedSeconds": 345.80000000000007,
+      "durationSeconds": 346,
+      "sizeBytes": 4150692
     }
   ]
 }

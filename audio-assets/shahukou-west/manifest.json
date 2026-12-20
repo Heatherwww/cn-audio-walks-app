@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:18:33.841Z",
+  "generatedAt": "2026-12-18T06:22:50.832Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -14,9 +14,9 @@
       "file": "shahukou-west/intro.mp3",
       "src": "audio-assets/shahukou-west/intro.mp3",
       "transcript": "shahukou-west/intro.txt",
-      "plannedSeconds": 73.90000000000002,
+      "plannedSeconds": 73.65000000000002,
       "durationSeconds": 74,
-      "sizeBytes": 887789
+      "sizeBytes": 884968
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "shahukou-west/stop-01.mp3",
       "src": "audio-assets/shahukou-west/stop-01.mp3",
       "transcript": "shahukou-west/stop-01.txt",
-      "plannedSeconds": 383.55000000000007,
-      "durationSeconds": 384,
-      "sizeBytes": 4603655
+      "plannedSeconds": 226.55000000000004,
+      "durationSeconds": 227,
+      "sizeBytes": 2719704
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "shahukou-west/stop-02.mp3",
       "src": "audio-assets/shahukou-west/stop-02.mp3",
       "transcript": "shahukou-west/stop-02.txt",
-      "plannedSeconds": 390.05,
-      "durationSeconds": 390,
-      "sizeBytes": 4681709
+      "plannedSeconds": 238.30000000000007,
+      "durationSeconds": 238,
+      "sizeBytes": 2860765
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "shahukou-west/stop-03.mp3",
       "src": "audio-assets/shahukou-west/stop-03.mp3",
       "transcript": "shahukou-west/stop-03.txt",
-      "plannedSeconds": 376.8,
-      "durationSeconds": 377,
-      "sizeBytes": 4522780
+      "plannedSeconds": 213.29999999999998,
+      "durationSeconds": 213,
+      "sizeBytes": 2560775
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "shahukou-west/stop-04.mp3",
       "src": "audio-assets/shahukou-west/stop-04.mp3",
       "transcript": "shahukou-west/stop-04.txt",
-      "plannedSeconds": 389.29999999999995,
-      "durationSeconds": 389,
-      "sizeBytes": 4672618
+      "plannedSeconds": 349.79999999999995,
+      "durationSeconds": 350,
+      "sizeBytes": 4198653
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "shahukou-west/stop-05.mp3",
       "src": "audio-assets/shahukou-west/stop-05.mp3",
       "transcript": "shahukou-west/stop-05.txt",
-      "plannedSeconds": 393.79999999999995,
-      "durationSeconds": 394,
-      "sizeBytes": 4726848
+      "plannedSeconds": 234.8,
+      "durationSeconds": 235,
+      "sizeBytes": 2818760
     }
   ]
 }

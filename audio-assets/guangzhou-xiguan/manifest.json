@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-02T22:12:43.964Z",
+  "generatedAt": "2026-12-14T12:32:27.300Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -14,9 +14,9 @@
       "file": "guangzhou-xiguan/intro.mp3",
       "src": "audio-assets/guangzhou-xiguan/intro.mp3",
       "transcript": "guangzhou-xiguan/intro.txt",
-      "plannedSeconds": 65.15,
-      "durationSeconds": 65,
-      "sizeBytes": 783090
+      "plannedSeconds": 71.9,
+      "durationSeconds": 72,
+      "sizeBytes": 863965
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guangzhou-xiguan/stop-01.mp3",
       "src": "audio-assets/guangzhou-xiguan/stop-01.mp3",
       "transcript": "guangzhou-xiguan/stop-01.txt",
-      "plannedSeconds": 387.29999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4648795
+      "plannedSeconds": 243.29999999999998,
+      "durationSeconds": 243,
+      "sizeBytes": 2920638
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guangzhou-xiguan/stop-02.mp3",
       "src": "audio-assets/guangzhou-xiguan/stop-02.mp3",
       "transcript": "guangzhou-xiguan/stop-02.txt",
-      "plannedSeconds": 379.29999999999995,
-      "durationSeconds": 379,
-      "sizeBytes": 4552873
+      "plannedSeconds": 217.05,
+      "durationSeconds": 217,
+      "sizeBytes": 2605601
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guangzhou-xiguan/stop-03.mp3",
       "src": "audio-assets/guangzhou-xiguan/stop-03.mp3",
       "transcript": "guangzhou-xiguan/stop-03.txt",
-      "plannedSeconds": 373.79999999999995,
-      "durationSeconds": 374,
-      "sizeBytes": 4486731
+      "plannedSeconds": 227.05,
+      "durationSeconds": 227,
+      "sizeBytes": 2725660
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guangzhou-xiguan/stop-04.mp3",
       "src": "audio-assets/guangzhou-xiguan/stop-04.mp3",
       "transcript": "guangzhou-xiguan/stop-04.txt",
-      "plannedSeconds": 390.3,
-      "durationSeconds": 390,
-      "sizeBytes": 4684844
+      "plannedSeconds": 244.8,
+      "durationSeconds": 245,
+      "sizeBytes": 2938819
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guangzhou-xiguan/stop-05.mp3",
       "src": "audio-assets/guangzhou-xiguan/stop-05.mp3",
       "transcript": "guangzhou-xiguan/stop-05.txt",
-      "plannedSeconds": 377.05,
-      "durationSeconds": 377,
-      "sizeBytes": 4525601
+      "plannedSeconds": 361.5499999999999,
+      "durationSeconds": 362,
+      "sizeBytes": 4339714
     }
   ]
 }

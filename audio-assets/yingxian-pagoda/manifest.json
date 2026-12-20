@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:12:14.338Z",
+  "generatedAt": "2026-12-18T06:47:03.861Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -25,9 +25,9 @@
       "file": "yingxian-pagoda/stop-01.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-01.mp3",
       "transcript": "yingxian-pagoda/stop-01.txt",
-      "plannedSeconds": 371.54999999999995,
-      "durationSeconds": 372,
-      "sizeBytes": 4459773
+      "plannedSeconds": 216.55000000000004,
+      "durationSeconds": 217,
+      "sizeBytes": 2599645
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "yingxian-pagoda/stop-02.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-02.mp3",
       "transcript": "yingxian-pagoda/stop-02.txt",
-      "plannedSeconds": 371.0499999999999,
-      "durationSeconds": 371,
-      "sizeBytes": 4453817
+      "plannedSeconds": 343.29999999999995,
+      "durationSeconds": 343,
+      "sizeBytes": 4120599
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "yingxian-pagoda/stop-03.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-03.mp3",
       "transcript": "yingxian-pagoda/stop-03.txt",
-      "plannedSeconds": 389.7999999999999,
-      "durationSeconds": 390,
-      "sizeBytes": 4678888
+      "plannedSeconds": 238.05,
+      "durationSeconds": 238,
+      "sizeBytes": 2857630
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "yingxian-pagoda/stop-04.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-04.mp3",
       "transcript": "yingxian-pagoda/stop-04.txt",
-      "plannedSeconds": 376.30000000000007,
-      "durationSeconds": 376,
-      "sizeBytes": 4516824
+      "plannedSeconds": 242.29999999999998,
+      "durationSeconds": 242,
+      "sizeBytes": 2908726
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "yingxian-pagoda/stop-05.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-05.mp3",
       "transcript": "yingxian-pagoda/stop-05.txt",
-      "plannedSeconds": 383.2999999999999,
-      "durationSeconds": 383,
-      "sizeBytes": 4600834
+      "plannedSeconds": 232.79999999999998,
+      "durationSeconds": 233,
+      "sizeBytes": 2794623
     }
   ]
 }

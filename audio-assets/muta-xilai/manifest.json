@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:24:46.668Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "zhangye",
+  "cityName": "张掖",
+  "routeId": "muta-xilai",
+  "routeTitle": "木塔寺西来寺线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "张掖 · 木塔寺西来寺线 · 路线开场",
+      "file": "muta-xilai/intro.mp3",
+      "src": "audio-assets/muta-xilai/intro.mp3",
+      "transcript": "muta-xilai/intro.txt",
+      "plannedSeconds": 63.40000000000001,
+      "durationSeconds": 63,
+      "sizeBytes": 762088
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "张掖 · 木塔寺西来寺线 · 第 1 站 · 万寿寺木塔下",
+      "file": "muta-xilai/stop-01.mp3",
+      "src": "audio-assets/muta-xilai/stop-01.mp3",
+      "transcript": "muta-xilai/stop-01.txt",
+      "plannedSeconds": 213.29999999999998,
+      "durationSeconds": 213,
+      "sizeBytes": 2560775
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "张掖 · 木塔寺西来寺线 · 第 2 站 · 塔院",
+      "file": "muta-xilai/stop-02.mp3",
+      "src": "audio-assets/muta-xilai/stop-02.mp3",
+      "transcript": "muta-xilai/stop-02.txt",
+      "plannedSeconds": 214.3,
+      "durationSeconds": 214,
+      "sizeBytes": 2572687
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "张掖 · 木塔寺西来寺线 · 第 3 站 · 西来寺山门",
+      "file": "muta-xilai/stop-03.mp3",
+      "src": "audio-assets/muta-xilai/stop-03.mp3",
+      "transcript": "muta-xilai/stop-03.txt",
+      "plannedSeconds": 216.05000000000004,
+      "durationSeconds": 216,
+      "sizeBytes": 2593689
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "张掖 · 木塔寺西来寺线 · 第 4 站 · 西来寺大殿",
+      "file": "muta-xilai/stop-04.mp3",
+      "src": "audio-assets/muta-xilai/stop-04.mp3",
+      "transcript": "muta-xilai/stop-04.txt",
+      "plannedSeconds": 341.04999999999995,
+      "durationSeconds": 341,
+      "sizeBytes": 4093640
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "张掖 · 木塔寺西来寺线 · 第 5 站 · 藏经楼前",
+      "file": "muta-xilai/stop-05.mp3",
+      "src": "audio-assets/muta-xilai/stop-05.mp3",
+      "transcript": "muta-xilai/stop-05.txt",
+      "plannedSeconds": 222.55,
+      "durationSeconds": 223,
+      "sizeBytes": 2671743
+    }
+  ]
+}

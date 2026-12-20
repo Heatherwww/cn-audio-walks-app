@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:27:42.055Z",
+  "generatedAt": "2026-12-18T06:32:52.324Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -14,9 +14,9 @@
       "file": "suzhou-garden/intro.mp3",
       "src": "audio-assets/suzhou-garden/intro.mp3",
       "transcript": "suzhou-garden/intro.txt",
-      "plannedSeconds": 64.15,
-      "durationSeconds": 64,
-      "sizeBytes": 770865
+      "plannedSeconds": 70.9,
+      "durationSeconds": 71,
+      "sizeBytes": 852053
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "suzhou-garden/stop-01.mp3",
       "src": "audio-assets/suzhou-garden/stop-01.mp3",
       "transcript": "suzhou-garden/stop-01.txt",
-      "plannedSeconds": 374.8,
-      "durationSeconds": 375,
-      "sizeBytes": 4498643
+      "plannedSeconds": 202.54999999999998,
+      "durationSeconds": 203,
+      "sizeBytes": 2431626
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "suzhou-garden/stop-02.mp3",
       "src": "audio-assets/suzhou-garden/stop-02.mp3",
       "transcript": "suzhou-garden/stop-02.txt",
-      "plannedSeconds": 352.55,
-      "durationSeconds": 353,
-      "sizeBytes": 4231880
+      "plannedSeconds": 207.8,
+      "durationSeconds": 208,
+      "sizeBytes": 2494633
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "suzhou-garden/stop-03.mp3",
       "src": "audio-assets/suzhou-garden/stop-03.mp3",
       "transcript": "suzhou-garden/stop-03.txt",
-      "plannedSeconds": 371.55,
-      "durationSeconds": 372,
-      "sizeBytes": 4459773
+      "plannedSeconds": 219.8,
+      "durationSeconds": 220,
+      "sizeBytes": 2638829
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "suzhou-garden/stop-04.mp3",
       "src": "audio-assets/suzhou-garden/stop-04.mp3",
       "transcript": "suzhou-garden/stop-04.txt",
-      "plannedSeconds": 372.0499999999999,
-      "durationSeconds": 372,
-      "sizeBytes": 4465728
+      "plannedSeconds": 221.04999999999998,
+      "durationSeconds": 221,
+      "sizeBytes": 2653875
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "suzhou-garden/stop-05.mp3",
       "src": "audio-assets/suzhou-garden/stop-05.mp3",
       "transcript": "suzhou-garden/stop-05.txt",
-      "plannedSeconds": 357.54999999999995,
-      "durationSeconds": 358,
-      "sizeBytes": 4291753
+      "plannedSeconds": 340.54999999999995,
+      "durationSeconds": 341,
+      "sizeBytes": 4087684
     }
   ]
 }

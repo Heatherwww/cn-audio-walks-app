@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:30:49.711Z",
+  "generatedAt": "2026-12-14T12:07:00.678Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "beijing",
   "cityName": "北京",
@@ -25,9 +25,9 @@
       "file": "beijing-temple-of-heaven/stop-01.mp3",
       "src": "audio-assets/beijing-temple-of-heaven/stop-01.mp3",
       "transcript": "beijing-temple-of-heaven/stop-01.txt",
-      "plannedSeconds": 411.05000000000007,
-      "durationSeconds": 411,
-      "sizeBytes": 4933738
+      "plannedSeconds": 267.05,
+      "durationSeconds": 267,
+      "sizeBytes": 3205895
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "beijing-temple-of-heaven/stop-02.mp3",
       "src": "audio-assets/beijing-temple-of-heaven/stop-02.mp3",
       "transcript": "beijing-temple-of-heaven/stop-02.txt",
-      "plannedSeconds": 394.55,
-      "durationSeconds": 395,
-      "sizeBytes": 4735626
+      "plannedSeconds": 236.8,
+      "durationSeconds": 237,
+      "sizeBytes": 2842584
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "beijing-temple-of-heaven/stop-03.mp3",
       "src": "audio-assets/beijing-temple-of-heaven/stop-03.mp3",
       "transcript": "beijing-temple-of-heaven/stop-03.txt",
-      "plannedSeconds": 393.29999999999995,
-      "durationSeconds": 393,
-      "sizeBytes": 4720893
+      "plannedSeconds": 237.30000000000004,
+      "durationSeconds": 237,
+      "sizeBytes": 2848853
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "beijing-temple-of-heaven/stop-04.mp3",
       "src": "audio-assets/beijing-temple-of-heaven/stop-04.mp3",
       "transcript": "beijing-temple-of-heaven/stop-04.txt",
-      "plannedSeconds": 402.29999999999995,
-      "durationSeconds": 402,
-      "sizeBytes": 4828726
+      "plannedSeconds": 230.30000000000004,
+      "durationSeconds": 230,
+      "sizeBytes": 2764844
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "beijing-temple-of-heaven/stop-05.mp3",
       "src": "audio-assets/beijing-temple-of-heaven/stop-05.mp3",
       "transcript": "beijing-temple-of-heaven/stop-05.txt",
-      "plannedSeconds": 396.2999999999999,
-      "durationSeconds": 396,
-      "sizeBytes": 4756628
+      "plannedSeconds": 376.05,
+      "durationSeconds": 376,
+      "sizeBytes": 4513689
     }
   ]
 }

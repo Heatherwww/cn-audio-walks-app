@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:39:06.152Z",
+  "generatedAt": "2026-12-14T12:58:31.780Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,9 @@
       "file": "nanjing-mingxiaoling/intro.mp3",
       "src": "audio-assets/nanjing-mingxiaoling/intro.mp3",
       "transcript": "nanjing-mingxiaoling/intro.txt",
-      "plannedSeconds": 66.9,
-      "durationSeconds": 67,
-      "sizeBytes": 804093
+      "plannedSeconds": 76.15,
+      "durationSeconds": 76,
+      "sizeBytes": 915061
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "nanjing-mingxiaoling/stop-01.mp3",
       "src": "audio-assets/nanjing-mingxiaoling/stop-01.mp3",
       "transcript": "nanjing-mingxiaoling/stop-01.txt",
-      "plannedSeconds": 390.54999999999995,
-      "durationSeconds": 391,
-      "sizeBytes": 4687665
+      "plannedSeconds": 238.54999999999998,
+      "durationSeconds": 239,
+      "sizeBytes": 2863586
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "nanjing-mingxiaoling/stop-02.mp3",
       "src": "audio-assets/nanjing-mingxiaoling/stop-02.mp3",
       "transcript": "nanjing-mingxiaoling/stop-02.txt",
-      "plannedSeconds": 385.54999999999995,
-      "durationSeconds": 386,
-      "sizeBytes": 4627792
+      "plannedSeconds": 232.05,
+      "durationSeconds": 232,
+      "sizeBytes": 2785846
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "nanjing-mingxiaoling/stop-03.mp3",
       "src": "audio-assets/nanjing-mingxiaoling/stop-03.mp3",
       "transcript": "nanjing-mingxiaoling/stop-03.txt",
-      "plannedSeconds": 398.30000000000007,
-      "durationSeconds": 398,
-      "sizeBytes": 4780765
+      "plannedSeconds": 365.05000000000007,
+      "durationSeconds": 365,
+      "sizeBytes": 4381719
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "nanjing-mingxiaoling/stop-04.mp3",
       "src": "audio-assets/nanjing-mingxiaoling/stop-04.mp3",
       "transcript": "nanjing-mingxiaoling/stop-04.txt",
-      "plannedSeconds": 375.54999999999995,
-      "durationSeconds": 376,
-      "sizeBytes": 4507733
+      "plannedSeconds": 221.04999999999998,
+      "durationSeconds": 221,
+      "sizeBytes": 2653875
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "nanjing-mingxiaoling/stop-05.mp3",
       "src": "audio-assets/nanjing-mingxiaoling/stop-05.mp3",
       "transcript": "nanjing-mingxiaoling/stop-05.txt",
-      "plannedSeconds": 396.2999999999999,
-      "durationSeconds": 396,
-      "sizeBytes": 4756628
+      "plannedSeconds": 211.80000000000004,
+      "durationSeconds": 212,
+      "sizeBytes": 2542594
     }
   ]
 }

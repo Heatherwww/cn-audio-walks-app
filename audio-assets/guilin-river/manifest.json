@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:45:54.963Z",
+  "generatedAt": "2026-12-14T12:37:42.538Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guilin",
   "cityName": "桂林",
@@ -14,9 +14,9 @@
       "file": "guilin-river/intro.mp3",
       "src": "audio-assets/guilin-river/intro.mp3",
       "transcript": "guilin-river/intro.txt",
-      "plannedSeconds": 67.9,
-      "durationSeconds": 68,
-      "sizeBytes": 816004
+      "plannedSeconds": 77.9,
+      "durationSeconds": 78,
+      "sizeBytes": 936063
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guilin-river/stop-01.mp3",
       "src": "audio-assets/guilin-river/stop-01.mp3",
       "transcript": "guilin-river/stop-01.txt",
-      "plannedSeconds": 372.55,
-      "durationSeconds": 373,
-      "sizeBytes": 4471684
+      "plannedSeconds": 369.05,
+      "durationSeconds": 369,
+      "sizeBytes": 4429679
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guilin-river/stop-02.mp3",
       "src": "audio-assets/guilin-river/stop-02.mp3",
       "transcript": "guilin-river/stop-02.txt",
-      "plannedSeconds": 360.04999999999995,
-      "durationSeconds": 360,
-      "sizeBytes": 4321846
+      "plannedSeconds": 232.05000000000004,
+      "durationSeconds": 232,
+      "sizeBytes": 2785846
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guilin-river/stop-03.mp3",
       "src": "audio-assets/guilin-river/stop-03.mp3",
       "transcript": "guilin-river/stop-03.txt",
-      "plannedSeconds": 367.29999999999995,
-      "durationSeconds": 367,
-      "sizeBytes": 4408677
+      "plannedSeconds": 244.55,
+      "durationSeconds": 245,
+      "sizeBytes": 2935684
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guilin-river/stop-04.mp3",
       "src": "audio-assets/guilin-river/stop-04.mp3",
       "transcript": "guilin-river/stop-04.txt",
-      "plannedSeconds": 369.0499999999999,
-      "durationSeconds": 369,
-      "sizeBytes": 4429679
+      "plannedSeconds": 211.55,
+      "durationSeconds": 212,
+      "sizeBytes": 2539773
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guilin-river/stop-05.mp3",
       "src": "audio-assets/guilin-river/stop-05.mp3",
       "transcript": "guilin-river/stop-05.txt",
-      "plannedSeconds": 362.29999999999995,
-      "durationSeconds": 362,
-      "sizeBytes": 4348804
+      "plannedSeconds": 212.8,
+      "durationSeconds": 213,
+      "sizeBytes": 2554819
     }
   ]
 }

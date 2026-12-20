@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-14T12:52:54.521Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "shijiazhuang",
+  "cityName": "石家庄",
+  "routeId": "longxing-temple",
+  "routeTitle": "隆兴寺宋构彩塑线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "石家庄 · 隆兴寺宋构彩塑线 · 路线开场",
+      "file": "longxing-temple/intro.mp3",
+      "src": "audio-assets/longxing-temple/intro.mp3",
+      "transcript": "longxing-temple/intro.txt",
+      "plannedSeconds": 68.9,
+      "durationSeconds": 69,
+      "sizeBytes": 827916
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 1 站 · 天王殿",
+      "file": "longxing-temple/stop-01.mp3",
+      "src": "audio-assets/longxing-temple/stop-01.mp3",
+      "transcript": "longxing-temple/stop-01.txt",
+      "plannedSeconds": 239.8,
+      "durationSeconds": 240,
+      "sizeBytes": 2878633
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 2 站 · 摩尼殿",
+      "file": "longxing-temple/stop-02.mp3",
+      "src": "audio-assets/longxing-temple/stop-02.mp3",
+      "transcript": "longxing-temple/stop-02.txt",
+      "plannedSeconds": 254.79999999999995,
+      "durationSeconds": 255,
+      "sizeBytes": 3058878
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 3 站 · 摩尼殿内·倒坐观音",
+      "file": "longxing-temple/stop-03.mp3",
+      "src": "audio-assets/longxing-temple/stop-03.mp3",
+      "transcript": "longxing-temple/stop-03.txt",
+      "plannedSeconds": 366.3,
+      "durationSeconds": 366,
+      "sizeBytes": 4396765
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 4 站 · 转轮藏阁",
+      "file": "longxing-temple/stop-04.mp3",
+      "src": "audio-assets/longxing-temple/stop-04.mp3",
+      "transcript": "longxing-temple/stop-04.txt",
+      "plannedSeconds": 231.05,
+      "durationSeconds": 231,
+      "sizeBytes": 2773621
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 5 站 · 大悲阁·千手观音",
+      "file": "longxing-temple/stop-05.mp3",
+      "src": "audio-assets/longxing-temple/stop-05.mp3",
+      "transcript": "longxing-temple/stop-05.txt",
+      "plannedSeconds": 258.05,
+      "durationSeconds": 258,
+      "sizeBytes": 3097748
+    }
+  ]
+}

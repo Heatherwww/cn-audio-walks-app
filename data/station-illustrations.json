@@ -1,0 +1,98 @@
+{
+ "jinci/4": {
+  "file": "images/illustrations/station-jinci-02.jpg",
+  "name": "圣母殿"
+ },
+ "pingyao/2": {
+  "file": "images/illustrations/station-pingyao-03.jpg",
+  "name": "日升昌票号门面"
+ },
+ "shuanglin-temple/3": {
+  "file": "images/illustrations/station-shuanglin-temple-04.jpg",
+  "name": "千佛殿韦驮像"
+ },
+ "xuankong-temple/2": {
+  "file": "images/illustrations/station-xuankong-temple-05.jpg",
+  "name": "寺下仰望悬空寺"
+ },
+ "datong-city/1": {
+  "file": "images/illustrations/station-datong-city-06.jpg",
+  "name": "华严寺大雄宝殿"
+ },
+ "datong-wall/0": {
+  "file": "images/illustrations/station-datong-wall-07.jpg",
+  "name": "永泰门瓮城"
+ },
+ "wutai/3": {
+  "file": "images/illustrations/station-wutai-09.jpg",
+  "name": "塔院寺大白塔"
+ },
+ "beijing-forbidden-city/0": {
+  "file": "images/illustrations/station-beijing-forbidden-city-14.jpg",
+  "name": "午门"
+ },
+ "shanghai-bund/2": {
+  "file": "images/illustrations/station-shanghai-bund-15.jpg",
+  "name": "海关大楼与江边步道"
+ },
+ "shanghai-wukang/0": {
+  "file": "images/illustrations/station-shanghai-wukang-16.jpg",
+  "name": "武康大楼街角"
+ },
+ "hangzhou-westlake/0": {
+  "file": "images/illustrations/station-hangzhou-westlake-17.jpg",
+  "name": "断桥与保俶塔方向"
+ },
+ "suzhou-shantang/3": {
+  "file": "images/illustrations/station-suzhou-shantang-20.jpg",
+  "name": "山塘街水巷"
+ },
+ "nanjing-qinhuai/0": {
+  "file": "images/illustrations/station-nanjing-qinhuai-21.jpg",
+  "name": "夫子庙泮池大照壁"
+ },
+ "chengdu-tea/3": {
+  "file": "images/illustrations/station-chengdu-tea-22.jpg",
+  "name": "武侯祠红墙夹道"
+ },
+ "yungang/4": {
+  "file": "images/illustrations/station-yungang-01.jpg",
+  "name": "第20窟露天大佛"
+ },
+ "yingxian-pagoda/2": {
+  "file": "images/illustrations/station-yingxian-pagoda-08.jpg",
+  "name": "应县木塔正立面"
+ },
+ "foguang-temple/2": {
+  "file": "images/illustrations/station-foguang-temple-10.jpg",
+  "name": "佛光寺东大殿"
+ },
+ "yanmenguan-pass/1": {
+  "file": "images/illustrations/station-yanmenguan-pass-11.jpg",
+  "name": "雁门关关城"
+ },
+ "beijing-axis/3": {
+  "file": "images/illustrations/station-beijing-axis-13.jpg",
+  "name": "景山万春亭南望故宫中轴"
+ },
+ "hangzhou-lingyin/1": {
+  "file": "images/illustrations/station-hangzhou-lingyin-18.jpg",
+  "name": "飞来峰造像"
+ },
+ "xian-wall/0": {
+  "file": "images/illustrations/station-xian-wall-23.jpg",
+  "name": "西安城墙永宁门"
+ },
+ "guilin-river/0": {
+  "file": "images/illustrations/station-guilin-river-24.jpg",
+  "name": "象鼻山水月洞"
+ },
+ "yongle-murals/3": {
+  "file": "images/illustrations/station-yongle-murals-12.jpg",
+  "name": "永乐宫三清殿朝元图意象"
+ },
+ "suzhou-garden/1": {
+  "file": "images/illustrations/station-suzhou-garden-19.jpg",
+  "name": "拙政园借景北寺塔"
+ }
+}

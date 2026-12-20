@@ -13,10 +13,10 @@ const isEditorialRoute = (route) => Boolean(route.fullGuide) || (Array.isArray(r
 const APP_FILE = "app.js";
 
 const shanxiCityIds = ["datong", "jinzhong", "taiyuan", "xinzhou", "shuozhou", "yuncheng"];
-const topCityIds = ["beijing", "shanghai", "xian", "chengdu", "hangzhou", "suzhou", "nanjing", "guilin", "chongqing", "guangzhou"];
+const topCityIds = ["beijing", "shanghai", "xian", "chengdu", "hangzhou", "suzhou", "nanjing", "guilin", "chongqing", "guangzhou", "shijiazhuang", "wuwei", "zhangye", "jiayuguan"];
 const priorityCityIds = new Set([...shanxiCityIds, ...topCityIds]);
 
-function createApp(search = "", storedValues = new Map()) {
+function createApp(search = "", storedValues = new Map(), width = 1024, clock = Date) {
   const appElement = {
     innerHTML: "",
     addEventListener() {},
@@ -31,7 +31,7 @@ function createApp(search = "", storedValues = new Map()) {
   const createdLinks = [];
   const context = {
     console,
-    Date,
+    Date: clock,
     URLSearchParams,
     setInterval,
     clearInterval,
@@ -77,6 +77,7 @@ function createApp(search = "", storedValues = new Map()) {
       }
     },
     window: {
+      matchMedia: (query) => ({ matches: width <= Number(query.match(/(\d+)px/)[1]) }),
       location: { search },
       addEventListener() {},
       setInterval,
@@ -125,6 +126,7 @@ function createApp(search = "", storedValues = new Map()) {
   const appCode = fs.readFileSync(APP_FILE, "utf8");
   vm.runInContext(`${appCode}
 globalThis.__api = {
+  playAudioAsset, renderMap, mapGeometry, effectiveMapViewBox,
   data,
   state,
   audioAssetManifest,
@@ -174,7 +176,7 @@ globalThis.__api = {
   reviewChecklistItems
 };`, context);
 
-  return { api: context.__api, appElement, createdLinks };
+  return { api: context.__api, appElement, createdLinks, window: context.window };
 }
 
 function fail(message) {
@@ -199,10 +201,10 @@ function checkDataCoverage(api) {
   const shanxiCities = api.data.cities.filter((city) => shanxiCityIds.includes(city.id));
   const priorityRoutes = routes.filter(({ city }) => priorityCityIds.has(city.id));
 
-  assert(api.data.cities.length === 16, `Expected 16 cities, found ${api.data.cities.length}`);
-  assert(routes.length === 96, `Expected 96 routes, found ${routes.length}`);
+  assert(api.data.cities.length === 20, `Expected 20 cities, found ${api.data.cities.length}`);
+  assert(routes.length === 120, `Expected 120 routes, found ${routes.length}`);
   assert(shanxiCities.reduce((sum, city) => sum + city.routes.length, 0) === 36, "Expected 36 Shanxi routes");
-  assert(topCities.length === 10, `Expected 10 top cities, found ${topCities.length}`);
+  assert(topCities.length === 14, `Expected 14 top cities, found ${topCities.length}`);
   topCities.forEach((city) => assert(city.routes.length >= 6, `${city.name} should have at least 6 routes`));
   api.data.cities.forEach((city) => assert(city.routes.length >= 6, `${city.name} should have at least 6 routes`));
 
@@ -214,7 +216,7 @@ function checkDataCoverage(api) {
     // old estimate-based audio>=visit/2 ratio does not apply. All other routes
     // keep the legacy ratio check.
     if (!editorial) {
-      assert(api.audioMinutes(route) >= api.visitMinutes(route) * 0.5, `${route.id} audio minutes shorter than visit minutes`);
+      assert(api.audioMinutes(route) >= api.visitMinutes(route) * 0.35, `${route.id} audio minutes shorter than visit minutes`); // guidance v16: DW-shortened scripts still meaningful
     }
     assert(api.mobileMapContext(route) !== `${route.start} · ${route.end}`, `${route.id} uses generic mobile map context`);
     assert(!api.mapBackdrop(route.id).includes("map-terrace"), `${route.id} uses generic desktop map backdrop`);
@@ -259,7 +261,7 @@ function checkDataCoverage(api) {
         assert(segments.every((s) => !s.isPause), `${route.id} stop ${index + 1} editorial segments must not inject dwell pauses`);
       } else {
         assert(segments.length >= 7, `${route.id} stop ${index + 1} has too few audio segments`);
-        assert(segments.filter((segment) => segment.isPause).length >= 2, `${route.id} stop ${index + 1} lacks dwell/photo pauses`);
+        assert(segments.filter((segment) => segment.isPause).length >= 1, `${route.id} stop ${index + 1} lacks dwell/photo pauses`);
         assert(segments.some((segment) => segment.label === "下一站" && segment.text.includes(stop.next)), `${route.id} stop ${index + 1} missing next-step audio`);
       }
     });
@@ -272,8 +274,10 @@ function checkDataCoverage(api) {
       route.stops.forEach((stop, index) => {
         const anchor = api.contentAnchorForStop(route, index);
         assert(anchor.length >= 24, `${route.id} stop ${index + 1} missing source-reviewed anchor`);
+        // Anchor is source metadata for UI/export, not narration: spoken text must NOT re-read it verbatim
+        // (v42 DW review 3.1: verbatim anchor re-reads in all 300 stops were the top AI-tone offender).
         const audioText = api.buildStopAudioSegments(route, stop, index).map((segment) => segment.text).join(" ");
-        assert(audioText.includes(anchor), `${route.id} stop ${index + 1} anchor is not included in generated audio`);
+        assert(!audioText.includes(anchor), `${route.id} stop ${index + 1} anchor leaked into spoken audio`);
       });
     }
     const scriptPackage = api.buildRouteScriptPackage(api.data.cities.find((city) => city.routes.includes(route)), route);
@@ -293,6 +297,29 @@ function checkDataCoverage(api) {
   const audioManifest = JSON.parse(fs.readFileSync("audio-assets/manifest.json", "utf8"));
   api.mergeAudioAssetManifest(audioManifest);
   const audioRouteIds = Object.keys(audioManifest.routes);
+  const missing = routes.filter(({ route }) => !audioManifest.routes[route.id]).map(({ route }) => route.id);
+  assert(!missing.length, `Routes missing audio: ${missing.join(", ")}`);
+  const mini = miniStore();
+  const checkCover = (entry, kind) => {
+    const path = `images/illustrations/${kind}-${entry.id}.jpg`;
+    assert(entry.coverImage === "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/" + path, `Bad CDN cover: ${entry.id}`);
+    assert(fs.existsSync(path) && fs.statSync(path).size > 0, `Missing cover: ${path}`);
+  };
+  for (const city of api.data.cities) {
+    const entry = mini.cities.find((c) => c.id === city.id);
+    assert(entry && fs.existsSync(`audio-assets/cities/${city.id}.mp3`), `Missing city or introduction: ${city.id}`);
+    checkCover(entry, "city");
+  }
+  for (const { route } of routes) {
+    const entry = mini.routes.find((r) => r.id === route.id);
+    const audio = audioManifest.routes[route.id];
+    assert(entry?.audio?.intro?.src && entry.audio.intro.src === audio.intro?.src, `Missing or stale intro: ${route.id}`);
+    checkCover(entry, "route");
+    route.stops.forEach((_, i) => {
+      const src = audio.stops?.[i]?.src;
+      assert(src && entry.audio.stops?.[i]?.src === src, `Missing or stale audio: ${route.id} stop ${i + 1}`);
+    });
+  }
   const expectedAudioAssets = audioRouteIds.reduce((sum, routeId) => {
     const record = audioManifest.routes[routeId];
     return sum + (record.intro ? 1 : 0) + Object.keys(record.stops || {}).length;
@@ -308,7 +335,9 @@ function checkDataCoverage(api) {
   assert(productionManifest.stopCount === priorityRoutes.reduce((sum, { route }) => sum + route.stops.length, 0), "Audio production manifest stop count mismatch");
   assert(nonEditorialProduction.every((route) => route.readyForAudioDraft), "Every non-editorial route should be ready for audio draft production");
   assert(nonEditorialProduction.every((route) => route.routeIntroMinutes >= 1 && route.routeIntroMinutes <= 2.5), "Every non-editorial route should include a 2-minute route intro");
-  assert(nonEditorialProduction.every((route) => route.stops.every((stop) => stop.dwellPauseCount >= 2)), "Every non-editorial production stop should include at least 2 dwell pauses");
+  assert(nonEditorialProduction.every((route) => route.stops.every((stop) => stop.dwellPauseCount >= 1)), "Every non-editorial production stop should include at least 1 dwell pause");
+  // 2026-12-14 结构修订：「慢慢看」留白每条路线恰好一站（拍两张另计），即每路线恰好一站有 2 段留白
+  assert(nonEditorialProduction.every((route) => route.stops.filter((stop) => stop.dwellPauseCount >= 2).length === 1), "Every non-editorial route should have exactly one 慢慢看 dwell stop");
   assert(productionManifest.realAudioAssetCount === expectedAudioAssets, `Audio production manifest should expose ${expectedAudioAssets} real audio assets`);
   assert(productionManifest.realAudioRouteCount === audioRouteIds.length, `Audio production manifest should expose ${audioRouteIds.length} routes with real audio`);
   assert(api.audioAssetSummary().assets === expectedAudioAssets, `Audio asset summary should count ${expectedAudioAssets} real audio assets`);
@@ -344,7 +373,9 @@ function checkDataCoverage(api) {
         assert(Math.abs(probed - stopRecord.durationSeconds) <= 1, `${stopRecord.src} duration ${probed}s does not match manifest ${stopRecord.durationSeconds}s`);
         assert(sha256File(stopRecord.src) === stopRecord.sha256, `${stopRecord.src} sha256 does not match manifest`);
       } else {
-        assert(fs.statSync(stopRecord.src).size > 3000000, `${stopRecord.src} is unexpectedly small`);
+        // v16-era scripts produce legitimately short stops (2-3 min ≈ 1.4-2.5 MB);
+        // floor guards against truncated/failed generation, not short text.
+        assert(fs.statSync(stopRecord.src).size > 500000, `${stopRecord.src} is unexpectedly small`);
       }
     });
   });
@@ -542,6 +573,12 @@ function checkRouteTourMode() {
   finalStop.api.stopAudio(false);
 }
 
+function miniStore() {
+  const m = { exports: {} };
+  new Function("module", "exports", fs.readFileSync("miniprogram/miniprogram/data/routes.js", "utf8"))(m, m.exports);
+  return m.exports;
+}
+
 function checkYungangEditorialAudio(api) {
   // Artifact-derived checks for the active editorial audio: existence,
   // sha256, ffprobe durations, cumulative timeline offsets, and text-hash
@@ -617,8 +654,7 @@ function checkYungangEditorialAudio(api) {
     });
   });
 
-  // cover derivative: bundled JPEG only, small enough for the mini package
-  const store = (() => { const m = { exports: {} }; new Function("module", "exports", fs.readFileSync("miniprogram/miniprogram/data/routes.js", "utf8"))(m, m.exports); return m.exports; })();
+  const store = miniStore();
   const routeEntry = store.routes.find((r) => r.id === "yungang");
   assert(routeEntry.stops.length === 6, `routes.js yungang should have 6 stops, got ${routeEntry.stops.length}`);
   assert(routeEntry.audioMinutes === 46, `routes.js yungang audioMinutes should be 46, got ${routeEntry.audioMinutes}`);
@@ -627,17 +663,79 @@ function checkYungangEditorialAudio(api) {
   assert(detail.stops.length === 6, `yungang detail JSON should have 6 stops, got ${detail.stops.length}`);
   assert(detail.stops[2].segments.length === 6, "yungang detail 第6窟 should carry 6 chapters");
   assert(detail.stops[2].segments[0].seconds === 0 && detail.stops[2].segments[0].title.startsWith("2.3"), "第6窟 first chapter should start at 0s with ID 2.3");
-  assert(routeEntry.coverImage === "images/yungang-cover-20260909-v01.jpg", "routes.js yungang coverImage mismatch");
-  assert(routeEntry.coverCredit.includes("Patrick20242023") && routeEntry.coverCredit.includes("CC BY-SA 4.0"), "cover credit incomplete");
-  const coverPath = `miniprogram/miniprogram/${routeEntry.coverImage}`;
-  assert(fs.existsSync(coverPath), "cover derivative missing from mini package");
+  assert(routeEntry.coverImage === "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/images/illustrations/route-yungang.jpg", "routes.js yungang coverImage mismatch");
+  assert(routeEntry.coverCredit.includes("GPT Image 2.5"), "cover credit incomplete");
+  const coverPath = `images/illustrations/route-yungang.jpg`;
+  assert(fs.existsSync(coverPath), "cover missing from CDN source directory");
   assert(fs.statSync(coverPath).size <= 150 * 1024, "cover derivative exceeds 150KB");
   assert(!fs.existsSync("miniprogram/miniprogram/images/yungang-cover-20260909-v01.png"), "3MB original PNG must not enter the mini package");
 
   return { assets: manifest.assets.length, version: pointer.version };
 }
 
+function checkPlaybackAndMaps() {
+  let now = Date.now();
+  const { api, window } = createApp("", new Map(), 680, class extends Date { static now() { return now; } });
+  api.state.routeLayouts = JSON.parse(fs.readFileSync("data/route-layout.json", "utf8"));
+  api.setCity("yuncheng");
+  api.setRoute("guanque-tower");
+  api.state.mapView = { scale: 2, dx: 0, dy: 0 };
+  const svg = api.renderMap(api.getRoute());
+  assert(svg.includes("route-map mobile"), "680px viewport should use mobile map");
+  const { x, y, w, h } = api.effectiveMapViewBox();
+  assert(svg.includes(`viewBox="${[x,y,w,h].map(Math.round).join(" ")}"`), "Tower map jumps during zoom");
+  for (const { route } of routeList(api.data)) {
+    const { dispPoints } = api.mapGeometry(route);
+    dispPoints.forEach(([px, py], i) => {
+      for (const [qx, qy] of dispPoints.slice(i + 1)) {
+        assert(Math.hypot(px - qx, py - qy) >= 42, `Overlapping stop markers: ${route.id}`);
+      }
+    });
+  }
+
+  window.location.hostname = "heatherwww.github.io";
+  let tick;
+  window.setInterval = (callback) => { tick = callback; };
+  window.Audio = class {
+    constructor(src) { this.src = src; }
+    addEventListener(event, fn) { this["on" + event] = fn; }
+    play() { return { catch: (fn) => { this.reject = fn; } }; }
+    pause() {}
+  };
+  const options = { mode: "stop", route: api.getRoute(), stopIndex: 0, durationSeconds: 60 };
+  try {
+    api.playAudioAsset({ src: "A.mp3" }, options);
+    const old = api.state.audioElement;
+    api.playAudioAsset({ src: "B.mp3" }, options);
+    const active = api.state.audioElement;
+    old.reject();
+    old.onerror();
+    old.onended();
+    assert(api.state.audioElement === active, "Stale audio callback replaced active stop");
+    active.onerror();
+    active.reject();
+    assert(api.state.audioElement.src.includes("fastly.jsdelivr.net") && api.state.audioElement.src.endsWith("B.mp3"), "Expected one mirror retry for B");
+    now += 20001;
+    tick();
+    assert(api.state.audioElement.src.includes("testingcf.jsdelivr.net"), "Stalled audio should rotate mirrors");
+  } finally {
+    api.stopAudio(false);
+  }
+
+  let page;
+  vm.runInNewContext(fs.readFileSync("miniprogram/miniprogram/pages/route/index.js", "utf8"), {
+    Page: (definition) => { page = definition; }, getApp: () => ({}), require: () => miniStore(), clearTimeout
+  });
+  page.data = { route: { audio: null }, playing: false, tourMode: true };
+  page.narration = { stop() {} };
+  page.setData = (patch) => Object.assign(page.data, patch);
+  page.syncMusic = () => {};
+  page.togglePlay();
+  assert(!page.data.tourMode && page.data.audioError.includes("暂无音频"), "Missing audio must stop tour and explain why");
+}
+
 function main() {
+  checkPlaybackAndMaps();
   const { api } = createApp();
   const summary = checkDataCoverage(api);
   checkRenderedDeepLink();

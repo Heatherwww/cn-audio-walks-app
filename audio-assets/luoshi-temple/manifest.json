@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:22:47.247Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "wuwei",
+  "cityName": "武威",
+  "routeId": "luoshi-temple",
+  "routeTitle": "鸠摩罗什寺线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "武威 · 鸠摩罗什寺线 · 路线开场",
+      "file": "luoshi-temple/intro.mp3",
+      "src": "audio-assets/luoshi-temple/intro.mp3",
+      "transcript": "luoshi-temple/intro.txt",
+      "plannedSeconds": 63.65000000000001,
+      "durationSeconds": 64,
+      "sizeBytes": 764909
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "武威 · 鸠摩罗什寺线 · 第 1 站 · 罗什寺山门",
+      "file": "luoshi-temple/stop-01.mp3",
+      "src": "audio-assets/luoshi-temple/stop-01.mp3",
+      "transcript": "luoshi-temple/stop-01.txt",
+      "plannedSeconds": 229.05,
+      "durationSeconds": 229,
+      "sizeBytes": 2749797
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "武威 · 鸠摩罗什寺线 · 第 2 站 · 大殿前",
+      "file": "luoshi-temple/stop-02.mp3",
+      "src": "audio-assets/luoshi-temple/stop-02.mp3",
+      "transcript": "luoshi-temple/stop-02.txt",
+      "plannedSeconds": 221.05,
+      "durationSeconds": 221,
+      "sizeBytes": 2653875
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "武威 · 鸠摩罗什寺线 · 第 3 站 · 罗什塔",
+      "file": "luoshi-temple/stop-03.mp3",
+      "src": "audio-assets/luoshi-temple/stop-03.mp3",
+      "transcript": "luoshi-temple/stop-03.txt",
+      "plannedSeconds": 230.04999999999998,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "武威 · 鸠摩罗什寺线 · 第 4 站 · 碑廊",
+      "file": "luoshi-temple/stop-04.mp3",
+      "src": "audio-assets/luoshi-temple/stop-04.mp3",
+      "transcript": "luoshi-temple/stop-04.txt",
+      "plannedSeconds": 217.29999999999995,
+      "durationSeconds": 217,
+      "sizeBytes": 2608736
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "武威 · 鸠摩罗什寺线 · 第 5 站 · 殿前广场",
+      "file": "luoshi-temple/stop-05.mp3",
+      "src": "audio-assets/luoshi-temple/stop-05.mp3",
+      "transcript": "luoshi-temple/stop-05.txt",
+      "plannedSeconds": 358.55,
+      "durationSeconds": 359,
+      "sizeBytes": 4303665
+    }
+  ]
+}

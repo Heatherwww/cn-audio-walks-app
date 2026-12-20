@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:09:01.902Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "wuwei",
+  "cityName": "武威",
+  "routeId": "leitai-han-tomb",
+  "routeTitle": "雷台汉墓铜奔马线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "武威 · 雷台汉墓铜奔马线 · 路线开场",
+      "file": "leitai-han-tomb/intro.mp3",
+      "src": "audio-assets/leitai-han-tomb/intro.mp3",
+      "transcript": "leitai-han-tomb/intro.txt",
+      "plannedSeconds": 66.40000000000002,
+      "durationSeconds": 66,
+      "sizeBytes": 797823
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "武威 · 雷台汉墓铜奔马线 · 第 1 站 · 雷台观前",
+      "file": "leitai-han-tomb/stop-01.mp3",
+      "src": "audio-assets/leitai-han-tomb/stop-01.mp3",
+      "transcript": "leitai-han-tomb/stop-01.txt",
+      "plannedSeconds": 361.04999999999995,
+      "durationSeconds": 361,
+      "sizeBytes": 4333758
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "武威 · 雷台汉墓铜奔马线 · 第 2 站 · 墓道",
+      "file": "leitai-han-tomb/stop-02.mp3",
+      "src": "audio-assets/leitai-han-tomb/stop-02.mp3",
+      "transcript": "leitai-han-tomb/stop-02.txt",
+      "plannedSeconds": 222.79999999999998,
+      "durationSeconds": 223,
+      "sizeBytes": 2674878
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "武威 · 雷台汉墓铜奔马线 · 第 3 站 · 中室",
+      "file": "leitai-han-tomb/stop-03.mp3",
+      "src": "audio-assets/leitai-han-tomb/stop-03.mp3",
+      "transcript": "leitai-han-tomb/stop-03.txt",
+      "plannedSeconds": 226.05,
+      "durationSeconds": 226,
+      "sizeBytes": 2713748
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "武威 · 雷台汉墓铜奔马线 · 第 4 站 · 铜车马陈列",
+      "file": "leitai-han-tomb/stop-04.mp3",
+      "src": "audio-assets/leitai-han-tomb/stop-04.mp3",
+      "transcript": "leitai-han-tomb/stop-04.txt",
+      "plannedSeconds": 237.80000000000004,
+      "durationSeconds": 238,
+      "sizeBytes": 2854809
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "武威 · 雷台汉墓铜奔马线 · 第 5 站 · 墓道出口",
+      "file": "leitai-han-tomb/stop-05.mp3",
+      "src": "audio-assets/leitai-han-tomb/stop-05.mp3",
+      "transcript": "leitai-han-tomb/stop-05.txt",
+      "plannedSeconds": 222.05,
+      "durationSeconds": 222,
+      "sizeBytes": 2665787
+    }
+  ]
+}

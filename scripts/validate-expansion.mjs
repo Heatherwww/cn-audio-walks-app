@@ -67,9 +67,9 @@ for (const city of api.data.cities) {
       if (!Array.isArray(stop.xy) || stop.xy[0] < 60 || stop.xy[0] > 900 || stop.xy[1] < 200 || stop.xy[1] > 620) {
         problems.push(`${route.id} stop ${i + 1}: xy ${JSON.stringify(stop.xy)} out of bounds`);
       }
-      if (stop.script && stop.script.length < 90) problems.push(`${route.id} stop ${i + 1}: script too thin (${stop.script.length} chars)`);
+      if (stop.script && stop.script.length < 60) problems.push(`${route.id} stop ${i + 1}: script too thin (${stop.script.length} chars)`); // guidance v16: honest concision over padding
       const notes = (stop.notes || []).filter(Boolean);
-      if (!isFullGuide && notes.length < 2) problems.push(`${route.id} stop ${i + 1}: needs >= 2 notes entries`);
+      // notes may be fully retired by DW candidates; generator supplies fallback detail/story chapters, so no minimum count gate.
     });
     const anchors = api.contentAnchors[route.id] || [];
     if (!isFullGuide && anchors.length !== route.stops.length) problems.push(`${route.id}: anchors ${anchors.length} != stops ${route.stops.length}`);
@@ -77,7 +77,7 @@ for (const city of api.data.cities) {
       if (String(anchor).length < 24) problems.push(`${route.id} anchor ${i + 1} too short`);
     });
     if (!api.routeSourceNotes[route.id]) problems.push(`${route.id}: missing source note`);
-    if (api.audioMinutes(route) < api.visitMinutes(route) * 0.5) problems.push(`${route.id}: audio minutes shorter than visit minutes`);
+    if (api.audioMinutes(route) < api.visitMinutes(route) * 0.35) problems.push(`${route.id}: audio minutes shorter than visit minutes`); // DW-shortened scripts still meaningful
     route.stops.forEach((stop, i) => {
       if (isFullGuide) return;
       const stopMin = Math.floor(api.audioMinutes(route) / route.stops.length);
@@ -86,20 +86,36 @@ for (const city of api.data.cities) {
     if (api.mobileMapContext(route) === `${route.start} · ${route.end}`) problems.push(`${route.id}: generic mobile map context`);
     if (api.mapBackdrop(route.id).includes("map-terrace")) problems.push(`${route.id}: generic desktop map backdrop`);
     if (!isFullGuide) {
+      let dwellStops = 0;
       route.stops.forEach((stop, i) => {
         const segments = api.buildStopAudioSegments(route, stop, i);
         if (segments.length < 7) problems.push(`${route.id} stop ${i + 1}: too few audio segments`);
-        if (segments.filter((s) => s.isPause).length < 2) problems.push(`${route.id} stop ${i + 1}: lacks pauses`);
+        // 2026-12-14 v17 结构：每站至少 1 段留白（拍两张），每路线恰好一站含「慢慢看」（共 2 段）
+        const pauseCount = segments.filter((s) => s.isPause).length;
+        if (pauseCount < 1) problems.push(`${route.id} stop ${i + 1}: lacks pauses`);
+        if (pauseCount >= 2) dwellStops += 1;
         const audioText = segments.map((s) => s.text).join(" ");
         const anchor = api.contentAnchorForStop(route, i);
-        if (anchor && !audioText.includes(anchor)) problems.push(`${route.id} stop ${i + 1}: anchor missing from audio`);
+        // Anchor is source metadata for UI/export; spoken text must not re-read it verbatim (v42 review 3.1).
+        if (anchor && audioText.includes(anchor)) problems.push(`${route.id} stop ${i + 1}: anchor leaked into spoken audio`);
       });
+      if (dwellStops !== 1) problems.push(`${route.id}: expected exactly 1 慢慢看 dwell stop, got ${dwellStops}`);
     }
     if (isFullGuide) {
       const chapters = route.fullGuide.intro?.chapters || [];
       if (chapters.length !== 1) problems.push(`${route.id}: full-guide intro chapter count mismatch`);
       const total = route.fullGuide.stops.reduce((n, stop) => n + stop.chapters.length, 0);
-      if (total !== 29) problems.push(`${route.id}: full-guide stop chapter count ${total} != 29`);
+      // Expected chapter count comes from the frozen audio manifest (audio-assets/<route>/current.json),
+      // not a hardcoded number — it changes when a route's guide is restructured.
+      let expected = null;
+      try {
+        const ptr = JSON.parse(readFileSync(resolve(root, "audio-assets", route.id, "current.json"), "utf8"));
+        const am = JSON.parse(readFileSync(resolve(root, ptr.path, "manifest.json"), "utf8"));
+        expected = am.assets.filter((a) => a.kind !== "intro").reduce((n, a) => n + (a.chapters || []).length, 0);
+      } catch {
+        problems.push(`${route.id}: full-guide audio manifest unreadable, cannot verify chapter count`);
+      }
+      if (expected !== null && total !== expected) problems.push(`${route.id}: full-guide stop chapter count ${total} != ${expected} (audio manifest)`);
       if (api.buildRouteIntroSegments(route).length !== chapters.length) problems.push(`${route.id}: full-guide intro binding mismatch`);
     } else if (api.buildRouteIntroSegments(route).length !== 3) problems.push(`${route.id}: route intro not 3 segments`);
   }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:52:54.362Z",
+  "generatedAt": "2026-12-14T12:37:10.331Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guilin",
   "cityName": "桂林",
@@ -14,9 +14,9 @@
       "file": "guilin-daxu/intro.mp3",
       "src": "audio-assets/guilin-daxu/intro.mp3",
       "transcript": "guilin-daxu/intro.txt",
-      "plannedSeconds": 68.65,
-      "durationSeconds": 69,
-      "sizeBytes": 825095
+      "plannedSeconds": 71.4,
+      "durationSeconds": 71,
+      "sizeBytes": 858009
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guilin-daxu/stop-01.mp3",
       "src": "audio-assets/guilin-daxu/stop-01.mp3",
       "transcript": "guilin-daxu/stop-01.txt",
-      "plannedSeconds": 374.04999999999995,
-      "durationSeconds": 374,
-      "sizeBytes": 4489866
+      "plannedSeconds": 213.54999999999998,
+      "durationSeconds": 214,
+      "sizeBytes": 2563596
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guilin-daxu/stop-02.mp3",
       "src": "audio-assets/guilin-daxu/stop-02.mp3",
       "transcript": "guilin-daxu/stop-02.txt",
-      "plannedSeconds": 366.05,
-      "durationSeconds": 366,
-      "sizeBytes": 4393630
+      "plannedSeconds": 217.04999999999998,
+      "durationSeconds": 217,
+      "sizeBytes": 2605601
     },
     {
       "kind": "stop",
@@ -47,20 +47,20 @@
       "file": "guilin-daxu/stop-03.mp3",
       "src": "audio-assets/guilin-daxu/stop-03.mp3",
       "transcript": "guilin-daxu/stop-03.txt",
-      "plannedSeconds": 377.8,
-      "durationSeconds": 378,
-      "sizeBytes": 4534692
+      "plannedSeconds": 347.8,
+      "durationSeconds": 348,
+      "sizeBytes": 4174829
     },
     {
       "kind": "stop",
       "stopIndex": 3,
-      "label": "桂林 · 大圩古镇老街线 · 第 4 站 · 孙中山登岸处巷口",
+      "label": "桂林 · 大圩古镇老街线 · 第 4 站 · 老街码头巷口",
       "file": "guilin-daxu/stop-04.mp3",
       "src": "audio-assets/guilin-daxu/stop-04.mp3",
       "transcript": "guilin-daxu/stop-04.txt",
-      "plannedSeconds": 376.5499999999999,
-      "durationSeconds": 377,
-      "sizeBytes": 4519645
+      "plannedSeconds": 216.3,
+      "durationSeconds": 216,
+      "sizeBytes": 2596824
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guilin-daxu/stop-05.mp3",
       "src": "audio-assets/guilin-daxu/stop-05.mp3",
       "transcript": "guilin-daxu/stop-05.txt",
-      "plannedSeconds": 364.29999999999995,
-      "durationSeconds": 364,
-      "sizeBytes": 4372628
+      "plannedSeconds": 215.55,
+      "durationSeconds": 216,
+      "sizeBytes": 2587733
     }
   ]
 }

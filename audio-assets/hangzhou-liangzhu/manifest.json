@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:17:52.726Z",
+  "generatedAt": "2026-12-14T12:47:14.438Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -25,9 +25,9 @@
       "file": "hangzhou-liangzhu/stop-01.mp3",
       "src": "audio-assets/hangzhou-liangzhu/stop-01.mp3",
       "transcript": "hangzhou-liangzhu/stop-01.txt",
-      "plannedSeconds": 392.5499999999999,
-      "durationSeconds": 393,
-      "sizeBytes": 4711802
+      "plannedSeconds": 366.04999999999995,
+      "durationSeconds": 366,
+      "sizeBytes": 4393630
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "hangzhou-liangzhu/stop-02.mp3",
       "src": "audio-assets/hangzhou-liangzhu/stop-02.mp3",
       "transcript": "hangzhou-liangzhu/stop-02.txt",
-      "plannedSeconds": 389.05,
-      "durationSeconds": 389,
-      "sizeBytes": 4669797
+      "plannedSeconds": 241.29999999999998,
+      "durationSeconds": 241,
+      "sizeBytes": 2896814
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "hangzhou-liangzhu/stop-03.mp3",
       "src": "audio-assets/hangzhou-liangzhu/stop-03.mp3",
       "transcript": "hangzhou-liangzhu/stop-03.txt",
-      "plannedSeconds": 400.55,
-      "durationSeconds": 401,
-      "sizeBytes": 4807724
+      "plannedSeconds": 251.29999999999995,
+      "durationSeconds": 251,
+      "sizeBytes": 3016873
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "hangzhou-liangzhu/stop-04.mp3",
       "src": "audio-assets/hangzhou-liangzhu/stop-04.mp3",
       "transcript": "hangzhou-liangzhu/stop-04.txt",
-      "plannedSeconds": 388.04999999999995,
-      "durationSeconds": 388,
-      "sizeBytes": 4657885
+      "plannedSeconds": 232.80000000000004,
+      "durationSeconds": 233,
+      "sizeBytes": 2794623
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "hangzhou-liangzhu/stop-05.mp3",
       "src": "audio-assets/hangzhou-liangzhu/stop-05.mp3",
       "transcript": "hangzhou-liangzhu/stop-05.txt",
-      "plannedSeconds": 388.79999999999995,
-      "durationSeconds": 389,
-      "sizeBytes": 4666662
+      "plannedSeconds": 224.3,
+      "durationSeconds": 224,
+      "sizeBytes": 2692746
     }
   ]
 }

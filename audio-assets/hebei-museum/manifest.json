@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-14T12:52:49.414Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "shijiazhuang",
+  "cityName": "石家庄",
+  "routeId": "hebei-museum",
+  "routeTitle": "河北博物院两个中山国线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "石家庄 · 河北博物院两个中山国线 · 路线开场",
+      "file": "hebei-museum/intro.mp3",
+      "src": "audio-assets/hebei-museum/intro.mp3",
+      "transcript": "hebei-museum/intro.txt",
+      "plannedSeconds": 70.9,
+      "durationSeconds": 71,
+      "sizeBytes": 852053
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "石家庄 · 河北博物院两个中山国线 · 第 1 站 · 南门序厅",
+      "file": "hebei-museum/stop-01.mp3",
+      "src": "audio-assets/hebei-museum/stop-01.mp3",
+      "transcript": "hebei-museum/stop-01.txt",
+      "plannedSeconds": 242.29999999999998,
+      "durationSeconds": 242,
+      "sizeBytes": 2908726
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "石家庄 · 河北博物院两个中山国线 · 第 2 站 · 满城汉墓·金缕玉衣",
+      "file": "hebei-museum/stop-02.mp3",
+      "src": "audio-assets/hebei-museum/stop-02.mp3",
+      "transcript": "hebei-museum/stop-02.txt",
+      "plannedSeconds": 253.8,
+      "durationSeconds": 254,
+      "sizeBytes": 3046653
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "石家庄 · 河北博物院两个中山国线 · 第 3 站 · 长信宫灯",
+      "file": "hebei-museum/stop-03.mp3",
+      "src": "audio-assets/hebei-museum/stop-03.mp3",
+      "transcript": "hebei-museum/stop-03.txt",
+      "plannedSeconds": 232.8,
+      "durationSeconds": 233,
+      "sizeBytes": 2794623
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "石家庄 · 河北博物院两个中山国线 · 第 4 站 · 古中山国·王厝大鼎与四龙四凤",
+      "file": "hebei-museum/stop-04.mp3",
+      "src": "audio-assets/hebei-museum/stop-04.mp3",
+      "transcript": "hebei-museum/stop-04.txt",
+      "plannedSeconds": 371.79999999999995,
+      "durationSeconds": 372,
+      "sizeBytes": 4462594
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "石家庄 · 河北博物院两个中山国线 · 第 5 站 · 曲阳石雕·散乐浮雕",
+      "file": "hebei-museum/stop-05.mp3",
+      "src": "audio-assets/hebei-museum/stop-05.mp3",
+      "transcript": "hebei-museum/stop-05.txt",
+      "plannedSeconds": 253.04999999999995,
+      "durationSeconds": 253,
+      "sizeBytes": 3037875
+    }
+  ]
+}

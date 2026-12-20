@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:24:52.556Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "zhangye",
+  "cityName": "张掖",
+  "routeId": "heishuiguo-ruins",
+  "routeTitle": "黑水国遗址线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "张掖 · 黑水国遗址线 · 路线开场",
+      "file": "heishuiguo-ruins/intro.mp3",
+      "src": "audio-assets/heishuiguo-ruins/intro.mp3",
+      "transcript": "heishuiguo-ruins/intro.txt",
+      "plannedSeconds": 64.65,
+      "durationSeconds": 65,
+      "sizeBytes": 776821
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "张掖 · 黑水国遗址线 · 第 1 站 · 遗址入口",
+      "file": "heishuiguo-ruins/stop-01.mp3",
+      "src": "audio-assets/heishuiguo-ruins/stop-01.mp3",
+      "transcript": "heishuiguo-ruins/stop-01.txt",
+      "plannedSeconds": 220.8,
+      "durationSeconds": 221,
+      "sizeBytes": 2650741
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "张掖 · 黑水国遗址线 · 第 2 站 · 城垣遗址",
+      "file": "heishuiguo-ruins/stop-02.mp3",
+      "src": "audio-assets/heishuiguo-ruins/stop-02.mp3",
+      "transcript": "heishuiguo-ruins/stop-02.txt",
+      "plannedSeconds": 217.05,
+      "durationSeconds": 217,
+      "sizeBytes": 2605601
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "张掖 · 黑水国遗址线 · 第 3 站 · 城内台地",
+      "file": "heishuiguo-ruins/stop-03.mp3",
+      "src": "audio-assets/heishuiguo-ruins/stop-03.mp3",
+      "transcript": "heishuiguo-ruins/stop-03.txt",
+      "plannedSeconds": 215.30000000000004,
+      "durationSeconds": 215,
+      "sizeBytes": 2584599
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "张掖 · 黑水国遗址线 · 第 4 站 · 烽燧",
+      "file": "heishuiguo-ruins/stop-04.mp3",
+      "src": "audio-assets/heishuiguo-ruins/stop-04.mp3",
+      "transcript": "heishuiguo-ruins/stop-04.txt",
+      "plannedSeconds": 349.8,
+      "durationSeconds": 350,
+      "sizeBytes": 4198653
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "张掖 · 黑水国遗址线 · 第 5 站 · 南城垣高点",
+      "file": "heishuiguo-ruins/stop-05.mp3",
+      "src": "audio-assets/heishuiguo-ruins/stop-05.mp3",
+      "transcript": "heishuiguo-ruins/stop-05.txt",
+      "plannedSeconds": 228.79999999999998,
+      "durationSeconds": 229,
+      "sizeBytes": 2746662
+    }
+  ]
+}

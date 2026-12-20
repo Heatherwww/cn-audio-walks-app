@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:52:09.428Z",
+  "generatedAt": "2026-12-18T06:28:16.384Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shanghai",
   "cityName": "上海",
@@ -14,9 +14,9 @@
       "file": "shanghai-wukang/intro.mp3",
       "src": "audio-assets/shanghai-wukang/intro.mp3",
       "transcript": "shanghai-wukang/intro.txt",
-      "plannedSeconds": 74.65,
-      "durationSeconds": 75,
-      "sizeBytes": 896879
+      "plannedSeconds": 74.15,
+      "durationSeconds": 74,
+      "sizeBytes": 890924
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "shanghai-wukang/stop-01.mp3",
       "src": "audio-assets/shanghai-wukang/stop-01.mp3",
       "transcript": "shanghai-wukang/stop-01.txt",
-      "plannedSeconds": 388.54999999999995,
-      "durationSeconds": 389,
-      "sizeBytes": 4663841
+      "plannedSeconds": 243.29999999999998,
+      "durationSeconds": 243,
+      "sizeBytes": 2920638
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "shanghai-wukang/stop-02.mp3",
       "src": "audio-assets/shanghai-wukang/stop-02.mp3",
       "transcript": "shanghai-wukang/stop-02.txt",
-      "plannedSeconds": 399.54999999999995,
-      "durationSeconds": 400,
-      "sizeBytes": 4795812
+      "plannedSeconds": 247.3,
+      "durationSeconds": 247,
+      "sizeBytes": 2968599
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "shanghai-wukang/stop-03.mp3",
       "src": "audio-assets/shanghai-wukang/stop-03.mp3",
       "transcript": "shanghai-wukang/stop-03.txt",
-      "plannedSeconds": 381.29999999999995,
-      "durationSeconds": 381,
-      "sizeBytes": 4576697
+      "plannedSeconds": 235.05,
+      "durationSeconds": 235,
+      "sizeBytes": 2821895
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "shanghai-wukang/stop-04.mp3",
       "src": "audio-assets/shanghai-wukang/stop-04.mp3",
       "transcript": "shanghai-wukang/stop-04.txt",
-      "plannedSeconds": 380.2999999999999,
-      "durationSeconds": 380,
-      "sizeBytes": 4564785
+      "plannedSeconds": 247.04999999999998,
+      "durationSeconds": 247,
+      "sizeBytes": 2965777
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "shanghai-wukang/stop-05.mp3",
       "src": "audio-assets/shanghai-wukang/stop-05.mp3",
       "transcript": "shanghai-wukang/stop-05.txt",
-      "plannedSeconds": 395.05,
-      "durationSeconds": 395,
-      "sizeBytes": 4741895
+      "plannedSeconds": 374.04999999999995,
+      "durationSeconds": 374,
+      "sizeBytes": 4489866
     }
   ]
 }

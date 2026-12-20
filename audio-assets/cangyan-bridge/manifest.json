@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-14T12:07:03.716Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "shijiazhuang",
+  "cityName": "石家庄",
+  "routeId": "cangyan-bridge",
+  "routeTitle": "苍岩山桥楼殿线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "石家庄 · 苍岩山桥楼殿线 · 路线开场",
+      "file": "cangyan-bridge/intro.mp3",
+      "src": "audio-assets/cangyan-bridge/intro.mp3",
+      "transcript": "cangyan-bridge/intro.txt",
+      "plannedSeconds": 66.9,
+      "durationSeconds": 67,
+      "sizeBytes": 804093
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "石家庄 · 苍岩山桥楼殿线 · 第 1 站 · 福庆寺山门",
+      "file": "cangyan-bridge/stop-01.mp3",
+      "src": "audio-assets/cangyan-bridge/stop-01.mp3",
+      "transcript": "cangyan-bridge/stop-01.txt",
+      "plannedSeconds": 237.80000000000007,
+      "durationSeconds": 238,
+      "sizeBytes": 2854809
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "石家庄 · 苍岩山桥楼殿线 · 第 2 站 · 一线天蹬道",
+      "file": "cangyan-bridge/stop-02.mp3",
+      "src": "audio-assets/cangyan-bridge/stop-02.mp3",
+      "transcript": "cangyan-bridge/stop-02.txt",
+      "plannedSeconds": 219.3,
+      "durationSeconds": 219,
+      "sizeBytes": 2632873
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "石家庄 · 苍岩山桥楼殿线 · 第 3 站 · 仰望桥楼殿",
+      "file": "cangyan-bridge/stop-03.mp3",
+      "src": "audio-assets/cangyan-bridge/stop-03.mp3",
+      "transcript": "cangyan-bridge/stop-03.txt",
+      "plannedSeconds": 235.55,
+      "durationSeconds": 236,
+      "sizeBytes": 2827851
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "石家庄 · 苍岩山桥楼殿线 · 第 4 站 · 登临桥楼殿",
+      "file": "cangyan-bridge/stop-04.mp3",
+      "src": "audio-assets/cangyan-bridge/stop-04.mp3",
+      "transcript": "cangyan-bridge/stop-04.txt",
+      "plannedSeconds": 360.8,
+      "durationSeconds": 361,
+      "sizeBytes": 4330623
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "石家庄 · 苍岩山桥楼殿线 · 第 5 站 · 公主祠",
+      "file": "cangyan-bridge/stop-05.mp3",
+      "src": "audio-assets/cangyan-bridge/stop-05.mp3",
+      "transcript": "cangyan-bridge/stop-05.txt",
+      "plannedSeconds": 230.05,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
+    }
+  ]
+}

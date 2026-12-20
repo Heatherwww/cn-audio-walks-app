@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T10:45:04.252Z",
+  "generatedAt": "2026-12-14T12:22:27.679Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -25,20 +25,20 @@
       "file": "datong-wall/stop-01.mp3",
       "src": "audio-assets/datong-wall/stop-01.mp3",
       "transcript": "datong-wall/stop-01.txt",
-      "plannedSeconds": 373.0499999999999,
-      "durationSeconds": 373,
-      "sizeBytes": 4477640
+      "plannedSeconds": 236.05,
+      "durationSeconds": 236,
+      "sizeBytes": 2833807
     },
     {
       "kind": "stop",
       "stopIndex": 1,
-      "label": "大同 · 大同古城墙步行线 · 第 2 站 · 城墙顶步道南段",
+      "label": "大同 · 大同古城墙步行线 · 第 2 站 · 城墙步道",
       "file": "datong-wall/stop-02.mp3",
       "src": "audio-assets/datong-wall/stop-02.mp3",
       "transcript": "datong-wall/stop-02.txt",
-      "plannedSeconds": 368.2999999999999,
-      "durationSeconds": 368,
-      "sizeBytes": 4420589
+      "plannedSeconds": 208.3,
+      "durationSeconds": 208,
+      "sizeBytes": 2500589
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "datong-wall/stop-03.mp3",
       "src": "audio-assets/datong-wall/stop-03.mp3",
       "transcript": "datong-wall/stop-03.txt",
-      "plannedSeconds": 372.79999999999995,
-      "durationSeconds": 373,
-      "sizeBytes": 4474819
+      "plannedSeconds": 221.3,
+      "durationSeconds": 221,
+      "sizeBytes": 2656697
     },
     {
       "kind": "stop",
@@ -58,20 +58,20 @@
       "file": "datong-wall/stop-04.mp3",
       "src": "audio-assets/datong-wall/stop-04.mp3",
       "transcript": "datong-wall/stop-04.txt",
-      "plannedSeconds": 375.8,
-      "durationSeconds": 376,
-      "sizeBytes": 4510868
+      "plannedSeconds": 337.29999999999995,
+      "durationSeconds": 337,
+      "sizeBytes": 4048814
     },
     {
       "kind": "stop",
       "stopIndex": 4,
-      "label": "大同 · 大同古城墙步行线 · 第 5 站 · 和阳门下城",
+      "label": "大同 · 大同古城墙步行线 · 第 5 站 · 和阳门周边",
       "file": "datong-wall/stop-05.mp3",
       "src": "audio-assets/datong-wall/stop-05.mp3",
       "transcript": "datong-wall/stop-05.txt",
-      "plannedSeconds": 373.0499999999999,
-      "durationSeconds": 373,
-      "sizeBytes": 4477640
+      "plannedSeconds": 213.54999999999998,
+      "durationSeconds": 214,
+      "sizeBytes": 2563596
     }
   ]
 }

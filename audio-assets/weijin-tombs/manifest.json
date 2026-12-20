@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-19T12:09:28.280Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "jiayuguan",
+  "cityName": "嘉峪关",
+  "routeId": "weijin-tombs",
+  "routeTitle": "新城魏晋壁画墓线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "嘉峪关 · 新城魏晋壁画墓线 · 路线开场",
+      "file": "weijin-tombs/intro.mp3",
+      "src": "audio-assets/weijin-tombs/intro.mp3",
+      "transcript": "weijin-tombs/intro.txt",
+      "plannedSeconds": 65.9,
+      "durationSeconds": 66,
+      "sizeBytes": 791867
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 1 站 · 景区陈列室",
+      "file": "weijin-tombs/stop-01.mp3",
+      "src": "audio-assets/weijin-tombs/stop-01.mp3",
+      "transcript": "weijin-tombs/stop-01.txt",
+      "plannedSeconds": 225.80000000000004,
+      "durationSeconds": 226,
+      "sizeBytes": 2710613
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 2 站 · 驿使图展版",
+      "file": "weijin-tombs/stop-02.mp3",
+      "src": "audio-assets/weijin-tombs/stop-02.mp3",
+      "transcript": "weijin-tombs/stop-02.txt",
+      "plannedSeconds": 237.8,
+      "durationSeconds": 238,
+      "sizeBytes": 2854809
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 3 站 · 农牧砖画",
+      "file": "weijin-tombs/stop-03.mp3",
+      "src": "audio-assets/weijin-tombs/stop-03.mp3",
+      "transcript": "weijin-tombs/stop-03.txt",
+      "plannedSeconds": 224.30000000000004,
+      "durationSeconds": 224,
+      "sizeBytes": 2692746
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 4 站 · 墓群戈壁",
+      "file": "weijin-tombs/stop-04.mp3",
+      "src": "audio-assets/weijin-tombs/stop-04.mp3",
+      "transcript": "weijin-tombs/stop-04.txt",
+      "plannedSeconds": 341.54999999999995,
+      "durationSeconds": 342,
+      "sizeBytes": 4099596
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "嘉峪关 · 新城魏晋壁画墓线 · 第 5 站 · 六号墓墓室",
+      "file": "weijin-tombs/stop-05.mp3",
+      "src": "audio-assets/weijin-tombs/stop-05.mp3",
+      "transcript": "weijin-tombs/stop-05.txt",
+      "plannedSeconds": 230.04999999999998,
+      "durationSeconds": 230,
+      "sizeBytes": 2761709
+    }
+  ]
+}

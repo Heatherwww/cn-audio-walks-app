@@ -75,6 +75,11 @@ function attachTimeline(routeId, segments, asset) {
 // Slim in-package data: navigation + map + sheet chrome only. Rich content
 // (script/notes/anchor/segments/intro) ships as per-route JSON over jsDelivr,
 // keeping the mini program main package under the 2 MB upload limit.
+const CDN_BASE = "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/";
+// Cover illustrations ship over CDN (keeps the main package under the 2 MB upload
+// limit — error 80051). coverImage fields in the app data stay web-relative.
+const cdnCover = (coverImage) => (coverImage ? CDN_BASE + coverImage : undefined);
+
 const routes = api.data.cities.flatMap((city) =>
   city.routes.map((route) => ({
     cityId: city.id,
@@ -89,7 +94,7 @@ const routes = api.data.cities.flatMap((city) =>
     start: route.start,
     end: route.end,
     mapNote: route.mapNote,
-    ...(route.coverImage ? { coverImage: route.coverImage, coverCredit: route.coverCredit || "" } : {}),
+    ...(route.coverImage ? { coverImage: cdnCover(route.coverImage), coverCredit: route.coverCredit || "" } : {}),
     audioMinutes: versionedAudio[route.id]
       ? Math.max(1, Math.floor(versionedAudio[route.id].assets.reduce((sum, a) => sum + a.durationSec, 0) / 60))
       : api.sightAudioMinutes[route.id] || Math.max(30, route.stops.length * 8),
@@ -117,6 +122,12 @@ await mkdir(detailDir, { recursive: true });
 let stopImages = {};
 try {
   stopImages = JSON.parse(readFileSync(join(root, "data", "stop-images.json"), "utf8"));
+} catch {}
+
+// Optional per-stop hand-drawn illustrations (DW GPT Image, v09 pilot batch).
+let stationIllustrations = {};
+try {
+  stationIllustrations = JSON.parse(readFileSync(join(root, "data", "station-illustrations.json"), "utf8"));
 } catch {}
 
 // Optional real-geography layouts (OSM, produced by scripts/fetch-geo-layout.mjs).
@@ -165,6 +176,7 @@ for (const city of api.data.cities) {
         anchor: (api.contentAnchors[route.id] || [])[index] || "",
         image: stopImages[`${route.id}/${index}`]?.file || "",
         imageCredit: stopImages[`${route.id}/${index}`]?.name || "",
+        illustration: stationIllustrations[`${route.id}/${index}`]?.file || "",
         segments: stopSegments[index]
       }))
     };
@@ -182,6 +194,7 @@ const out = {
     subtitle: city.subtitle,
     overview: city.overview,
     intro: (api.cityIntros || {})[city.id] || city.overview,
+    ...(city.coverImage ? { coverImage: cdnCover(city.coverImage), coverCredit: city.coverCredit || "" } : {}),
     ambientTrack: (index % 6) + 1
   })),
   routes
