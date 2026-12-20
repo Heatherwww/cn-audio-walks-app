@@ -1,0 +1,1 @@
+G02 复核 REVIEW-LOG 的 G01 地图分歧，再检查 app.js 的 playAudioAsset 和小程序 pages/route/index.js 的缺音频处理是否有漏项。只读相关代码片段，不列目录，不读完整大文件，不运行构建，不碰日志凭据。只追加 KIMI-FEEDBACK.md，结论含证据。最多 5 次调用。

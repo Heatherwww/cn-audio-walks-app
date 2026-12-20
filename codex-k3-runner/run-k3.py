@@ -1,0 +1,177 @@
+import argparse, json, os, pathlib, re, subprocess, sys, time, msvcrt
+p=argparse.ArgumentParser(); p.add_argument('phase'); p.add_argument('--session'); args=p.parse_args()
+root=pathlib.Path(__file__).resolve().parent
+
+# API key pool with automatic failover. api-keys.json holds named profiles;
+# api-keys-state.json records per-key blocked-until timestamps (429/quota/auth
+# failures) so the next launch switches to a different key without human help.
+def load_key_pool():
+    pool_path=root/'api-keys.json'
+    if pool_path.exists():
+        try: return json.loads(pool_path.read_text(encoding='utf-8-sig')).get('keys',[])
+        except (OSError,ValueError): return []
+    return []
+
+def key_blocked_until(name):
+    sp=root/'api-keys-state.json'
+    if not sp.exists(): return 0
+    try: return float(json.loads(sp.read_text(encoding='utf-8')).get(name,{}).get('blocked_until',0))
+    except (OSError,ValueError): return 0
+
+def mark_key_blocked(name, seconds, reason):
+    sp=root/'api-keys-state.json'
+    state={}
+    if sp.exists():
+        try: state=json.loads(sp.read_text(encoding='utf-8'))
+        except (OSError,ValueError): state={}
+    state[name]={'blocked_until':time.time()+seconds,'reason':reason,'marked_at':time.time()}
+    tmp=sp.with_suffix('.tmp'); tmp.write_text(json.dumps(state,indent=2),encoding='utf-8'); os.replace(tmp,sp)
+
+def resolve_key():
+    env_key=os.environ.get('KIMI_MODEL_API_KEY')
+    if env_key:
+        return {'name':'env','key':env_key,'base_url':'https://api.kimi.com/coding/v1'}
+    pool=load_key_pool()
+    if not pool: pool=[{'name':'kimi-backup','base_url':'https://api.kimi.com/coding/v1'}]
+    cfg_key=None
+    cfg=pathlib.Path.home()/'.kimi-code'/'config.toml'
+    m=re.search(r'(?ms)^\[providers\.kimi-backup\].*?^api_key = "([^"]+)"',cfg.read_text(encoding='utf-8')) if cfg.exists() else None
+    if m: cfg_key=m.group(1)
+    def key_for(entry):
+        if entry.get('oauth_file'):
+            try: return json.loads(pathlib.Path(entry['oauth_file']).read_text(encoding='utf-8')).get('access_token')
+            except (OSError,ValueError): return None
+        return entry.get('key') or (cfg_key if entry.get('name')=='kimi-backup' else None)
+    for entry in pool:
+        if entry.get('enabled') is False: continue
+        name=entry.get('name','unnamed')
+        if key_blocked_until(name)>time.time(): continue
+        key=key_for(entry)
+        if key: return {'name':name,'key':key,'base_url':entry.get('base_url') or 'https://api.kimi.com/coding/v1'}
+    # All keys blocked: fall back to the soonest-unblocking one so the run at
+    # least reports the current quota state instead of dying silently.
+    for entry in pool:
+        if entry.get('enabled') is False: continue
+        key=key_for(entry)
+        if key: return {'name':entry.get('name','unnamed'),'key':key,'base_url':entry.get('base_url') or 'https://api.kimi.com/coding/v1'}
+    raise SystemExit('No kimi api_key: set KIMI_MODEL_API_KEY, configure [providers.kimi-backup] in ~/.kimi-code/config.toml, or fill codex-k3-runner/api-keys.json.')
+
+shared=args.phase.startswith('collab-')
+env=os.environ.copy()
+if shared:
+    key_name='local-cli'
+    env['PYTHONUTF8']='1'
+    sys.stdout.reconfigure(encoding='utf-8')
+    for name in ('PROJECT-CONTEXT','CURRENT-STATUS','DECISIONS','TASKS','KIMI-FEEDBACK','REVIEW-LOG'):
+        (root/'collaboration'/(name+'.md')).stat()
+    feedback=root/'collaboration'/'KIMI-FEEDBACK.md'
+    (root/(args.phase+'-prompt.txt')).stat()
+else:
+    chosen=resolve_key()
+    key=chosen['key']
+    key_name=chosen['name']
+    env.update({'KIMI_CODE_HOME':str(root/('runtime-'+args.phase) if args.phase.startswith('parallel-') else root/'runtime'), 'KIMI_MODEL_NAME':'k3', 'KIMI_MODEL_API_KEY':key, 'KIMI_MODEL_BASE_URL':chosen.get('base_url') or 'https://api.kimi.com/coding/v1', 'KIMI_MODEL_PROVIDER_TYPE':'kimi', 'KIMI_MODEL_MAX_CONTEXT_SIZE':'262144', 'KIMI_MODEL_THINKING_EFFORT':'max', 'KIMI_DISABLE_TELEMETRY':'1', 'KIMI_CODE_BACKGROUND_MAX_RUNNING_TASKS':'1'})
+state_path=root/(args.phase+'-retry-state.json')
+def save_state():
+    tmp=state_path.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(state),encoding='utf-8')
+    os.replace(tmp,state_path)
+state=json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else {}
+lock=(root/('collab-feedback.lock' if shared else args.phase+'.lock')).open('a+b'); lock.seek(0); lock.write(b'0'); lock.flush(); lock.seek(0)
+try: msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
+except OSError: raise SystemExit('This phase is already running; no duplicate started.')
+if state.get('status')=='cooldown' and time.time()<state.get('next_attempt_at',0):
+    raise SystemExit('429 cooldown still active; heartbeat will retry when due.')
+if shared: previous=feedback.read_text(encoding='utf-8-sig')
+state.update(status='running',runner_pid=os.getpid(),model='cli-default' if shared else 'k3',thinking_effort='cli-default' if shared else 'max',started_at=time.time())
+state.pop('child_pid',None)
+save_state()
+if not args.session and state.get('session_id'): args.session=state['session_id']
+prompt=(root/(args.phase+'-prompt.txt')).read_text(encoding='utf-8-sig')
+guidance=root/'k3-execution-guidance-20260914.txt'
+if guidance.exists() and not shared and not args.phase.startswith('parallel-'): prompt=guidance.read_text(encoding='utf-8')+'\n\n'+prompt
+live_guidance=root/(args.phase+'-live-guidance.txt')
+if live_guidance.exists(): prompt+='\n\n'+live_guidance.read_text(encoding='utf-8-sig')
+saw_429=False
+saw_session_lost=False
+saw_quota=False
+saw_auth_invalid=False
+retry_after=0
+cmd=[r'C:\Users\heather.wang\.kimi-code\bin\kimi.exe','--output-format','text']
+# Prompt mode manages its own noninteractive permission mode.
+if args.session: cmd+=['--session',args.session]
+# Windows CreateProcess argv limit is 32767 chars; big phase prompts must be
+# read from their files inside the session instead of passed on the command
+# line (WinError 206 otherwise).
+if len(prompt) > 20000:
+    prompt_path=root/(args.phase+'-prompt.txt')
+    live_path=root/(args.phase+'-live-guidance.txt')
+    prompt=(
+        f'你的完整任务说明写在文件里。第一步：用 Read 工具读完 {prompt_path} 的全部内容（很长，分多次读完），把它当作你的任务逐条执行。'
+        + (f'第二步：再读 {live_path} 并同样遵循。' if live_path.exists() else '')
+        + '读完两个文件后再开始干活，不要凭记忆猜任务内容。'
+    )
+if shared:
+    prompt=('先阅读 codex-k3-runner/collaboration/ 下六份 Markdown 交接文件。只执行本轮任务，遵守写入边界，'
+            '将结论按任务编号追加到 KIMI-FEEDBACK.md，禁止发布、提交、修改凭据或启动其他任务。\n'
+            +args.phase+'\n'+prompt)
+cmd+=['--prompt',prompt]
+with (root/(args.phase+'-output.txt')).open('a',encoding='utf-8') as log:
+    proc=subprocess.Popen(cmd,cwd=root.parent,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',creationflags=subprocess.CREATE_NO_WINDOW)
+    state['child_pid']=proc.pid
+    save_state()
+    print('Kimi K3 phase started:',args.phase,'pid:',proc.pid,'key:',key_name,flush=True)
+    for line in proc.stdout:
+        safe=re.sub(r'sk-[A-Za-z0-9-]{10,}','[REDACTED]',line)
+        if re.search(r'Session\s+"session_[0-9a-f-]+"\s+not found',safe,re.I): saw_session_lost=True
+        if re.search(r'usage limit|quota|额度',safe,re.I) and re.search(r'403|auth_error',safe,re.I): saw_quota=True
+        if re.search(r'401|invalid|expired',safe,re.I) and re.search(r'auth_error|API Key',safe,re.I): saw_auth_invalid=True
+        if re.search(r'(?:HTTP(?:Error)?[^\n]{0,40}|status(?:_code| code)?[^\n]{0,15}|APIError[^\n]{0,40})\b429\b|429 (?:Too Many Requests|rate|too many)',safe,re.I): saw_429=True
+        wait=re.search(r'Retry-After[\s:=]+(\d+)',safe,re.I)
+        if wait: retry_after=max(retry_after,int(wait.group(1)))
+        sid=re.search(r'To resume this session:.*?(session_[0-9a-f-]+)',safe)
+        if sid:
+            state['session_id']=sid.group(1)
+            save_state()
+        log.write(safe); log.flush(); print(safe,end='',flush=True)
+    code=proc.wait()
+    if shared and not code:
+        current=feedback.read_text(encoding='utf-8-sig') if feedback.is_file() else ''
+        if not current.startswith(previous.rstrip()) or not current[len(previous.rstrip()):].strip():
+            print('Missing append-only Kimi feedback; review required.')
+            code=2
+    print('Kimi phase exit:',code,'(key profile:',key_name+')',flush=True)
+    # A lost session (e.g. after a kimi CLI upgrade wiped old sessions) must not
+    # be retried forever: drop it so the next launch starts fresh and rereads
+    # the prompt file + checkpoints instead of resuming a nonexistent session.
+    if saw_session_lost:
+        state.pop('session_id',None)
+    # A 403 quota error on a RESUMED session usually means the session still
+    # carries the previous (exhausted) key's account binding — drop the session
+    # and retry fresh instead of blocking the healthy key.
+    if saw_quota and args.session:
+        state.pop('session_id',None)
+        saw_quota=False
+    # Key-level failures block this key profile so the next launch fails over
+    # to the next entry in api-keys.json instead of hammering the same key.
+    if shared:
+        pass  # CLI credentials and quotas are independent of the runner pool.
+    elif saw_auth_invalid and code != 0:
+        mark_key_blocked(key_name, 24*3600, 'auth invalid/expired (401)')
+    elif saw_quota and code != 0:
+        mark_key_blocked(key_name, max(retry_after, 5.5*3600), 'quota/usage limit')
+    elif saw_429 and code != 0:
+        mark_key_blocked(key_name, max(retry_after, 1800), '429 rate limit')
+    if saw_429 and code != 0:
+        count=state.get('retry_count',0)+1
+        delay=max(retry_after,min(1800,300*(2**min(count-1,3))))
+        state.update(status='cooldown',retry_count=count,next_attempt_at=time.time()+delay,last_exit=code)
+    else:
+        state.update(status='needs_review' if code else 'completed',last_exit=code)
+    state.pop('child_pid',None)
+    save_state()
+    sys.exit(code)
+
+
+
+

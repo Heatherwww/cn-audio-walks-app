@@ -1,0 +1,1 @@
+G03 立即实作！先在 scripts/mini-playback.test.mjs 新建测试并运行，项目根目录 node --test scripts/mini-playback.test.mjs。用 node:test + assert + vm 模拟 wx、Page、getApp、计时器，加载 miniprogram/miniprogram/pages/route/index.js 真实代码，覆盖缺音频停止并提示、20秒超时触发镜像轮换、正常进度重置超时以及卸载清理，不依赖联网或真实时间。限定新增此测试和追加交接反馈。不得改业务文件，不碰其他测试、日志凭据。若文件已存在不要覆盖。短小且自包含，报告真实测试结果。
