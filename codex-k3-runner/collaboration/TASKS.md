@@ -1,4 +1,4 @@
-# 任务单 · 2026-12-20
+# 任务单 · 2026-12-22
 
 | 编号 | 责任人 | 范围与交付 | 状态 |
 | --- | --- | --- | --- |
@@ -11,5 +11,9 @@
 | M03 | Kimi + Codex | 15 条路线的 75 个示意点和现场提示 | 已验收 |
 | M04 | Kimi + Codex | 四条路线 OSM 原始证据和坐标复算 | 证据已验收，保留示意 |
 | F02 | Codex | 图片镜像切换、固定资源版本、微信开发版上传 | 0.2.4 已上传 |
+| PY22 | 平遥专线 | [复核六站时长和现用地图](../../data-expansion/longrun-20260915/pingyao/parent-review-20261222-v01.md) | 时长通过，地图依据退回 |
+| SL22 | 双林寺专线 | [核对五站开放条件](../../data-expansion/longrun-20260915/shuanglin-temple/parent-review-20261222-v01.md) | 条件核查通过，现场待核 |
+| XK22 | 悬空寺专线 | [校正 S5 与 S7 证据映射](../../data-expansion/longrun-20260915/xuankong-temple/parent-review-20261222-v01.md) | 纠错通过，动线待核 |
+| QA22 | Codex | 复测开发版 120 条路线音频总长 | 119 条标注偏高，待修正 |
 
 [反馈](KIMI-FEEDBACK.md) · [验收记录](REVIEW-LOG.md)
