@@ -39,7 +39,9 @@ function loadPage(query) {
     onError(fn) { this._onError = fn; },
     onCanplay(fn) { this._onCanplay = fn; }
   };
+  const guide = { paused: false, pause() { this.paused = true; } };
   const wx = {
+    getBackgroundAudioManager: () => guide,
     createInnerAudioContext: () => introAudio,
     setNavigationBarTitle() {},
     showToast() {},
@@ -56,7 +58,7 @@ function loadPage(query) {
   const page = { ...pageDefinition, data: { ...pageDefinition.data } };
   page.setData = (next) => Object.assign(page.data, next);
   page.onLoad(query || { city: "datong" });
-  return { page, app, introAudio };
+  return { page, app, introAudio, guide };
 }
 
 // 1. 正常路径：点击播放首镜像上的分城市文件
@@ -125,3 +127,11 @@ function loadPage(query) {
 }
 
 console.log("city-intro-regression: ok");
+
+// Navigating back leaves the route running until the user starts city audio.
+{
+  const { page, guide } = loadPage();
+  assert.equal(guide.paused, false);
+  page.toggleCityIntro();
+  assert.equal(guide.paused, true);
+}

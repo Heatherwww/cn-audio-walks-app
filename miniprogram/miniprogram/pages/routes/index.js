@@ -51,6 +51,9 @@ Page({
       return;
     }
     const app = getApp();
+    // A route can keep playing after navigation back to the city list.
+    const guide = wx.getBackgroundAudioManager?.();
+    if (guide && guide.paused === false) guide.pause();
     // A user-initiated (re)try always sweeps the mirror list from the top;
     // without this reset a past failure pins cdnIndex on the last (dead) host
     // and every later tap fails instantly with no way out.

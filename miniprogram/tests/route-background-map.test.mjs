@@ -61,10 +61,11 @@ test("background tour survives hide, unload, system controls and route changes",
   first.onHide();
   events.Ended();
   assert.match(audio.src, /stop-01.mp3$/);
-  assert.equal(first.music.running, false);
+  assert.equal(first.music, undefined);
+  assert.match(audio.src, /mixed\/zhangye-danxia/);
   first.onUnload();
   events.Ended();
-  assert.match(audio.src, /stop-02.mp3$/);
+  assert.match(audio.src, /mixed\/zhangye-danxia\/stop-02.mp3$/);
   audio.currentTime = 48;
   events.TimeUpdate();
   audio.pause();
@@ -89,7 +90,7 @@ test("background tour survives hide, unload, system controls and route changes",
   assert.equal(second.currentPath, null);
 });
 
-test("all schematic stops have named, tappable illustrations at phone widths", () => {
+test("simulated maps have named, tappable stations and terrain or structures at phone widths", () => {
   const { open } = setup();
   const ids = [];
   for (const route of store.routes) {
@@ -99,21 +100,35 @@ test("all schematic stops have named, tappable illustrations at phone widths", (
     const page = open(route.id);
     page.data.detail = detail;
     const labels = new Set();
+    let features = 0;
     const ctx = new Proxy({
+      strokeRect: () => features++,
+      closePath: () => features++,
+      measureText: t => ({ width: t.length * 12 }),
       createLinearGradient: () => ({ addColorStop() {} }),
       fillText: t => labels.add(t)
     }, { get: (obj, k) => obj[k] ?? (() => {}) });
     for (const width of [280, 320, 390]) {
       Object.assign(page, { canvasCtx: ctx, canvasDpr: 2, canvasCssWidth: width, canvasCssHeight: 230 });
+      features = 0;
+      labels.clear();
       page.renderMapCanvas();
+      assert.ok(features > 3, route.id + " needs a drawn base map");
       assert.equal(page.stopPoints.length, route.stops.length);
-      page.stopPoints.forEach(({x, y, type}, i) => {
-        assert.ok(type && labels.has(detail.layout.labels[i]), route.id);
+      page.stopPoints.forEach(({x, y, caption}, i) => {
+        assert.ok(caption && labels.has(detail.layout.labels[i]), route.id);
+        assert.ok(caption.x - caption.width / 2 >= 0 && caption.x + caption.width / 2 <= width);
+        assert.ok(caption.y >= 7 && caption.y <= 223, route.id);
+        for (const other of page.stopPoints.slice(0, i)) {
+          const dx = Math.abs(caption.x - other.caption.x);
+          const dy = Math.abs(caption.y - other.caption.y);
+          assert.ok(dx >= (caption.width + other.caption.width) / 2 || dy >= 14, route.id + " overlapping labels");
+        }
         let selected;
         page.selectStopAndPlay = index => { selected = index; };
-        for (const dy of [0, i % 2 ? 55 : -55]) {
+        for (const point of [{x,y},caption]) {
           selected = null;
-          page.onMapTap({ touches: [], detail: { x, y: y + dy } });
+          page.onMapTap({ touches: [], detail: point });
           assert.equal(selected, i, route.id);
         }
       });
@@ -122,4 +137,48 @@ test("all schematic stops have named, tappable illustrations at phone widths", (
   }
   assert.equal(ids.length, 17);
   assert.equal(store.routes.filter(r => r.cityId === "zhangye" && ids.includes(r.id)).length, 6);
+});
+
+test("switching the music preserves the clock and never starts a paused guide", () => {
+  const { open, audio, events } = setup();
+  const page = open();
+  page.selectStopAndPlay(1);
+  assert.match(audio.src, /mixed\/zhangye-danxia/);
+  audio.currentTime = 73.25;
+  events.TimeUpdate();
+  page.toggleMusic();
+  assert.equal(audio.startTime, 73.25);
+  assert.match(audio.src, /audio-assets\/zhangye-danxia/);
+  page.togglePlay();
+  page.toggleMusic();
+  assert.equal(audio.paused, true);
+  assert.match(audio.src, /audio-assets\//);
+  page.togglePlay();
+  assert.match(audio.src, /mixed\//);
+  assert.equal(audio.startTime, 73.25);
+  page.onHide();
+  events.Error({});
+  events.Error({});
+  assert.match(audio.src, /^a\/audio-assets\//);
+  assert.ok(page.data.musicError);
+  assert.equal(page.data.playing, true);
+  assert.equal(page.data.stopIndex, 1);
+});
+
+test("disabled music stays disabled after leaving the page and advancing the tour", () => {
+  const { open, audio, events } = setup();
+  const page = open();
+  page.toggleMusic();
+  page.toggleTour();
+  page.onUnload();
+  events.Ended();
+  assert.match(audio.src, /audio-assets\/zhangye-danxia\/stop-01.mp3/);
+  const restored = open();
+  assert.equal(restored.data.musicOn, false);
+  restored.seekTo(31);
+  restored.toggleMusic();
+  events.Canplay();
+  assert.match(audio.src, /mixed\/zhangye-danxia/);
+  assert.equal(audio.currentTime, 31);
+  assert.equal(restored.data.tourMode, true);
 });

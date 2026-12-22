@@ -7,10 +7,10 @@
 
 ## 微信独立资源版本
 
-0.2.6 开发版沿用镜像仓库 Heatherwww/cn-audio-walks 的 wx-0.2.5 分支快照。在项目根目录运行下列命令，将打印出的目录作为微信开发者工具项目。源码默认使用 @main，直接上传源码会指向不同资源。
+0.2.7 开发版使用镜像仓库 Heatherwww/cn-audio-walks 的 wx-0.2.7 分支快照。在项目根目录运行下列命令，将打印出的目录作为微信开发者工具项目。源码默认使用 @main，直接上传源码会指向不同资源。
 
 ```powershell
-node scripts/build-wechat-release.mjs 46687c3919c3ab6fd1d02e2d8229ddb57450f62e
+node scripts/build-wechat-release.mjs d60dd5a6f8e2c189f85a0953a8521ec4093f03da
 ```
 
 后续更换资源时，先核对镜像提交包含配套音频、图片和详情 JSON，再将命令参数换成该提交的完整 SHA。脚本只生成本地副本。
@@ -28,7 +28,7 @@ node scripts/build-wechat-release.mjs 46687c3919c3ab6fd1d02e2d8229ddb57450f62e
 1. 在 [mp.weixin.qq.com](https://mp.weixin.qq.com) 注册一个小程序（个人主体即可，不需要 web-view 权限）。
 2. 安装微信开发者工具，导入本目录（`miniprogram/` 为项目根）。
 3. 把 `project.config.json` 里的 `appid` 换成你的小程序 AppID（测试可先用测试号）。
-4. 在 mp 管理后台「开发管理 → 开发设置 → 服务器域名」把以下四个域名**全部**加进 **request 合法域名**（拉取每路线详情 JSON）和 **downloadFile 合法域名**（在线播放音频）两个白名单：`https://cdn.jsdelivr.net`、`https://fastly.jsdelivr.net`、`https://testingcf.jsdelivr.net`、`https://raw.githubusercontent.com`。cdn.jsdelivr.net 在部分国内运营商网络下不可达，且 jsDelivr 对超过 50 MB 的仓库在缓存未命中时会间歇性 403（本仓库音频已约 2.2 GB），小程序会自动轮换到可用镜像，但前提是每个域名都在白名单里——少加一个，轮到它时就静默失败（开发者工具里勾选「不校验合法域名」会先跳过这一步调试，但体验版用户严格校验）。点位配图走 `<image>` 组件加载，不占白名单名额。
+4. 在 mp 管理后台「开发管理 → 开发设置 → 服务器域名」把以下四个域名**全部**加进 **request 合法域名**（拉取每路线详情 JSON）和 **downloadFile 合法域名**（在线播放音频）两个白名单：`https://cdn.jsdelivr.net`、`https://fastly.jsdelivr.net`、`https://testingcf.jsdelivr.net`、`https://raw.githubusercontent.com`。cdn.jsdelivr.net 在部分国内运营商网络下不可达，且 jsDelivr 对超过 50 MB 的仓库在缓存未命中时会间歇性 403（仓库包含纯讲解和配乐版音频），小程序会自动轮换到可用镜像，但前提是每个域名都在白名单里——少加一个，轮到它时就静默失败（开发者工具里勾选「不校验合法域名」会先跳过这一步调试，但体验版用户严格校验）。点位配图走 `<image>` 组件加载，不占白名单名额。
 5. 内容更新后，在项目根目录运行 `node scripts/build-miniprogram-data.mjs` 重新生成数据，再按上文固定对应的镜像提交。
 
 ## 本地预览版本化音频（dev）
@@ -42,13 +42,15 @@ node scripts/build-wechat-release.mjs 46687c3919c3ab6fd1d02e2d8229ddb57450f62e
 
 ## 后台讲解
 
-微信通过 BackgroundAudioManager 播放讲解，app.json 声明 audio 后台模式。环境音只在路线页前台播放。点击整线后，切回列表仍可接着听，重新进入同一路线恢复播放状态。浏览其他路线不切歌，主动播放新路线才替换当前讲解。缺少后台接口的客户端使用原前台播放器。
+微信通过 BackgroundAudioManager 播放讲解，app.json 声明 audio 后台模式。开启配乐后，前台和后台都播放同一条预混音轨。关闭配乐时保留进度并切换到纯讲解。点击整线后，切回列表仍可接着听，重新进入同一路线恢复播放状态。浏览其他路线不切歌，主动播放新路线才替换当前讲解。缺少后台接口的客户端使用原前台播放器。
+
+在项目根目录执行 `python scripts/mix-wechat-audio.py`，需要 FFmpeg 和 ffprobe。脚本按各城市的 ambientTrack 生成配乐版本，输出到 `temp/qa/wechat-mix/mixed/`，与原 audio-assets/ 下的文件一一对应。资源分支在根目录保留 mixed/ 和原 audio-assets/，无需上传校验文件。每站单独混音，换站会重新起播本城配乐，倍速同时作用于讲解和配乐。配乐版本在所有镜像均无法播放时会提示并切回纯讲解。
 
 真机验收时，在张掖丹霞打开整线，分别测试切换微信聊天、离开微信、锁屏跨站、系统暂停和继续、返回路线及切换路线。后台能力受微信版本、账号权限和系统进程管理影响，强制关闭微信后无法继续播放。
 
 ## 已知限制
 
-- 地图为 canvas 绘制：优先渲染 OSM 真实地理底图（水系/道路/绿地，来自 `data/route-layout.json`，打进详情 JSON 的 `layout` 字段）；`stopsXy` 缺失或为 anchorOnly 时回退到带景点图标和站名的听点顺序图（点图标或编号播放，区间车用蓝色虚线），不绘制地理要素，不宣称精确位置。
+- 地图为 canvas 绘制：优先渲染 OSM 真实地理底图（水系/道路/绿地，来自 `data/route-layout.json`，打进详情 JSON 的 `layout` 字段）；`stopsXy` 缺失或为 anchorOnly 时回退到模拟地图。17 条模拟路线按景区主题绘制街区、院落、地貌或展览分区，点站名或编号播放，蓝色虚线代表区间车。地物轮廓、点位和间距只表达讲解关系，不代表实测地理位置、建筑平面或通行路径。
 - 个人主体小程序不能内嵌 web-view，因此本工程是原生重写而非套壳。
 - 上架审核需要小程序账号完成备案与类目选择（旅游/文化类），届时音频域名需在合法域名清单内。
 

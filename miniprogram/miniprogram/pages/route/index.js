@@ -38,6 +38,7 @@ function backgroundPlayer() {
   manager.onPlay(() => {
     if (!owner) return;
     owner.setData({ playing: true, audioError: "" });
+    if (owner.switchMix()) return;
     owner.watchNarration();
     owner.syncMusic();
   });
@@ -66,11 +67,11 @@ function backgroundPlayer() {
 function transferPlayback(from, to) {
   clearTimeout(from.narrationTimer);
   for (const key of ["currentPath", "pausedAssetPath", "pendingSeekSec", "needRestart",
-    "sourceReady", "audioCdnAttempt"]) to[key] = from[key];
+    "sourceReady", "audioCdnAttempt", "boundPath", "musicFailed"]) to[key] = from[key];
   const state = {};
   for (const key of ["stopIndex", "introSelected", "playing", "playingMode", "tourMode",
     "tourCompleted", "progressSec", "progressPct", "progressLabel", "durationSec",
-    "durationLabel", "rate", "audioError"]) state[key] = from.data[key];
+    "durationLabel", "rate", "audioError", "musicOn", "musicError"]) state[key] = from.data[key];
   to.setData(state);
   owner = to;
 }
@@ -147,6 +148,13 @@ const routePage = {
     this.sourceReady = false;
     this.pendingSeekSec = null;
     if (owner && owner.data.route.id === route.id) transferPlayback(owner, this);
+    // Only legacy clients need the separate foreground-only ambient player.
+    if (!this.background) this.initLegacyMusic(route);
+    this.drawMap();
+    this.loadDetail(route.id, 0);
+  },
+
+  initLegacyMusic(route) {
     this.music = wx.createInnerAudioContext();
     const city = store.cities.find((c) => c.id === route.cityId);
     const track = (city && city.ambientTrack) || 1;
@@ -174,8 +182,6 @@ const routePage = {
         this.setData({ musicError: "" });
       }
     });
-    this.drawMap();
-    this.loadDetail(route.id, 0);
   },
 
   loadDetail(routeId, attempt = 0) {
@@ -252,8 +258,7 @@ const routePage = {
   onHide() {
     this.hidden = true;
     if (this.background) clearTimeout(this.narrationTimer);
-    // 应用退后台/页面被覆盖：背景音不得独自残留；讲解继续，回到前台时
-    // 由 onShow → syncMusic 按播放态恢复背景音。
+    // The system track already contains music. Only pause legacy ambience.
     if (this.music) this.music.pause();
   },
 
@@ -1104,11 +1109,11 @@ const routePage = {
       this.playIntro();
       return;
     }
-    const index = (this.stopPoints || []).findIndex((p, i) => {
-      if (!p.type) return hit(p, 32);
-      const offset = (y - p.y) * (i % 2 ? 1 : -1);
-      return hit(p, 21) || (offset > 20 && offset < 97 && Math.abs(x - p.x) <= 41);
-    });
+    const stops = this.stopPoints || [];
+    let index = stops.findIndex(p => hit(p, p.caption ? 18 / mv.scale : 32));
+    if (index < 0) index = stops.findIndex(({caption}) => caption &&
+      Math.abs(x - caption.x) <= caption.width / 2 + 4 / mv.scale &&
+      Math.abs(y - caption.y) <= 10 / mv.scale);
     if (index >= 0) this.selectStopAndPlay(index);
   },
 
@@ -1165,8 +1170,27 @@ const routePage = {
     this._pinchDist = null;
   },
 
-  audioUrl(asset) {
-    return app.cdnUrl(asset.src);
+  // currentPath identifies the chapter timeline. boundPath identifies the
+  // actual stream and may change without changing the chapter or tour.
+  streamPath() {
+    if (!this.background || !this.data.musicOn || this.musicFailed) return this.currentPath;
+    const path = this.currentPath.replace(/^audio-assets\//, "mixed/");
+    return app.globalData.devBaseUrl ? "temp/qa/wechat-mix/" + path : path;
+  },
+
+  switchMix() {
+    if (owner !== this || !this.data.playing || !this.currentPath || this.needRestart) return false;
+    const path = this.streamPath();
+    if (path === this.boundPath) return false;
+    this.audioCdnAttempt = 0;
+    this.boundPath = path;
+    this.sourceReady = false;
+    const time = this.pendingSeekSec ?? (this.narration.currentTime || this.data.progressSec);
+    this.narration.startTime = time;
+    this.narration.src = app.cdnUrl(path);
+    this.narration.playbackRate = this.data.rate;
+    this.watchNarration();
+    return true;
   },
 
   stopNarration() {
@@ -1203,12 +1227,20 @@ const routePage = {
         if (!this.data.playing) { this.needRestart = true; return; }
         this.narration.startTime = this.pendingSeekSec ?? this.data.progressSec;
       }
-      this.narration.src = app.cdnUrl(this.currentPath);
+      this.narration.src = app.cdnUrl(this.boundPath || this.currentPath);
+      if (this.background) this.narration.playbackRate = this.data.rate;
       if (this.data.playing) {
         if (!this.background) this.narration.play();
         this.watchNarration();
       }
       return;
+    }
+    if (this.background && this.boundPath !== this.currentPath && this.data.playing) {
+      // A missing blend should never make a guide unavailable.
+      this.musicFailed = true;
+      app.globalData.cdnIndex = 0;
+      this.setData({ musicError: "配乐版本暂时不可用，已切换为纯讲解" });
+      if (this.switchMix()) return;
     }
     const code = res && (res.errCode || res.errMsg) ? ` (${res.errCode || res.errMsg})` : "";
     wx.showToast({ title: `音频加载失败，请切换网络重试${code}`, icon: "none" });
@@ -1271,7 +1303,8 @@ const routePage = {
     }
     this.currentPath = asset.src;
     this.audioCdnAttempt = 0;
-    this.narration.src = this.audioUrl(asset);
+    this.boundPath = this.streamPath();
+    this.narration.src = app.cdnUrl(this.boundPath);
     this.narration.playbackRate = this.data.rate;
     // Setting BackgroundAudioManager.src already starts playback.
     if (!this.background) this.narration.play();
@@ -1317,9 +1350,9 @@ const routePage = {
       this.currentPath === asset.src &&
       this.narration.src;
     if (canResume) {
-      this.narration.play();
-      this.watchNarration();
       this.setData({ playing: true, audioError: "" });
+      if (!this.switchMix()) this.narration.play();
+      this.watchNarration();
       this.syncMusic();
       return;
     }
@@ -1538,6 +1571,16 @@ const routePage = {
     const musicOn = !this.data.musicOn;
     this.setData({ musicOn });
     try { wx.setStorageSync("musicOn", musicOn); } catch (error) {}
+    if (this.background) {
+      if (this.musicFailed) {
+        this.musicFailed = false;
+        this.setData({ musicError: "" });
+        app.globalData.cdnIndex = 0;
+      }
+      // Setting src auto-plays. Defer a paused switch until Play.
+      this.switchMix();
+      return;
+    }
     if (musicOn && this.musicFailed) {
       // 失败后重新打开开关：从首个镜像重试一次完整轮换
       app.globalData.cdnIndex = 0;
