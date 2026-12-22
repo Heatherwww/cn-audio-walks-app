@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-19T12:23:24.410Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "zhangye",
   "cityName": "张掖",
@@ -14,9 +14,26 @@
       "file": "zhangye-drum-tower/intro.mp3",
       "src": "audio-assets/zhangye-drum-tower/intro.mp3",
       "transcript": "zhangye-drum-tower/intro.txt",
-      "plannedSeconds": 63.65000000000001,
-      "durationSeconds": 64,
-      "sizeBytes": 764909
+      "plannedSeconds": 61.400000000000006,
+      "durationSeconds": 61.4,
+      "sizeBytes": 737950,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "4e33b26075a4ebfd1b13fa7018e2929e4652cd0d01a3fa2458909cba6f27e441",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "dbeebf8b3567a0bef3e840b4f31e137d710eefe329f6bfcb7871a3b4f7d410a8",
+          "durationSec": 20.7
+        },
+        {
+          "startSec": 37.15,
+          "textSha256": "e54651312840ed3a0ce69e35e5b4b66439d33d18c175e31882aea6d16fc98e6c",
+          "durationSec": 24.25
+        }
+      ]
     },
     {
       "kind": "stop",

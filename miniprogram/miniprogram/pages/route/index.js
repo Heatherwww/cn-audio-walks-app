@@ -181,7 +181,8 @@ Page({
     if (!audio) return route && route.audioMinutes;
     const stopSeconds = Object.values(audio.stops || {}).reduce((sum, asset) => sum + (Number(asset.durationSeconds) || 0), 0);
     const totalSeconds = stopSeconds + (Number(audio.intro && audio.intro.durationSeconds) || 0);
-    return totalSeconds > 0 ? Math.floor(totalSeconds / 60) : route.audioMinutes;
+    if (!(totalSeconds > 0)) return route.audioMinutes;
+    return Math.max(1, route.id === "yungang" ? Math.floor(totalSeconds / 60) : Math.round(totalSeconds / 60));
   },
 
   onHide() {

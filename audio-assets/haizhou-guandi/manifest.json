@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:42:33.112Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -14,9 +14,26 @@
       "file": "haizhou-guandi/intro.mp3",
       "src": "audio-assets/haizhou-guandi/intro.mp3",
       "transcript": "haizhou-guandi/intro.txt",
-      "plannedSeconds": 76.4,
-      "durationSeconds": 76,
-      "sizeBytes": 917882
+      "plannedSeconds": 74.15000000000002,
+      "durationSeconds": 74.15,
+      "sizeBytes": 890924,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "f7a83ce0d8fe4418553749d9af3f0617b848469a7a4e3c40a9bcca4a90e91c86",
+          "durationSec": 16.7
+        },
+        {
+          "startSec": 16.7,
+          "textSha256": "bb2ffdc7155f31945936206d12cea7e5b6f2cded8de1194ee2080025bb661586",
+          "durationSec": 29.2
+        },
+        {
+          "startSec": 45.9,
+          "textSha256": "558067412904bf586e765aaa8dc2cd76bc19868074da7d53190abd829881dd24",
+          "durationSec": 28.25
+        }
+      ]
     },
     {
       "kind": "stop",

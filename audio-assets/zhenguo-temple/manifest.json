@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:56:29.672Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -14,9 +14,26 @@
       "file": "zhenguo-temple/intro.mp3",
       "src": "audio-assets/zhenguo-temple/intro.mp3",
       "transcript": "zhenguo-temple/intro.txt",
-      "plannedSeconds": 67.4,
-      "durationSeconds": 67,
-      "sizeBytes": 810048
+      "plannedSeconds": 65.15,
+      "durationSeconds": 65.152,
+      "sizeBytes": 783090,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "690a4ceb5580ee316f8ac4b827b0d86fbf5ea499373d3cfeb8ec510077d5a26b",
+          "durationSec": 16.7
+        },
+        {
+          "startSec": 16.7,
+          "textSha256": "4a1d54616210ecfccf24edfeb9f9677c0caa415bd7f03b955ec9c6d9d6991ff0",
+          "durationSec": 22.95
+        },
+        {
+          "startSec": 39.65,
+          "textSha256": "898cbe315aa4758af27a6e7f59ef9aeecbd89a312385e403a2478e98a910a1a1",
+          "durationSec": 25.5015
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -69,9 +86,56 @@
       "file": "zhenguo-temple/stop-05.mp3",
       "src": "audio-assets/zhenguo-temple/stop-05.mp3",
       "transcript": "zhenguo-temple/stop-05.txt",
-      "plannedSeconds": 340.29999999999995,
-      "durationSeconds": 340,
-      "sizeBytes": 4084863
+      "plannedSeconds": 338.2999999999999,
+      "durationSeconds": 338.3,
+      "sizeBytes": 4060726,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "c4fcc4561b61fee6f41ae0a449d73395fe74030b3c1e6994c3ec2677d59bb502",
+          "durationSec": 10.55
+        },
+        {
+          "startSec": 10.55,
+          "textSha256": "9d389a94643ce36bb1b7818db2339c051aa076ee36c60b8f14630bb0a862cbd2",
+          "durationSec": 20.05
+        },
+        {
+          "startSec": 30.6,
+          "textSha256": "4ef64ed742bc18b2e2e6464263e5a23790e389121c015454cf2195f10aecbac0",
+          "durationSec": 9.3
+        },
+        {
+          "startSec": 39.9,
+          "textSha256": "9d6ff7555d92180b92626238c01d040815206e8fba827b847f520165048be328",
+          "durationSec": 15.672
+        },
+        {
+          "startSec": 55.572,
+          "textSha256": "bce2838cdf6432b29a85cd751a4cbebc8f7ef7cd0b8124a7f7a5e595874bae6e",
+          "durationSec": 122.628
+        },
+        {
+          "startSec": 178.2,
+          "textSha256": "a548198822c752cec282a8b0bac8ab041e69936660877076a1ee3d650e474ccb",
+          "durationSec": 125.25
+        },
+        {
+          "startSec": 303.45,
+          "textSha256": "48de036f46fcac34521a64b8f9830f7af8136be10326f7ccffbe96e4651c1472",
+          "durationSec": 16.3
+        },
+        {
+          "startSec": 319.75,
+          "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 326.3,
+          "textSha256": "df0e3ac5abd591d745d76de2ae70a0026ce69635fe61cd828d5fe3120c48b876",
+          "durationSec": 12.0
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:47:41.234Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -14,9 +14,26 @@
       "file": "hangzhou-hefang/intro.mp3",
       "src": "audio-assets/hangzhou-hefang/intro.mp3",
       "transcript": "hangzhou-hefang/intro.txt",
-      "plannedSeconds": 72.4,
-      "durationSeconds": 72,
-      "sizeBytes": 869921
+      "plannedSeconds": 70.15000000000002,
+      "durationSeconds": 70.15,
+      "sizeBytes": 842963,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "0e410be68ba28bb0bae5c5503774401bdd91efaf71c51652b96c6aab2451bffc",
+          "durationSec": 16.2
+        },
+        {
+          "startSec": 16.2,
+          "textSha256": "2d1842d88c02c538017d5ad0202cff8aa9fbca24f9c6c58d89f4499340b8078e",
+          "durationSec": 23.7
+        },
+        {
+          "startSec": 39.9,
+          "textSha256": "81e946c1d1271dbf7e53abbe392b218e530cb7d3dd968d0ee7cd69828b5b5a93",
+          "durationSec": 30.25
+        }
+      ]
     },
     {
       "kind": "stop",

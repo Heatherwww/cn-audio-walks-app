@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:37:57.898Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -36,9 +36,51 @@
       "file": "wutai/stop-02.mp3",
       "src": "audio-assets/wutai/stop-02.mp3",
       "transcript": "wutai/stop-02.txt",
-      "plannedSeconds": 243.55,
-      "durationSeconds": 244,
-      "sizeBytes": 2923773
+      "plannedSeconds": 241.55000000000004,
+      "durationSeconds": 241.55,
+      "sizeBytes": 2899635,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "5dfb7a339210672383e2320944626299b7dbc741d0937abf65d35596acce5de1",
+          "durationSec": 10.55
+        },
+        {
+          "startSec": 10.55,
+          "textSha256": "09febf043c93d52f10cd915b35b7171e9cc65d71d2b0103f1178f3150b11ecdd",
+          "durationSec": 44.3
+        },
+        {
+          "startSec": 54.85,
+          "textSha256": "49c818bc5743a2908806f49174b349b98193c4a58bcee77a95f75fa996096083",
+          "durationSec": 6.8
+        },
+        {
+          "startSec": 61.65,
+          "textSha256": "11528f11e65af753c0c45258304924c0f3d6b784ba6d94c5b331f95b0c6fa1d9",
+          "durationSec": 12.3
+        },
+        {
+          "startSec": 73.95,
+          "textSha256": "8c3eca59512798671047e5f7597bf0e0ce42baaa2c7ea531763e22ab5d836a32",
+          "durationSec": 124.0
+        },
+        {
+          "startSec": 197.95,
+          "textSha256": "06c09eca68e2b840e94f60249dd0f2bb376526b8f58ffd63a204465683b9a7ca",
+          "durationSec": 13.55
+        },
+        {
+          "startSec": 211.5,
+          "textSha256": "620fcdd56194f0ec18f59eedf9fc6845659718d511815165337530a1cc11cfbe",
+          "durationSec": 19.05
+        },
+        {
+          "startSec": 230.55,
+          "textSha256": "66e84feca1790765dddf28e60bb92249d44424ecfe992cfd808dc9a9743589a7",
+          "durationSec": 11.0
+        }
+      ]
     },
     {
       "kind": "stop",

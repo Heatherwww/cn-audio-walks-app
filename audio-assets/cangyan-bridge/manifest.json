@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:07:03.716Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shijiazhuang",
   "cityName": "石家庄",
@@ -14,9 +14,26 @@
       "file": "cangyan-bridge/intro.mp3",
       "src": "audio-assets/cangyan-bridge/intro.mp3",
       "transcript": "cangyan-bridge/intro.txt",
-      "plannedSeconds": 66.9,
-      "durationSeconds": 67,
-      "sizeBytes": 804093
+      "plannedSeconds": 64.65,
+      "durationSeconds": 64.65,
+      "sizeBytes": 776821,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "a974d1223ded6009b1b1d3e0cc62a35446342ad5ad75660ba351b9b223b2f65d",
+          "durationSec": 16.7
+        },
+        {
+          "startSec": 16.7,
+          "textSha256": "61ce6250a58c780ca94f2a924c114f1b9ed91d830ac8acc8e52101c0c52bf0e7",
+          "durationSec": 21.45
+        },
+        {
+          "startSec": 38.15,
+          "textSha256": "5cd0d531e6c60e17189c3f5059ea69d0fd6972c9a5803906fc89ccdbbe20a27a",
+          "durationSec": 26.5
+        }
+      ]
     },
     {
       "kind": "stop",

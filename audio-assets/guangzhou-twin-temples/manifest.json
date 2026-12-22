@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:32:16.535Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -14,9 +14,26 @@
       "file": "guangzhou-twin-temples/intro.mp3",
       "src": "audio-assets/guangzhou-twin-temples/intro.mp3",
       "transcript": "guangzhou-twin-temples/intro.txt",
-      "plannedSeconds": 77.40000000000002,
-      "durationSeconds": 77,
-      "sizeBytes": 929794
+      "plannedSeconds": 75.15,
+      "durationSeconds": 75.15,
+      "sizeBytes": 902835,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "9fdced3e9d9cf6803b69ca5dbe877e14ca4acb047e1a93df77d7ec50fabc95f1",
+          "durationSec": 16.7
+        },
+        {
+          "startSec": 16.7,
+          "textSha256": "dc8e684c8f8e2ffb245f69fafd6b5ef8326365a01d8e460b3566e5e16f19ad85",
+          "durationSec": 30.95
+        },
+        {
+          "startSec": 47.65,
+          "textSha256": "fa298633f4da414f3a06e7163138f2e836b36dfbec5d5d50bbdf84d69dbba719",
+          "durationSec": 27.5
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:32:20.318Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -14,9 +14,26 @@
       "file": "guangzhou-shishi-yanjiang/intro.mp3",
       "src": "audio-assets/guangzhou-shishi-yanjiang/intro.mp3",
       "transcript": "guangzhou-shishi-yanjiang/intro.txt",
-      "plannedSeconds": 80.65,
-      "durationSeconds": 81,
-      "sizeBytes": 968977
+      "plannedSeconds": 78.4,
+      "durationSeconds": 78.4,
+      "sizeBytes": 942019,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "e68fd3cb9c40a544ed4224270b71ba31c5af8f7d47bbc1d6f2bd05def4a06b73",
+          "durationSec": 17.95
+        },
+        {
+          "startSec": 17.95,
+          "textSha256": "42f04583aeaa0a20a1a94bc38012b3d0e818f55fe2e03874e033bb10c15cdabc",
+          "durationSec": 31.2
+        },
+        {
+          "startSec": 49.15,
+          "textSha256": "c594b91dd90c06c71341c7393abf184038f5d00c312511d9dc8b53492dbbe873",
+          "durationSec": 29.25
+        }
+      ]
     },
     {
       "kind": "stop",

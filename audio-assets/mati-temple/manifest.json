@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-19T12:23:17.807Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "zhangye",
   "cityName": "张掖",
@@ -14,9 +14,26 @@
       "file": "mati-temple/intro.mp3",
       "src": "audio-assets/mati-temple/intro.mp3",
       "transcript": "mati-temple/intro.txt",
-      "plannedSeconds": 66.65,
-      "durationSeconds": 67,
-      "sizeBytes": 800958
+      "plannedSeconds": 64.4,
+      "durationSeconds": 64.4,
+      "sizeBytes": 773999,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "d2b4721bb7d54dccc0fb3e32fe990ceb4211dd0c1b5a1b8ab215ae7097608c4c",
+          "durationSec": 17.2
+        },
+        {
+          "startSec": 17.2,
+          "textSha256": "26196ed3e4d797180b8b602d3905d7b673d22f6d02622c85c986a9493d514ac2",
+          "durationSec": 21.2
+        },
+        {
+          "startSec": 38.4,
+          "textSha256": "42a762179a128c1a69ffa5130983326e3079b7befb918b178a76edd99894aeac",
+          "durationSec": 26.0
+        }
+      ]
     },
     {
       "kind": "stop",

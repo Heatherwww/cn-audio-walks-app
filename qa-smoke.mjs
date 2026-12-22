@@ -261,7 +261,9 @@ function checkDataCoverage(api) {
         assert(segments.every((s) => !s.isPause), `${route.id} stop ${index + 1} editorial segments must not inject dwell pauses`);
       } else {
         assert(segments.length >= 7, `${route.id} stop ${index + 1} has too few audio segments`);
-        assert(segments.filter((segment) => segment.isPause).length >= 1, `${route.id} stop ${index + 1} lacks dwell/photo pauses`);
+        if (route.id === "xuankong-temple" && [1, 3].includes(index)) {
+          assert(segments.every(segment => !segment.isPause), "Narrow passages must not impose a viewing pause");
+        } else assert(segments.filter((segment) => segment.isPause).length >= 1, `${route.id} stop ${index + 1} lacks dwell/photo pauses`);
         assert(segments.some((segment) => segment.label === "下一站" && segment.text.includes(stop.next)), `${route.id} stop ${index + 1} missing next-step audio`);
       }
     });
@@ -335,7 +337,9 @@ function checkDataCoverage(api) {
   assert(productionManifest.stopCount === priorityRoutes.reduce((sum, { route }) => sum + route.stops.length, 0), "Audio production manifest stop count mismatch");
   assert(nonEditorialProduction.every((route) => route.readyForAudioDraft), "Every non-editorial route should be ready for audio draft production");
   assert(nonEditorialProduction.every((route) => route.routeIntroMinutes >= 1 && route.routeIntroMinutes <= 2.5), "Every non-editorial route should include a 2-minute route intro");
-  assert(nonEditorialProduction.every((route) => route.stops.every((stop) => stop.dwellPauseCount >= 1)), "Every non-editorial production stop should include at least 1 dwell pause");
+  assert(nonEditorialProduction.every((route) => route.stops.every((stop, index) =>
+    route.routeId === "xuankong-temple" && [1, 3].includes(index) ? stop.dwellPauseCount === 0 : stop.dwellPauseCount >= 1
+  )), "Only narrow passages should omit a viewing pause");
   // 2026-12-14 结构修订：「慢慢看」留白每条路线恰好一站（拍两张另计），即每路线恰好一站有 2 段留白
   assert(nonEditorialProduction.every((route) => route.stops.filter((stop) => stop.dwellPauseCount >= 2).length === 1), "Every non-editorial route should have exactly one 慢慢看 dwell stop");
   assert(productionManifest.realAudioAssetCount === expectedAudioAssets, `Audio production manifest should expose ${expectedAudioAssets} real audio assets`);

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:28:15.521Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -25,9 +25,51 @@
       "file": "shanxi-museum/stop-01.mp3",
       "src": "audio-assets/shanxi-museum/stop-01.mp3",
       "transcript": "shanxi-museum/stop-01.txt",
-      "plannedSeconds": 218.05,
-      "durationSeconds": 218,
-      "sizeBytes": 2617826
+      "plannedSeconds": 212.79999999999998,
+      "durationSeconds": 212.8,
+      "sizeBytes": 2554819,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "fb7f06aca74ef7a0c5441a62573f997159a3d6ecc191836ee32f5fb3a233718e",
+          "durationSec": 11.3
+        },
+        {
+          "startSec": 11.3,
+          "textSha256": "b7d7f1e178d0411b49610bf43bbf8e857fb52b75b02b459092819be0c4ba84cf",
+          "durationSec": 21.55
+        },
+        {
+          "startSec": 32.85,
+          "textSha256": "810bc1b8f088fb28337ecfa94541f1d5c695b1bd82ccceda2ae2d676588bb810",
+          "durationSec": 8.55
+        },
+        {
+          "startSec": 41.4,
+          "textSha256": "bccc68e22cdf91f5eba74439971b988a579a119258d7e8a8b2baad626dee6578",
+          "durationSec": 15.3
+        },
+        {
+          "startSec": 56.7,
+          "textSha256": "3cdd8db0b3bea696fce9eb4488faf233fbdc92f3d9dede857eb05ddffdf8219f",
+          "durationSec": 125.25
+        },
+        {
+          "startSec": 181.95,
+          "textSha256": "db3d56dd13a632c18026a7cb205bd4294263268c162d4bc97cc85bccc854c198",
+          "durationSec": 13.05
+        },
+        {
+          "startSec": 195.0,
+          "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 201.55,
+          "textSha256": "e49d21fd04a580607cd47704710b77020312315c0ace6699978e2b7137ad4ea7",
+          "durationSec": 11.25
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -47,9 +89,56 @@
       "file": "shanxi-museum/stop-03.mp3",
       "src": "audio-assets/shanxi-museum/stop-03.mp3",
       "transcript": "shanxi-museum/stop-03.txt",
-      "plannedSeconds": 369.04999999999995,
-      "durationSeconds": 369,
-      "sizeBytes": 4429679
+      "plannedSeconds": 366.5499999999999,
+      "durationSeconds": 366.55,
+      "sizeBytes": 4399586,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "f998dc18c1761abd892833bbd63fe8b6e74aae9f48899843b81b342ab828c31b",
+          "durationSec": 11.664
+        },
+        {
+          "startSec": 11.664,
+          "textSha256": "4ebc2aad456e618884788fa224fe6bc287109dda881b983e1e7452f19a3d99dc",
+          "durationSec": 24.436
+        },
+        {
+          "startSec": 36.1,
+          "textSha256": "e67c3b4b266031b7d3501f8feba71195402cda6449321e3b753b7469a9528dc0",
+          "durationSec": 8.88
+        },
+        {
+          "startSec": 44.98,
+          "textSha256": "ba2d3eb77697a42bb81bb334de700df4ab106ef09733ba9fc6c8ee9a299ffb94",
+          "durationSec": 16.47
+        },
+        {
+          "startSec": 61.45,
+          "textSha256": "778e288fff3e21dbf8ccb08f6ae23da0bb6203a4bab6cdd2ec55ab5481f2c882",
+          "durationSec": 131.5
+        },
+        {
+          "startSec": 192.95,
+          "textSha256": "0437157e529a58baf5e4f6d9b0536ae137fba83fbf68a00b9f247f03828f7f3b",
+          "durationSec": 123.25
+        },
+        {
+          "startSec": 316.2,
+          "textSha256": "5237d428e4a07ec4b690fe9d3fd163037a569270f48ea4d18d5dc65039c621c7",
+          "durationSec": 17.05
+        },
+        {
+          "startSec": 333.25,
+          "textSha256": "46657e30152821bd279d6ce2f20b0d0811a1cdfb012203cca162b63c72b961fe",
+          "durationSec": 21.3
+        },
+        {
+          "startSec": 354.55,
+          "textSha256": "cc620118988bfed626b8218ada2b63a5c637a4293fccc1f8e30b296ee8d47fde",
+          "durationSec": 12.0
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -69,9 +158,51 @@
       "file": "shanxi-museum/stop-05.mp3",
       "src": "audio-assets/shanxi-museum/stop-05.mp3",
       "transcript": "shanxi-museum/stop-05.txt",
-      "plannedSeconds": 235.8,
-      "durationSeconds": 236,
-      "sizeBytes": 2830672
+      "plannedSeconds": 233.05,
+      "durationSeconds": 233.05,
+      "sizeBytes": 2797758,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "81345aca4426569ba0fca717eac4f11f0fd877b61a9369d703a1533de47b9834",
+          "durationSec": 14.05
+        },
+        {
+          "startSec": 14.05,
+          "textSha256": "05a67fcb6a000dbce66357a6248b0d3f01406c5f5df94976f6c4a7d6f4532801",
+          "durationSec": 28.3
+        },
+        {
+          "startSec": 42.35,
+          "textSha256": "5dfd3c6fddad9c6d2698e52756d2568923115e3e0d0a782dabe97043ca558169",
+          "durationSec": 9.8
+        },
+        {
+          "startSec": 52.15,
+          "textSha256": "6d9de70313fad122c7acb0d95b1ebf8adb9c2033c82e86ad4942d27e6209861a",
+          "durationSec": 128.25
+        },
+        {
+          "startSec": 180.4,
+          "textSha256": "c0174fc9990278a8484c49e4876d8c25699fd2821e11dc79f4bccc67961e81e7",
+          "durationSec": 14.8
+        },
+        {
+          "startSec": 195.2,
+          "textSha256": "e1bc8d6a856856da6c5f5c14b99a097ca75369174fc11d0eb5eaa3fe02b385cb",
+          "durationSec": 19.05
+        },
+        {
+          "startSec": 214.25,
+          "textSha256": "9fcf2f9ae38437a5bea928c8612021e5de9d324cc575175786680dee4b06197c",
+          "durationSec": 6.05
+        },
+        {
+          "startSec": 220.3,
+          "textSha256": "a51d359119e169996ad46f2b2db1245f236abb2886469f97cfc72e60f6625cf7",
+          "durationSec": 12.75
+        }
+      ]
     }
   ]
 }

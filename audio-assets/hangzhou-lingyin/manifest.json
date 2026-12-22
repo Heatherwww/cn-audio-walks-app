@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:47:17.752Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -14,9 +14,26 @@
       "file": "hangzhou-lingyin/intro.mp3",
       "src": "audio-assets/hangzhou-lingyin/intro.mp3",
       "transcript": "hangzhou-lingyin/intro.txt",
-      "plannedSeconds": 69.65000000000002,
-      "durationSeconds": 70,
-      "sizeBytes": 837007
+      "plannedSeconds": 67.4,
+      "durationSeconds": 67.4,
+      "sizeBytes": 810048,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "e4e4968846e8de3b86af1e0e25d9374cb7f212ffcc601bda88998b4cae2a35e6",
+          "durationSec": 16.95
+        },
+        {
+          "startSec": 16.95,
+          "textSha256": "20e4259f4d89ca776a188ea7008ff315de1f95f7e07555c87fdd7f3241d94b40",
+          "durationSec": 23.45
+        },
+        {
+          "startSec": 40.4,
+          "textSha256": "52005045bc33a1d480cad43323e33e821eab16fa4431b1aa55e3b9bc9860a54d",
+          "durationSec": 27.0
+        }
+      ]
     },
     {
       "kind": "stop",

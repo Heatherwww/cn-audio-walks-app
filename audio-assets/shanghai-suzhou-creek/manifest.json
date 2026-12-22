@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:28:18.770Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shanghai",
   "cityName": "上海",
@@ -14,9 +14,26 @@
       "file": "shanghai-suzhou-creek/intro.mp3",
       "src": "audio-assets/shanghai-suzhou-creek/intro.mp3",
       "transcript": "shanghai-suzhou-creek/intro.txt",
-      "plannedSeconds": 76.15,
-      "durationSeconds": 76,
-      "sizeBytes": 915061
+      "plannedSeconds": 73.9,
+      "durationSeconds": 73.9,
+      "sizeBytes": 887789,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "256ab2bc6df41d1f47a35be6b8da513346c09ead6597f6f4c744f94c114afa01",
+          "durationSec": 17.2
+        },
+        {
+          "startSec": 17.2,
+          "textSha256": "eec816993b342bbc11faa9dc09a5e383ba86b864508f6892d6bc0b2688b5ed50",
+          "durationSec": 27.7
+        },
+        {
+          "startSec": 44.9,
+          "textSha256": "bc5e713bed0545e769ee55c44a1c7395293b24c01252f834c565f75205bdfbda",
+          "durationSec": 29.0
+        }
+      ]
     },
     {
       "kind": "stop",

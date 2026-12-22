@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:01:44.924Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "beijing",
   "cityName": "北京",
@@ -14,9 +14,26 @@
       "file": "beijing-hutong/intro.mp3",
       "src": "audio-assets/beijing-hutong/intro.mp3",
       "transcript": "beijing-hutong/intro.txt",
-      "plannedSeconds": 69.4,
-      "durationSeconds": 69,
-      "sizeBytes": 833872
+      "plannedSeconds": 67.15,
+      "durationSeconds": 67.15,
+      "sizeBytes": 806914,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "bd15d5a65a15d4e3e82cf264d1817a99fd1af9c4bdf0a86c6f33fd8e8af2af43",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "4d3fc3612bfe56331c07da9f043a18ac9711f463d30ae7e6c510ed1bb74baef0",
+          "durationSec": 23.7
+        },
+        {
+          "startSec": 40.15,
+          "textSha256": "baaca84a4287c951c225646dc9e98fc0c1051d405d6709db90eb7441a8183c74",
+          "durationSec": 27.0
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:47:02.984Z",
+  "generatedAt": "2026-12-22T04:03:23.463Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -14,9 +14,26 @@
       "file": "xuankong-temple/intro.mp3",
       "src": "audio-assets/xuankong-temple/intro.mp3",
       "transcript": "xuankong-temple/intro.txt",
-      "plannedSeconds": 70.65,
-      "durationSeconds": 71,
-      "sizeBytes": 848919
+      "plannedSeconds": 68.65,
+      "durationSeconds": 68.651927,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "cd6b810f3d42b6dfc873ed435459b951629aa3f9a665844f090963f9915ed778",
+          "durationSec": 15.95
+        },
+        {
+          "startSec": 15.95,
+          "textSha256": "bb96c1510d2793a5cf518bd3242d2026d0b1d5965012955fdcec056231b76b42",
+          "durationSec": 31.95
+        },
+        {
+          "startSec": 47.9,
+          "textSha256": "30dfcc7fe872d47b3d889431a8bc865f8b4be6573d71fa0b64bcd69bdc00ce6c",
+          "durationSec": 20.751927000000002
+        }
+      ],
+      "sizeBytes": 825095
     },
     {
       "kind": "stop",
@@ -25,9 +42,51 @@
       "file": "xuankong-temple/stop-01.mp3",
       "src": "audio-assets/xuankong-temple/stop-01.mp3",
       "transcript": "xuankong-temple/stop-01.txt",
-      "plannedSeconds": 210.79999999999998,
-      "durationSeconds": 211,
-      "sizeBytes": 2530682
+      "plannedSeconds": 207.8,
+      "durationSeconds": 207.8,
+      "sizeBytes": 2494633,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "d4094dd70c1736d6e87e1b78146904c23166c4bd7fadeed225c9a501f55be769",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 6.55,
+          "textSha256": "5b136d0cc864bbfbe251e9d578465ed9c6ab8b91026a371279be8bf7fa126c99",
+          "durationSec": 26.05
+        },
+        {
+          "startSec": 32.6,
+          "textSha256": "829a594631cfc1156c716d162035bda15de99613c83880d74768c9005b6200d8",
+          "durationSec": 4.3
+        },
+        {
+          "startSec": 36.9,
+          "textSha256": "46f322a74748af15dab2dfe0697b57503ef5035378ebb1b336d383274ae04b11",
+          "durationSec": 11.3
+        },
+        {
+          "startSec": 48.2,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 178.2,
+          "textSha256": "0371b7cc8cc66356cb1d1e250aad40bca245ca2ab18542ef1cdbde5b8aefa93d",
+          "durationSec": 11.8
+        },
+        {
+          "startSec": 190,
+          "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+          "durationSec": 6.3
+        },
+        {
+          "startSec": 196.3,
+          "textSha256": "076535be0b49d8d43ce33113f85f95e7bd69a2fc5e07424909d2deb0aad12f79",
+          "durationSec": 11.5
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -36,9 +95,51 @@
       "file": "xuankong-temple/stop-02.mp3",
       "src": "audio-assets/xuankong-temple/stop-02.mp3",
       "transcript": "xuankong-temple/stop-02.txt",
-      "plannedSeconds": 219.55000000000004,
-      "durationSeconds": 220,
-      "sizeBytes": 2635694
+      "plannedSeconds": 105.6,
+      "durationSeconds": 105.6,
+      "sizeBytes": 1268341,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "de2bb1200d6165bece9e5471f2e53196af6d51ffc3037be4f33094f4ca63d200",
+          "durationSec": 8.05
+        },
+        {
+          "startSec": 8.05,
+          "textSha256": "78ba8cb25d751859778ca5baced28b252b2cca0eb461124ab791356a3640b4ff",
+          "durationSec": 35.3
+        },
+        {
+          "startSec": 43.35,
+          "textSha256": "af2033b9396cf2ddad67eec8f408986633ca46a0332fbf987c3cc97c12f043bc",
+          "durationSec": 3.8
+        },
+        {
+          "startSec": 47.15,
+          "textSha256": "2bbc612d9347aad1f2e9d7bcdc6e32ad41f412cd8f8316db856e3f57325781ac",
+          "durationSec": 13.55
+        },
+        {
+          "startSec": 60.7,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 11.8
+        },
+        {
+          "startSec": 72.5,
+          "textSha256": "da00c11bd29f3ba4e9434e3f2403e4efb818a9f5d086b1a4cd77b04ba90ce400",
+          "durationSec": 11.55
+        },
+        {
+          "startSec": 84.05,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.8
+        },
+        {
+          "startSec": 91.85,
+          "textSha256": "cbc98e92923723fc6b8469eb4effd1918595f6cf7638a338a0ec1128bdd888f9",
+          "durationSec": 13.75
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -47,9 +148,51 @@
       "file": "xuankong-temple/stop-03.mp3",
       "src": "audio-assets/xuankong-temple/stop-03.mp3",
       "transcript": "xuankong-temple/stop-03.txt",
-      "plannedSeconds": 214.04999999999998,
-      "durationSeconds": 214,
-      "sizeBytes": 2569866
+      "plannedSeconds": 223.8,
+      "durationSeconds": 223.8,
+      "sizeBytes": 2686790,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "403b8b81617ea339128ff46d37adf8b80330cbe3d678bc3463a67d5f6c005922",
+          "durationSec": 7.05
+        },
+        {
+          "startSec": 7.05,
+          "textSha256": "8ca79880704a37de1edafd7154c3324d88895f14d73951c992014ad0cc73bd43",
+          "durationSec": 33.8
+        },
+        {
+          "startSec": 40.85,
+          "textSha256": "e881523440525884a2669bb20fdb3eef5787b48ce6f881ea6741a20a5942f0f0",
+          "durationSec": 5.55
+        },
+        {
+          "startSec": 46.4,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 176.4,
+          "textSha256": "5416b403fafa673fc52510701a4b1222002cde632dfa53e14e4357f94ca0e5d0",
+          "durationSec": 15.8
+        },
+        {
+          "startSec": 192.2,
+          "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+          "durationSec": 6.3
+        },
+        {
+          "startSec": 198.5,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.8
+        },
+        {
+          "startSec": 206.3,
+          "textSha256": "92ca1b05db01692b661e8cad08ac8ea83d43fb2df84da1f1216b2aaab6f8f8be",
+          "durationSec": 17.5
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -58,9 +201,51 @@
       "file": "xuankong-temple/stop-04.mp3",
       "src": "audio-assets/xuankong-temple/stop-04.mp3",
       "transcript": "xuankong-temple/stop-04.txt",
-      "plannedSeconds": 209.05,
-      "durationSeconds": 209,
-      "sizeBytes": 2509679
+      "plannedSeconds": 92.10000000000001,
+      "durationSeconds": 92.1,
+      "sizeBytes": 1106277,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "3c5326a079909f928bdd64874f082feb3b98e481435c6a57660989daef3f29da",
+          "durationSec": 8.3
+        },
+        {
+          "startSec": 8.3,
+          "textSha256": "dc2afe2a0591e07d61381c72742de56af3c62341583b4e0f467ba4e2c22f571c",
+          "durationSec": 24.3
+        },
+        {
+          "startSec": 32.6,
+          "textSha256": "937ac0c2a583bf15ab09052e4b9507574b167f5c335cbc6afe9cf6828b3e905b",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 39.15,
+          "textSha256": "a18e7d71843865c14379b11eae67b2e0072fb2369599c16b1c6996b34186cb04",
+          "durationSec": 11.3
+        },
+        {
+          "startSec": 50.45,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 11.8
+        },
+        {
+          "startSec": 62.25,
+          "textSha256": "8ed063550bcab179ff5e189a83f89c2e9d7c78fcccaf233c49b33d53fed8df8b",
+          "durationSec": 11.3
+        },
+        {
+          "startSec": 73.55,
+          "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+          "durationSec": 6.3
+        },
+        {
+          "startSec": 79.85,
+          "textSha256": "f60431d4c43adc1bae3b41dfc2ec8c914cc55281ab6d510e55cfcc3e9d783f36",
+          "durationSec": 12.25
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -69,9 +254,56 @@
       "file": "xuankong-temple/stop-05.mp3",
       "src": "audio-assets/xuankong-temple/stop-05.mp3",
       "transcript": "xuankong-temple/stop-05.txt",
-      "plannedSeconds": 336.55,
-      "durationSeconds": 337,
-      "sizeBytes": 4039724
+      "plannedSeconds": 342.04999999999995,
+      "durationSeconds": 342.05,
+      "sizeBytes": 4105866,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "3473f4180a9373e70f5ec32c63dd79ee8b6e12fd780ea83b73d1a1c6c209e93d",
+          "durationSec": 7.05
+        },
+        {
+          "startSec": 7.05,
+          "textSha256": "eb2e43272acca84de034f954f509768956246eefb509cf20fa1969df7460527e",
+          "durationSec": 23.55
+        },
+        {
+          "startSec": 30.6,
+          "textSha256": "44014df8b6f57614c8a35091fbaaaafa300fa8c0a0351289af69ea7751c9d8da",
+          "durationSec": 4.3
+        },
+        {
+          "startSec": 34.9,
+          "textSha256": "4a76b01023b08d8c82140075d1784cf199dfab2ce6074dc231c0e60536783447",
+          "durationSec": 17.3
+        },
+        {
+          "startSec": 52.2,
+          "textSha256": "a28d115b098d2a166c844d9fd1ee50934adbcf8bd88a399dd696bf3863d45fc7",
+          "durationSec": 126.5
+        },
+        {
+          "startSec": 178.7,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 308.7,
+          "textSha256": "1610e242f04c93bf9be5bacf5307c3040a39e7e708ce9f6af9c28f3f48645e46",
+          "durationSec": 14.8
+        },
+        {
+          "startSec": 323.5,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.8
+        },
+        {
+          "startSec": 331.3,
+          "textSha256": "d8aa53054e172753f2cbae308065cbec78185d43bfc7e6913b541a121d6d2516",
+          "durationSec": 10.75
+        }
+      ]
     }
   ]
 }

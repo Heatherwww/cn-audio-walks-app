@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:52:21.633Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -14,9 +14,26 @@
       "file": "jingtu-temple/intro.mp3",
       "src": "audio-assets/jingtu-temple/intro.mp3",
       "transcript": "jingtu-temple/intro.txt",
-      "plannedSeconds": 74.65,
-      "durationSeconds": 75,
-      "sizeBytes": 896879
+      "plannedSeconds": 72.4,
+      "durationSeconds": 72.4,
+      "sizeBytes": 869921,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "9b84877516e5643275d80a9288997c7d39fc9e8e886cd8c9896427aa02048296",
+          "durationSec": 17.7
+        },
+        {
+          "startSec": 17.7,
+          "textSha256": "c9bcd90cdbe8813e7c73afd024a7f4ee8f89edc24def88a18bec056efa836caf",
+          "durationSec": 24.95
+        },
+        {
+          "startSec": 42.65,
+          "textSha256": "72590d0d02f2ac107265a66971bcd4b7c5464ee0e2219471bcbb67f63040c3cd",
+          "durationSec": 29.75
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -25,9 +42,51 @@
       "file": "jingtu-temple/stop-01.mp3",
       "src": "audio-assets/jingtu-temple/stop-01.mp3",
       "transcript": "jingtu-temple/stop-01.txt",
-      "plannedSeconds": 224.55,
-      "durationSeconds": 225,
-      "sizeBytes": 2695880
+      "plannedSeconds": 220.55,
+      "durationSeconds": 220.55,
+      "sizeBytes": 2647606,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "b3d7c37b51d7a99bce0dcff14a5ea58df8026424e3f157b451b9b6e54c87b972",
+          "durationSec": 12.8
+        },
+        {
+          "startSec": 12.8,
+          "textSha256": "ff4a25cc342d670874413dd0427bb5edfcbbe2d886ff13fd93d52b2fa93878f6",
+          "durationSec": 17.55
+        },
+        {
+          "startSec": 30.35,
+          "textSha256": "da82d8b1b232090935370eba7e6879f712d293fae2d6f8264e73ba635a246399",
+          "durationSec": 7.8
+        },
+        {
+          "startSec": 38.15,
+          "textSha256": "4f5a3b1621d91a0fbd534557598add7f5713d5e76748bee8115473c0136c03f2",
+          "durationSec": 14.8
+        },
+        {
+          "startSec": 52.95,
+          "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+          "durationSec": 124.25
+        },
+        {
+          "startSec": 177.2,
+          "textSha256": "8b6a4895dc6b5c4b6a38b7bd6b44dfe9611dbdbf99fc91530dbf0350be2bc10b",
+          "durationSec": 16.55
+        },
+        {
+          "startSec": 193.75,
+          "textSha256": "70b076dd92a960e7661fb5e897781d563d0a66b46fad2f7b04d33e1594198cd1",
+          "durationSec": 15.05
+        },
+        {
+          "startSec": 208.8,
+          "textSha256": "ca57c890756c9726eba0f962c1a0db3556b6199d05ee024af1c992b593fb706c",
+          "durationSec": 11.75
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -36,9 +95,51 @@
       "file": "jingtu-temple/stop-02.mp3",
       "src": "audio-assets/jingtu-temple/stop-02.mp3",
       "transcript": "jingtu-temple/stop-02.txt",
-      "plannedSeconds": 215.79999999999998,
-      "durationSeconds": 216,
-      "sizeBytes": 2590868
+      "plannedSeconds": 215.54999999999998,
+      "durationSeconds": 215.55,
+      "sizeBytes": 2587733,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "e2984aeef64ef86158d2d39f97a2414801996ae904d259749727e9e7c350e1bf",
+          "durationSec": 12.05
+        },
+        {
+          "startSec": 12.05,
+          "textSha256": "f1c079de0c337adb7e6d5d1a9405104f993444f338636eff7d7dbaf0b90798fe",
+          "durationSec": 23.55
+        },
+        {
+          "startSec": 35.6,
+          "textSha256": "89ac8868955e81d524ba06837771cb92fd29f3d9f9a15697314af62913897bd3",
+          "durationSec": 6.3
+        },
+        {
+          "startSec": 41.9,
+          "textSha256": "be6c47004cbe894fd2d594dc6ed9538b0894b52179a3921cbd50ecac6e3e8145",
+          "durationSec": 17.05
+        },
+        {
+          "startSec": 58.95,
+          "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 181.95,
+          "textSha256": "92162c5bb9f21b27b24e87330bbd93ddd3a45e42c8456e250fe6b68a473f155d",
+          "durationSec": 15.55
+        },
+        {
+          "startSec": 197.5,
+          "textSha256": "d102a5d22f45fefd9ced41622b4e739bb2b079109ab9347a451af99c2bd380b9",
+          "durationSec": 7.8
+        },
+        {
+          "startSec": 205.3,
+          "textSha256": "88f21021e1c36beca142a8751170c8f07d50f6341b1c5b82bc065d4b34b79cc2",
+          "durationSec": 10.25
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:46:54.032Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -14,9 +14,26 @@
       "file": "xian-xiaoyan-temple/intro.mp3",
       "src": "audio-assets/xian-xiaoyan-temple/intro.mp3",
       "transcript": "xian-xiaoyan-temple/intro.txt",
-      "plannedSeconds": 73.15,
-      "durationSeconds": 73,
-      "sizeBytes": 879012
+      "plannedSeconds": 70.9,
+      "durationSeconds": 70.9,
+      "sizeBytes": 852053,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "896b0d25efbbdd9a003e0b47063b37270af80f62e77b3fe313cf853987ec8869",
+          "durationSec": 17.45
+        },
+        {
+          "startSec": 17.45,
+          "textSha256": "fbc80f1059e883c12b9009ef046f5e2f147a07099171ddce25e872a91f7276cc",
+          "durationSec": 24.45
+        },
+        {
+          "startSec": 41.9,
+          "textSha256": "4c73cee59f1393cd48667fbaed7fd5de9d406584cb7760dfd514e082abf0c7db",
+          "durationSec": 29.0
+        }
+      ]
     },
     {
       "kind": "stop",

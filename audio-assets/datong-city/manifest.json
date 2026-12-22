@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:22:12.144Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -47,9 +47,51 @@
       "file": "datong-city/stop-03.mp3",
       "src": "audio-assets/datong-city/stop-03.mp3",
       "transcript": "datong-city/stop-03.txt",
-      "plannedSeconds": 221.04999999999998,
-      "durationSeconds": 221,
-      "sizeBytes": 2653875
+      "plannedSeconds": 219.05,
+      "durationSeconds": 219.05,
+      "sizeBytes": 2629738,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "2309ae8ad185aa4d671a7c6f9f11863125a23157d5ce98b8dab3ccbf1e42d67e",
+          "durationSec": 9.8
+        },
+        {
+          "startSec": 9.8,
+          "textSha256": "7e60756f766a22e21b4ec912fc5ae21df7617b9421641e133019e7e49f761017",
+          "durationSec": 28.3
+        },
+        {
+          "startSec": 38.1,
+          "textSha256": "f559f072bfd8cb331551523d047f3c32bf875f377745e9c126f98335627622b8",
+          "durationSec": 8.3
+        },
+        {
+          "startSec": 46.4,
+          "textSha256": "a891b20f16e15a55bb8f8570967f5d11d28a175bbe27f2d32f612956e8c8c05b",
+          "durationSec": 16.55
+        },
+        {
+          "startSec": 62.95,
+          "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+          "durationSec": 124.25
+        },
+        {
+          "startSec": 187.2,
+          "textSha256": "41a262c3ce14481fbb6c8be0fcd0ecc2e8304fb6698cd419a05eff4b0967abff",
+          "durationSec": 13.3
+        },
+        {
+          "startSec": 200.5,
+          "textSha256": "a7a94622f50bb9fbe178b8e8bb6336ac2db8d4d1f3db41cfaff6b096f95fc912",
+          "durationSec": 6.05
+        },
+        {
+          "startSec": 206.55,
+          "textSha256": "78505311a6bf5ecb79fd59a4a2d65d2340c6d5b3275215b2b5a231b566980197",
+          "durationSec": 12.5
+        }
+      ]
     },
     {
       "kind": "stop",

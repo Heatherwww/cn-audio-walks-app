@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:42:34.873Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -14,9 +14,26 @@
       "file": "xian-wall/intro.mp3",
       "src": "audio-assets/xian-wall/intro.mp3",
       "transcript": "xian-wall/intro.txt",
-      "plannedSeconds": 67.15,
-      "durationSeconds": 67,
-      "sizeBytes": 806914
+      "plannedSeconds": 64.9,
+      "durationSeconds": 64.9,
+      "sizeBytes": 779955,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "4c997cddd3fa7a0e71fe7208b1f2711cff9a54614177a1cea52e07b53863e474",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "94681315e30ac420a18243f5597303ac10113382f343e8914049acb3421472b0",
+          "durationSec": 21.7
+        },
+        {
+          "startSec": 38.15,
+          "textSha256": "2792668fae53d4c9bfaed4c7adb447d4e90084e1d57058038c47bce7f4ef1303",
+          "durationSec": 26.75
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T13:06:53.006Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -14,9 +14,26 @@
       "file": "pingyao/intro.mp3",
       "src": "audio-assets/pingyao/intro.mp3",
       "transcript": "pingyao/intro.txt",
-      "plannedSeconds": 63.15,
-      "durationSeconds": 63,
-      "sizeBytes": 758953
+      "plannedSeconds": 60.900000000000006,
+      "durationSeconds": 60.9,
+      "sizeBytes": 731995,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "055f1d43b42be3dc7527525bd035ce008a3a18875e90a1c9819286a9f560eda4",
+          "durationSec": 16.2
+        },
+        {
+          "startSec": 16.2,
+          "textSha256": "4eedfa4a632a32198d10ccf68a93794c40497735a80cd3410fef9ec4ebc54873",
+          "durationSec": 20.088
+        },
+        {
+          "startSec": 36.288,
+          "textSha256": "09192794ac528d32e631d4bd0136ce95266a1f347036dacb35c6dd5b9fd028ff",
+          "durationSec": 24.612
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -36,9 +53,51 @@
       "file": "pingyao/stop-02.mp3",
       "src": "audio-assets/pingyao/stop-02.mp3",
       "transcript": "pingyao/stop-02.txt",
-      "plannedSeconds": 207.30000000000004,
-      "durationSeconds": 207,
-      "sizeBytes": 2488677
+      "plannedSeconds": 206.30000000000004,
+      "durationSeconds": 206.3,
+      "sizeBytes": 2476765,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "adcfc039475166587a525bd61b2e8fc146ba49391bc0d09103d7afe9b7c4d934",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 8.8,
+          "textSha256": "6827866e2843d3947eedf8f0da0593ce3cb8a2fe0a753a759e15807c35e7f2e0",
+          "durationSec": 24.05
+        },
+        {
+          "startSec": 32.85,
+          "textSha256": "95fbfef31b2c37d6aea6d7fbc3fdf6c56cf53be86f1df13e790213a228f4cc0b",
+          "durationSec": 9.144
+        },
+        {
+          "startSec": 41.994,
+          "textSha256": "4994716756db2bbf8d6725bda42cf67d7e8223e9711d01516be5c6113a3b1bde",
+          "durationSec": 12.956
+        },
+        {
+          "startSec": 54.95,
+          "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 177.95,
+          "textSha256": "891f6a870e89dba361cbb2708aab824f7e4b6d2e8c93a9bb84f33ec1bcd4b0d7",
+          "durationSec": 11.8
+        },
+        {
+          "startSec": 189.75,
+          "textSha256": "7f74f70ffc3b610ed27150bb73a3abae99c732bff222116432ae34692ee656cf",
+          "durationSec": 6.05
+        },
+        {
+          "startSec": 195.8,
+          "textSha256": "0162b03abd1fc87cf3feb252ce9225647259522f149cc9a6fa2f4d4db8f358e9",
+          "durationSec": 10.5
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -59,8 +118,55 @@
       "src": "audio-assets/pingyao/stop-04.mp3",
       "transcript": "pingyao/stop-04.txt",
       "plannedSeconds": 349.79999999999995,
-      "durationSeconds": 350,
-      "sizeBytes": 4198653
+      "durationSeconds": 349.8,
+      "sizeBytes": 4198653,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "f7b9bdd9920f4ea42796ee0a3d267b3b8c0ed01b1b280bc646b90b0e438109fb",
+          "durationSec": 10.05
+        },
+        {
+          "startSec": 10.05,
+          "textSha256": "e7ae008df85db0704d80e098e7a540280577b8e47faed5ab1ed2e81d792cfb8d",
+          "durationSec": 27.3
+        },
+        {
+          "startSec": 37.35,
+          "textSha256": "0e8b6110ef4a37fe7cc8c1a75f530134dad7f5c28cbaa93968a4526a92e5c735",
+          "durationSec": 9.05
+        },
+        {
+          "startSec": 46.4,
+          "textSha256": "4afeb16cfd232834d88ffffc7d40db4bb9b690327cd7b3ee94a9c1d328d4c349",
+          "durationSec": 12.05
+        },
+        {
+          "startSec": 58.45,
+          "textSha256": "8d85461fa50438a76733f4c827d94568f0fa67eaee329e24574f36537d34c0ca",
+          "durationSec": 123.25
+        },
+        {
+          "startSec": 181.7,
+          "textSha256": "4dbf26500bad1d56559cd3574d9345f90a48fac1fba53a5381916973cc4c8464",
+          "durationSec": 125.5
+        },
+        {
+          "startSec": 307.2,
+          "textSha256": "1fcbec109bcabef48f04cc1f48dbf8ca66d36aa297aa26302015f263de86d1d8",
+          "durationSec": 12.8
+        },
+        {
+          "startSec": 320.0,
+          "textSha256": "fbb4d8ed94476e8370ac64a0d8c795f7538f6339409debbcc0cb87109d5cb00b",
+          "durationSec": 20.05
+        },
+        {
+          "startSec": 340.05,
+          "textSha256": "6514eca85df9965463d8cba8dea222810260bc3aabecde552d541647cf8876ef",
+          "durationSec": 9.75
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -80,9 +186,51 @@
       "file": "pingyao/stop-06.mp3",
       "src": "audio-assets/pingyao/stop-06.mp3",
       "transcript": "pingyao/stop-06.txt",
-      "plannedSeconds": 218.80000000000004,
-      "durationSeconds": 219,
-      "sizeBytes": 2626604
+      "plannedSeconds": 212.30000000000004,
+      "durationSeconds": 212.3,
+      "sizeBytes": 2548863,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "14027fb8006622d52319ce79b4b2bde4935a18bea792ddc367a35db65bdab50b",
+          "durationSec": 11.05
+        },
+        {
+          "startSec": 11.05,
+          "textSha256": "cbcbbecc1c9c7d0f04bfaa652994bdc060867d4b45250dded5827019cfe10efb",
+          "durationSec": 21.55
+        },
+        {
+          "startSec": 32.6,
+          "textSha256": "63827b73d1b3ff8e1bb11d27724bfa5234b02d08ae054440415ef7e9770ebb05",
+          "durationSec": 6.3
+        },
+        {
+          "startSec": 38.9,
+          "textSha256": "964efd85764188eb2d34569e2871dbfad6144e80af1bba1935b67ab2f2f54cd2",
+          "durationSec": 125.5
+        },
+        {
+          "startSec": 164.4,
+          "textSha256": "2de2d7a50334c445f1f62fd7f3415e0636ca009880a923792a113152a29d8bbb",
+          "durationSec": 13.3
+        },
+        {
+          "startSec": 177.7,
+          "textSha256": "ffc8404cf72a033fde85c80935ea0fdadf30b63be530e76fa6d549e4f3e7d0e9",
+          "durationSec": 17.05
+        },
+        {
+          "startSec": 194.75,
+          "textSha256": "0f257cf88ba05396ae3331469ee4ac316eb4a224eb6db71fbb862c47faac12f5",
+          "durationSec": 7.05
+        },
+        {
+          "startSec": 201.8,
+          "textSha256": "baebba7b5cbd1c57f89ca9c93825d988364c8ecfbba4c1666f1cfa2126e99802",
+          "durationSec": 10.5
+        }
+      ]
     }
   ]
 }

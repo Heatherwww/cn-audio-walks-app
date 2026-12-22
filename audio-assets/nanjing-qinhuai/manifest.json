@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:59:01.760Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,26 @@
       "file": "nanjing-qinhuai/intro.mp3",
       "src": "audio-assets/nanjing-qinhuai/intro.mp3",
       "transcript": "nanjing-qinhuai/intro.txt",
-      "plannedSeconds": 74.65,
-      "durationSeconds": 75,
-      "sizeBytes": 896879
+      "plannedSeconds": 72.40000000000002,
+      "durationSeconds": 72.4,
+      "sizeBytes": 869921,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "bbc5ffd539eaca5067e09022d3782e1a28cdea1b8a90b3f24018e15ae83cdbeb",
+          "durationSec": 16.7
+        },
+        {
+          "startSec": 16.7,
+          "textSha256": "f7fc4941cad13a16ece71231dec70590a885444a31984cea26212bbd35a49199",
+          "durationSec": 28.95
+        },
+        {
+          "startSec": 45.65,
+          "textSha256": "ea2a24d86c9747fa29a81ffb1e698cf5db2977ac1dba782b812f6269ff0711e0",
+          "durationSec": 26.75
+        }
+      ]
     },
     {
       "kind": "stop",

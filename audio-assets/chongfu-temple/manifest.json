@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:11:55.810Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -14,9 +14,26 @@
       "file": "chongfu-temple/intro.mp3",
       "src": "audio-assets/chongfu-temple/intro.mp3",
       "transcript": "chongfu-temple/intro.txt",
-      "plannedSeconds": 71.65,
-      "durationSeconds": 72,
-      "sizeBytes": 860830
+      "plannedSeconds": 69.4,
+      "durationSeconds": 69.4,
+      "sizeBytes": 833872,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "21a960486290c20e0c06d2904a1534e984e5831c4a95e6e9e975a1eadebe05a0",
+          "durationSec": 17.45
+        },
+        {
+          "startSec": 17.45,
+          "textSha256": "2093bbed11d8d92408e50105a5d81c24ded5c248810fc3109c03466e2cf3fc8e",
+          "durationSec": 23.2
+        },
+        {
+          "startSec": 40.65,
+          "textSha256": "f8b7f5ddc7195b3eaa0a5e49622e0759a21dee93a5ae1183db118e0890df7c54",
+          "durationSec": 28.75
+        }
+      ]
     },
     {
       "kind": "stop",

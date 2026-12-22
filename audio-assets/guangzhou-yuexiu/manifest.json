@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:32:48.059Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -14,9 +14,26 @@
       "file": "guangzhou-yuexiu/intro.mp3",
       "src": "audio-assets/guangzhou-yuexiu/intro.mp3",
       "transcript": "guangzhou-yuexiu/intro.txt",
-      "plannedSeconds": 75.4,
-      "durationSeconds": 75,
-      "sizeBytes": 905970
+      "plannedSeconds": 73.15,
+      "durationSeconds": 73.15,
+      "sizeBytes": 879012,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "752b0ba9e9a899e9ddcde7bc1e455912afbdf3da5ca0db5bd9c55e40c80dc222",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "2beaa9cd1455e3def68dfc247f9bb7203126dc20000793be82a0e596fd3f8ae1",
+          "durationSec": 29.688
+        },
+        {
+          "startSec": 46.138,
+          "textSha256": "75dd808e65032776717dc09e1f539352ae5e19a6db5b64a59987d63fb93dd46e",
+          "durationSec": 27.012
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:42:05.413Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guilin",
   "cityName": "桂林",
@@ -47,9 +47,51 @@
       "file": "guilin-yangshuo/stop-03.mp3",
       "src": "audio-assets/guilin-yangshuo/stop-03.mp3",
       "transcript": "guilin-yangshuo/stop-03.txt",
-      "plannedSeconds": 216.04999999999998,
-      "durationSeconds": 216,
-      "sizeBytes": 2593689
+      "plannedSeconds": 215.8,
+      "durationSeconds": 215.8,
+      "sizeBytes": 2590868,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "5ac5068e3ed8dcf3642bdb5a3262bbf9a3f244d5e0ae357c3c6e481a21e9935d",
+          "durationSec": 16.3
+        },
+        {
+          "startSec": 16.3,
+          "textSha256": "08f02ac4cac09e8b505875e84958d4eba116b007f012128611a7b54f2244f328",
+          "durationSec": 29.55
+        },
+        {
+          "startSec": 45.85,
+          "textSha256": "e5491d92a399ae043658ac662c1fce126353db82cb0997e3e264824db2180fa5",
+          "durationSec": 6.624
+        },
+        {
+          "startSec": 52.474,
+          "textSha256": "d74461dae40a298a2e69377a84d2b9a257a7066b77c67863c9fdb4e351b93fd9",
+          "durationSec": 5.976
+        },
+        {
+          "startSec": 58.45,
+          "textSha256": "4db108a83787dd4ff363a278d457348d2efc74ffb7caea4b0b526bd93049398a",
+          "durationSec": 126.0
+        },
+        {
+          "startSec": 184.45,
+          "textSha256": "90f71570b67efde332703c55d69c2fde82ff4e279adf84ac8a1902526cd970be",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 193.25,
+          "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+          "durationSec": 6.8
+        },
+        {
+          "startSec": 200.05,
+          "textSha256": "dfd9922eeec3781a01f1a627d194d9b81c07c103aef3733b37b21c26c3533111",
+          "durationSec": 15.75
+        }
+      ]
     },
     {
       "kind": "stop",

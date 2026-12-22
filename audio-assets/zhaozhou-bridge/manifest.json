@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:51:33.238Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shijiazhuang",
   "cityName": "石家庄",
@@ -47,9 +47,56 @@
       "file": "zhaozhou-bridge/stop-03.mp3",
       "src": "audio-assets/zhaozhou-bridge/stop-03.mp3",
       "transcript": "zhaozhou-bridge/stop-03.txt",
-      "plannedSeconds": 364.54999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4375763
+      "plannedSeconds": 365.79999999999995,
+      "durationSeconds": 365.8,
+      "sizeBytes": 4390809,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "acb3bd054aa63ef1c2937694708f449b5ff3dc8a8062d9c414371bf9bf84a6ae",
+          "durationSec": 9.336
+        },
+        {
+          "startSec": 9.336,
+          "textSha256": "3795ccd9d05abe194bb88ba2672be5b377a51bf1cab6cb5fa47e9752f1e2ea7b",
+          "durationSec": 43.764
+        },
+        {
+          "startSec": 53.1,
+          "textSha256": "5d5d9f789f3a1b67c65a0d01ea5387b0a84cfa58508620749e4b5f70d59aa167",
+          "durationSec": 9.8
+        },
+        {
+          "startSec": 62.9,
+          "textSha256": "dd4015d9a6873be117ef96a79eb6b10acd9d70ca7a81f96fa4b87d22e36454b0",
+          "durationSec": 10.8
+        },
+        {
+          "startSec": 73.7,
+          "textSha256": "0e973d4b8b79e6aa2d44f7a0ac7576fb57463d68d2a8acdbae6bbfcb9a3d8748",
+          "durationSec": 125.25
+        },
+        {
+          "startSec": 198.95,
+          "textSha256": "4dbf26500bad1d56559cd3574d9345f90a48fac1fba53a5381916973cc4c8464",
+          "durationSec": 125.5
+        },
+        {
+          "startSec": 324.45,
+          "textSha256": "2a676befdbaf7108f770da7ec34f4fbf595fd3d362e4f32c21a09ea3a8aa037b",
+          "durationSec": 15.3
+        },
+        {
+          "startSec": 339.75,
+          "textSha256": "f8e33af958863540f07ca0a672ccdc28ebe8b4640d4d25f74a63aa617b24a459",
+          "durationSec": 15.05
+        },
+        {
+          "startSec": 354.8,
+          "textSha256": "c3a06872f9521ef0f68becc0db1cc66daad42949acf8580d99a1424b260886bc",
+          "durationSec": 11.0
+        }
+      ]
     },
     {
       "kind": "stop",

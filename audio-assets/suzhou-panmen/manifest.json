@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:38:10.212Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -14,9 +14,26 @@
       "file": "suzhou-panmen/intro.mp3",
       "src": "audio-assets/suzhou-panmen/intro.mp3",
       "transcript": "suzhou-panmen/intro.txt",
-      "plannedSeconds": 76.15,
-      "durationSeconds": 76,
-      "sizeBytes": 915061
+      "plannedSeconds": 73.90000000000002,
+      "durationSeconds": 73.9,
+      "sizeBytes": 887789,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "877283a365ed51f9895ab2b06e00ed9e1c5dd003e33556842b3f7a0950658095",
+          "durationSec": 17.2
+        },
+        {
+          "startSec": 17.2,
+          "textSha256": "c83e9a50e4c68e11a23da3ac6124dfc20b837a597166d2fec4b4b271cc3e3195",
+          "durationSec": 29.45
+        },
+        {
+          "startSec": 46.65,
+          "textSha256": "1562b7308c8637d347846dcdd27e15b1665d2bae28d24da91f53233b6fbaab7b",
+          "durationSec": 27.25
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:51:46.045Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -58,9 +58,51 @@
       "file": "yongle-murals/stop-04.mp3",
       "src": "audio-assets/yongle-murals/stop-04.mp3",
       "transcript": "yongle-murals/stop-04.txt",
-      "plannedSeconds": 240.55000000000004,
-      "durationSeconds": 241,
-      "sizeBytes": 2887724
+      "plannedSeconds": 238.05000000000004,
+      "durationSeconds": 238.05,
+      "sizeBytes": 2857630,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "f66a741c7a8747b85e00f2e591ea3a595ced2f2bef74b8f2f1458d1d4301f6c5",
+          "durationSec": 16.05
+        },
+        {
+          "startSec": 16.05,
+          "textSha256": "4ea79f8f5bd42a3dbec997bd2d7001e1e165a0d59de9e1d777abb38438e64902",
+          "durationSec": 32.448
+        },
+        {
+          "startSec": 48.498,
+          "textSha256": "cba392512055bf7254825864a9080e800c735d4e1759b906bbea9a523f78f6a5",
+          "durationSec": 5.736
+        },
+        {
+          "startSec": 54.234,
+          "textSha256": "739e1280236cb7c8722f5e306d461e149f8b44b4124e86b614a09cb77866febe",
+          "durationSec": 127.416
+        },
+        {
+          "startSec": 181.65,
+          "textSha256": "079e7e1d9d8598afe6071295590dbe100b6cf020704900b7c73cf3cb34f67b61",
+          "durationSec": 20.3
+        },
+        {
+          "startSec": 201.95,
+          "textSha256": "af19fcdd4914e50d003cd5339db842cfefbbedf7679e81882392179d12bde090",
+          "durationSec": 19.55
+        },
+        {
+          "startSec": 221.5,
+          "textSha256": "504d41599bc1ffaeee42bd002063dc97e76d027529bb937701ea3b5ebd421f14",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 228.05,
+          "textSha256": "3f115afba8c4d191e76c95d013506391a887ada419241a191068be368bc23441",
+          "durationSec": 10.0
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -69,9 +111,51 @@
       "file": "yongle-murals/stop-05.mp3",
       "src": "audio-assets/yongle-murals/stop-05.mp3",
       "transcript": "yongle-murals/stop-05.txt",
-      "plannedSeconds": 258.55,
-      "durationSeconds": 259,
-      "sizeBytes": 3103704
+      "plannedSeconds": 253.3,
+      "durationSeconds": 253.3,
+      "sizeBytes": 3040697,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "42e13d2f6b384f3f2dc33bf33b72c2893404208b96f73577fd975c0c6be765c0",
+          "durationSec": 13.55
+        },
+        {
+          "startSec": 13.55,
+          "textSha256": "e086db5274d49ac678400a033460280e1964bad6bcec7498f914553a880ee15d",
+          "durationSec": 31.05
+        },
+        {
+          "startSec": 44.6,
+          "textSha256": "80a604e7043ecdd4c885a0e3f9deba72fb444a815fac636ce41ff9f49795aca2",
+          "durationSec": 7.55
+        },
+        {
+          "startSec": 52.15,
+          "textSha256": "9ff83adcc3cf15195021c826ed9b86ababa35f9d8f56e46434aaff088e6b117e",
+          "durationSec": 16.3
+        },
+        {
+          "startSec": 68.45,
+          "textSha256": "8c3eca59512798671047e5f7597bf0e0ce42baaa2c7ea531763e22ab5d836a32",
+          "durationSec": 124.0
+        },
+        {
+          "startSec": 192.45,
+          "textSha256": "cf7bdc4d422709d246f40cd5f8c84511810e33259cc14b7ff8cd7dce62706819",
+          "durationSec": 16.05
+        },
+        {
+          "startSec": 208.5,
+          "textSha256": "48c3b4841db78ad333666575da0fa71f228627d549fe5bb6c639be58c1747668",
+          "durationSec": 32.55
+        },
+        {
+          "startSec": 241.05,
+          "textSha256": "430ce55025c4269005aaf01b00703e81a3037133ce5c9e1fdcaf02965fe9c27b",
+          "durationSec": 12.25
+        }
+      ]
     }
   ]
 }

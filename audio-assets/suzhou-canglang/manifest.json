@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:33:03.052Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -14,9 +14,26 @@
       "file": "suzhou-canglang/intro.mp3",
       "src": "audio-assets/suzhou-canglang/intro.mp3",
       "transcript": "suzhou-canglang/intro.txt",
-      "plannedSeconds": 77.90000000000002,
-      "durationSeconds": 78,
-      "sizeBytes": 936063
+      "plannedSeconds": 75.65,
+      "durationSeconds": 75.65,
+      "sizeBytes": 908791,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "90c52aa5d8e97aee30273693445d5fbc3066770c1f4a5dc022b03f18ab00515a",
+          "durationSec": 16.7
+        },
+        {
+          "startSec": 16.7,
+          "textSha256": "3cddca5453b1ff7ec85f766e406c6cd44e3e0472442aaf29e8e969481baa59e1",
+          "durationSec": 30.45
+        },
+        {
+          "startSec": 47.15,
+          "textSha256": "273e8f88c108e7969893acc85ff2603a3a0cd9e881ce882c5759edf90999436f",
+          "durationSec": 28.5
+        }
+      ]
     },
     {
       "kind": "stop",

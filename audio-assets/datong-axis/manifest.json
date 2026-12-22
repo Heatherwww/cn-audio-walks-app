@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:22:13.356Z",
+  "generatedAt": "2026-12-22T04:06:44.637Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -14,9 +14,26 @@
       "file": "datong-axis/intro.mp3",
       "src": "audio-assets/datong-axis/intro.mp3",
       "transcript": "datong-axis/intro.txt",
-      "plannedSeconds": 71.65,
-      "durationSeconds": 72,
-      "sizeBytes": 860830
+      "plannedSeconds": 69.4,
+      "durationSeconds": 69.4,
+      "sizeBytes": 833872,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "974b5531088834b01d17a4838d4df5da4ae67f1e6c876ad36cf29ca126e89610",
+          "durationSec": 16.2
+        },
+        {
+          "startSec": 16.2,
+          "textSha256": "c0340d6e7e13fc909209089e88a1ebba965c05ea4c01dfb8f0affa281473a7f6",
+          "durationSec": 23.95
+        },
+        {
+          "startSec": 40.15,
+          "textSha256": "7482e64a0b417771c0236c6580432805174f157fb6676fc2a45eb4b795f01de2",
+          "durationSec": 29.25
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -47,9 +64,51 @@
       "file": "datong-axis/stop-03.mp3",
       "src": "audio-assets/datong-axis/stop-03.mp3",
       "transcript": "datong-axis/stop-03.txt",
-      "plannedSeconds": 203.29999999999998,
-      "durationSeconds": 203,
-      "sizeBytes": 2440716
+      "plannedSeconds": 204.05,
+      "durationSeconds": 204.050023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "e5d0c3dda1a55d9b1dc47436aef236381816f53b0120f12ec1d548cfa3738fef",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 8.8,
+          "textSha256": "6e681e12c1969c7ff9cfed66dd32669e0499770bd60d7e06ef3d89e23a4d961d",
+          "durationSec": 19.299999999999997
+        },
+        {
+          "startSec": 28.099999999999998,
+          "textSha256": "5f8b05888c01268b96dae8fc4e3eea6d1777f805ff0a4c107b4c359d4fb50379",
+          "durationSec": 8.55
+        },
+        {
+          "startSec": 36.65,
+          "textSha256": "6a1bd87d6c56fb195b65fe288f7824f7615317b2249e48cba9089f271b957c40",
+          "durationSec": 125.5
+        },
+        {
+          "startSec": 162.15,
+          "textSha256": "d6c5d381beeb15f15fe291452a96eaf37e9ae7cd710de4522246065c02765015",
+          "durationSec": 17.30000000000001
+        },
+        {
+          "startSec": 179.45000000000002,
+          "textSha256": "495fbdcda7e647d1fdeb68e06bc896715c5881bde89fa16e8f4703db00a478e6",
+          "durationSec": 7.799999999999983
+        },
+        {
+          "startSec": 187.25,
+          "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+          "durationSec": 5.050000000000011
+        },
+        {
+          "startSec": 192.3,
+          "textSha256": "88f3265d88b860797e866db224fc6561ed6d1d3bf4d36e7b5564cc6c63b86e96",
+          "durationSec": 11.750022999999999
+        }
+      ],
+      "sizeBytes": 2449807
     },
     {
       "kind": "stop",

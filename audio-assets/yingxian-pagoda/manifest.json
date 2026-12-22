@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:47:03.861Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -25,9 +25,51 @@
       "file": "yingxian-pagoda/stop-01.mp3",
       "src": "audio-assets/yingxian-pagoda/stop-01.mp3",
       "transcript": "yingxian-pagoda/stop-01.txt",
-      "plannedSeconds": 216.55000000000004,
-      "durationSeconds": 217,
-      "sizeBytes": 2599645
+      "plannedSeconds": 210.3,
+      "durationSeconds": 210.3,
+      "sizeBytes": 2524726,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "828d95e70fc5c95e0cf757b7f5644ba33a5748228591275150ba0338ae464f65",
+          "durationSec": 9.05
+        },
+        {
+          "startSec": 9.05,
+          "textSha256": "18448437031b00e0345879be4c0bd3642a380fd7fba19a7586f6a4d601f2f750",
+          "durationSec": 20.55
+        },
+        {
+          "startSec": 29.6,
+          "textSha256": "e0b078bb307ebc78bf01048438d72fe5415b985e072da5dc7822fe925044d070",
+          "durationSec": 9.05
+        },
+        {
+          "startSec": 38.65,
+          "textSha256": "99bd2281e90508e3e20462aeaca44e66bd3a3d733132418602d5fcd14e0228cb",
+          "durationSec": 16.55
+        },
+        {
+          "startSec": 55.2,
+          "textSha256": "19e951069f23dc4af624a7a83017fd30ddd644518f8cb8c2fcfd2b90cb9cd3ef",
+          "durationSec": 125.5
+        },
+        {
+          "startSec": 180.7,
+          "textSha256": "52163589e71bf617be70b288a94b33b516072a0c50e06b239da4ad8ad3438b6f",
+          "durationSec": 13.3
+        },
+        {
+          "startSec": 194.0,
+          "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 200.55,
+          "textSha256": "6507f837403e49b3c5f5f3c4bd4a908b8bb9ac41f48e003eaae38e9bd78046fc",
+          "durationSec": 9.75
+        }
+      ]
     },
     {
       "kind": "stop",

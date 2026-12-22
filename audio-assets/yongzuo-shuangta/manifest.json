@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:51:31.477Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -25,9 +25,56 @@
       "file": "yongzuo-shuangta/stop-01.mp3",
       "src": "audio-assets/yongzuo-shuangta/stop-01.mp3",
       "transcript": "yongzuo-shuangta/stop-01.txt",
-      "plannedSeconds": 356.04999999999995,
-      "durationSeconds": 356,
-      "sizeBytes": 4273885
+      "plannedSeconds": 354.3,
+      "durationSeconds": 354.301,
+      "sizeBytes": 4252883,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "0bcebfc4790db58b9696e0ac0290904b0ed802e88366d8c68fb6ba61aa0f3314",
+          "durationSec": 11.3
+        },
+        {
+          "startSec": 11.3,
+          "textSha256": "e79a16d883d91960a4002499c3941f84d227c61e459fd69f67289a3028a34cf4",
+          "durationSec": 40.8
+        },
+        {
+          "startSec": 52.1,
+          "textSha256": "9330e4321f4a84c39071614f35c3686e0ad519daa4d6a83667b1f48d11dc433c",
+          "durationSec": 7.55
+        },
+        {
+          "startSec": 59.65,
+          "textSha256": "a230226d49dda0fcaec7132225b6424aa52dcda86434ae81df70783423d726c0",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 182.65,
+          "textSha256": "6a1bd87d6c56fb195b65fe288f7824f7615317b2249e48cba9089f271b957c40",
+          "durationSec": 125.5
+        },
+        {
+          "startSec": 308.15,
+          "textSha256": "abd9388e4343c61dfce39d893b7fdd863f7da92a65119153a370ddd3d3919bd8",
+          "durationSec": 11.05
+        },
+        {
+          "startSec": 319.2,
+          "textSha256": "253fba7275607873b2e933b6d6ecd0e1ec90b2692398cda988282a45b20e2637",
+          "durationSec": 17.8
+        },
+        {
+          "startSec": 337.0,
+          "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+          "durationSec": 5.05
+        },
+        {
+          "startSec": 342.05,
+          "textSha256": "2b83fc657c75ce78205675c919ba19ff44f727afc8c3df7adc3510ad76eef189",
+          "durationSec": 12.2509
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -58,9 +105,51 @@
       "file": "yongzuo-shuangta/stop-04.mp3",
       "src": "audio-assets/yongzuo-shuangta/stop-04.mp3",
       "transcript": "yongzuo-shuangta/stop-04.txt",
-      "plannedSeconds": 228.80000000000004,
-      "durationSeconds": 229,
-      "sizeBytes": 2746662
+      "plannedSeconds": 225.30000000000004,
+      "durationSeconds": 225.3,
+      "sizeBytes": 2704657,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "5d857400cb029b3802daddcfbf789deeeaf9361778a1979caf11ccc3a1f6615e",
+          "durationSec": 13.3
+        },
+        {
+          "startSec": 13.3,
+          "textSha256": "8b7ea7ce333a5eccfa91e59324e67d3178f645c2b7fd1793913cfac9731da33d",
+          "durationSec": 21.8
+        },
+        {
+          "startSec": 35.1,
+          "textSha256": "5788e0e66c922556a5351cfd8bd82e20c4cd0a5a3d41ef727da29dba9c8aa3be",
+          "durationSec": 6.05
+        },
+        {
+          "startSec": 41.15,
+          "textSha256": "739e1280236cb7c8722f5e306d461e149f8b44b4124e86b614a09cb77866febe",
+          "durationSec": 127.75
+        },
+        {
+          "startSec": 168.9,
+          "textSha256": "a7baba2f04326c6849e65dafadec10984326b0ad5e847cd2fa8b14361e80a39a",
+          "durationSec": 18.55
+        },
+        {
+          "startSec": 187.45,
+          "textSha256": "63ba314659077e8b0f4e336dad5193f19b1ab88fe7ea947414c754ca63fcded3",
+          "durationSec": 16.05
+        },
+        {
+          "startSec": 203.5,
+          "textSha256": "c4cecd4b415cf43954abd3e56966a24a91ebea6c72014c95055912a21cdb534e",
+          "durationSec": 7.55
+        },
+        {
+          "startSec": 211.05,
+          "textSha256": "6bde1c5d201c57817ce2913f0b444a62138213ca66f6587b0083fae64bdd44d2",
+          "durationSec": 14.25
+        }
+      ]
     },
     {
       "kind": "stop",

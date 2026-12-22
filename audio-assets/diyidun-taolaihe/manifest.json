@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-19T12:09:38.206Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jiayuguan",
   "cityName": "嘉峪关",
@@ -14,9 +14,26 @@
       "file": "diyidun-taolaihe/intro.mp3",
       "src": "audio-assets/diyidun-taolaihe/intro.mp3",
       "transcript": "diyidun-taolaihe/intro.txt",
-      "plannedSeconds": 67.64999999999999,
-      "durationSeconds": 68,
-      "sizeBytes": 812870
+      "plannedSeconds": 65.4,
+      "durationSeconds": 65.4,
+      "sizeBytes": 785911,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "947aff69934e93e6a55b02b4c7c2b68fcef9deeca8a6b0d23ce1f5ee6c0b2320",
+          "durationSec": 17.45
+        },
+        {
+          "startSec": 17.45,
+          "textSha256": "d82788c9ed03253b4e175f8e503e6e116de61a76e70745b5a897d40254bfb904",
+          "durationSec": 20.95
+        },
+        {
+          "startSec": 38.4,
+          "textSha256": "924a30097f08dadcde72dfce236eb23dc8d9476676fbad93d91d936cb8bc73d2",
+          "durationSec": 27.0
+        }
+      ]
     },
     {
       "kind": "stop",

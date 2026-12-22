@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:37:28.204Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guilin",
   "cityName": "桂林",
@@ -14,9 +14,26 @@
       "file": "guilin-lingqu/intro.mp3",
       "src": "audio-assets/guilin-lingqu/intro.mp3",
       "transcript": "guilin-lingqu/intro.txt",
-      "plannedSeconds": 79.15,
-      "durationSeconds": 79,
-      "sizeBytes": 950796
+      "plannedSeconds": 76.9,
+      "durationSeconds": 76.9,
+      "sizeBytes": 923838,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "b4addba754ebead9bee9f0a6ec02e6dc1837dbbe353100cd27ec8d5ce1550032",
+          "durationSec": 16.95
+        },
+        {
+          "startSec": 16.95,
+          "textSha256": "7284be9618cff103aff0140cf97eaafc3a1ef5a893c97a60216b7d1f567a2618",
+          "durationSec": 29.45
+        },
+        {
+          "startSec": 46.4,
+          "textSha256": "3f2ac59fd939661fc56037aec5fcdca3921ef97fffc3869fcd6a917bfb04fe2e",
+          "durationSec": 30.5
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:27:17.820Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -25,9 +25,51 @@
       "file": "guangwu-great-wall/stop-01.mp3",
       "src": "audio-assets/guangwu-great-wall/stop-01.mp3",
       "transcript": "guangwu-great-wall/stop-01.txt",
-      "plannedSeconds": 220.8,
-      "durationSeconds": 221,
-      "sizeBytes": 2650741
+      "plannedSeconds": 214.80000000000004,
+      "durationSeconds": 214.8,
+      "sizeBytes": 2578643,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "96afbbcb276ca76f95d8d4f2384fd74240b3a6c184e1db698f27cf5dbf7028d7",
+          "durationSec": 9.6
+        },
+        {
+          "startSec": 9.6,
+          "textSha256": "184c2827bc670bb1a3833608a6caeb8ce29cc55a9bd1591eba95027835bb7de4",
+          "durationSec": 18.5
+        },
+        {
+          "startSec": 28.1,
+          "textSha256": "a6b5262718b77708c07e5d4c63a35bba2ac3f1de073622bd7ef96e345eabbef5",
+          "durationSec": 10.3
+        },
+        {
+          "startSec": 38.4,
+          "textSha256": "aac45c51bc350263136dcc68dcefcc2cf4af3bda10914ebfc10b8d4a51066061",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 161.4,
+          "textSha256": "23f5dd94d10f754aea47cbbc0227e3b42afe6582d4f6cfb95f0c2f63c4b4d7ce",
+          "durationSec": 16.55
+        },
+        {
+          "startSec": 177.95,
+          "textSha256": "755306b0d9f6bbf7670612e7c9acfb1af6448ec5c3e179ae40df7fbd7a21c1cb",
+          "durationSec": 17.8
+        },
+        {
+          "startSec": 195.75,
+          "textSha256": "4920fc7609c9be33033935dca6870a286b2100e2e5c24dbb4d351a185ad6208f",
+          "durationSec": 7.05
+        },
+        {
+          "startSec": 202.8,
+          "textSha256": "a5ee39996798680f8358b483713d97a30f89f4cd7696db976b0d294443c5a7ed",
+          "durationSec": 12.0
+        }
+      ]
     },
     {
       "kind": "stop",

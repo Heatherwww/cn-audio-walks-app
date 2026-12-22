@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:52:40.422Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -14,9 +14,26 @@
       "file": "nanchan-temple/intro.mp3",
       "src": "audio-assets/nanchan-temple/intro.mp3",
       "transcript": "nanchan-temple/intro.txt",
-      "plannedSeconds": 71.4,
-      "durationSeconds": 71,
-      "sizeBytes": 858009
+      "plannedSeconds": 69.15,
+      "durationSeconds": 69.15,
+      "sizeBytes": 831051,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "422d23ac2574c65ca6c8553dfcb34e171723cb8aeccf0915911cc3f863d9a77a",
+          "durationSec": 16.95
+        },
+        {
+          "startSec": 16.95,
+          "textSha256": "7cc4e3e2d2f0cd81d185be1ff122cb0fb1e6c0abedabcdcab1e13a2607e745d9",
+          "durationSec": 24.7
+        },
+        {
+          "startSec": 41.65,
+          "textSha256": "25e551b414bb22fee0c8193533f691eac4914cf90b60b5cf0bc54c4c842fe582",
+          "durationSec": 27.5
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -69,9 +86,51 @@
       "file": "nanchan-temple/stop-05.mp3",
       "src": "audio-assets/nanchan-temple/stop-05.mp3",
       "transcript": "nanchan-temple/stop-05.txt",
-      "plannedSeconds": 218.04999999999998,
-      "durationSeconds": 218,
-      "sizeBytes": 2617826
+      "plannedSeconds": 211.29999999999998,
+      "durationSeconds": 211.3,
+      "sizeBytes": 2536638,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "4c4aa08eff196e83119eb69d387fab248de43e2698b212968088fcc9f37b9189",
+          "durationSec": 12.264
+        },
+        {
+          "startSec": 12.264,
+          "textSha256": "3915a83913e8663b9e8f9c6ab7cd808dea65b326c8b18c64a2788a78a5ea1490",
+          "durationSec": 20.086
+        },
+        {
+          "startSec": 32.35,
+          "textSha256": "8df0600302dd9a58d48f0e89cb1510b099d7d64f86a306a26c2986cb2403ba5d",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 41.15,
+          "textSha256": "8e3f431d1583cc1afeb82a07170300902ac99a8f3f3ab4398b7f41d6beb0ae0d",
+          "durationSec": 12.05
+        },
+        {
+          "startSec": 53.2,
+          "textSha256": "2f58fdfd89599467c87f5caa24f8e675649aa6a4302171099d218b261fdd9667",
+          "durationSec": 126.25
+        },
+        {
+          "startSec": 179.45,
+          "textSha256": "3726a81bb5bc7d593815e30e62bc60d6614df9c2ecd7101187c7cc35c208c470",
+          "durationSec": 12.3
+        },
+        {
+          "startSec": 191.75,
+          "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+          "durationSec": 6.8
+        },
+        {
+          "startSec": 198.55,
+          "textSha256": "9bad4f0ca9ef34f1991cd42de9b4eae23e89332c1c05cf01757f0902bc749acd",
+          "durationSec": 12.75
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:42:17.562Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -69,9 +69,56 @@
       "file": "guxiancheng/stop-05.mp3",
       "src": "audio-assets/guxiancheng/stop-05.mp3",
       "transcript": "guxiancheng/stop-05.txt",
-      "plannedSeconds": 355.79999999999995,
-      "durationSeconds": 356,
-      "sizeBytes": 4270750
+      "plannedSeconds": 353.8,
+      "durationSeconds": 353.8,
+      "sizeBytes": 4246613,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "a73d28f003fc41cb175817bbee2cf9f552340bab4c5edf5f4dff6813e3b1a41a",
+          "durationSec": 11.3
+        },
+        {
+          "startSec": 11.3,
+          "textSha256": "cfd4b81ebcc4d0fb035f92dfe3b55e65e024e26dadb756c0fce576d2a83c950f",
+          "durationSec": 30.55
+        },
+        {
+          "startSec": 41.85,
+          "textSha256": "7a94fae2e20716f4d5164caa2fe7d28a80817ba310ce3b5650ec9c08642f1df4",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 50.65,
+          "textSha256": "addab45544ae77404f5cd088e258399d8b27acbbc8c4e712d40e6c0054f4a7bd",
+          "durationSec": 126.0
+        },
+        {
+          "startSec": 176.65,
+          "textSha256": "aac45c51bc350263136dcc68dcefcc2cf4af3bda10914ebfc10b8d4a51066061",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 299.65,
+          "textSha256": "32f038a6097adf8b04c5be33950322994877e35f27ed02dce0877bf5f0f33ae7",
+          "durationSec": 16.8
+        },
+        {
+          "startSec": 316.45,
+          "textSha256": "b022ac62547a8dc7617bdb5077fd44dc278f5847f79dacfa0202a03620944a07",
+          "durationSec": 17.8
+        },
+        {
+          "startSec": 334.25,
+          "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+          "durationSec": 6.8
+        },
+        {
+          "startSec": 341.05,
+          "textSha256": "e27822e53eca25db3d6aa548ce71d51d300e15aea269cefee3675c64335e2fa2",
+          "durationSec": 12.75
+        }
+      ]
     }
   ]
 }

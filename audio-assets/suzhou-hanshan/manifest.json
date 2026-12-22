@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:33:20.979Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "suzhou",
   "cityName": "苏州",
@@ -14,9 +14,26 @@
       "file": "suzhou-hanshan/intro.mp3",
       "src": "audio-assets/suzhou-hanshan/intro.mp3",
       "transcript": "suzhou-hanshan/intro.txt",
-      "plannedSeconds": 77.40000000000002,
-      "durationSeconds": 77,
-      "sizeBytes": 929794
+      "plannedSeconds": 75.15,
+      "durationSeconds": 75.15,
+      "sizeBytes": 902835,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "63aa1fa789d9d5fb4f9d7b6768e0e10f1cab7221067b1800b8b778878d111def",
+          "durationSec": 16.95
+        },
+        {
+          "startSec": 16.95,
+          "textSha256": "f092308083b1cc28b120d4de8b4fe93ae4bb2e3702d84ec434541ff4f982b0e1",
+          "durationSec": 30.2
+        },
+        {
+          "startSec": 47.15,
+          "textSha256": "d4e3e7c5852e168c10412d2d7704ca83dfa4f991a5d6bc42a630c3359d035aa0",
+          "durationSec": 28.0
+        }
+      ]
     },
     {
       "kind": "stop",

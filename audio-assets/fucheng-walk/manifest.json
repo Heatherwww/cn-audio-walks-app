@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:27:12.254Z",
+  "generatedAt": "2026-12-22T04:07:33.878Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -36,9 +36,56 @@
       "file": "fucheng-walk/stop-02.mp3",
       "src": "audio-assets/fucheng-walk/stop-02.mp3",
       "transcript": "fucheng-walk/stop-02.txt",
-      "plannedSeconds": 352.04999999999995,
-      "durationSeconds": 352,
-      "sizeBytes": 4225611
+      "plannedSeconds": 350.04999999999995,
+      "durationSeconds": 350.05,
+      "sizeBytes": 4201787,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "0fbba35ce87854daf7f1891e2f8eb7b62a93fe44e4e255ac8066d4589b6f8524",
+          "durationSec": 12.3
+        },
+        {
+          "startSec": 12.3,
+          "textSha256": "1f35936c109f8552f24a5539c78f5a9b56e14a131649c139d04b772c77c6cc95",
+          "durationSec": 23.3
+        },
+        {
+          "startSec": 35.6,
+          "textSha256": "3cb4d60e31eaab6cc7214018cc74dd7f6c85d8f437f042ee70f04eabe4705c9a",
+          "durationSec": 7.3
+        },
+        {
+          "startSec": 42.9,
+          "textSha256": "bfdc24ff35ac42c234ad34490759285b3a5e837e9fb350df00b32ab3cb07d1e1",
+          "durationSec": 125.25
+        },
+        {
+          "startSec": 168.15,
+          "textSha256": "aac45c51bc350263136dcc68dcefcc2cf4af3bda10914ebfc10b8d4a51066061",
+          "durationSec": 123
+        },
+        {
+          "startSec": 291.15,
+          "textSha256": "20496b131cddb1e56e4614613ba73542b53128c7f70a526125d24d7901bf72fa",
+          "durationSec": 21.55
+        },
+        {
+          "startSec": 312.7,
+          "textSha256": "c714cd4a7b9f8b4434a267e917c40cb9731ccfaccfa5f332abac39fe9c43dfc7",
+          "durationSec": 16.8
+        },
+        {
+          "startSec": 329.5,
+          "textSha256": "4920fc7609c9be33033935dca6870a286b2100e2e5c24dbb4d351a185ad6208f",
+          "durationSec": 7.05
+        },
+        {
+          "startSec": 336.55,
+          "textSha256": "f968ca27cc25d79af9ac9de14e3eb2ef11c777b747ed87f787b38589f799ea9b",
+          "durationSec": 13.5
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -58,9 +105,51 @@
       "file": "fucheng-walk/stop-04.mp3",
       "src": "audio-assets/fucheng-walk/stop-04.mp3",
       "transcript": "fucheng-walk/stop-04.txt",
-      "plannedSeconds": 231.8,
-      "durationSeconds": 232,
-      "sizeBytes": 2782711
+      "plannedSeconds": 226.55,
+      "durationSeconds": 226.550023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "b9733e0463702c5391ec6bfe1e0698caa24d8ec903c118a395d59f8bcc3af8be",
+          "durationSec": 12.299999999999999
+        },
+        {
+          "startSec": 12.299999999999999,
+          "textSha256": "f66217fdadfd846d1d4fbfe2b564dc439fd8a3b9b71db84078bf5ded6270350f",
+          "durationSec": 22.300000000000004
+        },
+        {
+          "startSec": 34.6,
+          "textSha256": "653c8178ec3c62f6465dd77f346f1521662c9dd6968142ccd31a4c9085dd762f",
+          "durationSec": 7.549999999999997
+        },
+        {
+          "startSec": 42.15,
+          "textSha256": "375a87aea8018023f36ea0e62d56134d278c1d8cc3457c9cc09691dbc90e7e14",
+          "durationSec": 17.550000000000004
+        },
+        {
+          "startSec": 59.7,
+          "textSha256": "f73fff57e7daa4d85483bdd639f1601a51e063ec1db929f1912d1ae2a82c6b25",
+          "durationSec": 124.25000000000001
+        },
+        {
+          "startSec": 183.95000000000002,
+          "textSha256": "77f8c69c7e014a016b7f46ef9064bc55713009f391836920870dc8b3473473a2",
+          "durationSec": 22.549999999999983
+        },
+        {
+          "startSec": 206.5,
+          "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+          "durationSec": 5.050000000000011
+        },
+        {
+          "startSec": 211.55,
+          "textSha256": "97d94d2cacfbc339d165c2141fd284e7814273bf41604311f8273c0c18ea3878",
+          "durationSec": 15.000022999999999
+        }
+      ],
+      "sizeBytes": 2719704
     },
     {
       "kind": "stop",

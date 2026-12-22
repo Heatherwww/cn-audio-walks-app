@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:42:44.636Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -14,9 +14,26 @@
       "file": "hangzhou-canal/intro.mp3",
       "src": "audio-assets/hangzhou-canal/intro.mp3",
       "transcript": "hangzhou-canal/intro.txt",
-      "plannedSeconds": 66.9,
-      "durationSeconds": 67,
-      "sizeBytes": 804093
+      "plannedSeconds": 64.65,
+      "durationSeconds": 64.65,
+      "sizeBytes": 776821,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "ba245cd8668eca0290969c1aea530ee82fe4e226969c114925badb16685538a5",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "b320fe22dfe9c5e7df5bb52f53b8938f929b64805e387bddd1d600255d61ab94",
+          "durationSec": 21.95
+        },
+        {
+          "startSec": 38.4,
+          "textSha256": "b35b47da86e9b383db579349f8fec928d0fef9e503b76ac8d3d1ed216b3e0429",
+          "durationSec": 26.25
+        }
+      ]
     },
     {
       "kind": "stop",

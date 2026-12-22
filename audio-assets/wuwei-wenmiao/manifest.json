@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-19T12:22:54.261Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "wuwei",
   "cityName": "武威",
@@ -14,9 +14,26 @@
       "file": "wuwei-wenmiao/intro.mp3",
       "src": "audio-assets/wuwei-wenmiao/intro.mp3",
       "transcript": "wuwei-wenmiao/intro.txt",
-      "plannedSeconds": 64.15,
-      "durationSeconds": 64,
-      "sizeBytes": 770865
+      "plannedSeconds": 61.900000000000006,
+      "durationSeconds": 61.9,
+      "sizeBytes": 743906,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "0596a8c36a1d63c71cd2c4151003a1b4ed38041268c259eefe45dd4cbde94240",
+          "durationSec": 16.95
+        },
+        {
+          "startSec": 16.95,
+          "textSha256": "30a5404ebc88acf39da7bcc6ed559c97de08d8a1af8cdd77516b2d926130a2c9",
+          "durationSec": 19.7
+        },
+        {
+          "startSec": 36.65,
+          "textSha256": "358183bba10610884f505aaeef992e869fa28f1a1b4e6599d5a64f277682a25c",
+          "durationSec": 25.25
+        }
+      ]
     },
     {
       "kind": "stop",

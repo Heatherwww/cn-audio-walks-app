@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:07:00.678Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "beijing",
   "cityName": "北京",
@@ -14,9 +14,26 @@
       "file": "beijing-temple-of-heaven/intro.mp3",
       "src": "audio-assets/beijing-temple-of-heaven/intro.mp3",
       "transcript": "beijing-temple-of-heaven/intro.txt",
-      "plannedSeconds": 71.9,
-      "durationSeconds": 72,
-      "sizeBytes": 863965
+      "plannedSeconds": 69.65,
+      "durationSeconds": 69.65,
+      "sizeBytes": 837007,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "8524772b43e8675dcb20ca0925deda2eea33bdf7b7f4ccf305f216b51898b9aa",
+          "durationSec": 15.95
+        },
+        {
+          "startSec": 15.95,
+          "textSha256": "2551cf859961e7878dacab19f057c44529a75cf79e91eec3befebb990cd4a285",
+          "durationSec": 25.2
+        },
+        {
+          "startSec": 41.15,
+          "textSha256": "c68ad72a6fe8e4e1b71cf864f76733483844fa431749c403849c30b94e812374",
+          "durationSec": 28.5
+        }
+      ]
     },
     {
       "kind": "stop",

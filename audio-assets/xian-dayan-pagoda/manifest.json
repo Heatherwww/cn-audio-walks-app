@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:42:36.045Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xian",
   "cityName": "西安",
@@ -14,9 +14,26 @@
       "file": "xian-dayan-pagoda/intro.mp3",
       "src": "audio-assets/xian-dayan-pagoda/intro.mp3",
       "transcript": "xian-dayan-pagoda/intro.txt",
-      "plannedSeconds": 76.15,
-      "durationSeconds": 76,
-      "sizeBytes": 915061
+      "plannedSeconds": 73.90000000000002,
+      "durationSeconds": 73.9,
+      "sizeBytes": 887789,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "189dbf2ccc4a8f6c7a21d4e52b4fd7dea52500732d0c188a0f364d184d534a7f",
+          "durationSec": 17.7
+        },
+        {
+          "startSec": 17.7,
+          "textSha256": "f520ca2f81fcb7f7087ffcae3d0e343c18962790846a6cdce8ba92a49a7776bc",
+          "durationSec": 25.2
+        },
+        {
+          "startSec": 42.9,
+          "textSha256": "1f906b07a1914a70868e64c7c265768e5b1689de3f0e5c63d8855019dc41bf47",
+          "durationSec": 31.0
+        }
+      ]
     },
     {
       "kind": "stop",

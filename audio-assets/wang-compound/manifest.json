@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:38:27.959Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -14,9 +14,26 @@
       "file": "wang-compound/intro.mp3",
       "src": "audio-assets/wang-compound/intro.mp3",
       "transcript": "wang-compound/intro.txt",
-      "plannedSeconds": 69.15,
-      "durationSeconds": 69,
-      "sizeBytes": 831051
+      "plannedSeconds": 66.9,
+      "durationSeconds": 66.902,
+      "sizeBytes": 804093,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "0e6e8a950c5dcae2f0fce835b3b70a7f8a011b9ccc14f1e3c9d6fd0f68980ab1",
+          "durationSec": 17.45
+        },
+        {
+          "startSec": 17.45,
+          "textSha256": "e2ec4e7c784a0a38914db2856ae02001a5ff39cbad21302f6b945359ffc7e180",
+          "durationSec": 22.7
+        },
+        {
+          "startSec": 40.15,
+          "textSha256": "c5c8d747652c1fde2ae3c09a0769a6791058113d8d8c2cbc05b77c4e072fc3b9",
+          "durationSec": 26.7517
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -25,9 +42,56 @@
       "file": "wang-compound/stop-01.mp3",
       "src": "audio-assets/wang-compound/stop-01.mp3",
       "transcript": "wang-compound/stop-01.txt",
-      "plannedSeconds": 361.05,
-      "durationSeconds": 361,
-      "sizeBytes": 4333758
+      "plannedSeconds": 357.55000000000007,
+      "durationSeconds": 357.55,
+      "sizeBytes": 4291753,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "5ec4281a0aeaff8a2b19bf89b11f03988b0b5458a64270f330b71ca1cb5d00d9",
+          "durationSec": 11.8
+        },
+        {
+          "startSec": 11.8,
+          "textSha256": "2886e78055b399b113685c79788255eff84fce98c0428daa508db80ef6fe7366",
+          "durationSec": 23.55
+        },
+        {
+          "startSec": 35.35,
+          "textSha256": "f8451feb66720e53473e00a3d7db47dd5e07feb9052150e00936624469657441",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 41.9,
+          "textSha256": "4671dbba7732b56fc295979e559c497007385dbecebaecd5bf625220f524b23f",
+          "durationSec": 21.05
+        },
+        {
+          "startSec": 62.95,
+          "textSha256": "ac3b03b1cd863e35d9feb565d13907a89e1a8c787a2f5234ca449b065432742a",
+          "durationSec": 124.0
+        },
+        {
+          "startSec": 186.95,
+          "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+          "durationSec": 124.25
+        },
+        {
+          "startSec": 311.2,
+          "textSha256": "7f546cdff60b153feb0e41d71e227839228263642c0a7a02733cb11c47cd1097",
+          "durationSec": 16.3
+        },
+        {
+          "startSec": 327.5,
+          "textSha256": "120b71ea62647c607eef59f4ccc43362fcecc8fa0973d79a043d79eccf093fd1",
+          "durationSec": 19.8
+        },
+        {
+          "startSec": 347.3,
+          "textSha256": "a351799ce291d483406fe6aaaf5436e05d542247a41e01d10d79e15d340beda8",
+          "durationSec": 10.25
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -69,9 +133,51 @@
       "file": "wang-compound/stop-05.mp3",
       "src": "audio-assets/wang-compound/stop-05.mp3",
       "transcript": "wang-compound/stop-05.txt",
-      "plannedSeconds": 220.55,
-      "durationSeconds": 221,
-      "sizeBytes": 2647606
+      "plannedSeconds": 219.29999999999998,
+      "durationSeconds": 219.3,
+      "sizeBytes": 2632873,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "e710c471dc906ded85a873424cdc43d1ed837b0f443e04177f6ebeba2174df34",
+          "durationSec": 11.304
+        },
+        {
+          "startSec": 11.304,
+          "textSha256": "7cd1cac4c71a881f1ab66a3b257df027eafb06ff5f7174af4f5c6c8bc23cdcda",
+          "durationSec": 26.796
+        },
+        {
+          "startSec": 38.1,
+          "textSha256": "e56a1dce0bee82726bf87dbe488623d7ef302d3cd5e7dd99408f97e20be96b4c",
+          "durationSec": 7.05
+        },
+        {
+          "startSec": 45.15,
+          "textSha256": "ad946b4b110b066f2f8f91218942896097a4c5676a6430b46f20cd3d04af322d",
+          "durationSec": 12.3
+        },
+        {
+          "startSec": 57.45,
+          "textSha256": "84c824de4d4d1d103426bb2b7d39e85a2d862c267ef36c9a4df66e5aad9c16ee",
+          "durationSec": 125.75
+        },
+        {
+          "startSec": 183.2,
+          "textSha256": "4589ed57bf2b6e6be0d4cf59088069fa22eb1aedb3ad165daa62915468643562",
+          "durationSec": 17.05
+        },
+        {
+          "startSec": 200.25,
+          "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+          "durationSec": 6.8
+        },
+        {
+          "startSec": 207.05,
+          "textSha256": "4674d6e4ae271624475db98316435d96adaf3a0be7726a1740f9dbe7a5a6a8f4",
+          "durationSec": 12.2501
+        }
+      ]
     }
   ]
 }

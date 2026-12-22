@@ -78,11 +78,10 @@ for (const city of api.data.cities) {
     });
     if (!api.routeSourceNotes[route.id]) problems.push(`${route.id}: missing source note`);
     if (api.audioMinutes(route) < api.visitMinutes(route) * 0.35) problems.push(`${route.id}: audio minutes shorter than visit minutes`); // DW-shortened scripts still meaningful
-    route.stops.forEach((stop, i) => {
-      if (isFullGuide) return;
-      const stopMin = Math.floor(api.audioMinutes(route) / route.stops.length);
-      if (stopMin < 4) problems.push(`${route.id}: per-stop audio ${stopMin} min too short for the flowing timeline`);
-    });
+    // Narrow passage chapters intentionally omit the two-minute viewing pause.
+    const noPause = (i) => route.id === "xuankong-temple" && [1, 3].includes(i);
+    const target = route.stops.reduce((sum, _, i) => sum + (noPause(i) ? 2 : 4), 0);
+    if (!isFullGuide && api.audioMinutes(route) < target) problems.push(`${route.id}: audio below ${target} min for the flowing timeline`);
     if (api.mobileMapContext(route) === `${route.start} · ${route.end}`) problems.push(`${route.id}: generic mobile map context`);
     if (api.mapBackdrop(route.id).includes("map-terrace")) problems.push(`${route.id}: generic desktop map backdrop`);
     if (!isFullGuide) {
@@ -92,7 +91,7 @@ for (const city of api.data.cities) {
         if (segments.length < 7) problems.push(`${route.id} stop ${i + 1}: too few audio segments`);
         // 2026-12-14 v17 结构：每站至少 1 段留白（拍两张），每路线恰好一站含「慢慢看」（共 2 段）
         const pauseCount = segments.filter((s) => s.isPause).length;
-        if (pauseCount < 1) problems.push(`${route.id} stop ${i + 1}: lacks pauses`);
+        if (noPause(i) ? pauseCount !== 0 : pauseCount < 1) problems.push(`${route.id} stop ${i + 1}: unsafe or missing pause pattern`);
         if (pauseCount >= 2) dwellStops += 1;
         const audioText = segments.map((s) => s.text).join(" ");
         const anchor = api.contentAnchorForStop(route, i);

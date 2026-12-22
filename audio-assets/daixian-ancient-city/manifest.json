@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:22:22.281Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -47,9 +47,51 @@
       "file": "daixian-ancient-city/stop-03.mp3",
       "src": "audio-assets/daixian-ancient-city/stop-03.mp3",
       "transcript": "daixian-ancient-city/stop-03.txt",
-      "plannedSeconds": 228.05,
-      "durationSeconds": 228,
-      "sizeBytes": 2737885
+      "plannedSeconds": 226.05,
+      "durationSeconds": 226.05,
+      "sizeBytes": 2713748,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "b6e6c4f877987d44df02ba7d7d633b91403d9f3eee84b0eb41ea226689b9ae4e",
+          "durationSec": 12.05
+        },
+        {
+          "startSec": 12.05,
+          "textSha256": "b00b0c12187ca5241f54acbb5c82499755da19dd0dea93bcaaf065eaece41321",
+          "durationSec": 22.55
+        },
+        {
+          "startSec": 34.6,
+          "textSha256": "39d66b939e1a7912eb8554f7eda7395731327c43f2e313e233d4a1460d9e0e67",
+          "durationSec": 9.55
+        },
+        {
+          "startSec": 44.15,
+          "textSha256": "3423d665feaa411b726fcf4fdf0df278057d4af1be8e504f4618ea0592506ad5",
+          "durationSec": 14.55
+        },
+        {
+          "startSec": 58.7,
+          "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+          "durationSec": 124.25
+        },
+        {
+          "startSec": 182.95,
+          "textSha256": "588bfc370912014d7b0c0b31faecb44e025504a55b44b59d53a15f4fd7d6b463",
+          "durationSec": 15.55
+        },
+        {
+          "startSec": 198.5,
+          "textSha256": "58a347ab602d4703cd1df86afa1b7e29feff1236ef3c97364b180ca44ff5ceea",
+          "durationSec": 16.55
+        },
+        {
+          "startSec": 215.05,
+          "textSha256": "6fe2f84c62e5cc3f4b24d956263578a489e30a06eae8f6541c9deb6bffc060f7",
+          "durationSec": 11.0
+        }
+      ]
     },
     {
       "kind": "stop",

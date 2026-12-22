@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:51:24.308Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -47,9 +47,56 @@
       "file": "zhangbi-fortress/stop-03.mp3",
       "src": "audio-assets/zhangbi-fortress/stop-03.mp3",
       "transcript": "zhangbi-fortress/stop-03.txt",
-      "plannedSeconds": 338.55,
-      "durationSeconds": 339,
-      "sizeBytes": 4063861
+      "plannedSeconds": 338.05,
+      "durationSeconds": 338.05,
+      "sizeBytes": 4057591,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "b6be2a627e301b3043e249532f63654c6679bf3b92f4e0858c150d37a96ac3e9",
+          "durationSec": 11.05
+        },
+        {
+          "startSec": 11.05,
+          "textSha256": "57e28d2fbb139817422691ba5bb0ecd20668fa4094f71a470de8e981d543e6a0",
+          "durationSec": 24.55
+        },
+        {
+          "startSec": 35.6,
+          "textSha256": "a1fe6afc45f9b9993c8c73c4efff938967394c980b1a5dee9789f53afc03a685",
+          "durationSec": 9.3
+        },
+        {
+          "startSec": 44.9,
+          "textSha256": "52fd43aa001812e61c7da923b625926f7d762c45b32ef2d3c82740b7310a01c4",
+          "durationSec": 13.3
+        },
+        {
+          "startSec": 58.2,
+          "textSha256": "165df41c65b8b24f29804b9efed054b8e4cecb3db288a3c2bef9a9610209b6a1",
+          "durationSec": 123.25
+        },
+        {
+          "startSec": 181.45,
+          "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 304.45,
+          "textSha256": "2f800e63016abdd6e7eb564dc1b0d1af0b989f877d19b51387050cef4482c3cb",
+          "durationSec": 14.05
+        },
+        {
+          "startSec": 318.5,
+          "textSha256": "9afae312941798a2200a82e9f0055c97c0bfdaeb3e9dfe2c29ad8d13abf27acc",
+          "durationSec": 8.3
+        },
+        {
+          "startSec": 326.8,
+          "textSha256": "7cb578b4dc423ba1bba9a8be14dce8cb153c3ab55ee6ff8122bac3af88485677",
+          "durationSec": 11.25
+        }
+      ]
     },
     {
       "kind": "stop",

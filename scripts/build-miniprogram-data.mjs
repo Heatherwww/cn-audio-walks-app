@@ -31,7 +31,7 @@ const context = {
 vm.createContext(context);
 vm.runInContext(`${readFileSync(join(root, "app.js"), "utf8")}
 globalThis.__api = {
-  data, sightAudioMinutes, contentAnchors, routeSourceNotes, cityIntros, editorialSources,
+  data, recordedMinutes, contentAnchors, routeSourceNotes, cityIntros, editorialSources,
   buildRouteIntroSegments, routeIntroDurationMinutes, buildStopAudioSegments, stopAudioMinutes
 };`, context);
 const api = context.__api;
@@ -80,6 +80,17 @@ const CDN_BASE = "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/";
 // limit — error 80051). coverImage fields in the app data stay web-relative.
 const cdnCover = (coverImage) => (coverImage ? CDN_BASE + coverImage : undefined);
 
+// Chapter timing belongs in CDN details. Keep it out of the packaged index.
+const compactAsset = ({ segments, ...asset }) => asset;
+function compactAudio(audio) {
+  if (!audio) return null;
+  return {
+    ...audio,
+    intro: audio.intro && compactAsset(audio.intro),
+    stops: Object.fromEntries(Object.entries(audio.stops || {}).map(([i, asset]) => [i, compactAsset(asset)]))
+  };
+}
+
 const routes = api.data.cities.flatMap((city) =>
   city.routes.map((route) => ({
     cityId: city.id,
@@ -97,13 +108,13 @@ const routes = api.data.cities.flatMap((city) =>
     ...(route.coverImage ? { coverImage: cdnCover(route.coverImage), coverCredit: route.coverCredit || "" } : {}),
     audioMinutes: versionedAudio[route.id]
       ? Math.max(1, Math.floor(versionedAudio[route.id].assets.reduce((sum, a) => sum + a.durationSec, 0) / 60))
-      : api.sightAudioMinutes[route.id] || Math.max(30, route.stops.length * 8),
+      : api.recordedMinutes(route, audioManifest.routes[route.id]),
     audio: versionedAudio[route.id]
       ? {
           intro: { src: `audio-assets/${route.id}/${versionedAudio[route.id].version}/${versionedAudio[route.id].assets.find((asset) => asset.kind === "intro").file}`, durationSeconds: versionedAudio[route.id].assets.find((asset) => asset.kind === "intro").durationSec },
           stops: Object.fromEntries(versionedAudio[route.id].assets.filter((asset) => asset.kind === "stop").map((asset) => [String(asset.stopIndex), { src: `audio-assets/${route.id}/${versionedAudio[route.id].version}/${asset.file}`, durationSeconds: asset.durationSec }]))
         }
-      : audioManifest.routes[route.id] || null,
+      : compactAudio(audioManifest.routes[route.id]),
     stops: route.stops.map((stop) => ({
       title: stop.title,
       cue: stop.cue,
@@ -154,6 +165,16 @@ for (const city of api.data.cities) {
         const asset = audio.assets.find((a) => a.kind === "stop" && a.stopIndex === index);
         attachTimeline(route.id, segs, asset).forEach((s, i) => Object.assign(segs[i], { seconds: s.seconds, durationSec: s.durationSec }));
       });
+    }
+    const measured = audioManifest.routes[route.id];
+    if (!audio && measured) {
+      if (!api.recordedMinutes(route, measured)) throw new Error(route.id + ": incomplete audio durations");
+      for (const [asset, segments] of [[measured.intro, introSegments], ...stopSegments.map((segs, i) => [measured.stops[i], segs])]) {
+        if (!asset.segments) continue;
+        attachTimeline(route.id, segments, asset).forEach((s, i) => {
+          Object.assign(segments[i], { seconds: s.seconds, durationSec: s.durationSec, minute: s.seconds / 60 });
+        });
+      }
     }
     const detail = {
       routeId: route.id,

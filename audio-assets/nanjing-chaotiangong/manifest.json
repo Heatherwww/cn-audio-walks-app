@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:59:10.434Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,26 @@
       "file": "nanjing-chaotiangong/intro.mp3",
       "src": "audio-assets/nanjing-chaotiangong/intro.mp3",
       "transcript": "nanjing-chaotiangong/intro.txt",
-      "plannedSeconds": 75.9,
-      "durationSeconds": 76,
-      "sizeBytes": 911926
+      "plannedSeconds": 73.65,
+      "durationSeconds": 73.65,
+      "sizeBytes": 884968,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "4e71a4a264808af4162a4687e25361052f4941a7bc92e07e46f4cf6254df3bcf",
+          "durationSec": 16.2
+        },
+        {
+          "startSec": 16.2,
+          "textSha256": "0e125122e99c690751d7332af177c3428e95da5ac11e4ee08635fe21b0f8c785",
+          "durationSec": 30.7
+        },
+        {
+          "startSec": 46.9,
+          "textSha256": "818a8d6b51ba3ad728df6dc2f85dfc5b49a2001d17018ca735ca2789cb199df6",
+          "durationSec": 26.75
+        }
+      ]
     },
     {
       "kind": "stop",

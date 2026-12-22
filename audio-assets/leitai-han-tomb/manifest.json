@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-19T12:09:01.902Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "wuwei",
   "cityName": "武威",
@@ -14,9 +14,26 @@
       "file": "leitai-han-tomb/intro.mp3",
       "src": "audio-assets/leitai-han-tomb/intro.mp3",
       "transcript": "leitai-han-tomb/intro.txt",
-      "plannedSeconds": 66.40000000000002,
-      "durationSeconds": 66,
-      "sizeBytes": 797823
+      "plannedSeconds": 64.15,
+      "durationSeconds": 64.15,
+      "sizeBytes": 770865,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "791ca981ebb2613f5ad020717d646225655a965938543501f5f317722deafef7",
+          "durationSec": 16.7
+        },
+        {
+          "startSec": 16.7,
+          "textSha256": "87922e55183a843cbda77a50d4f6e4a087ef84424c33a5cebf92b93d4697d17d",
+          "durationSec": 21.2
+        },
+        {
+          "startSec": 37.9,
+          "textSha256": "b7ba5adce838fac81b3f7212308343f4924fdbb15a7d1e846fe427e74f431f9b",
+          "durationSec": 26.25
+        }
+      ]
     },
     {
       "kind": "stop",

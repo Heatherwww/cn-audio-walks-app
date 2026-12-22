@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:32:27.300Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "guangzhou",
   "cityName": "广州",
@@ -14,9 +14,26 @@
       "file": "guangzhou-xiguan/intro.mp3",
       "src": "audio-assets/guangzhou-xiguan/intro.mp3",
       "transcript": "guangzhou-xiguan/intro.txt",
-      "plannedSeconds": 71.9,
-      "durationSeconds": 72,
-      "sizeBytes": 863965
+      "plannedSeconds": 69.65,
+      "durationSeconds": 69.65,
+      "sizeBytes": 837007,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "3bd4affca1442b8a92907766c3231ab01131531bf775af0ffa0c1be5f26350ff",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "cc588da99b0e23ac7e78fe2df2b122f43070ea365a8263ae2e35620c390ffd25",
+          "durationSec": 27.45
+        },
+        {
+          "startSec": 43.9,
+          "textSha256": "4335ec5d30e73747520c2748b0dc3d7466972fa3e33e32932ff75ce6ecefba4c",
+          "durationSec": 25.75
+        }
+      ]
     },
     {
       "kind": "stop",

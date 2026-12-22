@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:53:14.016Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -14,9 +14,26 @@
       "file": "jinci/intro.mp3",
       "src": "audio-assets/jinci/intro.mp3",
       "transcript": "jinci/intro.txt",
-      "plannedSeconds": 64.4,
-      "durationSeconds": 64,
-      "sizeBytes": 773999
+      "plannedSeconds": 62.150000000000006,
+      "durationSeconds": 62.15,
+      "sizeBytes": 747041,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "124b88101cd0f892b13029bd71e22e3f380797b92ef33c3eb7316fee1ab88a5a",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "171615680c89afa8f24e136aacc6b104b108d21d255d96b02462006f0d018661",
+          "durationSec": 20.7
+        },
+        {
+          "startSec": 37.15,
+          "textSha256": "560de8da234face96d21ea57efa0a643b8307e057fc0ed21adc008838362c667",
+          "durationSec": 25.0
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -36,9 +53,51 @@
       "file": "jinci/stop-02.mp3",
       "src": "audio-assets/jinci/stop-02.mp3",
       "transcript": "jinci/stop-02.txt",
-      "plannedSeconds": 208.04999999999998,
-      "durationSeconds": 208,
-      "sizeBytes": 2497768
+      "plannedSeconds": 207.04999999999998,
+      "durationSeconds": 207.05,
+      "sizeBytes": 2485856,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "9179219ac0a6c87965c3bd866341f71dc60d823b07ec2ec579d1dcdbf420c54e",
+          "durationSec": 8.55
+        },
+        {
+          "startSec": 8.55,
+          "textSha256": "cc4a70a7e3ddaa6b5cc8a38aced48c370e8bc4a4d3f6cfe5ff0e5f42d18bd193",
+          "durationSec": 24.05
+        },
+        {
+          "startSec": 32.6,
+          "textSha256": "a5e01a4c828bf12e6c6493963aa8bca5ed7a958d3102af81bb71bbe0c7785b50",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 41.4,
+          "textSha256": "d8b1b8f108c7f756e0a6068971c4899f4017bf8906788af6bfe0dd2f1d4d8937",
+          "durationSec": 14.05
+        },
+        {
+          "startSec": 55.45,
+          "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 178.45,
+          "textSha256": "518bd79544de1ca1cc926716e5ed83949ee4fe42b605bba17a3b4b15d472ea91",
+          "durationSec": 13.8
+        },
+        {
+          "startSec": 192.25,
+          "textSha256": "dbb13c5d15138cd2f641d4892f815702cd3c650135f5e45c147b07b51ee70df3",
+          "durationSec": 6.05
+        },
+        {
+          "startSec": 198.3,
+          "textSha256": "e214fab36dddd3e1850e0d8e171847f4a3c2cb9a597975e1136c36335ed97e0b",
+          "durationSec": 8.75
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -80,9 +139,56 @@
       "file": "jinci/stop-06.mp3",
       "src": "audio-assets/jinci/stop-06.mp3",
       "transcript": "jinci/stop-06.txt",
-      "plannedSeconds": 342.29999999999995,
-      "durationSeconds": 342,
-      "sizeBytes": 4108687
+      "plannedSeconds": 337.8,
+      "durationSeconds": 337.8,
+      "sizeBytes": 4054770,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "1412fda2e4cf04108c3adcd7d52df4c43e3155a6d9bf33b2c489a75bf550226b",
+          "durationSec": 11.05
+        },
+        {
+          "startSec": 11.05,
+          "textSha256": "2de33a1d74c1d37f57dee947162479bea902c5243b1cf3bd33952544c128f250",
+          "durationSec": 27.05
+        },
+        {
+          "startSec": 38.1,
+          "textSha256": "177fbbbff1e8a8c06980b8971e1cad32a1f0daaac68a11c298897631f9c90014",
+          "durationSec": 4.55
+        },
+        {
+          "startSec": 42.65,
+          "textSha256": "97206564b12d7a5809400283ef1933ca83532a020524320123ab05f216a08921",
+          "durationSec": 122.75
+        },
+        {
+          "startSec": 165.4,
+          "textSha256": "739e1280236cb7c8722f5e306d461e149f8b44b4124e86b614a09cb77866febe",
+          "durationSec": 127.75
+        },
+        {
+          "startSec": 293.15,
+          "textSha256": "8fe15ab17fb263098f152c9870fe438bf8ee44278498b26542fe2de25cb8f3d3",
+          "durationSec": 12.05
+        },
+        {
+          "startSec": 305.2,
+          "textSha256": "d1cad0c964ad41a30d7212ca29f3f6d6353e42dbffc0cf9ba4d9c3ff106a3ba0",
+          "durationSec": 16.55
+        },
+        {
+          "startSec": 321.75,
+          "textSha256": "afa30053c0271932cd25110d4d48f439f135c86fb1f40bb7b897a8a130efd120",
+          "durationSec": 6.05
+        },
+        {
+          "startSec": 327.8,
+          "textSha256": "acd0e665fef222018f8729a985adba8e0e426c26dd5356dca3834dc3a35df29d",
+          "durationSec": 10.0
+        }
+      ]
     }
   ]
 }

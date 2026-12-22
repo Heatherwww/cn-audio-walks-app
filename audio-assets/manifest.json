@@ -78,9 +78,51 @@
         },
         "2": {
           "src": "audio-assets/datong-city/stop-03.mp3",
-          "durationSeconds": 221,
+          "durationSeconds": 219.05,
           "label": "大同 · 辽金古城线 · 第 3 站 · 薄伽教藏殿",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "2309ae8ad185aa4d671a7c6f9f11863125a23157d5ce98b8dab3ccbf1e42d67e",
+              "durationSec": 9.8
+            },
+            {
+              "startSec": 9.8,
+              "textSha256": "7e60756f766a22e21b4ec912fc5ae21df7617b9421641e133019e7e49f761017",
+              "durationSec": 28.3
+            },
+            {
+              "startSec": 38.1,
+              "textSha256": "f559f072bfd8cb331551523d047f3c32bf875f377745e9c126f98335627622b8",
+              "durationSec": 8.3
+            },
+            {
+              "startSec": 46.4,
+              "textSha256": "a891b20f16e15a55bb8f8570967f5d11d28a175bbe27f2d32f612956e8c8c05b",
+              "durationSec": 16.55
+            },
+            {
+              "startSec": 62.95,
+              "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+              "durationSec": 124.25
+            },
+            {
+              "startSec": 187.2,
+              "textSha256": "41a262c3ce14481fbb6c8be0fcd0ecc2e8304fb6698cd419a05eff4b0967abff",
+              "durationSec": 13.3
+            },
+            {
+              "startSec": 200.5,
+              "textSha256": "a7a94622f50bb9fbe178b8e8bb6336ac2db8d4d1f3db41cfaff6b096f95fc912",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 206.55,
+              "textSha256": "78505311a6bf5ecb79fd59a4a2d65d2340c6d5b3275215b2b5a231b566980197",
+              "durationSec": 12.5
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/datong-city/stop-04.mp3",
@@ -112,9 +154,51 @@
         },
         "1": {
           "src": "audio-assets/pingyao/stop-02.mp3",
-          "durationSeconds": 207,
+          "durationSeconds": 206.3,
           "label": "晋中 · 平遥古城票号线 · 第 2 站 · 古城墙",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "adcfc039475166587a525bd61b2e8fc146ba49391bc0d09103d7afe9b7c4d934",
+              "durationSec": 8.8
+            },
+            {
+              "startSec": 8.8,
+              "textSha256": "6827866e2843d3947eedf8f0da0593ce3cb8a2fe0a753a759e15807c35e7f2e0",
+              "durationSec": 24.05
+            },
+            {
+              "startSec": 32.85,
+              "textSha256": "95fbfef31b2c37d6aea6d7fbc3fdf6c56cf53be86f1df13e790213a228f4cc0b",
+              "durationSec": 9.144
+            },
+            {
+              "startSec": 41.994,
+              "textSha256": "4994716756db2bbf8d6725bda42cf67d7e8223e9711d01516be5c6113a3b1bde",
+              "durationSec": 12.956
+            },
+            {
+              "startSec": 54.95,
+              "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+              "durationSec": 123
+            },
+            {
+              "startSec": 177.95,
+              "textSha256": "891f6a870e89dba361cbb2708aab824f7e4b6d2e8c93a9bb84f33ec1bcd4b0d7",
+              "durationSec": 11.8
+            },
+            {
+              "startSec": 189.75,
+              "textSha256": "7f74f70ffc3b610ed27150bb73a3abae99c732bff222116432ae34692ee656cf",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 195.8,
+              "textSha256": "0162b03abd1fc87cf3feb252ce9225647259522f149cc9a6fa2f4d4db8f358e9",
+              "durationSec": 10.5
+            }
+          ]
         },
         "2": {
           "src": "audio-assets/pingyao/stop-03.mp3",
@@ -124,9 +208,56 @@
         },
         "3": {
           "src": "audio-assets/pingyao/stop-04.mp3",
-          "durationSeconds": 350,
+          "durationSeconds": 349.8,
           "label": "晋中 · 平遥古城票号线 · 第 4 站 · 明清街",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "f7b9bdd9920f4ea42796ee0a3d267b3b8c0ed01b1b280bc646b90b0e438109fb",
+              "durationSec": 10.05
+            },
+            {
+              "startSec": 10.05,
+              "textSha256": "e7ae008df85db0704d80e098e7a540280577b8e47faed5ab1ed2e81d792cfb8d",
+              "durationSec": 27.3
+            },
+            {
+              "startSec": 37.35,
+              "textSha256": "0e8b6110ef4a37fe7cc8c1a75f530134dad7f5c28cbaa93968a4526a92e5c735",
+              "durationSec": 9.05
+            },
+            {
+              "startSec": 46.4,
+              "textSha256": "4afeb16cfd232834d88ffffc7d40db4bb9b690327cd7b3ee94a9c1d328d4c349",
+              "durationSec": 12.05
+            },
+            {
+              "startSec": 58.45,
+              "textSha256": "8d85461fa50438a76733f4c827d94568f0fa67eaee329e24574f36537d34c0ca",
+              "durationSec": 123.25
+            },
+            {
+              "startSec": 181.7,
+              "textSha256": "4dbf26500bad1d56559cd3574d9345f90a48fac1fba53a5381916973cc4c8464",
+              "durationSec": 125.5
+            },
+            {
+              "startSec": 307.2,
+              "textSha256": "1fcbec109bcabef48f04cc1f48dbf8ca66d36aa297aa26302015f263de86d1d8",
+              "durationSec": 12.8
+            },
+            {
+              "startSec": 320,
+              "textSha256": "fbb4d8ed94476e8370ac64a0d8c795f7538f6339409debbcc0cb87109d5cb00b",
+              "durationSec": 20.05
+            },
+            {
+              "startSec": 340.05,
+              "textSha256": "6514eca85df9965463d8cba8dea222810260bc3aabecde552d541647cf8876ef",
+              "durationSec": 9.75
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/pingyao/stop-05.mp3",
@@ -136,16 +267,75 @@
         },
         "5": {
           "src": "audio-assets/pingyao/stop-06.mp3",
-          "durationSeconds": 219,
+          "durationSeconds": 212.3,
           "label": "晋中 · 平遥古城票号线 · 第 6 站 · 城隍庙街",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "14027fb8006622d52319ce79b4b2bde4935a18bea792ddc367a35db65bdab50b",
+              "durationSec": 11.05
+            },
+            {
+              "startSec": 11.05,
+              "textSha256": "cbcbbecc1c9c7d0f04bfaa652994bdc060867d4b45250dded5827019cfe10efb",
+              "durationSec": 21.55
+            },
+            {
+              "startSec": 32.6,
+              "textSha256": "63827b73d1b3ff8e1bb11d27724bfa5234b02d08ae054440415ef7e9770ebb05",
+              "durationSec": 6.3
+            },
+            {
+              "startSec": 38.9,
+              "textSha256": "964efd85764188eb2d34569e2871dbfad6144e80af1bba1935b67ab2f2f54cd2",
+              "durationSec": 125.5
+            },
+            {
+              "startSec": 164.4,
+              "textSha256": "2de2d7a50334c445f1f62fd7f3415e0636ca009880a923792a113152a29d8bbb",
+              "durationSec": 13.3
+            },
+            {
+              "startSec": 177.7,
+              "textSha256": "ffc8404cf72a033fde85c80935ea0fdadf30b63be530e76fa6d549e4f3e7d0e9",
+              "durationSec": 17.05
+            },
+            {
+              "startSec": 194.75,
+              "textSha256": "0f257cf88ba05396ae3331469ee4ac316eb4a224eb6db71fbb862c47faac12f5",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 201.8,
+              "textSha256": "baebba7b5cbd1c57f89ca9c93825d988364c8ecfbba4c1666f1cfa2126e99802",
+              "durationSec": 10.5
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/pingyao/intro.mp3",
-        "durationSeconds": 63,
+        "durationSeconds": 60.9,
         "label": "晋中 · 平遥古城票号线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "055f1d43b42be3dc7527525bd035ce008a3a18875e90a1c9819286a9f560eda4",
+            "durationSec": 16.2
+          },
+          {
+            "startSec": 16.2,
+            "textSha256": "4eedfa4a632a32198d10ccf68a93794c40497735a80cd3410fef9ec4ebc54873",
+            "durationSec": 20.088
+          },
+          {
+            "startSec": 36.288,
+            "textSha256": "09192794ac528d32e631d4bd0136ce95266a1f347036dacb35c6dd5b9fd028ff",
+            "durationSec": 24.612
+          }
+        ]
       }
     },
     "jinci": {
@@ -158,9 +348,51 @@
         },
         "1": {
           "src": "audio-assets/jinci/stop-02.mp3",
-          "durationSeconds": 208,
+          "durationSeconds": 207.05,
           "label": "太原 · 晋祠水源木构线 · 第 2 站 · 水镜台",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "9179219ac0a6c87965c3bd866341f71dc60d823b07ec2ec579d1dcdbf420c54e",
+              "durationSec": 8.55
+            },
+            {
+              "startSec": 8.55,
+              "textSha256": "cc4a70a7e3ddaa6b5cc8a38aced48c370e8bc4a4d3f6cfe5ff0e5f42d18bd193",
+              "durationSec": 24.05
+            },
+            {
+              "startSec": 32.6,
+              "textSha256": "a5e01a4c828bf12e6c6493963aa8bca5ed7a958d3102af81bb71bbe0c7785b50",
+              "durationSec": 8.8
+            },
+            {
+              "startSec": 41.4,
+              "textSha256": "d8b1b8f108c7f756e0a6068971c4899f4017bf8906788af6bfe0dd2f1d4d8937",
+              "durationSec": 14.05
+            },
+            {
+              "startSec": 55.45,
+              "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+              "durationSec": 123
+            },
+            {
+              "startSec": 178.45,
+              "textSha256": "518bd79544de1ca1cc926716e5ed83949ee4fe42b605bba17a3b4b15d472ea91",
+              "durationSec": 13.8
+            },
+            {
+              "startSec": 192.25,
+              "textSha256": "dbb13c5d15138cd2f641d4892f815702cd3c650135f5e45c147b07b51ee70df3",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 198.3,
+              "textSha256": "e214fab36dddd3e1850e0d8e171847f4a3c2cb9a597975e1136c36335ed97e0b",
+              "durationSec": 8.75
+            }
+          ]
         },
         "2": {
           "src": "audio-assets/jinci/stop-03.mp3",
@@ -182,16 +414,80 @@
         },
         "5": {
           "src": "audio-assets/jinci/stop-06.mp3",
-          "durationSeconds": 342,
+          "durationSeconds": 337.8,
           "label": "太原 · 晋祠水源木构线 · 第 6 站 · 难老泉",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "1412fda2e4cf04108c3adcd7d52df4c43e3155a6d9bf33b2c489a75bf550226b",
+              "durationSec": 11.05
+            },
+            {
+              "startSec": 11.05,
+              "textSha256": "2de33a1d74c1d37f57dee947162479bea902c5243b1cf3bd33952544c128f250",
+              "durationSec": 27.05
+            },
+            {
+              "startSec": 38.1,
+              "textSha256": "177fbbbff1e8a8c06980b8971e1cad32a1f0daaac68a11c298897631f9c90014",
+              "durationSec": 4.55
+            },
+            {
+              "startSec": 42.65,
+              "textSha256": "97206564b12d7a5809400283ef1933ca83532a020524320123ab05f216a08921",
+              "durationSec": 122.75
+            },
+            {
+              "startSec": 165.4,
+              "textSha256": "739e1280236cb7c8722f5e306d461e149f8b44b4124e86b614a09cb77866febe",
+              "durationSec": 127.75
+            },
+            {
+              "startSec": 293.15,
+              "textSha256": "8fe15ab17fb263098f152c9870fe438bf8ee44278498b26542fe2de25cb8f3d3",
+              "durationSec": 12.05
+            },
+            {
+              "startSec": 305.2,
+              "textSha256": "d1cad0c964ad41a30d7212ca29f3f6d6353e42dbffc0cf9ba4d9c3ff106a3ba0",
+              "durationSec": 16.55
+            },
+            {
+              "startSec": 321.75,
+              "textSha256": "afa30053c0271932cd25110d4d48f439f135c86fb1f40bb7b897a8a130efd120",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 327.8,
+              "textSha256": "acd0e665fef222018f8729a985adba8e0e426c26dd5356dca3834dc3a35df29d",
+              "durationSec": 10
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/jinci/intro.mp3",
-        "durationSeconds": 64,
+        "durationSeconds": 62.15,
         "label": "太原 · 晋祠水源木构线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "124b88101cd0f892b13029bd71e22e3f380797b92ef33c3eb7316fee1ab88a5a",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "171615680c89afa8f24e136aacc6b104b108d21d255d96b02462006f0d018661",
+            "durationSec": 20.7
+          },
+          {
+            "startSec": 37.15,
+            "textSha256": "560de8da234face96d21ea57efa0a643b8307e057fc0ed21adc008838362c667",
+            "durationSec": 25
+          }
+        ]
       }
     },
     "wutai": {
@@ -204,9 +500,51 @@
         },
         "1": {
           "src": "audio-assets/wutai/stop-02.mp3",
-          "durationSeconds": 244,
+          "durationSeconds": 241.55,
           "label": "忻州 · 台怀镇寺院慢行线 · 第 2 站 · 显通寺中轴",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "5dfb7a339210672383e2320944626299b7dbc741d0937abf65d35596acce5de1",
+              "durationSec": 10.55
+            },
+            {
+              "startSec": 10.55,
+              "textSha256": "09febf043c93d52f10cd915b35b7171e9cc65d71d2b0103f1178f3150b11ecdd",
+              "durationSec": 44.3
+            },
+            {
+              "startSec": 54.85,
+              "textSha256": "49c818bc5743a2908806f49174b349b98193c4a58bcee77a95f75fa996096083",
+              "durationSec": 6.8
+            },
+            {
+              "startSec": 61.65,
+              "textSha256": "11528f11e65af753c0c45258304924c0f3d6b784ba6d94c5b331f95b0c6fa1d9",
+              "durationSec": 12.3
+            },
+            {
+              "startSec": 73.95,
+              "textSha256": "8c3eca59512798671047e5f7597bf0e0ce42baaa2c7ea531763e22ab5d836a32",
+              "durationSec": 124
+            },
+            {
+              "startSec": 197.95,
+              "textSha256": "06c09eca68e2b840e94f60249dd0f2bb376526b8f58ffd63a204465683b9a7ca",
+              "durationSec": 13.55
+            },
+            {
+              "startSec": 211.5,
+              "textSha256": "620fcdd56194f0ec18f59eedf9fc6845659718d511815165337530a1cc11cfbe",
+              "durationSec": 19.05
+            },
+            {
+              "startSec": 230.55,
+              "textSha256": "66e84feca1790765dddf28e60bb92249d44424ecfe992cfd808dc9a9743589a7",
+              "durationSec": 11
+            }
+          ]
         },
         "2": {
           "src": "audio-assets/wutai/stop-03.mp3",
@@ -238,9 +576,51 @@
       "stops": {
         "0": {
           "src": "audio-assets/yingxian-pagoda/stop-01.mp3",
-          "durationSeconds": 217,
+          "durationSeconds": 210.3,
           "label": "朔州 · 应县木塔佛宫寺线 · 第 1 站 · 佛宫寺牌坊",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "828d95e70fc5c95e0cf757b7f5644ba33a5748228591275150ba0338ae464f65",
+              "durationSec": 9.05
+            },
+            {
+              "startSec": 9.05,
+              "textSha256": "18448437031b00e0345879be4c0bd3642a380fd7fba19a7586f6a4d601f2f750",
+              "durationSec": 20.55
+            },
+            {
+              "startSec": 29.6,
+              "textSha256": "e0b078bb307ebc78bf01048438d72fe5415b985e072da5dc7822fe925044d070",
+              "durationSec": 9.05
+            },
+            {
+              "startSec": 38.65,
+              "textSha256": "99bd2281e90508e3e20462aeaca44e66bd3a3d733132418602d5fcd14e0228cb",
+              "durationSec": 16.55
+            },
+            {
+              "startSec": 55.2,
+              "textSha256": "19e951069f23dc4af624a7a83017fd30ddd644518f8cb8c2fcfd2b90cb9cd3ef",
+              "durationSec": 125.5
+            },
+            {
+              "startSec": 180.7,
+              "textSha256": "52163589e71bf617be70b288a94b33b516072a0c50e06b239da4ad8ad3438b6f",
+              "durationSec": 13.3
+            },
+            {
+              "startSec": 194,
+              "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 200.55,
+              "textSha256": "6507f837403e49b3c5f5f3c4bd4a908b8bb9ac41f48e003eaae38e9bd78046fc",
+              "durationSec": 9.75
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/yingxian-pagoda/stop-02.mp3",
@@ -296,15 +676,99 @@
         },
         "3": {
           "src": "audio-assets/yongle-murals/stop-04.mp3",
-          "durationSeconds": 241,
+          "durationSeconds": 238.05,
           "label": "运城 · 永乐宫壁画中轴线 · 第 4 站 · 三清殿壁画",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "f66a741c7a8747b85e00f2e591ea3a595ced2f2bef74b8f2f1458d1d4301f6c5",
+              "durationSec": 16.05
+            },
+            {
+              "startSec": 16.05,
+              "textSha256": "4ea79f8f5bd42a3dbec997bd2d7001e1e165a0d59de9e1d777abb38438e64902",
+              "durationSec": 32.448
+            },
+            {
+              "startSec": 48.498,
+              "textSha256": "cba392512055bf7254825864a9080e800c735d4e1759b906bbea9a523f78f6a5",
+              "durationSec": 5.736
+            },
+            {
+              "startSec": 54.234,
+              "textSha256": "739e1280236cb7c8722f5e306d461e149f8b44b4124e86b614a09cb77866febe",
+              "durationSec": 127.416
+            },
+            {
+              "startSec": 181.65,
+              "textSha256": "079e7e1d9d8598afe6071295590dbe100b6cf020704900b7c73cf3cb34f67b61",
+              "durationSec": 20.3
+            },
+            {
+              "startSec": 201.95,
+              "textSha256": "af19fcdd4914e50d003cd5339db842cfefbbedf7679e81882392179d12bde090",
+              "durationSec": 19.55
+            },
+            {
+              "startSec": 221.5,
+              "textSha256": "504d41599bc1ffaeee42bd002063dc97e76d027529bb937701ea3b5ebd421f14",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 228.05,
+              "textSha256": "3f115afba8c4d191e76c95d013506391a887ada419241a191068be368bc23441",
+              "durationSec": 10
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/yongle-murals/stop-05.mp3",
-          "durationSeconds": 259,
+          "durationSeconds": 253.3,
           "label": "运城 · 永乐宫壁画中轴线 · 第 5 站 · 纯阳殿与重阳殿",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "42e13d2f6b384f3f2dc33bf33b72c2893404208b96f73577fd975c0c6be765c0",
+              "durationSec": 13.55
+            },
+            {
+              "startSec": 13.55,
+              "textSha256": "e086db5274d49ac678400a033460280e1964bad6bcec7498f914553a880ee15d",
+              "durationSec": 31.05
+            },
+            {
+              "startSec": 44.6,
+              "textSha256": "80a604e7043ecdd4c885a0e3f9deba72fb444a815fac636ce41ff9f49795aca2",
+              "durationSec": 7.55
+            },
+            {
+              "startSec": 52.15,
+              "textSha256": "9ff83adcc3cf15195021c826ed9b86ababa35f9d8f56e46434aaff088e6b117e",
+              "durationSec": 16.3
+            },
+            {
+              "startSec": 68.45,
+              "textSha256": "8c3eca59512798671047e5f7597bf0e0ce42baaa2c7ea531763e22ab5d836a32",
+              "durationSec": 124
+            },
+            {
+              "startSec": 192.45,
+              "textSha256": "cf7bdc4d422709d246f40cd5f8c84511810e33259cc14b7ff8cd7dce62706819",
+              "durationSec": 16.05
+            },
+            {
+              "startSec": 208.5,
+              "textSha256": "48c3b4841db78ad333666575da0fa71f228627d549fe5bb6c639be58c1747668",
+              "durationSec": 32.55
+            },
+            {
+              "startSec": 241.05,
+              "textSha256": "430ce55025c4269005aaf01b00703e81a3037133ce5c9e1fdcaf02965fe9c27b",
+              "durationSec": 12.25
+            }
+          ]
         }
       },
       "intro": {
@@ -389,9 +853,26 @@
       },
       "intro": {
         "src": "audio-assets/beijing-hutong/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 67.15,
         "label": "北京 · 什刹海胡同生活线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "bd15d5a65a15d4e3e82cf264d1817a99fd1af9c4bdf0a86c6f33fd8e8af2af43",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "4d3fc3612bfe56331c07da9f043a18ac9711f463d30ae7e6c510ed1bb74baef0",
+            "durationSec": 23.7
+          },
+          {
+            "startSec": 40.15,
+            "textSha256": "baaca84a4287c951c225646dc9e98fc0c1051d405d6709db90eb7441a8183c74",
+            "durationSec": 27
+          }
+        ]
       }
     },
     "shanghai-bund": {
@@ -509,9 +990,26 @@
       },
       "intro": {
         "src": "audio-assets/xian-wall/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 64.9,
         "label": "西安 · 南门到碑林古城线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "4c997cddd3fa7a0e71fe7208b1f2711cff9a54614177a1cea52e07b53863e474",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "94681315e30ac420a18243f5597303ac10113382f343e8914049acb3421472b0",
+            "durationSec": 21.7
+          },
+          {
+            "startSec": 38.15,
+            "textSha256": "2792668fae53d4c9bfaed4c7adb447d4e90084e1d57058038c47bce7f4ef1303",
+            "durationSec": 26.75
+          }
+        ]
       }
     },
     "xian-muslim-quarter": {
@@ -629,9 +1127,26 @@
       },
       "intro": {
         "src": "audio-assets/chengdu-wenshu-taikoo/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 66.4,
         "label": "成都 · 文殊院到太古里线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "e9b824c108f230b34601192db5218a7ab829baa207bb5973c8f12268cd79d74b",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "c24c5f3d892d9502972fd27f8b769272d59efefbd23b84e97e06726c43ff366e",
+            "durationSec": 22.95
+          },
+          {
+            "startSec": 39.9,
+            "textSha256": "acb145d064578627b792cbd20f9d8ac0b5747dd76196e2f87bef009f1ee9ae50",
+            "durationSec": 26.5
+          }
+        ]
       }
     },
     "hangzhou-westlake": {
@@ -709,9 +1224,26 @@
       },
       "intro": {
         "src": "audio-assets/hangzhou-canal/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 64.65,
         "label": "杭州 · 拱宸桥运河街区线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "ba245cd8668eca0290969c1aea530ee82fe4e226969c114925badb16685538a5",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "b320fe22dfe9c5e7df5bb52f53b8938f929b64805e387bddd1d600255d61ab94",
+            "durationSec": 21.95
+          },
+          {
+            "startSec": 38.4,
+            "textSha256": "b35b47da86e9b383db579349f8fec928d0fef9e503b76ac8d3d1ed216b3e0429",
+            "durationSec": 26.25
+          }
+        ]
       }
     },
     "suzhou-garden": {
@@ -869,9 +1401,26 @@
       },
       "intro": {
         "src": "audio-assets/nanjing-qinhuai/intro.mp3",
-        "durationSeconds": 75,
+        "durationSeconds": 72.4,
         "label": "南京 · 夫子庙秦淮河线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "bbc5ffd539eaca5067e09022d3782e1a28cdea1b8a90b3f24018e15ae83cdbeb",
+            "durationSec": 16.7
+          },
+          {
+            "startSec": 16.7,
+            "textSha256": "f7fc4941cad13a16ece71231dec70590a885444a31984cea26212bbd35a49199",
+            "durationSec": 28.95
+          },
+          {
+            "startSec": 45.65,
+            "textSha256": "ea2a24d86c9747fa29a81ffb1e698cf5db2977ac1dba782b812f6269ff0711e0",
+            "durationSec": 26.75
+          }
+        ]
       }
     },
     "guilin-river": {
@@ -930,9 +1479,51 @@
         },
         "2": {
           "src": "audio-assets/guilin-yangshuo/stop-03.mp3",
-          "durationSeconds": 216,
+          "durationSeconds": 215.8,
           "label": "桂林 · 阳朔西街山水线 · 第 3 站 · 通江小路",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "5ac5068e3ed8dcf3642bdb5a3262bbf9a3f244d5e0ae357c3c6e481a21e9935d",
+              "durationSec": 16.3
+            },
+            {
+              "startSec": 16.3,
+              "textSha256": "08f02ac4cac09e8b505875e84958d4eba116b007f012128611a7b54f2244f328",
+              "durationSec": 29.55
+            },
+            {
+              "startSec": 45.85,
+              "textSha256": "e5491d92a399ae043658ac662c1fce126353db82cb0997e3e264824db2180fa5",
+              "durationSec": 6.624
+            },
+            {
+              "startSec": 52.474,
+              "textSha256": "d74461dae40a298a2e69377a84d2b9a257a7066b77c67863c9fdb4e351b93fd9",
+              "durationSec": 5.976
+            },
+            {
+              "startSec": 58.45,
+              "textSha256": "4db108a83787dd4ff363a278d457348d2efc74ffb7caea4b0b526bd93049398a",
+              "durationSec": 126
+            },
+            {
+              "startSec": 184.45,
+              "textSha256": "90f71570b67efde332703c55d69c2fde82ff4e279adf84ac8a1902526cd970be",
+              "durationSec": 8.8
+            },
+            {
+              "startSec": 193.25,
+              "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+              "durationSec": 6.8
+            },
+            {
+              "startSec": 200.05,
+              "textSha256": "dfd9922eeec3781a01f1a627d194d9b81c07c103aef3733b37b21c26c3533111",
+              "durationSec": 15.75
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/guilin-yangshuo/stop-04.mp3",
@@ -1069,9 +1660,26 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-xiguan/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 69.65,
         "label": "广州 · 西关到沙面骑楼线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "3bd4affca1442b8a92907766c3231ab01131531bf775af0ffa0c1be5f26350ff",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "cc588da99b0e23ac7e78fe2df2b122f43070ea365a8263ae2e35620c390ffd25",
+            "durationSec": 27.45
+          },
+          {
+            "startSec": 43.9,
+            "textSha256": "4335ec5d30e73747520c2748b0dc3d7466972fa3e33e32932ff75ce6ecefba4c",
+            "durationSec": 25.75
+          }
+        ]
       }
     },
     "guangzhou-yuexiu": {
@@ -1109,9 +1717,26 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-yuexiu/intro.mp3",
-        "durationSeconds": 75,
+        "durationSeconds": 73.15,
         "label": "广州 · 越秀山到纪念堂线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "752b0ba9e9a899e9ddcde7bc1e455912afbdf3da5ca0db5bd9c55e40c80dc222",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "2beaa9cd1455e3def68dfc247f9bb7203126dc20000793be82a0e596fd3f8ae1",
+            "durationSec": 29.688
+          },
+          {
+            "startSec": 46.138,
+            "textSha256": "75dd808e65032776717dc09e1f539352ae5e19a6db5b64a59987d63fb93dd46e",
+            "durationSec": 27.012
+          }
+        ]
       }
     },
     "datong-wall": {
@@ -1149,9 +1774,26 @@
       },
       "intro": {
         "src": "audio-assets/datong-wall/intro.mp3",
-        "durationSeconds": 73,
+        "durationSeconds": 71.15,
         "label": "大同 · 大同古城墙步行线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "e7b2113325205001f9e0591f3af09d6348df8cd32eb42c3920072b64bec900c8",
+            "durationSec": 17.7
+          },
+          {
+            "startSec": 17.7,
+            "textSha256": "2785deb7c7b7aab8f52f6681f21a31734f976bc1d5002f899268e11449880812",
+            "durationSec": 25.656
+          },
+          {
+            "startSec": 43.356,
+            "textSha256": "8ecc26adee892b26e56238788111cb9f878045ac34aa45b670915d40a2a31dbf",
+            "durationSec": 27.794
+          }
+        ]
       }
     },
     "datong-axis": {
@@ -1170,7 +1812,49 @@
         },
         "2": {
           "src": "audio-assets/datong-axis/stop-03.mp3",
-          "durationSeconds": 203,
+          "durationSeconds": 204.050023,
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "e5d0c3dda1a55d9b1dc47436aef236381816f53b0120f12ec1d548cfa3738fef",
+              "durationSec": 8.8
+            },
+            {
+              "startSec": 8.8,
+              "textSha256": "6e681e12c1969c7ff9cfed66dd32669e0499770bd60d7e06ef3d89e23a4d961d",
+              "durationSec": 19.299999999999997
+            },
+            {
+              "startSec": 28.099999999999998,
+              "textSha256": "5f8b05888c01268b96dae8fc4e3eea6d1777f805ff0a4c107b4c359d4fb50379",
+              "durationSec": 8.55
+            },
+            {
+              "startSec": 36.65,
+              "textSha256": "6a1bd87d6c56fb195b65fe288f7824f7615317b2249e48cba9089f271b957c40",
+              "durationSec": 125.5
+            },
+            {
+              "startSec": 162.15,
+              "textSha256": "d6c5d381beeb15f15fe291452a96eaf37e9ae7cd710de4522246065c02765015",
+              "durationSec": 17.30000000000001
+            },
+            {
+              "startSec": 179.45000000000002,
+              "textSha256": "495fbdcda7e647d1fdeb68e06bc896715c5881bde89fa16e8f4703db00a478e6",
+              "durationSec": 7.799999999999983
+            },
+            {
+              "startSec": 187.25,
+              "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+              "durationSec": 5.050000000000011
+            },
+            {
+              "startSec": 192.3,
+              "textSha256": "88f3265d88b860797e866db224fc6561ed6d1d3bf4d36e7b5564cc6c63b86e96",
+              "durationSec": 11.750022999999999
+            }
+          ],
           "label": "大同 · 古城中轴街巷线 · 第 3 站 · 纯阳宫",
           "voice": "zh-CN-YunxiNeural"
         },
@@ -1189,47 +1873,296 @@
       },
       "intro": {
         "src": "audio-assets/datong-axis/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 69.4,
         "label": "大同 · 古城中轴街巷线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "974b5531088834b01d17a4838d4df5da4ae67f1e6c876ad36cf29ca126e89610",
+            "durationSec": 16.2
+          },
+          {
+            "startSec": 16.2,
+            "textSha256": "c0340d6e7e13fc909209089e88a1ebba965c05ea4c01dfb8f0affa281473a7f6",
+            "durationSec": 23.95
+          },
+          {
+            "startSec": 40.15,
+            "textSha256": "7482e64a0b417771c0236c6580432805174f157fb6676fc2a45eb4b795f01de2",
+            "durationSec": 29.25
+          }
+        ]
       }
     },
     "xuankong-temple": {
       "stops": {
         "0": {
           "src": "audio-assets/xuankong-temple/stop-01.mp3",
-          "durationSeconds": 211,
+          "durationSeconds": 207.8,
           "label": "大同 · 恒山悬空寺线 · 第 1 站 · 入口观景平台",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "d4094dd70c1736d6e87e1b78146904c23166c4bd7fadeed225c9a501f55be769",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 6.55,
+              "textSha256": "5b136d0cc864bbfbe251e9d578465ed9c6ab8b91026a371279be8bf7fa126c99",
+              "durationSec": 26.05
+            },
+            {
+              "startSec": 32.6,
+              "textSha256": "829a594631cfc1156c716d162035bda15de99613c83880d74768c9005b6200d8",
+              "durationSec": 4.3
+            },
+            {
+              "startSec": 36.9,
+              "textSha256": "46f322a74748af15dab2dfe0697b57503ef5035378ebb1b336d383274ae04b11",
+              "durationSec": 11.3
+            },
+            {
+              "startSec": 48.2,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 178.2,
+              "textSha256": "0371b7cc8cc66356cb1d1e250aad40bca245ca2ab18542ef1cdbde5b8aefa93d",
+              "durationSec": 11.8
+            },
+            {
+              "startSec": 190,
+              "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+              "durationSec": 6.3
+            },
+            {
+              "startSec": 196.3,
+              "textSha256": "076535be0b49d8d43ce33113f85f95e7bd69a2fc5e07424909d2deb0aad12f79",
+              "durationSec": 11.5
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/xuankong-temple/stop-02.mp3",
-          "durationSeconds": 220,
+          "durationSeconds": 105.6,
           "label": "大同 · 恒山悬空寺线 · 第 2 站 · 金龙峡栈道",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "de2bb1200d6165bece9e5471f2e53196af6d51ffc3037be4f33094f4ca63d200",
+              "durationSec": 8.05
+            },
+            {
+              "startSec": 8.05,
+              "textSha256": "78ba8cb25d751859778ca5baced28b252b2cca0eb461124ab791356a3640b4ff",
+              "durationSec": 35.3
+            },
+            {
+              "startSec": 43.35,
+              "textSha256": "af2033b9396cf2ddad67eec8f408986633ca46a0332fbf987c3cc97c12f043bc",
+              "durationSec": 3.8
+            },
+            {
+              "startSec": 47.15,
+              "textSha256": "2bbc612d9347aad1f2e9d7bcdc6e32ad41f412cd8f8316db856e3f57325781ac",
+              "durationSec": 13.55
+            },
+            {
+              "startSec": 60.7,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 11.8
+            },
+            {
+              "startSec": 72.5,
+              "textSha256": "da00c11bd29f3ba4e9434e3f2403e4efb818a9f5d086b1a4cd77b04ba90ce400",
+              "durationSec": 11.55
+            },
+            {
+              "startSec": 84.05,
+              "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 91.85,
+              "textSha256": "cbc98e92923723fc6b8469eb4effd1918595f6cf7638a338a0ec1128bdd888f9",
+              "durationSec": 13.75
+            }
+          ]
         },
         "2": {
           "src": "audio-assets/xuankong-temple/stop-03.mp3",
-          "durationSeconds": 214,
+          "durationSeconds": 223.8,
           "label": "大同 · 恒山悬空寺线 · 第 3 站 · 寺下仰望点",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "403b8b81617ea339128ff46d37adf8b80330cbe3d678bc3463a67d5f6c005922",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 7.05,
+              "textSha256": "8ca79880704a37de1edafd7154c3324d88895f14d73951c992014ad0cc73bd43",
+              "durationSec": 33.8
+            },
+            {
+              "startSec": 40.85,
+              "textSha256": "e881523440525884a2669bb20fdb3eef5787b48ce6f881ea6741a20a5942f0f0",
+              "durationSec": 5.55
+            },
+            {
+              "startSec": 46.4,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 176.4,
+              "textSha256": "5416b403fafa673fc52510701a4b1222002cde632dfa53e14e4357f94ca0e5d0",
+              "durationSec": 15.8
+            },
+            {
+              "startSec": 192.2,
+              "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+              "durationSec": 6.3
+            },
+            {
+              "startSec": 198.5,
+              "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 206.3,
+              "textSha256": "92ca1b05db01692b661e8cad08ac8ea83d43fb2df84da1f1216b2aaab6f8f8be",
+              "durationSec": 17.5
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/xuankong-temple/stop-04.mp3",
-          "durationSeconds": 209,
+          "durationSeconds": 92.1,
           "label": "大同 · 恒山悬空寺线 · 第 4 站 · 廊道与三教殿",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "3c5326a079909f928bdd64874f082feb3b98e481435c6a57660989daef3f29da",
+              "durationSec": 8.3
+            },
+            {
+              "startSec": 8.3,
+              "textSha256": "dc2afe2a0591e07d61381c72742de56af3c62341583b4e0f467ba4e2c22f571c",
+              "durationSec": 24.3
+            },
+            {
+              "startSec": 32.6,
+              "textSha256": "937ac0c2a583bf15ab09052e4b9507574b167f5c335cbc6afe9cf6828b3e905b",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 39.15,
+              "textSha256": "a18e7d71843865c14379b11eae67b2e0072fb2369599c16b1c6996b34186cb04",
+              "durationSec": 11.3
+            },
+            {
+              "startSec": 50.45,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 11.8
+            },
+            {
+              "startSec": 62.25,
+              "textSha256": "8ed063550bcab179ff5e189a83f89c2e9d7c78fcccaf233c49b33d53fed8df8b",
+              "durationSec": 11.3
+            },
+            {
+              "startSec": 73.55,
+              "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+              "durationSec": 6.3
+            },
+            {
+              "startSec": 79.85,
+              "textSha256": "f60431d4c43adc1bae3b41dfc2ec8c914cc55281ab6d510e55cfcc3e9d783f36",
+              "durationSec": 12.25
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/xuankong-temple/stop-05.mp3",
-          "durationSeconds": 337,
+          "durationSeconds": 342.05,
           "label": "大同 · 恒山悬空寺线 · 第 5 站 · 回望悬空寺",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "3473f4180a9373e70f5ec32c63dd79ee8b6e12fd780ea83b73d1a1c6c209e93d",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 7.05,
+              "textSha256": "eb2e43272acca84de034f954f509768956246eefb509cf20fa1969df7460527e",
+              "durationSec": 23.55
+            },
+            {
+              "startSec": 30.6,
+              "textSha256": "44014df8b6f57614c8a35091fbaaaafa300fa8c0a0351289af69ea7751c9d8da",
+              "durationSec": 4.3
+            },
+            {
+              "startSec": 34.9,
+              "textSha256": "4a76b01023b08d8c82140075d1784cf199dfab2ce6074dc231c0e60536783447",
+              "durationSec": 17.3
+            },
+            {
+              "startSec": 52.2,
+              "textSha256": "a28d115b098d2a166c844d9fd1ee50934adbcf8bd88a399dd696bf3863d45fc7",
+              "durationSec": 126.5
+            },
+            {
+              "startSec": 178.7,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 308.7,
+              "textSha256": "1610e242f04c93bf9be5bacf5307c3040a39e7e708ce9f6af9c28f3f48645e46",
+              "durationSec": 14.8
+            },
+            {
+              "startSec": 323.5,
+              "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 331.3,
+              "textSha256": "d8aa53054e172753f2cbae308065cbec78185d43bfc7e6913b541a121d6d2516",
+              "durationSec": 10.75
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/xuankong-temple/intro.mp3",
-        "durationSeconds": 71,
+        "durationSeconds": 68.651927,
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "cd6b810f3d42b6dfc873ed435459b951629aa3f9a665844f090963f9915ed778",
+            "durationSec": 15.95
+          },
+          {
+            "startSec": 15.95,
+            "textSha256": "bb96c1510d2793a5cf518bd3242d2026d0b1d5965012955fdcec056231b76b42",
+            "durationSec": 31.95
+          },
+          {
+            "startSec": 47.9,
+            "textSha256": "30dfcc7fe872d47b3d889431a8bc865f8b4be6573d71fa0b64bcd69bdc00ce6c",
+            "durationSec": 20.751927000000002
+          }
+        ],
         "label": "大同 · 恒山悬空寺线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1238,9 +2171,51 @@
       "stops": {
         "0": {
           "src": "audio-assets/datong-museum/stop-01.mp3",
-          "durationSeconds": 207,
+          "durationSeconds": 205.3,
           "label": "大同 · 大同市博物馆半日线 · 第 1 站 · 入口广场与建筑外观",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "40e8b3e173154d8d7549490c0f0895caae93c0affed2cf750a3f6060afba9908",
+              "durationSec": 10.55
+            },
+            {
+              "startSec": 10.55,
+              "textSha256": "6126e80eb66951abb919ff0973647beb278cb398032fe08035f0c3486fbbfc3d",
+              "durationSec": 21.3
+            },
+            {
+              "startSec": 31.85,
+              "textSha256": "654407fdee3e467fabc99f12c9d2e5a69b2d76fbae958c61f949d386f9ee480f",
+              "durationSec": 8.3
+            },
+            {
+              "startSec": 40.15,
+              "textSha256": "a9294bae76cd2695d4dfd48c8123737998e1a4cd69ed7e47fa20fed37be51528",
+              "durationSec": 11.8
+            },
+            {
+              "startSec": 51.95,
+              "textSha256": "0437157e529a58baf5e4f6d9b0536ae137fba83fbf68a00b9f247f03828f7f3b",
+              "durationSec": 123.25
+            },
+            {
+              "startSec": 175.2,
+              "textSha256": "e0958e66c0bbf67a7cb19a1205ed316421feec0469df8e015ae448dbee9a4736",
+              "durationSec": 12.3
+            },
+            {
+              "startSec": 187.5,
+              "textSha256": "9ac1639b7b6fd106c4c3aab16b14705bdba815cf95e76f9a904e31888e855d7b",
+              "durationSec": 9.05
+            },
+            {
+              "startSec": 196.55,
+              "textSha256": "99c33539f06e6640e6a4b893151db3cc67e58048ba5c55ebfb38d737ea9f4454",
+              "durationSec": 8.75
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/datong-museum/stop-02.mp3",
@@ -1250,9 +2225,51 @@
         },
         "2": {
           "src": "audio-assets/datong-museum/stop-03.mp3",
-          "durationSeconds": 209,
+          "durationSeconds": 209.3,
           "label": "大同 · 大同市博物馆半日线 · 第 3 站 · 魏都平城·司马金龙墓文物",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "fcd4ec492707904db8a23e51169160373840db67159297334247315701d37c8f",
+              "durationSec": 10.608
+            },
+            {
+              "startSec": 10.608,
+              "textSha256": "583d5fe1cf972c90c40ebd1f8fba8b834c4e2e8ebef2860c16a63ba0355453d0",
+              "durationSec": 25.992
+            },
+            {
+              "startSec": 36.6,
+              "textSha256": "bcc439974a942553e20a8aec8dc91975c630769a8d7cf9ba3eb23f3ab2b3a4f3",
+              "durationSec": 7.3
+            },
+            {
+              "startSec": 43.9,
+              "textSha256": "dec5561c906618f3fa0b6a130e7b000ea09182191aace2e33e90745ffc8be9a6",
+              "durationSec": 127.5
+            },
+            {
+              "startSec": 171.4,
+              "textSha256": "9930c78f74c96e6339cbf9e7ada1e123430b1b1df831b6e666336e44db2eb971",
+              "durationSec": 13.8
+            },
+            {
+              "startSec": 185.2,
+              "textSha256": "e8b0c1b363410e034b6838d6789272b26775bc597981d3c6018ce892700903c4",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 192.25,
+              "textSha256": "9fcf2f9ae38437a5bea928c8612021e5de9d324cc575175786680dee4b06197c",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 198.3,
+              "textSha256": "24527d806f18fb82591b2889d53dc3d541cdcb3201e06160de0bc232873fe8bb",
+              "durationSec": 11
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/datong-museum/stop-04.mp3",
@@ -1269,47 +2286,296 @@
       },
       "intro": {
         "src": "audio-assets/datong-museum/intro.mp3",
-        "durationSeconds": 73,
+        "durationSeconds": 70.4,
         "label": "大同 · 大同市博物馆半日线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "e9f864d767ba039a92b279ea5f7d9aa2bd351a40b4ed60f7374bbe6c67592d3d",
+            "durationSec": 17.7
+          },
+          {
+            "startSec": 17.7,
+            "textSha256": "5769f9f6b404463c36ea4cf9d8322ad1f8ac94981b6aaca7ca5c89a418111eeb",
+            "durationSec": 24.2
+          },
+          {
+            "startSec": 41.9,
+            "textSha256": "ae687432808f2539cb70013adf62deb9a6f95c56a06764049d9e39e6932fe6f9",
+            "durationSec": 28.5
+          }
+        ]
       }
     },
     "shuanglin-temple": {
       "stops": {
         "0": {
           "src": "audio-assets/shuanglin-temple/stop-01.mp3",
-          "durationSeconds": 230,
+          "durationSeconds": 225.55,
           "label": "晋中 · 双林寺彩塑线 · 第 1 站 · 堡墙山门",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "1142db3c10fcb151b90e3b2a5fc0dcce8f2f33b792469575f8da9094ebacf0ab",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 7.8,
+              "textSha256": "922f59c0d68549b1d71c61199a8e0416ec8725c5ab37204992d375dbbe33c271",
+              "durationSec": 23.05
+            },
+            {
+              "startSec": 30.85,
+              "textSha256": "f27fbfb4969e444354dc208746e1297cf3e90afb8b105f24556eb858a177cc46",
+              "durationSec": 4.8
+            },
+            {
+              "startSec": 35.65,
+              "textSha256": "e1429c037636004ff8e1e6b279e68411dd1eb3680421aa99983f78cdf09816b0",
+              "durationSec": 19.55
+            },
+            {
+              "startSec": 55.2,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 185.2,
+              "textSha256": "0d138de78d11dbcadeb01363f7b59e84073f46046d7024c4510f72e0cf21f664",
+              "durationSec": 14.8
+            },
+            {
+              "startSec": 200,
+              "textSha256": "12ba21fd9bb571f1f207a744f3fd90eb13831c686c11652d75fcc075da602c30",
+              "durationSec": 12.55
+            },
+            {
+              "startSec": 212.55,
+              "textSha256": "c7bbca9b43392afb875245f7ff05d65e1d599a87b684733b15da14268d2c3534",
+              "durationSec": 13
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/shuanglin-temple/stop-02.mp3",
-          "durationSeconds": 342,
+          "durationSeconds": 349.55,
           "label": "晋中 · 双林寺彩塑线 · 第 2 站 · 天王殿",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "1209a9eae42c914f72964e2895b47d2960e98d2dd98597ea30990a21291d84e6",
+              "durationSec": 9.05
+            },
+            {
+              "startSec": 9.05,
+              "textSha256": "969d9b6ff030128935f0f99cc94ef3d04d8b6f096ca6de61c63dc9ffa086b07a",
+              "durationSec": 20.8
+            },
+            {
+              "startSec": 29.85,
+              "textSha256": "464a9c0c497831ef1845bcf34ff37de911066173828f875a9bf123840dd0c86f",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 36.4,
+              "textSha256": "030cadfbaaf3574498a9e4924a04ade5b896d00e7929ccc23f9752f2b611c566",
+              "durationSec": 17.8
+            },
+            {
+              "startSec": 54.2,
+              "textSha256": "a28d115b098d2a166c844d9fd1ee50934adbcf8bd88a399dd696bf3863d45fc7",
+              "durationSec": 126.5
+            },
+            {
+              "startSec": 180.7,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 310.7,
+              "textSha256": "d7096ff70d92c44cc3efefb06dc112a2d558729a0859034a6662068436c75176",
+              "durationSec": 17.8
+            },
+            {
+              "startSec": 328.5,
+              "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 336.3,
+              "textSha256": "dc1c1be3f2194271ae8117d063e73c7e21d0f80936358a18cdc0a06147c3a15d",
+              "durationSec": 13.25
+            }
+          ]
         },
         "2": {
           "src": "audio-assets/shuanglin-temple/stop-03.mp3",
-          "durationSeconds": 225,
+          "durationSeconds": 227.3,
           "label": "晋中 · 双林寺彩塑线 · 第 3 站 · 释迦殿",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "9b0dd26bb61df529557ef62fe0d642c8263d66569eeb28d1738de260bbb450de",
+              "durationSec": 7.55
+            },
+            {
+              "startSec": 7.55,
+              "textSha256": "05e6dada90e6fe75715db1224e0af155a9a560504bf473d187a4cf68eae69cdb",
+              "durationSec": 25.55
+            },
+            {
+              "startSec": 33.1,
+              "textSha256": "f1c7419b2c84b9eafdef2b3150f03a4b586388d65d28a6d1f008496c57ca79d6",
+              "durationSec": 6.3
+            },
+            {
+              "startSec": 39.4,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 169.4,
+              "textSha256": "ec5621b44274c078b64ebf27166eb9ea497e4d04f8e1444cc8ddaba7db4761f0",
+              "durationSec": 16.3
+            },
+            {
+              "startSec": 185.7,
+              "textSha256": "cf5202aa392cb7ac22ad1ea126527a882a06f027f5a39d118c0d4a28356f8884",
+              "durationSec": 19.3
+            },
+            {
+              "startSec": 205,
+              "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 212.8,
+              "textSha256": "304bb323c1f19e564a379dd284726c630c52695dc1a945852a38bc1fb07cd420",
+              "durationSec": 14.5
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/shuanglin-temple/stop-04.mp3",
-          "durationSeconds": 237,
+          "durationSeconds": 218.55,
           "label": "晋中 · 双林寺彩塑线 · 第 4 站 · 千佛殿",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "8c1de198448bb3b596042a3b1b00ff9ff5266fc3e641ec5bd2298ef47487286a",
+              "durationSec": 7.55
+            },
+            {
+              "startSec": 7.55,
+              "textSha256": "b7fb4bf7dd221ea8d42e337e5ddb646bfb4801057a63eb34ed2754d20a00152a",
+              "durationSec": 21.3
+            },
+            {
+              "startSec": 28.85,
+              "textSha256": "e164b798a9f7e7d73827050f15982be20b48c36208dc55c92dd8b491571d0d95",
+              "durationSec": 8.05
+            },
+            {
+              "startSec": 36.9,
+              "textSha256": "f6aff71be743411f9c75bed7d4c848406ca30d3179f11dc8a4110fd153872bbd",
+              "durationSec": 13.8
+            },
+            {
+              "startSec": 50.7,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 180.7,
+              "textSha256": "8f1251019ee6dc6f74e73b9916098b7499624e28b43dad98544283f6ab4bec88",
+              "durationSec": 14.55
+            },
+            {
+              "startSec": 195.25,
+              "textSha256": "a05547c12b385061fcccc9216a5a636250169514b9086e57eeccc3c360f7a13a",
+              "durationSec": 10.55
+            },
+            {
+              "startSec": 205.8,
+              "textSha256": "e8428ce9df1b41ebb5df6e2886a77be364d094fc5b0cf2362752759c4adb2581",
+              "durationSec": 12.75
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/shuanglin-temple/stop-05.mp3",
-          "durationSeconds": 213,
+          "durationSeconds": 212.05,
           "label": "晋中 · 双林寺彩塑线 · 第 5 站 · 菩萨殿",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "aa7be5a4d773bd3cc653a9c16f0b5a93a164802901ab701053d36d6a5a27b13b",
+              "durationSec": 7.3
+            },
+            {
+              "startSec": 7.3,
+              "textSha256": "a5b6185d3561855a451db7affe30b1566720058591a7af1bf8ee7ac8196cd69e",
+              "durationSec": 25.3
+            },
+            {
+              "startSec": 32.6,
+              "textSha256": "ff48293ee177d1236da1147a35ad71e2b086c6e1fd348fd933fb01b537cc4db0",
+              "durationSec": 5.8
+            },
+            {
+              "startSec": 38.4,
+              "textSha256": "72c27b0c1dcb61abf1c95d4aee4e57df7db5ecfb1503a472ac659c64f0aaee50",
+              "durationSec": 11.55
+            },
+            {
+              "startSec": 49.95,
+              "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+              "durationSec": 130
+            },
+            {
+              "startSec": 179.95,
+              "textSha256": "d2642beda28b64d2997ef857e75afb5d01481930e45ba365bf668817dfbad03a",
+              "durationSec": 13.05
+            },
+            {
+              "startSec": 193,
+              "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 200.8,
+              "textSha256": "225df962bc1ef5e1df18593ea8e0d24fa5d89fc8f06b01c557cef4568a438741",
+              "durationSec": 11.25
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/shuanglin-temple/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 67.9,
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "c1f2374d273540d7cd9bc1f2e7077f5e00203e9bec588e43f5f0329eb6522b97",
+            "durationSec": 14.95
+          },
+          {
+            "startSec": 14.95,
+            "textSha256": "8a65b8b141bf1fe6d54fde1d6895a7df4d9418db435e301853ef462b4ebc8bcc",
+            "durationSec": 32.7
+          },
+          {
+            "startSec": 47.65,
+            "textSha256": "3108ddb044fb2d021cb5553157ca4b158c714bc45ce742fedabd13f2d472b857",
+            "durationSec": 20.250000000000007
+          }
+        ],
         "label": "晋中 · 双林寺彩塑线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
@@ -1342,16 +2608,80 @@
         },
         "4": {
           "src": "audio-assets/zhenguo-temple/stop-05.mp3",
-          "durationSeconds": 340,
+          "durationSeconds": 338.3,
           "label": "晋中 · 镇国寺五代木构线 · 第 5 站 · 三佛楼",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "c4fcc4561b61fee6f41ae0a449d73395fe74030b3c1e6994c3ec2677d59bb502",
+              "durationSec": 10.55
+            },
+            {
+              "startSec": 10.55,
+              "textSha256": "9d389a94643ce36bb1b7818db2339c051aa076ee36c60b8f14630bb0a862cbd2",
+              "durationSec": 20.05
+            },
+            {
+              "startSec": 30.6,
+              "textSha256": "4ef64ed742bc18b2e2e6464263e5a23790e389121c015454cf2195f10aecbac0",
+              "durationSec": 9.3
+            },
+            {
+              "startSec": 39.9,
+              "textSha256": "9d6ff7555d92180b92626238c01d040815206e8fba827b847f520165048be328",
+              "durationSec": 15.672
+            },
+            {
+              "startSec": 55.572,
+              "textSha256": "bce2838cdf6432b29a85cd751a4cbebc8f7ef7cd0b8124a7f7a5e595874bae6e",
+              "durationSec": 122.628
+            },
+            {
+              "startSec": 178.2,
+              "textSha256": "a548198822c752cec282a8b0bac8ab041e69936660877076a1ee3d650e474ccb",
+              "durationSec": 125.25
+            },
+            {
+              "startSec": 303.45,
+              "textSha256": "48de036f46fcac34521a64b8f9830f7af8136be10326f7ccffbe96e4651c1472",
+              "durationSec": 16.3
+            },
+            {
+              "startSec": 319.75,
+              "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 326.3,
+              "textSha256": "df0e3ac5abd591d745d76de2ae70a0026ce69635fe61cd828d5fe3120c48b876",
+              "durationSec": 12
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/zhenguo-temple/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 65.152,
         "label": "晋中 · 镇国寺五代木构线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "690a4ceb5580ee316f8ac4b827b0d86fbf5ea499373d3cfeb8ec510077d5a26b",
+            "durationSec": 16.7
+          },
+          {
+            "startSec": 16.7,
+            "textSha256": "4a1d54616210ecfccf24edfeb9f9677c0caa415bd7f03b955ec9c6d9d6991ff0",
+            "durationSec": 22.95
+          },
+          {
+            "startSec": 39.65,
+            "textSha256": "898cbe315aa4758af27a6e7f59ef9aeecbd89a312385e403a2478e98a910a1a1",
+            "durationSec": 25.5015
+          }
+        ]
       }
     },
     "qiao-compound": {
@@ -1376,9 +2706,56 @@
         },
         "3": {
           "src": "audio-assets/qiao-compound/stop-04.mp3",
-          "durationSeconds": 356,
+          "durationSeconds": 353.8,
           "label": "晋中 · 乔家大院晋商宅院线 · 第 4 站 · 三雕与馆藏旧物",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "1352f0323f0841e8897b8969ed01a2a523245c09c06532ffa28681093ca1531c",
+              "durationSec": 10.05
+            },
+            {
+              "startSec": 10.05,
+              "textSha256": "908180cae0b2ac20e61725ded7d8ca3b4b44cd03be9b493a6d731b5614f5ca24",
+              "durationSec": 32.05
+            },
+            {
+              "startSec": 42.1,
+              "textSha256": "8b78853f2737c3b457ae7414987810bb5ca6f64f8f26fccb19958f3602b00a27",
+              "durationSec": 9.3
+            },
+            {
+              "startSec": 51.4,
+              "textSha256": "6a45734923750a90edcc1413b6bfed137eb48eb586dfe06ed889b171df44b71c",
+              "durationSec": 126
+            },
+            {
+              "startSec": 177.4,
+              "textSha256": "aac45c51bc350263136dcc68dcefcc2cf4af3bda10914ebfc10b8d4a51066061",
+              "durationSec": 123
+            },
+            {
+              "startSec": 300.4,
+              "textSha256": "4aa8a064c54bcd4376fd356fa162c50ebe8f683fcc5b4bd2257841c286dcfb0c",
+              "durationSec": 16.3
+            },
+            {
+              "startSec": 316.7,
+              "textSha256": "6020ec2a05cf34454de95afe6c64d48f12553b8dd5054a2ade49d6c154fa92a5",
+              "durationSec": 17.8
+            },
+            {
+              "startSec": 334.5,
+              "textSha256": "4920fc7609c9be33033935dca6870a286b2100e2e5c24dbb4d351a185ad6208f",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 341.55,
+              "textSha256": "c6faa2f5e4c267a083f77dbafbea267e1bd9cbe9bf886d53cb08d6e78c126c43",
+              "durationSec": 12.25
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/qiao-compound/stop-05.mp3",
@@ -1398,9 +2775,56 @@
       "stops": {
         "0": {
           "src": "audio-assets/wang-compound/stop-01.mp3",
-          "durationSeconds": 361,
+          "durationSeconds": 357.55,
           "label": "晋中 · 王家大院依山堡院线 · 第 1 站 · 高家崖东堡门",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "5ec4281a0aeaff8a2b19bf89b11f03988b0b5458a64270f330b71ca1cb5d00d9",
+              "durationSec": 11.8
+            },
+            {
+              "startSec": 11.8,
+              "textSha256": "2886e78055b399b113685c79788255eff84fce98c0428daa508db80ef6fe7366",
+              "durationSec": 23.55
+            },
+            {
+              "startSec": 35.35,
+              "textSha256": "f8451feb66720e53473e00a3d7db47dd5e07feb9052150e00936624469657441",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 41.9,
+              "textSha256": "4671dbba7732b56fc295979e559c497007385dbecebaecd5bf625220f524b23f",
+              "durationSec": 21.05
+            },
+            {
+              "startSec": 62.95,
+              "textSha256": "ac3b03b1cd863e35d9feb565d13907a89e1a8c787a2f5234ca449b065432742a",
+              "durationSec": 124
+            },
+            {
+              "startSec": 186.95,
+              "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+              "durationSec": 124.25
+            },
+            {
+              "startSec": 311.2,
+              "textSha256": "7f546cdff60b153feb0e41d71e227839228263642c0a7a02733cb11c47cd1097",
+              "durationSec": 16.3
+            },
+            {
+              "startSec": 327.5,
+              "textSha256": "120b71ea62647c607eef59f4ccc43362fcecc8fa0973d79a043d79eccf093fd1",
+              "durationSec": 19.8
+            },
+            {
+              "startSec": 347.3,
+              "textSha256": "a351799ce291d483406fe6aaaf5436e05d542247a41e01d10d79e15d340beda8",
+              "durationSec": 10.25
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/wang-compound/stop-02.mp3",
@@ -1422,16 +2846,75 @@
         },
         "4": {
           "src": "audio-assets/wang-compound/stop-05.mp3",
-          "durationSeconds": 221,
+          "durationSeconds": 219.3,
           "label": "晋中 · 王家大院依山堡院线 · 第 5 站 · 红门堡堡墙",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "e710c471dc906ded85a873424cdc43d1ed837b0f443e04177f6ebeba2174df34",
+              "durationSec": 11.304
+            },
+            {
+              "startSec": 11.304,
+              "textSha256": "7cd1cac4c71a881f1ab66a3b257df027eafb06ff5f7174af4f5c6c8bc23cdcda",
+              "durationSec": 26.796
+            },
+            {
+              "startSec": 38.1,
+              "textSha256": "e56a1dce0bee82726bf87dbe488623d7ef302d3cd5e7dd99408f97e20be96b4c",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 45.15,
+              "textSha256": "ad946b4b110b066f2f8f91218942896097a4c5676a6430b46f20cd3d04af322d",
+              "durationSec": 12.3
+            },
+            {
+              "startSec": 57.45,
+              "textSha256": "84c824de4d4d1d103426bb2b7d39e85a2d862c267ef36c9a4df66e5aad9c16ee",
+              "durationSec": 125.75
+            },
+            {
+              "startSec": 183.2,
+              "textSha256": "4589ed57bf2b6e6be0d4cf59088069fa22eb1aedb3ad165daa62915468643562",
+              "durationSec": 17.05
+            },
+            {
+              "startSec": 200.25,
+              "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+              "durationSec": 6.8
+            },
+            {
+              "startSec": 207.05,
+              "textSha256": "4674d6e4ae271624475db98316435d96adaf3a0be7726a1740f9dbe7a5a6a8f4",
+              "durationSec": 12.2501
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/wang-compound/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 66.902,
         "label": "晋中 · 王家大院依山堡院线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "0e6e8a950c5dcae2f0fce835b3b70a7f8a011b9ccc14f1e3c9d6fd0f68980ab1",
+            "durationSec": 17.45
+          },
+          {
+            "startSec": 17.45,
+            "textSha256": "e2ec4e7c784a0a38914db2856ae02001a5ff39cbad21302f6b945359ffc7e180",
+            "durationSec": 22.7
+          },
+          {
+            "startSec": 40.15,
+            "textSha256": "c5c8d747652c1fde2ae3c09a0769a6791058113d8d8c2cbc05b77c4e072fc3b9",
+            "durationSec": 26.7517
+          }
+        ]
       }
     },
     "zhangbi-fortress": {
@@ -1450,9 +2933,56 @@
         },
         "2": {
           "src": "audio-assets/zhangbi-fortress/stop-03.mp3",
-          "durationSeconds": 339,
+          "durationSeconds": 338.05,
           "label": "晋中 · 张壁古堡明堡暗道线 · 第 3 站 · 空王佛行祠",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "b6be2a627e301b3043e249532f63654c6679bf3b92f4e0858c150d37a96ac3e9",
+              "durationSec": 11.05
+            },
+            {
+              "startSec": 11.05,
+              "textSha256": "57e28d2fbb139817422691ba5bb0ecd20668fa4094f71a470de8e981d543e6a0",
+              "durationSec": 24.55
+            },
+            {
+              "startSec": 35.6,
+              "textSha256": "a1fe6afc45f9b9993c8c73c4efff938967394c980b1a5dee9789f53afc03a685",
+              "durationSec": 9.3
+            },
+            {
+              "startSec": 44.9,
+              "textSha256": "52fd43aa001812e61c7da923b625926f7d762c45b32ef2d3c82740b7310a01c4",
+              "durationSec": 13.3
+            },
+            {
+              "startSec": 58.2,
+              "textSha256": "165df41c65b8b24f29804b9efed054b8e4cecb3db288a3c2bef9a9610209b6a1",
+              "durationSec": 123.25
+            },
+            {
+              "startSec": 181.45,
+              "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+              "durationSec": 123
+            },
+            {
+              "startSec": 304.45,
+              "textSha256": "2f800e63016abdd6e7eb564dc1b0d1af0b989f877d19b51387050cef4482c3cb",
+              "durationSec": 14.05
+            },
+            {
+              "startSec": 318.5,
+              "textSha256": "9afae312941798a2200a82e9f0055c97c0bfdaeb3e9dfe2c29ad8d13abf27acc",
+              "durationSec": 8.3
+            },
+            {
+              "startSec": 326.8,
+              "textSha256": "7cb578b4dc423ba1bba9a8be14dce8cb153c3ab55ee6ff8122bac3af88485677",
+              "durationSec": 11.25
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/zhangbi-fortress/stop-04.mp3",
@@ -1478,9 +3008,51 @@
       "stops": {
         "0": {
           "src": "audio-assets/shanxi-museum/stop-01.mp3",
-          "durationSeconds": 218,
+          "durationSeconds": 212.8,
           "label": "太原 · 山西博物院晋魂线 · 第 1 站 · 序厅",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "fb7f06aca74ef7a0c5441a62573f997159a3d6ecc191836ee32f5fb3a233718e",
+              "durationSec": 11.3
+            },
+            {
+              "startSec": 11.3,
+              "textSha256": "b7d7f1e178d0411b49610bf43bbf8e857fb52b75b02b459092819be0c4ba84cf",
+              "durationSec": 21.55
+            },
+            {
+              "startSec": 32.85,
+              "textSha256": "810bc1b8f088fb28337ecfa94541f1d5c695b1bd82ccceda2ae2d676588bb810",
+              "durationSec": 8.55
+            },
+            {
+              "startSec": 41.4,
+              "textSha256": "bccc68e22cdf91f5eba74439971b988a579a119258d7e8a8b2baad626dee6578",
+              "durationSec": 15.3
+            },
+            {
+              "startSec": 56.7,
+              "textSha256": "3cdd8db0b3bea696fce9eb4488faf233fbdc92f3d9dede857eb05ddffdf8219f",
+              "durationSec": 125.25
+            },
+            {
+              "startSec": 181.95,
+              "textSha256": "db3d56dd13a632c18026a7cb205bd4294263268c162d4bc97cc85bccc854c198",
+              "durationSec": 13.05
+            },
+            {
+              "startSec": 195,
+              "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 201.55,
+              "textSha256": "e49d21fd04a580607cd47704710b77020312315c0ace6699978e2b7137ad4ea7",
+              "durationSec": 11.25
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/shanxi-museum/stop-02.mp3",
@@ -1490,9 +3062,56 @@
         },
         "2": {
           "src": "audio-assets/shanxi-museum/stop-03.mp3",
-          "durationSeconds": 369,
+          "durationSeconds": 366.55,
           "label": "太原 · 山西博物院晋魂线 · 第 3 站 · 晋国霸业展厅",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "f998dc18c1761abd892833bbd63fe8b6e74aae9f48899843b81b342ab828c31b",
+              "durationSec": 11.664
+            },
+            {
+              "startSec": 11.664,
+              "textSha256": "4ebc2aad456e618884788fa224fe6bc287109dda881b983e1e7452f19a3d99dc",
+              "durationSec": 24.436
+            },
+            {
+              "startSec": 36.1,
+              "textSha256": "e67c3b4b266031b7d3501f8feba71195402cda6449321e3b753b7469a9528dc0",
+              "durationSec": 8.88
+            },
+            {
+              "startSec": 44.98,
+              "textSha256": "ba2d3eb77697a42bb81bb334de700df4ab106ef09733ba9fc6c8ee9a299ffb94",
+              "durationSec": 16.47
+            },
+            {
+              "startSec": 61.45,
+              "textSha256": "778e288fff3e21dbf8ccb08f6ae23da0bb6203a4bab6cdd2ec55ab5481f2c882",
+              "durationSec": 131.5
+            },
+            {
+              "startSec": 192.95,
+              "textSha256": "0437157e529a58baf5e4f6d9b0536ae137fba83fbf68a00b9f247f03828f7f3b",
+              "durationSec": 123.25
+            },
+            {
+              "startSec": 316.2,
+              "textSha256": "5237d428e4a07ec4b690fe9d3fd163037a569270f48ea4d18d5dc65039c621c7",
+              "durationSec": 17.05
+            },
+            {
+              "startSec": 333.25,
+              "textSha256": "46657e30152821bd279d6ce2f20b0d0811a1cdfb012203cca162b63c72b961fe",
+              "durationSec": 21.3
+            },
+            {
+              "startSec": 354.55,
+              "textSha256": "cc620118988bfed626b8218ada2b63a5c637a4293fccc1f8e30b296ee8d47fde",
+              "durationSec": 12
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/shanxi-museum/stop-04.mp3",
@@ -1502,9 +3121,51 @@
         },
         "4": {
           "src": "audio-assets/shanxi-museum/stop-05.mp3",
-          "durationSeconds": 236,
+          "durationSeconds": 233.05,
           "label": "太原 · 山西博物院晋魂线 · 第 5 站 · 土木华章展厅",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "81345aca4426569ba0fca717eac4f11f0fd877b61a9369d703a1533de47b9834",
+              "durationSec": 14.05
+            },
+            {
+              "startSec": 14.05,
+              "textSha256": "05a67fcb6a000dbce66357a6248b0d3f01406c5f5df94976f6c4a7d6f4532801",
+              "durationSec": 28.3
+            },
+            {
+              "startSec": 42.35,
+              "textSha256": "5dfd3c6fddad9c6d2698e52756d2568923115e3e0d0a782dabe97043ca558169",
+              "durationSec": 9.8
+            },
+            {
+              "startSec": 52.15,
+              "textSha256": "6d9de70313fad122c7acb0d95b1ebf8adb9c2033c82e86ad4942d27e6209861a",
+              "durationSec": 128.25
+            },
+            {
+              "startSec": 180.4,
+              "textSha256": "c0174fc9990278a8484c49e4876d8c25699fd2821e11dc79f4bccc67961e81e7",
+              "durationSec": 14.8
+            },
+            {
+              "startSec": 195.2,
+              "textSha256": "e1bc8d6a856856da6c5f5c14b99a097ca75369174fc11d0eb5eaa3fe02b385cb",
+              "durationSec": 19.05
+            },
+            {
+              "startSec": 214.25,
+              "textSha256": "9fcf2f9ae38437a5bea928c8612021e5de9d324cc575175786680dee4b06197c",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 220.3,
+              "textSha256": "a51d359119e169996ad46f2b2db1245f236abb2886469f97cfc72e60f6625cf7",
+              "durationSec": 12.75
+            }
+          ]
         }
       },
       "intro": {
@@ -1518,9 +3179,56 @@
       "stops": {
         "0": {
           "src": "audio-assets/yongzuo-shuangta/stop-01.mp3",
-          "durationSeconds": 356,
+          "durationSeconds": 354.301,
           "label": "太原 · 永祚寺双塔线 · 第 1 站 · 双塔公园望塔",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "0bcebfc4790db58b9696e0ac0290904b0ed802e88366d8c68fb6ba61aa0f3314",
+              "durationSec": 11.3
+            },
+            {
+              "startSec": 11.3,
+              "textSha256": "e79a16d883d91960a4002499c3941f84d227c61e459fd69f67289a3028a34cf4",
+              "durationSec": 40.8
+            },
+            {
+              "startSec": 52.1,
+              "textSha256": "9330e4321f4a84c39071614f35c3686e0ad519daa4d6a83667b1f48d11dc433c",
+              "durationSec": 7.55
+            },
+            {
+              "startSec": 59.65,
+              "textSha256": "a230226d49dda0fcaec7132225b6424aa52dcda86434ae81df70783423d726c0",
+              "durationSec": 123
+            },
+            {
+              "startSec": 182.65,
+              "textSha256": "6a1bd87d6c56fb195b65fe288f7824f7615317b2249e48cba9089f271b957c40",
+              "durationSec": 125.5
+            },
+            {
+              "startSec": 308.15,
+              "textSha256": "abd9388e4343c61dfce39d893b7fdd863f7da92a65119153a370ddd3d3919bd8",
+              "durationSec": 11.05
+            },
+            {
+              "startSec": 319.2,
+              "textSha256": "253fba7275607873b2e933b6d6ecd0e1ec90b2692398cda988282a45b20e2637",
+              "durationSec": 17.8
+            },
+            {
+              "startSec": 337,
+              "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+              "durationSec": 5.05
+            },
+            {
+              "startSec": 342.05,
+              "textSha256": "2b83fc657c75ce78205675c919ba19ff44f727afc8c3df7adc3510ad76eef189",
+              "durationSec": 12.2509
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/yongzuo-shuangta/stop-02.mp3",
@@ -1536,9 +3244,51 @@
         },
         "3": {
           "src": "audio-assets/yongzuo-shuangta/stop-04.mp3",
-          "durationSeconds": 229,
+          "durationSeconds": 225.3,
           "label": "太原 · 永祚寺双塔线 · 第 4 站 · 塔院与宣文塔",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "5d857400cb029b3802daddcfbf789deeeaf9361778a1979caf11ccc3a1f6615e",
+              "durationSec": 13.3
+            },
+            {
+              "startSec": 13.3,
+              "textSha256": "8b7ea7ce333a5eccfa91e59324e67d3178f645c2b7fd1793913cfac9731da33d",
+              "durationSec": 21.8
+            },
+            {
+              "startSec": 35.1,
+              "textSha256": "5788e0e66c922556a5351cfd8bd82e20c4cd0a5a3d41ef727da29dba9c8aa3be",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 41.15,
+              "textSha256": "739e1280236cb7c8722f5e306d461e149f8b44b4124e86b614a09cb77866febe",
+              "durationSec": 127.75
+            },
+            {
+              "startSec": 168.9,
+              "textSha256": "a7baba2f04326c6849e65dafadec10984326b0ad5e847cd2fa8b14361e80a39a",
+              "durationSec": 18.55
+            },
+            {
+              "startSec": 187.45,
+              "textSha256": "63ba314659077e8b0f4e336dad5193f19b1ab88fe7ea947414c754ca63fcded3",
+              "durationSec": 16.05
+            },
+            {
+              "startSec": 203.5,
+              "textSha256": "c4cecd4b415cf43954abd3e56966a24a91ebea6c72014c95055912a21cdb534e",
+              "durationSec": 7.55
+            },
+            {
+              "startSec": 211.05,
+              "textSha256": "6bde1c5d201c57817ce2913f0b444a62138213ca66f6587b0083fae64bdd44d2",
+              "durationSec": 14.25
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/yongzuo-shuangta/stop-05.mp3",
@@ -1604,9 +3354,56 @@
         },
         "1": {
           "src": "audio-assets/fucheng-walk/stop-02.mp3",
-          "durationSeconds": 352,
+          "durationSeconds": 350.05,
           "label": "太原 · 府城儒释道步行线 · 第 2 站 · 九宫八卦院",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "0fbba35ce87854daf7f1891e2f8eb7b62a93fe44e4e255ac8066d4589b6f8524",
+              "durationSec": 12.3
+            },
+            {
+              "startSec": 12.3,
+              "textSha256": "1f35936c109f8552f24a5539c78f5a9b56e14a131649c139d04b772c77c6cc95",
+              "durationSec": 23.3
+            },
+            {
+              "startSec": 35.6,
+              "textSha256": "3cb4d60e31eaab6cc7214018cc74dd7f6c85d8f437f042ee70f04eabe4705c9a",
+              "durationSec": 7.3
+            },
+            {
+              "startSec": 42.9,
+              "textSha256": "bfdc24ff35ac42c234ad34490759285b3a5e837e9fb350df00b32ab3cb07d1e1",
+              "durationSec": 125.25
+            },
+            {
+              "startSec": 168.15,
+              "textSha256": "aac45c51bc350263136dcc68dcefcc2cf4af3bda10914ebfc10b8d4a51066061",
+              "durationSec": 123
+            },
+            {
+              "startSec": 291.15,
+              "textSha256": "20496b131cddb1e56e4614613ba73542b53128c7f70a526125d24d7901bf72fa",
+              "durationSec": 21.55
+            },
+            {
+              "startSec": 312.7,
+              "textSha256": "c714cd4a7b9f8b4434a267e917c40cb9731ccfaccfa5f332abac39fe9c43dfc7",
+              "durationSec": 16.8
+            },
+            {
+              "startSec": 329.5,
+              "textSha256": "4920fc7609c9be33033935dca6870a286b2100e2e5c24dbb4d351a185ad6208f",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 336.55,
+              "textSha256": "f968ca27cc25d79af9ac9de14e3eb2ef11c777b747ed87f787b38589f799ea9b",
+              "durationSec": 13.5
+            }
+          ]
         },
         "2": {
           "src": "audio-assets/fucheng-walk/stop-03.mp3",
@@ -1616,7 +3413,49 @@
         },
         "3": {
           "src": "audio-assets/fucheng-walk/stop-04.mp3",
-          "durationSeconds": 232,
+          "durationSeconds": 226.550023,
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "b9733e0463702c5391ec6bfe1e0698caa24d8ec903c118a395d59f8bcc3af8be",
+              "durationSec": 12.299999999999999
+            },
+            {
+              "startSec": 12.299999999999999,
+              "textSha256": "f66217fdadfd846d1d4fbfe2b564dc439fd8a3b9b71db84078bf5ded6270350f",
+              "durationSec": 22.300000000000004
+            },
+            {
+              "startSec": 34.6,
+              "textSha256": "653c8178ec3c62f6465dd77f346f1521662c9dd6968142ccd31a4c9085dd762f",
+              "durationSec": 7.549999999999997
+            },
+            {
+              "startSec": 42.15,
+              "textSha256": "375a87aea8018023f36ea0e62d56134d278c1d8cc3457c9cc09691dbc90e7e14",
+              "durationSec": 17.550000000000004
+            },
+            {
+              "startSec": 59.7,
+              "textSha256": "f73fff57e7daa4d85483bdd639f1601a51e063ec1db929f1912d1ae2a82c6b25",
+              "durationSec": 124.25000000000001
+            },
+            {
+              "startSec": 183.95000000000002,
+              "textSha256": "77f8c69c7e014a016b7f46ef9064bc55713009f391836920870dc8b3473473a2",
+              "durationSec": 22.549999999999983
+            },
+            {
+              "startSec": 206.5,
+              "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+              "durationSec": 5.050000000000011
+            },
+            {
+              "startSec": 211.55,
+              "textSha256": "97d94d2cacfbc339d165c2141fd284e7814273bf41604311f8273c0c18ea3878",
+              "durationSec": 15.000022999999999
+            }
+          ],
           "label": "太原 · 府城儒释道步行线 · 第 4 站 · 崇善寺大悲殿",
           "voice": "zh-CN-YunxiNeural"
         },
@@ -1662,9 +3501,56 @@
         },
         "4": {
           "src": "audio-assets/guxiancheng/stop-05.mp3",
-          "durationSeconds": 356,
+          "durationSeconds": 353.8,
           "label": "太原 · 太原古县城十字街线 · 第 5 站 · 城墙东门段",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "a73d28f003fc41cb175817bbee2cf9f552340bab4c5edf5f4dff6813e3b1a41a",
+              "durationSec": 11.3
+            },
+            {
+              "startSec": 11.3,
+              "textSha256": "cfd4b81ebcc4d0fb035f92dfe3b55e65e024e26dadb756c0fce576d2a83c950f",
+              "durationSec": 30.55
+            },
+            {
+              "startSec": 41.85,
+              "textSha256": "7a94fae2e20716f4d5164caa2fe7d28a80817ba310ce3b5650ec9c08642f1df4",
+              "durationSec": 8.8
+            },
+            {
+              "startSec": 50.65,
+              "textSha256": "addab45544ae77404f5cd088e258399d8b27acbbc8c4e712d40e6c0054f4a7bd",
+              "durationSec": 126
+            },
+            {
+              "startSec": 176.65,
+              "textSha256": "aac45c51bc350263136dcc68dcefcc2cf4af3bda10914ebfc10b8d4a51066061",
+              "durationSec": 123
+            },
+            {
+              "startSec": 299.65,
+              "textSha256": "32f038a6097adf8b04c5be33950322994877e35f27ed02dce0877bf5f0f33ae7",
+              "durationSec": 16.8
+            },
+            {
+              "startSec": 316.45,
+              "textSha256": "b022ac62547a8dc7617bdb5077fd44dc278f5847f79dacfa0202a03620944a07",
+              "durationSec": 17.8
+            },
+            {
+              "startSec": 334.25,
+              "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+              "durationSec": 6.8
+            },
+            {
+              "startSec": 341.05,
+              "textSha256": "e27822e53eca25db3d6aa548ce71d51d300e15aea269cefee3675c64335e2fa2",
+              "durationSec": 12.75
+            }
+          ]
         }
       },
       "intro": {
@@ -1678,9 +3564,51 @@
       "stops": {
         "0": {
           "src": "audio-assets/foguang-temple/stop-01.mp3",
-          "durationSeconds": 216,
+          "durationSeconds": 215.05,
           "label": "忻州 · 佛光寺东大殿线 · 第 1 站 · 山门外坡道",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "d9460dcf5b4f70b8aeea9109ece52f4933d8493f12d91337493ea34ff69caec7",
+              "durationSec": 11.8
+            },
+            {
+              "startSec": 11.8,
+              "textSha256": "89dbc9e15fcf2499933225fad62056b8022cba6583372ced6152e737d9f0b4ea",
+              "durationSec": 25.55
+            },
+            {
+              "startSec": 37.35,
+              "textSha256": "d5f37964e7ea58334893364dbf211f2b4e8d3f1666efa3b47f5e8c35d3c2c04f",
+              "durationSec": 7.55
+            },
+            {
+              "startSec": 44.9,
+              "textSha256": "c7a32a25bad2e25612a1732944d5182ed2cfcfdb1a34bb7cad1962c3389c9198",
+              "durationSec": 13.55
+            },
+            {
+              "startSec": 58.45,
+              "textSha256": "570b67eb40fc57febc86e156eb730b36b4ccbaae61b2af5223e91acfbefdf8b6",
+              "durationSec": 125
+            },
+            {
+              "startSec": 183.45,
+              "textSha256": "f37eb7aad2ca5f4b848e08695d9d7b95dbbc746cf79cdfb7f2dd7f52e2039364",
+              "durationSec": 16.05
+            },
+            {
+              "startSec": 199.5,
+              "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+              "durationSec": 5.05
+            },
+            {
+              "startSec": 204.55,
+              "textSha256": "ee19e968503530d14d8a1739cf2792ff84d0069a56f35a0e44aba19a2ce03669",
+              "durationSec": 10.5
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/foguang-temple/stop-02.mp3",
@@ -1696,9 +3624,51 @@
         },
         "3": {
           "src": "audio-assets/foguang-temple/stop-04.mp3",
-          "durationSeconds": 211,
+          "durationSeconds": 211.05,
           "label": "忻州 · 佛光寺东大殿线 · 第 4 站 · 殿内唐塑与题记",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "4311bc8af7a1e1f7255258e7707c789b30095794d6b5433e671017ceee26ddac",
+              "durationSec": 12.3
+            },
+            {
+              "startSec": 12.3,
+              "textSha256": "b59d7207bcf7341b8d08b8a1f323d8d49f63dc6b82b376af1d10b4f504b74672",
+              "durationSec": 23.8
+            },
+            {
+              "startSec": 36.1,
+              "textSha256": "73ae8661ca6fbb5810f397c7192138f60491410c0382703835ffeb62a52c752a",
+              "durationSec": 6.05
+            },
+            {
+              "startSec": 42.15,
+              "textSha256": "9e99a7623bc027f73c7fe96cf9864bf096ccd4c281395bbebad9f10a298de8cf",
+              "durationSec": 13.3
+            },
+            {
+              "startSec": 55.45,
+              "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+              "durationSec": 123
+            },
+            {
+              "startSec": 178.45,
+              "textSha256": "870f3d45ee0a4ebf22d067c53021a3a68f462053a09b12fb120d8c87406c2883",
+              "durationSec": 13.3
+            },
+            {
+              "startSec": 191.75,
+              "textSha256": "599e0bbe6b0bec5c67cbfb37fae611dedfdf524ca6dad3366c559e5f0f6ef737",
+              "durationSec": 7.55
+            },
+            {
+              "startSec": 199.3,
+              "textSha256": "948c013fff23f0c0f1563c1c83bb6f621d68b29756c31c119c58a30e0b036eb6",
+              "durationSec": 11.75
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/foguang-temple/stop-05.mp3",
@@ -1742,16 +3712,75 @@
         },
         "4": {
           "src": "audio-assets/nanchan-temple/stop-05.mp3",
-          "durationSeconds": 218,
+          "durationSeconds": 211.3,
           "label": "忻州 · 南禅寺最早木构线 · 第 5 站 · 佛坛唐塑",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "4c4aa08eff196e83119eb69d387fab248de43e2698b212968088fcc9f37b9189",
+              "durationSec": 12.264
+            },
+            {
+              "startSec": 12.264,
+              "textSha256": "3915a83913e8663b9e8f9c6ab7cd808dea65b326c8b18c64a2788a78a5ea1490",
+              "durationSec": 20.086
+            },
+            {
+              "startSec": 32.35,
+              "textSha256": "8df0600302dd9a58d48f0e89cb1510b099d7d64f86a306a26c2986cb2403ba5d",
+              "durationSec": 8.8
+            },
+            {
+              "startSec": 41.15,
+              "textSha256": "8e3f431d1583cc1afeb82a07170300902ac99a8f3f3ab4398b7f41d6beb0ae0d",
+              "durationSec": 12.05
+            },
+            {
+              "startSec": 53.2,
+              "textSha256": "2f58fdfd89599467c87f5caa24f8e675649aa6a4302171099d218b261fdd9667",
+              "durationSec": 126.25
+            },
+            {
+              "startSec": 179.45,
+              "textSha256": "3726a81bb5bc7d593815e30e62bc60d6614df9c2ecd7101187c7cc35c208c470",
+              "durationSec": 12.3
+            },
+            {
+              "startSec": 191.75,
+              "textSha256": "4c2ad7621da52437f9498713e54f41f6889e9661bd8dc81e4468ab254e7e8374",
+              "durationSec": 6.8
+            },
+            {
+              "startSec": 198.55,
+              "textSha256": "9bad4f0ca9ef34f1991cd42de9b4eae23e89332c1c05cf01757f0902bc749acd",
+              "durationSec": 12.75
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/nanchan-temple/intro.mp3",
-        "durationSeconds": 71,
+        "durationSeconds": 69.15,
         "label": "忻州 · 南禅寺最早木构线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "422d23ac2574c65ca6c8553dfcb34e171723cb8aeccf0915911cc3f863d9a77a",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "7cc4e3e2d2f0cd81d185be1ff122cb0fb1e6c0abedabcdcab1e13a2607e745d9",
+            "durationSec": 24.7
+          },
+          {
+            "startSec": 41.65,
+            "textSha256": "25e551b414bb22fee0c8193533f691eac4914cf90b60b5cf0bc54c4c842fe582",
+            "durationSec": 27.5
+          }
+        ]
       }
     },
     "xinzhou-ancient-city": {
@@ -1816,9 +3845,51 @@
         },
         "3": {
           "src": "audio-assets/yanmenguan-pass/stop-04.mp3",
-          "durationSeconds": 215,
+          "durationSeconds": 210.3,
           "label": "忻州 · 雁门关长城线 · 第 4 站 · 关署与镇边祠",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "3bcc644821318683d997f1d3885d91b34a5743c4ea5c2ace72b9578d3bcfca9f",
+              "durationSec": 10.3
+            },
+            {
+              "startSec": 10.3,
+              "textSha256": "c0eb636851516ecb0864cf5edfd6f448fcf079f3c2639c1f9f630549a8422ffd",
+              "durationSec": 20.3
+            },
+            {
+              "startSec": 30.6,
+              "textSha256": "003cf6d42c6af20c7c55820758b1e400d3a95c696642e48a285d199b33e3c800",
+              "durationSec": 7.3
+            },
+            {
+              "startSec": 37.9,
+              "textSha256": "664a9f48e73c73576003d22d10d28a14976f80ab15551dc1e1408edf369c0bfd",
+              "durationSec": 128.75
+            },
+            {
+              "startSec": 166.65,
+              "textSha256": "2d737a4f0537e5a7fb773f90eb768bba2f434b89b7706f807a16e3ed85de4a6b",
+              "durationSec": 16.3
+            },
+            {
+              "startSec": 182.95,
+              "textSha256": "9ac1639b7b6fd106c4c3aab16b14705bdba815cf95e76f9a904e31888e855d7b",
+              "durationSec": 9.05
+            },
+            {
+              "startSec": 192,
+              "textSha256": "3e795e8c75ae47960389c88a2ed728168621ce1bfd2d7002e490d7a653782463",
+              "durationSec": 6.8
+            },
+            {
+              "startSec": 198.8,
+              "textSha256": "9ea4d4df6c976d276b772dbaec1f8d4135b20affff5ec4536cefcaf94ce4114e",
+              "durationSec": 11.5
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/yanmenguan-pass/stop-05.mp3",
@@ -1850,9 +3921,51 @@
         },
         "2": {
           "src": "audio-assets/daixian-ancient-city/stop-03.mp3",
-          "durationSeconds": 228,
+          "durationSeconds": 226.05,
           "label": "忻州 · 代州古城三宝线 · 第 3 站 · 边靖楼下",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "b6e6c4f877987d44df02ba7d7d633b91403d9f3eee84b0eb41ea226689b9ae4e",
+              "durationSec": 12.05
+            },
+            {
+              "startSec": 12.05,
+              "textSha256": "b00b0c12187ca5241f54acbb5c82499755da19dd0dea93bcaaf065eaece41321",
+              "durationSec": 22.55
+            },
+            {
+              "startSec": 34.6,
+              "textSha256": "39d66b939e1a7912eb8554f7eda7395731327c43f2e313e233d4a1460d9e0e67",
+              "durationSec": 9.55
+            },
+            {
+              "startSec": 44.15,
+              "textSha256": "3423d665feaa411b726fcf4fdf0df278057d4af1be8e504f4618ea0592506ad5",
+              "durationSec": 14.55
+            },
+            {
+              "startSec": 58.7,
+              "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+              "durationSec": 124.25
+            },
+            {
+              "startSec": 182.95,
+              "textSha256": "588bfc370912014d7b0c0b31faecb44e025504a55b44b59d53a15f4fd7d6b463",
+              "durationSec": 15.55
+            },
+            {
+              "startSec": 198.5,
+              "textSha256": "58a347ab602d4703cd1df86afa1b7e29feff1236ef3c97364b180ca44ff5ceea",
+              "durationSec": 16.55
+            },
+            {
+              "startSec": 215.05,
+              "textSha256": "6fe2f84c62e5cc3f4b24d956263578a489e30a06eae8f6541c9deb6bffc060f7",
+              "durationSec": 11
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/daixian-ancient-city/stop-04.mp3",
@@ -1909,9 +4022,26 @@
       },
       "intro": {
         "src": "audio-assets/chongfu-temple/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 69.4,
         "label": "朔州 · 崇福寺金代艺术线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "21a960486290c20e0c06d2904a1534e984e5831c4a95e6e9e975a1eadebe05a0",
+            "durationSec": 17.45
+          },
+          {
+            "startSec": 17.45,
+            "textSha256": "2093bbed11d8d92408e50105a5d81c24ded5c248810fc3109c03466e2cf3fc8e",
+            "durationSec": 23.2
+          },
+          {
+            "startSec": 40.65,
+            "textSha256": "f8b7f5ddc7195b3eaa0a5e49622e0759a21dee93a5ae1183db118e0890df7c54",
+            "durationSec": 28.75
+          }
+        ]
       }
     },
     "shuozhou-old-city": {
@@ -1958,15 +4088,99 @@
       "stops": {
         "0": {
           "src": "audio-assets/jingtu-temple/stop-01.mp3",
-          "durationSeconds": 225,
+          "durationSeconds": 220.55,
           "label": "朔州 · 应县净土寺辽金遗珠线 · 第 1 站 · 木塔东门街口",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "b3d7c37b51d7a99bce0dcff14a5ea58df8026424e3f157b451b9b6e54c87b972",
+              "durationSec": 12.8
+            },
+            {
+              "startSec": 12.8,
+              "textSha256": "ff4a25cc342d670874413dd0427bb5edfcbbe2d886ff13fd93d52b2fa93878f6",
+              "durationSec": 17.55
+            },
+            {
+              "startSec": 30.35,
+              "textSha256": "da82d8b1b232090935370eba7e6879f712d293fae2d6f8264e73ba635a246399",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 38.15,
+              "textSha256": "4f5a3b1621d91a0fbd534557598add7f5713d5e76748bee8115473c0136c03f2",
+              "durationSec": 14.8
+            },
+            {
+              "startSec": 52.95,
+              "textSha256": "1ca9f908916bf63de336e094205a346560914385f0086001ed15ed831cd6163b",
+              "durationSec": 124.25
+            },
+            {
+              "startSec": 177.2,
+              "textSha256": "8b6a4895dc6b5c4b6a38b7bd6b44dfe9611dbdbf99fc91530dbf0350be2bc10b",
+              "durationSec": 16.55
+            },
+            {
+              "startSec": 193.75,
+              "textSha256": "70b076dd92a960e7661fb5e897781d563d0a66b46fad2f7b04d33e1594198cd1",
+              "durationSec": 15.05
+            },
+            {
+              "startSec": 208.8,
+              "textSha256": "ca57c890756c9726eba0f962c1a0db3556b6199d05ee024af1c992b593fb706c",
+              "durationSec": 11.75
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/jingtu-temple/stop-02.mp3",
-          "durationSeconds": 216,
+          "durationSeconds": 215.55,
           "label": "朔州 · 应县净土寺辽金遗珠线 · 第 2 站 · 净土寺山门",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "e2984aeef64ef86158d2d39f97a2414801996ae904d259749727e9e7c350e1bf",
+              "durationSec": 12.05
+            },
+            {
+              "startSec": 12.05,
+              "textSha256": "f1c079de0c337adb7e6d5d1a9405104f993444f338636eff7d7dbaf0b90798fe",
+              "durationSec": 23.55
+            },
+            {
+              "startSec": 35.6,
+              "textSha256": "89ac8868955e81d524ba06837771cb92fd29f3d9f9a15697314af62913897bd3",
+              "durationSec": 6.3
+            },
+            {
+              "startSec": 41.9,
+              "textSha256": "be6c47004cbe894fd2d594dc6ed9538b0894b52179a3921cbd50ecac6e3e8145",
+              "durationSec": 17.05
+            },
+            {
+              "startSec": 58.95,
+              "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+              "durationSec": 123
+            },
+            {
+              "startSec": 181.95,
+              "textSha256": "92162c5bb9f21b27b24e87330bbd93ddd3a45e42c8456e250fe6b68a473f155d",
+              "durationSec": 15.55
+            },
+            {
+              "startSec": 197.5,
+              "textSha256": "d102a5d22f45fefd9ced41622b4e739bb2b079109ab9347a451af99c2bd380b9",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 205.3,
+              "textSha256": "88f21021e1c36beca142a8751170c8f07d50f6341b1c5b82bc065d4b34b79cc2",
+              "durationSec": 10.25
+            }
+          ]
         },
         "2": {
           "src": "audio-assets/jingtu-temple/stop-03.mp3",
@@ -1989,18 +4203,77 @@
       },
       "intro": {
         "src": "audio-assets/jingtu-temple/intro.mp3",
-        "durationSeconds": 75,
+        "durationSeconds": 72.4,
         "label": "朔州 · 应县净土寺辽金遗珠线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "9b84877516e5643275d80a9288997c7d39fc9e8e886cd8c9896427aa02048296",
+            "durationSec": 17.7
+          },
+          {
+            "startSec": 17.7,
+            "textSha256": "c9bcd90cdbe8813e7c73afd024a7f4ee8f89edc24def88a18bec056efa836caf",
+            "durationSec": 24.95
+          },
+          {
+            "startSec": 42.65,
+            "textSha256": "72590d0d02f2ac107265a66971bcd4b7c5464ee0e2219471bcbb67f63040c3cd",
+            "durationSec": 29.75
+          }
+        ]
       }
     },
     "guangwu-great-wall": {
       "stops": {
         "0": {
           "src": "audio-assets/guangwu-great-wall/stop-01.mp3",
-          "durationSeconds": 221,
+          "durationSeconds": 214.8,
           "label": "朔州 · 山阴广武长城古城线 · 第 1 站 · 旧广武城城门",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "96afbbcb276ca76f95d8d4f2384fd74240b3a6c184e1db698f27cf5dbf7028d7",
+              "durationSec": 9.6
+            },
+            {
+              "startSec": 9.6,
+              "textSha256": "184c2827bc670bb1a3833608a6caeb8ce29cc55a9bd1591eba95027835bb7de4",
+              "durationSec": 18.5
+            },
+            {
+              "startSec": 28.1,
+              "textSha256": "a6b5262718b77708c07e5d4c63a35bba2ac3f1de073622bd7ef96e345eabbef5",
+              "durationSec": 10.3
+            },
+            {
+              "startSec": 38.4,
+              "textSha256": "aac45c51bc350263136dcc68dcefcc2cf4af3bda10914ebfc10b8d4a51066061",
+              "durationSec": 123
+            },
+            {
+              "startSec": 161.4,
+              "textSha256": "23f5dd94d10f754aea47cbbc0227e3b42afe6582d4f6cfb95f0c2f63c4b4d7ce",
+              "durationSec": 16.55
+            },
+            {
+              "startSec": 177.95,
+              "textSha256": "755306b0d9f6bbf7670612e7c9acfb1af6448ec5c3e179ae40df7fbd7a21c1cb",
+              "durationSec": 17.8
+            },
+            {
+              "startSec": 195.75,
+              "textSha256": "4920fc7609c9be33033935dca6870a286b2100e2e5c24dbb4d351a185ad6208f",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 202.8,
+              "textSha256": "a5ee39996798680f8358b483713d97a30f89f4cd7696db976b0d294443c5a7ed",
+              "durationSec": 12
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/guangwu-great-wall/stop-02.mp3",
@@ -2038,9 +4311,51 @@
       "stops": {
         "0": {
           "src": "audio-assets/shahukou-west/stop-01.mp3",
-          "durationSeconds": 227,
+          "durationSeconds": 223.55,
           "label": "朔州 · 右玉杀虎口西口线 · 第 1 站 · 右玉县博物馆",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "3fca85dd4586c265f02a576072fa7702e5cbbaabf58b5cfa10ebe3a2000bcdc9",
+              "durationSec": 11.55
+            },
+            {
+              "startSec": 11.55,
+              "textSha256": "cd2d69768eb676b9393ca2e05d46072969948c8a3bb2dfd3de8935ac97785135",
+              "durationSec": 26.05
+            },
+            {
+              "startSec": 37.6,
+              "textSha256": "644e019a123e8f3db50ca8377610a3fa142b4d1f253f63361abd0bb601c6ed38",
+              "durationSec": 10.05
+            },
+            {
+              "startSec": 47.65,
+              "textSha256": "6d9de70313fad122c7acb0d95b1ebf8adb9c2033c82e86ad4942d27e6209861a",
+              "durationSec": 128.25
+            },
+            {
+              "startSec": 175.9,
+              "textSha256": "5b32dead5cc33eea18b54b9c39e033e3262b78ed2029ca6615c2fa23140be139",
+              "durationSec": 16.05
+            },
+            {
+              "startSec": 191.95,
+              "textSha256": "4382fbcaca58fff0a116ff3f85d72212a23ea9e5aaf4589ccd2ec527f7f6c315",
+              "durationSec": 13.8
+            },
+            {
+              "startSec": 205.75,
+              "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+              "durationSec": 6.55
+            },
+            {
+              "startSec": 212.3,
+              "textSha256": "91fc327a307c8529d176a58666ce4ef171d275fa6579f5f6da49e80b84c4f078",
+              "durationSec": 11.25
+            }
+          ]
         },
         "1": {
           "src": "audio-assets/shahukou-west/stop-02.mp3",
@@ -2056,9 +4371,56 @@
         },
         "3": {
           "src": "audio-assets/shahukou-west/stop-04.mp3",
-          "durationSeconds": 350,
+          "durationSeconds": 344.05,
           "label": "朔州 · 右玉杀虎口西口线 · 第 4 站 · 杀虎堡",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "e5eb4be627f88eb8c798127566f5bc4d0fc239831dd6bee436611aae191ff35a",
+              "durationSec": 13.8
+            },
+            {
+              "startSec": 13.8,
+              "textSha256": "b404c9419dd0b093759ac8dda78214f4554b81498a85a2dd8a1cad6a99d3d720",
+              "durationSec": 19.3
+            },
+            {
+              "startSec": 33.1,
+              "textSha256": "b117ad46b950fd6ae6c5ec045a8c13041ee12d9cbde9f2f45423a6bbae033055",
+              "durationSec": 7.8
+            },
+            {
+              "startSec": 40.9,
+              "textSha256": "a230226d49dda0fcaec7132225b6424aa52dcda86434ae81df70783423d726c0",
+              "durationSec": 123
+            },
+            {
+              "startSec": 163.9,
+              "textSha256": "6a1bd87d6c56fb195b65fe288f7824f7615317b2249e48cba9089f271b957c40",
+              "durationSec": 125.5
+            },
+            {
+              "startSec": 289.4,
+              "textSha256": "57dd6536357d8da13b554b573861d48bff8562ef51030dd6f0a82765b657f8d3",
+              "durationSec": 17.8
+            },
+            {
+              "startSec": 307.2,
+              "textSha256": "b01f18d218d373515bb277ac80f024a74d3fafad88a97a99146ca9157523de43",
+              "durationSec": 19.3
+            },
+            {
+              "startSec": 326.5,
+              "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+              "durationSec": 5.05
+            },
+            {
+              "startSec": 331.55,
+              "textSha256": "c883b6ded9203044b07b326af27075e71eaf98fcfa22372193a271c0a5f9d198",
+              "durationSec": 12.5
+            }
+          ]
         },
         "4": {
           "src": "audio-assets/shahukou-west/stop-05.mp3",
@@ -2109,9 +4471,26 @@
       },
       "intro": {
         "src": "audio-assets/haizhou-guandi/intro.mp3",
-        "durationSeconds": 76,
+        "durationSeconds": 74.15,
         "label": "运城 · 解州关帝庙帝王规制线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "f7a83ce0d8fe4418553749d9af3f0617b848469a7a4e3c40a9bcca4a90e91c86",
+            "durationSec": 16.7
+          },
+          {
+            "startSec": 16.7,
+            "textSha256": "bb2ffdc7155f31945936206d12cea7e5b6f2cded8de1194ee2080025bb661586",
+            "durationSec": 29.2
+          },
+          {
+            "startSec": 45.9,
+            "textSha256": "558067412904bf586e765aaa8dc2cd76bc19868074da7d53190abd829881dd24",
+            "durationSec": 28.25
+          }
+        ]
       }
     },
     "pujiu-temple": {
@@ -2349,9 +4728,26 @@
       },
       "intro": {
         "src": "audio-assets/beijing-temple-of-heaven/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 69.65,
         "label": "北京 · 天坛祭天线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "8524772b43e8675dcb20ca0925deda2eea33bdf7b7f4ccf305f216b51898b9aa",
+            "durationSec": 15.95
+          },
+          {
+            "startSec": 15.95,
+            "textSha256": "2551cf859961e7878dacab19f057c44529a75cf79e91eec3befebb990cd4a285",
+            "durationSec": 25.2
+          },
+          {
+            "startSec": 41.15,
+            "textSha256": "c68ad72a6fe8e4e1b71cf864f76733483844fa431749c403849c30b94e812374",
+            "durationSec": 28.5
+          }
+        ]
       }
     },
     "beijing-summer-palace": {
@@ -2589,9 +4985,26 @@
       },
       "intro": {
         "src": "audio-assets/shanghai-suzhou-creek/intro.mp3",
-        "durationSeconds": 76,
+        "durationSeconds": 73.9,
         "label": "上海 · 苏州河北岸工业遗产线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "256ab2bc6df41d1f47a35be6b8da513346c09ead6597f6f4c744f94c114afa01",
+            "durationSec": 17.2
+          },
+          {
+            "startSec": 17.2,
+            "textSha256": "eec816993b342bbc11faa9dc09a5e383ba86b864508f6892d6bc0b2688b5ed50",
+            "durationSec": 27.7
+          },
+          {
+            "startSec": 44.9,
+            "textSha256": "bc5e713bed0545e769ee55c44a1c7395293b24c01252f834c565f75205bdfbda",
+            "durationSec": 29
+          }
+        ]
       }
     },
     "xian-dayan-pagoda": {
@@ -2629,9 +5042,26 @@
       },
       "intro": {
         "src": "audio-assets/xian-dayan-pagoda/intro.mp3",
-        "durationSeconds": 76,
+        "durationSeconds": 73.9,
         "label": "西安 · 大雁塔到大唐不夜城线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "189dbf2ccc4a8f6c7a21d4e52b4fd7dea52500732d0c188a0f364d184d534a7f",
+            "durationSec": 17.7
+          },
+          {
+            "startSec": 17.7,
+            "textSha256": "f520ca2f81fcb7f7087ffcae3d0e343c18962790846a6cdce8ba92a49a7776bc",
+            "durationSec": 25.2
+          },
+          {
+            "startSec": 42.9,
+            "textSha256": "1f906b07a1914a70868e64c7c265768e5b1689de3f0e5c63d8855019dc41bf47",
+            "durationSec": 31
+          }
+        ]
       }
     },
     "xian-xiaoyan-temple": {
@@ -2669,9 +5099,26 @@
       },
       "intro": {
         "src": "audio-assets/xian-xiaoyan-temple/intro.mp3",
-        "durationSeconds": 73,
+        "durationSeconds": 70.9,
         "label": "西安 · 小雁塔到西安博物院线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "896b0d25efbbdd9a003e0b47063b37270af80f62e77b3fe313cf853987ec8869",
+            "durationSec": 17.45
+          },
+          {
+            "startSec": 17.45,
+            "textSha256": "fbc80f1059e883c12b9009ef046f5e2f147a07099171ddce25e872a91f7276cc",
+            "durationSec": 24.45
+          },
+          {
+            "startSec": 41.9,
+            "textSha256": "4c73cee59f1393cd48667fbaed7fd5de9d406584cb7760dfd514e082abf0c7db",
+            "durationSec": 29
+          }
+        ]
       }
     },
     "xian-daming-palace": {
@@ -2789,9 +5236,26 @@
       },
       "intro": {
         "src": "audio-assets/chengdu-dufu/intro.mp3",
-        "durationSeconds": 69,
+        "durationSeconds": 66.902,
         "label": "成都 · 杜甫草堂诗圣线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "6844f8687d5ceb59439315b9729f2561f21846cbc66e6effe9d8d00fb26eb678",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "32e64a937a0020af888811580dde518530e5142f78bd43d9df7320041a4b1358",
+            "durationSec": 22.95
+          },
+          {
+            "startSec": 39.4,
+            "textSha256": "b9aa34b4aa2aaf5e2e7b07aef6e4c02c6573bb61ff0ee282390ee908584da276",
+            "durationSec": 27.5017
+          }
+        ]
       }
     },
     "chengdu-jinsha": {
@@ -2949,9 +5413,26 @@
       },
       "intro": {
         "src": "audio-assets/hangzhou-lingyin/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 67.4,
         "label": "杭州 · 灵隐寺飞来峰线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "e4e4968846e8de3b86af1e0e25d9374cb7f212ffcc601bda88998b4cae2a35e6",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "20e4259f4d89ca776a188ea7008ff315de1f95f7e07555c87fdd7f3241d94b40",
+            "durationSec": 23.45
+          },
+          {
+            "startSec": 40.4,
+            "textSha256": "52005045bc33a1d480cad43323e33e821eab16fa4431b1aa55e3b9bc9860a54d",
+            "durationSec": 27
+          }
+        ]
       }
     },
     "hangzhou-hefang": {
@@ -2989,9 +5470,26 @@
       },
       "intro": {
         "src": "audio-assets/hangzhou-hefang/intro.mp3",
-        "durationSeconds": 72,
+        "durationSeconds": 70.15,
         "label": "杭州 · 南宋御街清河坊线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "0e410be68ba28bb0bae5c5503774401bdd91efaf71c51652b96c6aab2451bffc",
+            "durationSec": 16.2
+          },
+          {
+            "startSec": 16.2,
+            "textSha256": "2d1842d88c02c538017d5ad0202cff8aa9fbca24f9c6c58d89f4499340b8078e",
+            "durationSec": 23.7
+          },
+          {
+            "startSec": 39.9,
+            "textSha256": "81e946c1d1271dbf7e53abbe392b218e530cb7d3dd968d0ee7cd69828b5b5a93",
+            "durationSec": 30.25
+          }
+        ]
       }
     },
     "hangzhou-liangzhu": {
@@ -3149,9 +5647,26 @@
       },
       "intro": {
         "src": "audio-assets/suzhou-hanshan/intro.mp3",
-        "durationSeconds": 77,
+        "durationSeconds": 75.15,
         "label": "苏州 · 寒山寺枫桥听钟线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "63aa1fa789d9d5fb4f9d7b6768e0e10f1cab7221067b1800b8b778878d111def",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "f092308083b1cc28b120d4de8b4fe93ae4bb2e3702d84ec434541ff4f982b0e1",
+            "durationSec": 30.2
+          },
+          {
+            "startSec": 47.15,
+            "textSha256": "d4e3e7c5852e168c10412d2d7704ca83dfa4f991a5d6bc42a630c3359d035aa0",
+            "durationSec": 28
+          }
+        ]
       }
     },
     "suzhou-panmen": {
@@ -3189,9 +5704,26 @@
       },
       "intro": {
         "src": "audio-assets/suzhou-panmen/intro.mp3",
-        "durationSeconds": 76,
+        "durationSeconds": 73.9,
         "label": "苏州 · 盘门水陆城门线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "877283a365ed51f9895ab2b06e00ed9e1c5dd003e33556842b3f7a0950658095",
+            "durationSec": 17.2
+          },
+          {
+            "startSec": 17.2,
+            "textSha256": "c83e9a50e4c68e11a23da3ac6124dfc20b837a597166d2fec4b4b271cc3e3195",
+            "durationSec": 29.45
+          },
+          {
+            "startSec": 46.65,
+            "textSha256": "1562b7308c8637d347846dcdd27e15b1665d2bae28d24da91f53233b6fbaab7b",
+            "durationSec": 27.25
+          }
+        ]
       }
     },
     "suzhou-canglang": {
@@ -3229,9 +5761,26 @@
       },
       "intro": {
         "src": "audio-assets/suzhou-canglang/intro.mp3",
-        "durationSeconds": 78,
+        "durationSeconds": 75.65,
         "label": "苏州 · 沧浪亭借景线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "90c52aa5d8e97aee30273693445d5fbc3066770c1f4a5dc022b03f18ab00515a",
+            "durationSec": 16.7
+          },
+          {
+            "startSec": 16.7,
+            "textSha256": "3cddca5453b1ff7ec85f766e406c6cd44e3e0472442aaf29e8e969481baa59e1",
+            "durationSec": 30.45
+          },
+          {
+            "startSec": 47.15,
+            "textSha256": "273e8f88c108e7969893acc85ff2603a3a0cd9e881ce882c5759edf90999436f",
+            "durationSec": 28.5
+          }
+        ]
       }
     },
     "nanjing-mingxiaoling": {
@@ -3389,9 +5938,26 @@
       },
       "intro": {
         "src": "audio-assets/nanjing-chaotiangong/intro.mp3",
-        "durationSeconds": 76,
+        "durationSeconds": 73.65,
         "label": "南京 · 朝天宫府学线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "4e71a4a264808af4162a4687e25361052f4941a7bc92e07e46f4cf6254df3bcf",
+            "durationSec": 16.2
+          },
+          {
+            "startSec": 16.2,
+            "textSha256": "0e125122e99c690751d7332af177c3428e95da5ac11e4ee08635fe21b0f8c785",
+            "durationSec": 30.7
+          },
+          {
+            "startSec": 46.9,
+            "textSha256": "818a8d6b51ba3ad728df6dc2f85dfc5b49a2001d17018ca735ca2789cb199df6",
+            "durationSec": 26.75
+          }
+        ]
       }
     },
     "guilin-wangcheng": {
@@ -3429,9 +5995,26 @@
       },
       "intro": {
         "src": "audio-assets/guilin-wangcheng/intro.mp3",
-        "durationSeconds": 79,
+        "durationSeconds": 76.9,
         "label": "桂林 · 靖江王城中轴线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "1a8426e9730219155ede8ae83ec67af0ce8c45a87cc279446411e9f31cdcabee",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "e2422c609e4b57c13aaa49a08990adbe32e0227ac155e46f2b3d62f62a36920e",
+            "durationSec": 30.45
+          },
+          {
+            "startSec": 47.4,
+            "textSha256": "49e2007ec3012aaff331cf657cb603e0038ebf15a4938a375682475c8bd7cd95",
+            "durationSec": 29.5
+          }
+        ]
       }
     },
     "guilin-lingqu": {
@@ -3469,9 +6052,26 @@
       },
       "intro": {
         "src": "audio-assets/guilin-lingqu/intro.mp3",
-        "durationSeconds": 79,
+        "durationSeconds": 76.9,
         "label": "桂林 · 兴安灵渠古运河线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "b4addba754ebead9bee9f0a6ec02e6dc1837dbbe353100cd27ec8d5ce1550032",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "7284be9618cff103aff0140cf97eaafc3a1ef5a893c97a60216b7d1f567a2618",
+            "durationSec": 29.45
+          },
+          {
+            "startSec": 46.4,
+            "textSha256": "3f2ac59fd939661fc56037aec5fcdca3921ef97fffc3869fcd6a917bfb04fe2e",
+            "durationSec": 30.5
+          }
+        ]
       }
     },
     "guilin-daxu": {
@@ -3542,16 +6142,75 @@
         },
         "4": {
           "src": "audio-assets/guilin-gongcheng/stop-05.mp3",
-          "durationSeconds": 239,
+          "durationSeconds": 237.8,
           "label": "桂林 · 恭城文武庙古建筑线 · 第 5 站 · 周渭祠与湖南会馆",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "bc0d225e0de5eecd0f240fb3e7fcd36a1f2eb4dabde74742f93e3df53e8377b9",
+              "durationSec": 17.55
+            },
+            {
+              "startSec": 17.55,
+              "textSha256": "ed64c6997654c11b4e9a8acd1d465868b7389b0e1f1cab4e9b9ae8fab8e3c372",
+              "durationSec": 35.05
+            },
+            {
+              "startSec": 52.6,
+              "textSha256": "f5583ef405aa924c1ce97759728293dc6f9d5dbe0b682181a43dc15843c1dc7a",
+              "durationSec": 9.3
+            },
+            {
+              "startSec": 61.9,
+              "textSha256": "5cb01bcb32d49809f1e7332a25f03932c54856f26353015e4f9a14da752afb3a",
+              "durationSec": 14.55
+            },
+            {
+              "startSec": 76.45,
+              "textSha256": "fdd431dbbd82e95db4ca259ba90a1ed5c9d9acc1fd1ebfb7629622753388af42",
+              "durationSec": 127.25
+            },
+            {
+              "startSec": 203.7,
+              "textSha256": "11f2446227feef7b0ae995f9807460d2177f9918e033362fd89243bad10d721b",
+              "durationSec": 15.3
+            },
+            {
+              "startSec": 219,
+              "textSha256": "4920fc7609c9be33033935dca6870a286b2100e2e5c24dbb4d351a185ad6208f",
+              "durationSec": 7.05
+            },
+            {
+              "startSec": 226.05,
+              "textSha256": "71f1f55c5b0a7b61ac6cf01a9d0e02b15f75e5e43062ae82f659d731e44c8e71",
+              "durationSec": 11.75
+            }
+          ]
         }
       },
       "intro": {
         "src": "audio-assets/guilin-gongcheng/intro.mp3",
-        "durationSeconds": 80,
+        "durationSeconds": 78.15,
         "label": "桂林 · 恭城文武庙古建筑线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "214d00d5db58f2774da4903c4e308be122aa31d5cd6f81f971b43a96b519e904",
+            "durationSec": 17.2
+          },
+          {
+            "startSec": 17.2,
+            "textSha256": "8d662fb681f3923e29dd5836f243f56c4877fcab1b0fc79a1cef638059701543",
+            "durationSec": 31.95
+          },
+          {
+            "startSec": 49.15,
+            "textSha256": "2a4a38d32d3214c5e1e92ddfe23b78ed2d7b2b2f246dcd4caa4f3a5eb7a4bcd0",
+            "durationSec": 29
+          }
+        ]
       }
     },
     "chongqing-dazu": {
@@ -3789,9 +6448,26 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-twin-temples/intro.mp3",
-        "durationSeconds": 77,
+        "durationSeconds": 75.15,
         "label": "广州 · 光孝六榕双寺线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "9fdced3e9d9cf6803b69ca5dbe877e14ca4acb047e1a93df77d7ec50fabc95f1",
+            "durationSec": 16.7
+          },
+          {
+            "startSec": 16.7,
+            "textSha256": "dc8e684c8f8e2ffb245f69fafd6b5ef8326365a01d8e460b3566e5e16f19ad85",
+            "durationSec": 30.95
+          },
+          {
+            "startSec": 47.65,
+            "textSha256": "fa298633f4da414f3a06e7163138f2e836b36dfbec5d5d50bbdf84d69dbba719",
+            "durationSec": 27.5
+          }
+        ]
       }
     },
     "guangzhou-nanyue-beijinglu": {
@@ -3869,9 +6545,26 @@
       },
       "intro": {
         "src": "audio-assets/guangzhou-shishi-yanjiang/intro.mp3",
-        "durationSeconds": 81,
+        "durationSeconds": 78.4,
         "label": "广州 · 石室到沿江西路线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "e68fd3cb9c40a544ed4224270b71ba31c5af8f7d47bbc1d6f2bd05def4a06b73",
+            "durationSec": 17.95
+          },
+          {
+            "startSec": 17.95,
+            "textSha256": "42f04583aeaa0a20a1a94bc38012b3d0e818f55fe2e03874e033bb10c15cdabc",
+            "durationSec": 31.2
+          },
+          {
+            "startSec": 49.15,
+            "textSha256": "c594b91dd90c06c71341c7393abf184038f5d00c312511d9dc8b53492dbbe873",
+            "durationSec": 29.25
+          }
+        ]
       }
     },
     "longxing-temple": {
@@ -3930,9 +6623,56 @@
         },
         "2": {
           "src": "audio-assets/zhaozhou-bridge/stop-03.mp3",
-          "durationSeconds": 365,
+          "durationSeconds": 365.8,
           "label": "石家庄 · 赵州桥千年石拱线 · 第 3 站 · 栏板龙雕",
-          "voice": "zh-CN-YunxiNeural"
+          "voice": "zh-CN-YunxiNeural",
+          "segments": [
+            {
+              "startSec": 0,
+              "textSha256": "acb3bd054aa63ef1c2937694708f449b5ff3dc8a8062d9c414371bf9bf84a6ae",
+              "durationSec": 9.336
+            },
+            {
+              "startSec": 9.336,
+              "textSha256": "3795ccd9d05abe194bb88ba2672be5b377a51bf1cab6cb5fa47e9752f1e2ea7b",
+              "durationSec": 43.764
+            },
+            {
+              "startSec": 53.1,
+              "textSha256": "5d5d9f789f3a1b67c65a0d01ea5387b0a84cfa58508620749e4b5f70d59aa167",
+              "durationSec": 9.8
+            },
+            {
+              "startSec": 62.9,
+              "textSha256": "dd4015d9a6873be117ef96a79eb6b10acd9d70ca7a81f96fa4b87d22e36454b0",
+              "durationSec": 10.8
+            },
+            {
+              "startSec": 73.7,
+              "textSha256": "0e973d4b8b79e6aa2d44f7a0ac7576fb57463d68d2a8acdbae6bbfcb9a3d8748",
+              "durationSec": 125.25
+            },
+            {
+              "startSec": 198.95,
+              "textSha256": "4dbf26500bad1d56559cd3574d9345f90a48fac1fba53a5381916973cc4c8464",
+              "durationSec": 125.5
+            },
+            {
+              "startSec": 324.45,
+              "textSha256": "2a676befdbaf7108f770da7ec34f4fbf595fd3d362e4f32c21a09ea3a8aa037b",
+              "durationSec": 15.3
+            },
+            {
+              "startSec": 339.75,
+              "textSha256": "f8e33af958863540f07ca0a672ccdc28ebe8b4640d4d25f74a63aa617b24a459",
+              "durationSec": 15.05
+            },
+            {
+              "startSec": 354.8,
+              "textSha256": "c3a06872f9521ef0f68becc0db1cc66daad42949acf8580d99a1424b260886bc",
+              "durationSec": 11
+            }
+          ]
         },
         "3": {
           "src": "audio-assets/zhaozhou-bridge/stop-04.mp3",
@@ -4069,9 +6809,26 @@
       },
       "intro": {
         "src": "audio-assets/zhengding-towers/intro.mp3",
-        "durationSeconds": 70,
+        "durationSeconds": 67.65,
         "label": "石家庄 · 正定四塔古城线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "dfdc00c69eb316b859357ce7ea830389e3975d650b6ecf09b212712b422694de",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "0fb0874ef56a621cf10ef71be91c07d7c88738a693c8c869916e5ad8f9fe39b6",
+            "durationSec": 23.28
+          },
+          {
+            "startSec": 40.23,
+            "textSha256": "c6b794c1fa0373a99564ceb875ed1fe9125c1e2bb8516d1e303e515657959d49",
+            "durationSec": 27.42
+          }
+        ]
       }
     },
     "cangyan-bridge": {
@@ -4109,9 +6866,26 @@
       },
       "intro": {
         "src": "audio-assets/cangyan-bridge/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 64.65,
         "label": "石家庄 · 苍岩山桥楼殿线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "a974d1223ded6009b1b1d3e0cc62a35446342ad5ad75660ba351b9b223b2f65d",
+            "durationSec": 16.7
+          },
+          {
+            "startSec": 16.7,
+            "textSha256": "61ce6250a58c780ca94f2a924c114f1b9ed91d830ac8acc8e52101c0c52bf0e7",
+            "durationSec": 21.45
+          },
+          {
+            "startSec": 38.15,
+            "textSha256": "5cd0d531e6c60e17189c3f5059ea69d0fd6972c9a5803906fc89ccdbbe20a27a",
+            "durationSec": 26.5
+          }
+        ]
       }
     },
     "jiayuguan-fort": {
@@ -4229,9 +7003,26 @@
       },
       "intro": {
         "src": "audio-assets/diyidun-taolaihe/intro.mp3",
-        "durationSeconds": 68,
+        "durationSeconds": 65.4,
         "label": "嘉峪关 · 长城第一墩·讨赖河线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "947aff69934e93e6a55b02b4c7c2b68fcef9deeca8a6b0d23ce1f5ee6c0b2320",
+            "durationSec": 17.45
+          },
+          {
+            "startSec": 17.45,
+            "textSha256": "d82788c9ed03253b4e175f8e503e6e116de61a76e70745b5a897d40254bfb904",
+            "durationSec": 20.95
+          },
+          {
+            "startSec": 38.4,
+            "textSha256": "924a30097f08dadcde72dfce236eb23dc8d9476676fbad93d91d936cb8bc73d2",
+            "durationSec": 27
+          }
+        ]
       }
     },
     "weijin-tombs": {
@@ -4429,9 +7220,26 @@
       },
       "intro": {
         "src": "audio-assets/leitai-han-tomb/intro.mp3",
-        "durationSeconds": 66,
+        "durationSeconds": 64.15,
         "label": "武威 · 雷台汉墓铜奔马线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "791ca981ebb2613f5ad020717d646225655a965938543501f5f317722deafef7",
+            "durationSec": 16.7
+          },
+          {
+            "startSec": 16.7,
+            "textSha256": "87922e55183a843cbda77a50d4f6e4a087ef84424c33a5cebf92b93d4697d17d",
+            "durationSec": 21.2
+          },
+          {
+            "startSec": 37.9,
+            "textSha256": "b7ba5adce838fac81b3f7212308343f4924fdbb15a7d1e846fe427e74f431f9b",
+            "durationSec": 26.25
+          }
+        ]
       }
     },
     "wuwei-wenmiao": {
@@ -4469,9 +7277,26 @@
       },
       "intro": {
         "src": "audio-assets/wuwei-wenmiao/intro.mp3",
-        "durationSeconds": 64,
+        "durationSeconds": 61.9,
         "label": "武威 · 武威文庙西夏碑线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "0596a8c36a1d63c71cd2c4151003a1b4ed38041268c259eefe45dd4cbde94240",
+            "durationSec": 16.95
+          },
+          {
+            "startSec": 16.95,
+            "textSha256": "30a5404ebc88acf39da7bcc6ed559c97de08d8a1af8cdd77516b2d926130a2c9",
+            "durationSec": 19.7
+          },
+          {
+            "startSec": 36.65,
+            "textSha256": "358183bba10610884f505aaeef992e869fa28f1a1b4e6599d5a64f277682a25c",
+            "durationSec": 25.25
+          }
+        ]
       }
     },
     "luoshi-temple": {
@@ -4669,9 +7494,26 @@
       },
       "intro": {
         "src": "audio-assets/mati-temple/intro.mp3",
-        "durationSeconds": 67,
+        "durationSeconds": 64.4,
         "label": "张掖 · 马蹄寺石窟群线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "d2b4721bb7d54dccc0fb3e32fe990ceb4211dd0c1b5a1b8ab215ae7097608c4c",
+            "durationSec": 17.2
+          },
+          {
+            "startSec": 17.2,
+            "textSha256": "26196ed3e4d797180b8b602d3905d7b673d22f6d02622c85c986a9493d514ac2",
+            "durationSec": 21.2
+          },
+          {
+            "startSec": 38.4,
+            "textSha256": "42a762179a128c1a69ffa5130983326e3079b7befb918b178a76edd99894aeac",
+            "durationSec": 26
+          }
+        ]
       }
     },
     "zhangye-danxia": {
@@ -4749,9 +7591,26 @@
       },
       "intro": {
         "src": "audio-assets/zhangye-drum-tower/intro.mp3",
-        "durationSeconds": 64,
+        "durationSeconds": 61.4,
         "label": "张掖 · 镇远楼甘州古城线 · 路线开场",
-        "voice": "zh-CN-YunxiNeural"
+        "voice": "zh-CN-YunxiNeural",
+        "segments": [
+          {
+            "startSec": 0,
+            "textSha256": "4e33b26075a4ebfd1b13fa7018e2929e4652cd0d01a3fa2458909cba6f27e441",
+            "durationSec": 16.45
+          },
+          {
+            "startSec": 16.45,
+            "textSha256": "dbeebf8b3567a0bef3e840b4f31e137d710eefe329f6bfcb7871a3b4f7d410a8",
+            "durationSec": 20.7
+          },
+          {
+            "startSec": 37.15,
+            "textSha256": "e54651312840ed3a0ce69e35e5b4b66439d33d18c175e31882aea6d16fc98e6c",
+            "durationSec": 24.25
+          }
+        ]
       }
     },
     "muta-xilai": {
@@ -4835,5 +7694,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-19T12:24:59.344Z"
+  "updatedAt": "2026-12-22T04:07:33.895Z"
 }

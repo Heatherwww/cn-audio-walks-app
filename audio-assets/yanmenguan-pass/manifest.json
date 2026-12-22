@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:46:58.686Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -58,9 +58,51 @@
       "file": "yanmenguan-pass/stop-04.mp3",
       "src": "audio-assets/yanmenguan-pass/stop-04.mp3",
       "transcript": "yanmenguan-pass/stop-04.txt",
-      "plannedSeconds": 215.05,
-      "durationSeconds": 215,
-      "sizeBytes": 2581777
+      "plannedSeconds": 210.3,
+      "durationSeconds": 210.3,
+      "sizeBytes": 2524726,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "3bcc644821318683d997f1d3885d91b34a5743c4ea5c2ace72b9578d3bcfca9f",
+          "durationSec": 10.3
+        },
+        {
+          "startSec": 10.3,
+          "textSha256": "c0eb636851516ecb0864cf5edfd6f448fcf079f3c2639c1f9f630549a8422ffd",
+          "durationSec": 20.3
+        },
+        {
+          "startSec": 30.6,
+          "textSha256": "003cf6d42c6af20c7c55820758b1e400d3a95c696642e48a285d199b33e3c800",
+          "durationSec": 7.3
+        },
+        {
+          "startSec": 37.9,
+          "textSha256": "664a9f48e73c73576003d22d10d28a14976f80ab15551dc1e1408edf369c0bfd",
+          "durationSec": 128.75
+        },
+        {
+          "startSec": 166.65,
+          "textSha256": "2d737a4f0537e5a7fb773f90eb768bba2f434b89b7706f807a16e3ed85de4a6b",
+          "durationSec": 16.3
+        },
+        {
+          "startSec": 182.95,
+          "textSha256": "9ac1639b7b6fd106c4c3aab16b14705bdba815cf95e76f9a904e31888e855d7b",
+          "durationSec": 9.05
+        },
+        {
+          "startSec": 192.0,
+          "textSha256": "3e795e8c75ae47960389c88a2ed728168621ce1bfd2d7002e490d7a653782463",
+          "durationSec": 6.8
+        },
+        {
+          "startSec": 198.8,
+          "textSha256": "9ea4d4df6c976d276b772dbaec1f8d4135b20affff5ec4536cefcaf94ce4114e",
+          "durationSec": 11.5
+        }
+      ]
     },
     {
       "kind": "stop",

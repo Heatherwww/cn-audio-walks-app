@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-18T06:22:50.832Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "shuozhou",
   "cityName": "朔州",
@@ -25,9 +25,51 @@
       "file": "shahukou-west/stop-01.mp3",
       "src": "audio-assets/shahukou-west/stop-01.mp3",
       "transcript": "shahukou-west/stop-01.txt",
-      "plannedSeconds": 226.55000000000004,
-      "durationSeconds": 227,
-      "sizeBytes": 2719704
+      "plannedSeconds": 223.55,
+      "durationSeconds": 223.55,
+      "sizeBytes": 2683655,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "3fca85dd4586c265f02a576072fa7702e5cbbaabf58b5cfa10ebe3a2000bcdc9",
+          "durationSec": 11.55
+        },
+        {
+          "startSec": 11.55,
+          "textSha256": "cd2d69768eb676b9393ca2e05d46072969948c8a3bb2dfd3de8935ac97785135",
+          "durationSec": 26.05
+        },
+        {
+          "startSec": 37.6,
+          "textSha256": "644e019a123e8f3db50ca8377610a3fa142b4d1f253f63361abd0bb601c6ed38",
+          "durationSec": 10.05
+        },
+        {
+          "startSec": 47.65,
+          "textSha256": "6d9de70313fad122c7acb0d95b1ebf8adb9c2033c82e86ad4942d27e6209861a",
+          "durationSec": 128.25
+        },
+        {
+          "startSec": 175.9,
+          "textSha256": "5b32dead5cc33eea18b54b9c39e033e3262b78ed2029ca6615c2fa23140be139",
+          "durationSec": 16.05
+        },
+        {
+          "startSec": 191.95,
+          "textSha256": "4382fbcaca58fff0a116ff3f85d72212a23ea9e5aaf4589ccd2ec527f7f6c315",
+          "durationSec": 13.8
+        },
+        {
+          "startSec": 205.75,
+          "textSha256": "f9a7ec92b41367ca86a66a76f8faeb3b492dc54c071e6f7422a546cbe7a51713",
+          "durationSec": 6.55
+        },
+        {
+          "startSec": 212.3,
+          "textSha256": "91fc327a307c8529d176a58666ce4ef171d275fa6579f5f6da49e80b84c4f078",
+          "durationSec": 11.25
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -58,9 +100,56 @@
       "file": "shahukou-west/stop-04.mp3",
       "src": "audio-assets/shahukou-west/stop-04.mp3",
       "transcript": "shahukou-west/stop-04.txt",
-      "plannedSeconds": 349.79999999999995,
-      "durationSeconds": 350,
-      "sizeBytes": 4198653
+      "plannedSeconds": 344.04999999999995,
+      "durationSeconds": 344.05,
+      "sizeBytes": 4129689,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "e5eb4be627f88eb8c798127566f5bc4d0fc239831dd6bee436611aae191ff35a",
+          "durationSec": 13.8
+        },
+        {
+          "startSec": 13.8,
+          "textSha256": "b404c9419dd0b093759ac8dda78214f4554b81498a85a2dd8a1cad6a99d3d720",
+          "durationSec": 19.3
+        },
+        {
+          "startSec": 33.1,
+          "textSha256": "b117ad46b950fd6ae6c5ec045a8c13041ee12d9cbde9f2f45423a6bbae033055",
+          "durationSec": 7.8
+        },
+        {
+          "startSec": 40.9,
+          "textSha256": "a230226d49dda0fcaec7132225b6424aa52dcda86434ae81df70783423d726c0",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 163.9,
+          "textSha256": "6a1bd87d6c56fb195b65fe288f7824f7615317b2249e48cba9089f271b957c40",
+          "durationSec": 125.5
+        },
+        {
+          "startSec": 289.4,
+          "textSha256": "57dd6536357d8da13b554b573861d48bff8562ef51030dd6f0a82765b657f8d3",
+          "durationSec": 17.8
+        },
+        {
+          "startSec": 307.2,
+          "textSha256": "b01f18d218d373515bb277ac80f024a74d3fafad88a97a99146ca9157523de43",
+          "durationSec": 19.3
+        },
+        {
+          "startSec": 326.5,
+          "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+          "durationSec": 5.05
+        },
+        {
+          "startSec": 331.55,
+          "textSha256": "c883b6ded9203044b07b326af27075e71eaf98fcfa22372193a271c0a5f9d198",
+          "durationSec": 12.5
+        }
+      ]
     },
     {
       "kind": "stop",

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:22:27.679Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -14,9 +14,26 @@
       "file": "datong-wall/intro.mp3",
       "src": "audio-assets/datong-wall/intro.mp3",
       "transcript": "datong-wall/intro.txt",
-      "plannedSeconds": 73.40000000000002,
-      "durationSeconds": 73,
-      "sizeBytes": 881833
+      "plannedSeconds": 71.15,
+      "durationSeconds": 71.15,
+      "sizeBytes": 854875,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "e7b2113325205001f9e0591f3af09d6348df8cd32eb42c3920072b64bec900c8",
+          "durationSec": 17.7
+        },
+        {
+          "startSec": 17.7,
+          "textSha256": "2785deb7c7b7aab8f52f6681f21a31734f976bc1d5002f899268e11449880812",
+          "durationSec": 25.656
+        },
+        {
+          "startSec": 43.356,
+          "textSha256": "8ecc26adee892b26e56238788111cb9f878045ac34aa45b670915d40a2a31dbf",
+          "durationSec": 27.794
+        }
+      ]
     },
     {
       "kind": "stop",

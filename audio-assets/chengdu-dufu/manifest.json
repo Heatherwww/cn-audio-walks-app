@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:06:52.813Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chengdu",
   "cityName": "成都",
@@ -14,9 +14,26 @@
       "file": "chengdu-dufu/intro.mp3",
       "src": "audio-assets/chengdu-dufu/intro.mp3",
       "transcript": "chengdu-dufu/intro.txt",
-      "plannedSeconds": 69.15,
-      "durationSeconds": 69,
-      "sizeBytes": 831051
+      "plannedSeconds": 66.9,
+      "durationSeconds": 66.902,
+      "sizeBytes": 804093,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "6844f8687d5ceb59439315b9729f2561f21846cbc66e6effe9d8d00fb26eb678",
+          "durationSec": 16.45
+        },
+        {
+          "startSec": 16.45,
+          "textSha256": "32e64a937a0020af888811580dde518530e5142f78bd43d9df7320041a4b1358",
+          "durationSec": 22.95
+        },
+        {
+          "startSec": 39.4,
+          "textSha256": "b9aa34b4aa2aaf5e2e7b07aef6e4c02c6573bb61ff0ee282390ee908584da276",
+          "durationSec": 27.5017
+        }
+      ]
     },
     {
       "kind": "stop",

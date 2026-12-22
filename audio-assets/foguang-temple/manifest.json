@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:27:12.831Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "xinzhou",
   "cityName": "忻州",
@@ -25,9 +25,51 @@
       "file": "foguang-temple/stop-01.mp3",
       "src": "audio-assets/foguang-temple/stop-01.mp3",
       "transcript": "foguang-temple/stop-01.txt",
-      "plannedSeconds": 215.80000000000004,
-      "durationSeconds": 216,
-      "sizeBytes": 2590868
+      "plannedSeconds": 215.05,
+      "durationSeconds": 215.05,
+      "sizeBytes": 2581777,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "d9460dcf5b4f70b8aeea9109ece52f4933d8493f12d91337493ea34ff69caec7",
+          "durationSec": 11.8
+        },
+        {
+          "startSec": 11.8,
+          "textSha256": "89dbc9e15fcf2499933225fad62056b8022cba6583372ced6152e737d9f0b4ea",
+          "durationSec": 25.55
+        },
+        {
+          "startSec": 37.35,
+          "textSha256": "d5f37964e7ea58334893364dbf211f2b4e8d3f1666efa3b47f5e8c35d3c2c04f",
+          "durationSec": 7.55
+        },
+        {
+          "startSec": 44.9,
+          "textSha256": "c7a32a25bad2e25612a1732944d5182ed2cfcfdb1a34bb7cad1962c3389c9198",
+          "durationSec": 13.55
+        },
+        {
+          "startSec": 58.45,
+          "textSha256": "570b67eb40fc57febc86e156eb730b36b4ccbaae61b2af5223e91acfbefdf8b6",
+          "durationSec": 125.0
+        },
+        {
+          "startSec": 183.45,
+          "textSha256": "f37eb7aad2ca5f4b848e08695d9d7b95dbbc746cf79cdfb7f2dd7f52e2039364",
+          "durationSec": 16.05
+        },
+        {
+          "startSec": 199.5,
+          "textSha256": "daf78a1a449eedce66867270725a623db0399a1b6cbf0e97bf901b60de7d4678",
+          "durationSec": 5.05
+        },
+        {
+          "startSec": 204.55,
+          "textSha256": "ee19e968503530d14d8a1739cf2792ff84d0069a56f35a0e44aba19a2ce03669",
+          "durationSec": 10.5
+        }
+      ]
     },
     {
       "kind": "stop",
@@ -59,8 +101,50 @@
       "src": "audio-assets/foguang-temple/stop-04.mp3",
       "transcript": "foguang-temple/stop-04.txt",
       "plannedSeconds": 211.04999999999998,
-      "durationSeconds": 211,
-      "sizeBytes": 2533817
+      "durationSeconds": 211.05,
+      "sizeBytes": 2533817,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "4311bc8af7a1e1f7255258e7707c789b30095794d6b5433e671017ceee26ddac",
+          "durationSec": 12.3
+        },
+        {
+          "startSec": 12.3,
+          "textSha256": "b59d7207bcf7341b8d08b8a1f323d8d49f63dc6b82b376af1d10b4f504b74672",
+          "durationSec": 23.8
+        },
+        {
+          "startSec": 36.1,
+          "textSha256": "73ae8661ca6fbb5810f397c7192138f60491410c0382703835ffeb62a52c752a",
+          "durationSec": 6.05
+        },
+        {
+          "startSec": 42.15,
+          "textSha256": "9e99a7623bc027f73c7fe96cf9864bf096ccd4c281395bbebad9f10a298de8cf",
+          "durationSec": 13.3
+        },
+        {
+          "startSec": 55.45,
+          "textSha256": "4de384eb06c116e36de35cfbc110c9995eca4341f4f3a6c4a4b8134408616f91",
+          "durationSec": 123.0
+        },
+        {
+          "startSec": 178.45,
+          "textSha256": "870f3d45ee0a4ebf22d067c53021a3a68f462053a09b12fb120d8c87406c2883",
+          "durationSec": 13.3
+        },
+        {
+          "startSec": 191.75,
+          "textSha256": "599e0bbe6b0bec5c67cbfb37fae611dedfdf524ca6dad3366c559e5f0f6ef737",
+          "durationSec": 7.55
+        },
+        {
+          "startSec": 199.3,
+          "textSha256": "948c013fff23f0c0f1563c1c83bb6f621d68b29756c31c119c58a30e0b036eb6",
+          "durationSec": 11.75
+        }
+      ]
     },
     {
       "kind": "stop",

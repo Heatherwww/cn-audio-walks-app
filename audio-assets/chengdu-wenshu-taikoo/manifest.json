@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:11:58.559Z",
+  "generatedAt": "2026-12-22T04:02:23.229Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chengdu",
   "cityName": "成都",
@@ -14,9 +14,26 @@
       "file": "chengdu-wenshu-taikoo/intro.mp3",
       "src": "audio-assets/chengdu-wenshu-taikoo/intro.mp3",
       "transcript": "chengdu-wenshu-taikoo/intro.txt",
-      "plannedSeconds": 68.65000000000002,
-      "durationSeconds": 69,
-      "sizeBytes": 825095
+      "plannedSeconds": 66.40000000000002,
+      "durationSeconds": 66.4,
+      "sizeBytes": 797823,
+      "segments": [
+        {
+          "startSec": 0.0,
+          "textSha256": "e9b824c108f230b34601192db5218a7ab829baa207bb5973c8f12268cd79d74b",
+          "durationSec": 16.95
+        },
+        {
+          "startSec": 16.95,
+          "textSha256": "c24c5f3d892d9502972fd27f8b769272d59efefbd23b84e97e06726c43ff366e",
+          "durationSec": 22.95
+        },
+        {
+          "startSec": 39.9,
+          "textSha256": "acb145d064578627b792cbd20f9d8ac0b5747dd76196e2f87bef009f1ee9ae50",
+          "durationSec": 26.5
+        }
+      ]
     },
     {
       "kind": "stop",

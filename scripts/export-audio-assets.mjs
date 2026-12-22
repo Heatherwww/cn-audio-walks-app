@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { mkdtemp, mkdir, readFile, writeFile, rm, stat } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
@@ -265,9 +266,8 @@ function makeSilence(path, seconds) {
 async function makeAsset({ api, scriptPath, tempRoot, voice, engine, outputPath, transcriptPath, label, plannedSeconds, segments, kind, stopIndex = null }) {
   const workDir = await mkdtemp(join(tempRoot, "asset-"));
   const pieces = [];
+  const timeline = [];
   let elapsed = 0;
-
-  await writeFile(transcriptPath, segments.map((segment) => segmentText(api, segment)).join("\n\n"), "utf8");
 
   for (let index = 0; index < segments.length; index += 1) {
     const segment = segments[index];
@@ -278,6 +278,7 @@ async function makeAsset({ api, scriptPath, tempRoot, voice, engine, outputPath,
       pieces.push(silence);
       elapsed += silence.durationSeconds;
     }
+    timeline.push({ startSec: elapsed, textSha256: createHash("sha256").update(segment.text).digest("hex") });
     const speech = await synthesizeSegment({
       scriptPath,
       tempDir: workDir,
@@ -322,6 +323,9 @@ async function makeAsset({ api, scriptPath, tempRoot, voice, engine, outputPath,
     outputPath
   ]);
 
+  await writeFile(transcriptPath, segments.map((segment, i) => segmentText(api, { ...segment, minute: timeline[i].startSec / 60 })).join("\n\n"), "utf8");
+  const durationSeconds = probeSeconds(outputPath);
+  timeline.forEach((t, i) => { t.durationSec = (timeline[i + 1]?.startSec ?? durationSeconds) - t.startSec; });
   return {
     kind,
     stopIndex,
@@ -330,7 +334,8 @@ async function makeAsset({ api, scriptPath, tempRoot, voice, engine, outputPath,
     src: `audio-assets/${outputPath.replace(/\\/g, "/").split("/audio-assets/").pop()}`,
     transcript: transcriptPath.replace(/\\/g, "/").split("/audio-assets/").pop(),
     plannedSeconds,
-    durationSeconds: Math.round(probeSeconds(outputPath)),
+    durationSeconds,
+    segments: timeline,
     sizeBytes: (await stat(outputPath)).size
   };
 }
@@ -356,6 +361,7 @@ async function writeGlobalManifest(outputRoot, route, voice, assets) {
     const record = {
       src: asset.src,
       durationSeconds: asset.durationSeconds,
+      segments: asset.segments,
       label: asset.label,
       voice
     };
@@ -426,6 +432,8 @@ async function main() {
       }));
     }
 
+    const previous = await readJson(join(routeDir, "manifest.json"), { assets: [] });
+    const retained = previous.assets.filter(old => !assets.some(a => a.kind === old.kind && a.stopIndex === old.stopIndex));
     const manifest = {
       version: "20260824-v01",
       generatedAt: new Date().toISOString(),
@@ -434,7 +442,7 @@ async function main() {
       cityName: city.name,
       routeId: route.id,
       routeTitle: route.title,
-      assets
+      assets: [...retained, ...assets].sort((a, b) => (a.stopIndex ?? -1) - (b.stopIndex ?? -1))
     };
     await writeFile(join(routeDir, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
     await writeGlobalManifest(outputRoot, route, options.voice, assets);
