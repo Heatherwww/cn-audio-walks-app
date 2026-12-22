@@ -4,6 +4,7 @@
     "pages/routes/index",
     "pages/route/index"
   ],
+  "requiredBackgroundModes": ["audio"],
   "window": {
     "navigationBarBackgroundColor": "#faf9f6",
     "navigationBarTextStyle": "black",

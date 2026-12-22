@@ -20,7 +20,62 @@ function segHitsRect(x0, y0, x1, y1, q) {
   return true;
 }
 
-Page({
+// The system player is shared by every route. Browsing another route must
+// neither steal the current track nor register a second set of listeners.
+let manager, owner;
+function backgroundPlayer() {
+  if (manager) return manager;
+  if (!wx.getBackgroundAudioManager) return null;
+  manager = wx.getBackgroundAudioManager();
+  manager.onTimeUpdate(() => owner?.onTick());
+  manager.onEnded(() => {
+    if (!owner) return;
+    clearTimeout(owner.narrationTimer);
+    owner.onEnded();
+  });
+  manager.onError(err => owner?.onNarrationError(err));
+  manager.onCanplay(() => owner?.onNarrationCanplay());
+  manager.onPlay(() => {
+    if (!owner) return;
+    owner.setData({ playing: true, audioError: "" });
+    owner.watchNarration();
+    owner.syncMusic();
+  });
+  manager.onPause(() => {
+    if (!owner || manager.paused === false) return;
+    clearTimeout(owner.narrationTimer);
+    owner.pausedAssetPath = owner.currentPath;
+    owner.setData({ playing: false });
+    owner.syncMusic();
+  });
+  manager.onStop(() => {
+    if (!owner || manager.paused === false) return;
+    clearTimeout(owner.narrationTimer);
+    owner.currentPath = owner.pausedAssetPath = owner.pendingSeekSec = null;
+    owner.sourceReady = false;
+    owner.setData({ playing: false, tourMode: false });
+    owner.setProgress(0);
+    owner.syncMusic();
+    owner = null;
+  });
+  return manager;
+}
+
+// Keep only playback state after navigating back. Never retain a destroyed
+// page, its canvas, or callbacks into the old view.
+function transferPlayback(from, to) {
+  clearTimeout(from.narrationTimer);
+  for (const key of ["currentPath", "pausedAssetPath", "pendingSeekSec", "needRestart",
+    "sourceReady", "audioCdnAttempt"]) to[key] = from[key];
+  const state = {};
+  for (const key of ["stopIndex", "introSelected", "playing", "playingMode", "tourMode",
+    "tourCompleted", "progressSec", "progressPct", "progressLabel", "durationSec",
+    "durationLabel", "rate", "audioError"]) state[key] = from.data[key];
+  to.setData(state);
+  owner = to;
+}
+
+const routePage = {
   onImageError(event) {
     getApp().retryImage(this, event);
   },
@@ -77,16 +132,21 @@ Page({
     this.setData({ route, introDurationLabel: this.audioDurationLabel(sourceRoute.audio && sourceRoute.audio.intro), detailReady: false, detailStatus: "loading", detailError: "", musicOn });
     app.globalData.cdnIndex = 0;
     this.mapView = { scale: 1, ox: 0, oy: 0 };
-    this.narration = wx.createInnerAudioContext();
-    this.narration.onTimeUpdate(() => this.onTick());
-    this.narration.onEnded(() => this.onEnded());
-    this.narration.onError((res) => this.onNarrationError(res));
-    this.narration.onCanplay(() => this.onNarrationCanplay());
+    this.background = Boolean(backgroundPlayer());
+    this.narration = manager || wx.createInnerAudioContext();
+    if (!this.background) {
+      this.narration.onTimeUpdate(() => this.onTick());
+      this.narration.onEnded(() => this.onEnded());
+      this.narration.onError(res => this.onNarrationError(res));
+      this.narration.onCanplay(() => this.onNarrationCanplay());
+    }
+    this.setData({ backgroundAudio: this.background });
     // Source readiness state machine: sourceReady is true only after the
     // current src fired canplay; pendingSeekSec holds the last chapter/seek
     // target chosen while the source was still loading (null otherwise).
     this.sourceReady = false;
     this.pendingSeekSec = null;
+    if (owner && owner.data.route.id === route.id) transferPlayback(owner, this);
     this.music = wx.createInnerAudioContext();
     const city = store.cities.find((c) => c.id === route.cityId);
     const track = (city && city.ambientTrack) || 1;
@@ -98,15 +158,17 @@ Page({
     // 失败态，重开开关即重试。
     this.musicFailed = false;
     this.music.onError(() => {
+      if (this.unloaded) return;
       if (this.musicPath && app.rotateCdn()) {
         this.music.src = app.cdnUrl(this.musicPath);
-        if (this.data.playing && this.data.musicOn) this.music.play();
+        if (!this.hidden && this.data.playing && this.data.musicOn) this.music.play();
         return;
       }
       this.musicFailed = true;
       this.setData({ musicError: "背景音加载失败（全部镜像均不可达），讲解不受影响" });
     });
     this.music.onCanplay(() => {
+      if (this.unloaded) return;
       if (this.musicFailed) {
         this.musicFailed = false;
         this.setData({ musicError: "" });
@@ -122,6 +184,7 @@ Page({
     wx.request({
       url: app.cdnUrl(`miniprogram-data/${routeId}.json`),
       success: (res) => {
+        if (this.unloaded) return;
         if (res.statusCode === 200 && res.data && res.data.stops) {
           const withTime = (segment) => {
             const seconds = Number.isFinite(Number(segment.seconds)) ? Number(segment.seconds) : Number(segment.minute || 0) * 60;
@@ -152,6 +215,7 @@ Page({
         }
       },
       fail: (err) => {
+        if (this.unloaded) return;
         this.retryDetailRequest(routeId, attempt, (err && err.errMsg) || "网络连接失败");
       }
     });
@@ -186,19 +250,39 @@ Page({
   },
 
   onHide() {
+    this.hidden = true;
+    if (this.background) clearTimeout(this.narrationTimer);
     // 应用退后台/页面被覆盖：背景音不得独自残留；讲解继续，回到前台时
     // 由 onShow → syncMusic 按播放态恢复背景音。
     if (this.music) this.music.pause();
   },
 
   onShow() {
+    this.hidden = false;
+    if (owner === this) {
+      if (typeof manager.paused === "boolean" && !this.needRestart && !this.data.audioError) {
+        this.setData({ playing: !manager.paused });
+        if (manager.paused) this.pausedAssetPath = this.currentPath;
+      }
+      this.onTick();
+      if (this.data.playing) this.watchNarration();
+    }
     this.syncMusic();
   },
 
   onUnload() {
     clearTimeout(this.narrationTimer);
     if (this.detailRetryTimer) clearTimeout(this.detailRetryTimer);
-    this.narration && this.narration.destroy();
+    this.unloaded = true;
+    if (owner === this) {
+      const detached = Object.create(routePage);
+      detached.data = { route: this.data.route };
+      detached.setData = patch => Object.assign(detached.data, patch);
+      detached.hidden = detached.background = true;
+      detached.narration = manager;
+      transferPlayback(this, detached);
+    }
+    if (!this.background && this.narration) this.narration.destroy();
     this.music && this.music.destroy();
   },
 
@@ -285,10 +369,7 @@ Page({
   },
 
   drawSchematicScene(ctx) {
-    // Clean schematic backdrop: flat paper, no invented geography and no
-    // compass (schematic geometry is not true north-referenced). Used whenever
-    // the route has no verified real-coordinate layout (stopsXy missing or
-    // anchorOnly), so geographic features never collide with schematic points.
+    // Landmark symbols are drawn over paper without a compass or invented streets.
     const w = this.canvasCssWidth;
     const h = this.canvasCssHeight;
     const grad = ctx.createLinearGradient(0, 0, 0, h);
@@ -852,6 +933,7 @@ Page({
     if (hasGeo) this.drawLayoutScene(ctx, layout);
     else this.drawSchematicScene(ctx);
 
+    if (layout?.schematic && require("./landmarks.js")(ctx, this, layout)) return;
     const shuttle = layout?.schematic && layout.legModes.every(mode => mode === "shuttle");
     const lineColor = shuttle ? "#206a78" : "#a83d31";
     if (shuttle) ctx.setLineDash([9, 5]);
@@ -991,7 +1073,7 @@ Page({
   },
 
   onMapTap(event) {
-    const touch = event.touches ? event.touches[0] : event.detail;
+    const touch = event.touches?.[0] || event.detail;
     let x = touch.x != null ? touch.x : touch.clientX;
     let y = touch.y != null ? touch.y : touch.clientY;
     if (x == null) return;
@@ -1022,7 +1104,11 @@ Page({
       this.playIntro();
       return;
     }
-    const index = (this.stopPoints || []).findIndex((p) => hit(p, 32));
+    const index = (this.stopPoints || []).findIndex((p, i) => {
+      if (!p.type) return hit(p, 32);
+      const offset = (y - p.y) * (i % 2 ? 1 : -1);
+      return hit(p, 21) || (offset > 20 && offset < 97 && Math.abs(x - p.x) <= 41);
+    });
     if (index >= 0) this.selectStopAndPlay(index);
   },
 
@@ -1083,11 +1169,20 @@ Page({
     return app.cdnUrl(asset.src);
   },
 
+  stopNarration() {
+    if (this.background) {
+      if (owner !== this) return;
+      owner = null;
+    }
+    this.narration.stop();
+  },
+
   watchNarration() {
+    if (this.background && (this.hidden || owner !== this)) return;
     clearTimeout(this.narrationTimer);
     this.narrationTimer = setTimeout(() => {
       if (this.data.playing && this.currentPath) {
-        this.narration.stop();
+        if (!this.background) this.narration.stop();
         this.onNarrationError({ errMsg: "加载超时" });
       }
     }, 20000);
@@ -1104,9 +1199,13 @@ Page({
       // New src on the next host is a fresh load: not ready until its canplay;
       // any pending chapter target survives and is applied there.
       this.sourceReady = false;
+      if (this.background) {
+        if (!this.data.playing) { this.needRestart = true; return; }
+        this.narration.startTime = this.pendingSeekSec ?? this.data.progressSec;
+      }
       this.narration.src = app.cdnUrl(this.currentPath);
       if (this.data.playing) {
-        this.narration.play();
+        if (!this.background) this.narration.play();
         this.watchNarration();
       }
       return;
@@ -1144,7 +1243,7 @@ Page({
     if (!asset || !asset.src) {
       this.pendingSeekSec = this.currentPath = this.pausedAssetPath = null;
       this.sourceReady = false;
-      this.narration.stop();
+      this.stopNarration();
       this.setData({ playing: false, tourMode: false, progressSec: 0, progressPct: 0,
         progressLabel: "0:00", durationSec: 0, durationLabel: "",
         audioError: this.data.tourMode ? "本段暂无音频，整线播放已停止，请阅读讲解稿" : "本段暂无音频，请阅读讲解稿" });
@@ -1155,12 +1254,27 @@ Page({
     this.sourceReady = false;
     this.pausedAssetPath = null;
     this.needRestart = false;
-    this.narration.stop();
+    if (this.background) {
+      if (owner && owner !== this) {
+        clearTimeout(owner.narrationTimer);
+        owner.currentPath = owner.pausedAssetPath = null;
+        owner.setData({ playing: false, tourMode: false });
+        owner.syncMusic();
+      }
+      owner = this;
+      this.narration.title = asset.label || this.data.route.title;
+      this.narration.epname = this.data.route.title;
+      this.narration.singer = "山河听路";
+      this.narration.startTime = 0;
+    } else {
+      this.stopNarration();
+    }
     this.currentPath = asset.src;
     this.audioCdnAttempt = 0;
     this.narration.src = this.audioUrl(asset);
     this.narration.playbackRate = this.data.rate;
-    this.narration.play();
+    // Setting BackgroundAudioManager.src already starts playback.
+    if (!this.background) this.narration.play();
     this.watchNarration();
     this.setData({
       playing: true,
@@ -1178,7 +1292,7 @@ Page({
 
   syncMusic() {
     if (!this.music) return;
-    if (this.data.playing && this.data.musicOn && !this.musicFailed) {
+    if (!this.hidden && this.data.playing && this.data.musicOn && !this.musicFailed) {
       this.music.play();
     } else {
       this.music.pause();
@@ -1247,7 +1361,7 @@ Page({
       this.currentPath = null;
       this.pausedAssetPath = null;
       this.needRestart = false;
-      this.narration.stop();
+      this.stopNarration();
       this.setData({ tourCompleted: true, tourMode: false, playing: false, progressSec: 0, progressPct: 0, progressLabel: "0:00", audioError: "" });
       this.syncMusic();
       return;
@@ -1268,7 +1382,7 @@ Page({
     this.currentPath = null;
     this.pausedAssetPath = null;
     this.needRestart = false;
-    this.narration.stop();
+    this.stopNarration();
     this.setData({
       playing: false,
       progressSec: 0,
@@ -1315,7 +1429,7 @@ Page({
       this.pendingSeekSec = null;
       this.sourceReady = false;
       this.setData({ tourMode: false, playing: false });
-      this.narration.stop();
+      this.stopNarration();
       this.syncMusic();
       return;
     }
@@ -1324,6 +1438,7 @@ Page({
   },
 
   onTick() {
+    if (this.pendingSeekSec != null) return;
     const current = Math.floor(this.narration.currentTime || 0);
     if (current === this.data.progressSec) return;
     if (this.data.playing) this.watchNarration();
@@ -1366,7 +1481,7 @@ Page({
 
   seekTo(seconds) {
     const duration = Number(this.data.durationSec) || 0;
-    if (!this.narration || duration <= 0) return;
+    if (!this.narration || duration <= 0 || (this.background && owner !== this)) return;
     const target = Math.max(0, Math.min(duration, Number(seconds) || 0));
     if (!this.sourceReady) {
       // Source still loading: the platform silently drops a seek issued before
@@ -1415,7 +1530,7 @@ Page({
 
   setRate(event) {
     const rate = Number(event.currentTarget.dataset.rate);
-    this.narration.playbackRate = rate;
+    if (!this.background || owner === this) this.narration.playbackRate = rate;
     this.setData({ rate });
   },
 
@@ -1445,4 +1560,6 @@ Page({
     const s = Math.max(0, Math.floor(seconds || 0));
     return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
   }
-});
+};
+
+Page(routePage);

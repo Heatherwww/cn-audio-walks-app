@@ -8,7 +8,7 @@
   </view>
 </view>
 
-<view class="map-hint">{{mapGeoFit ? "地理数据 © OpenStreetMap contributors · 编号听点为约略位置，以现场标识为准" : "路线示意 · 以现场标识为准"}}{{detail.layout.note ? " · " + detail.layout.note : ""}}</view>
+<view class="map-hint">{{mapGeoFit ? "地理数据 © OpenStreetMap contributors · 编号听点为约略位置，以现场标识为准" : "景点按听点顺序示意 · 不作导航"}}{{detail.layout.note ? " · " + detail.layout.note : ""}}</view>
 <view class="intro-link" wx:if="{{mapSchematic}}" bindtap="playIntro">{{route.audio && route.audio.intro ? (playing && introSelected ? "正在听路线开场" : "听路线开场 · " + introDurationLabel) : "阅读路线开场"}}</view>
 
 <canvas type="2d" id="routeMap" class="route-map" style="height: {{mapHeight}}px" bindtap="onMapTap" bindtouchstart="onMapTouchStart" bindtouchmove="onMapTouchMove" bindtouchend="onMapTouchEnd" bindtouchcancel="onMapTouchEnd"></canvas>
@@ -86,6 +86,7 @@
 
 <view class="player-dock" wx:if="{{route && route.audio}}">
   <view class="dock-panel" wx:if="{{settingsOpen}}">
+    <view class="panel-note" wx:if="{{backgroundAudio}}">切出微信后讲解可继续播放，背景音仅在路线页播放。</view>
     <view class="panel-row">
       <text class="panel-label">倍速</text>
       <view class="panel-chips">
