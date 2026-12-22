@@ -6,3 +6,5 @@
 2026-12-22 AB23 复测完成。当轮比较了 k3、k3.1-pro 和 k3.2-flash，均使用 high。具体分工及盲评见 REVIEW-LOG.md。
 
 2026-12-22 Heather 确认日常使用 Flash 和 Pro，目标 70/30，均为 high。符合条件的独立任务约 10% 匿名对照复测，原版 K3 仅手动备用。以 [派工指南](../HANDOFF.md) 为准。
+
+PY23 只读核对平遥 S2 的两条 minor 与文本、章节、时长一致性。仅允许追加 collaboration/KIMI-FEEDBACK.md，Codex 独立验收。

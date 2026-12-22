@@ -7,10 +7,10 @@
 
 ## 微信独立资源版本
 
-0.2.4 开发版使用镜像仓库 Heatherwww/cn-audio-walks 的 wx-0.2.3 分支快照。在项目根目录运行下列命令，将打印出的目录作为微信开发者工具项目。源码默认使用 @main，直接上传源码会指向不同资源。
+0.2.5 开发版使用镜像仓库 Heatherwww/cn-audio-walks 的 wx-0.2.5 分支快照。在项目根目录运行下列命令，将打印出的目录作为微信开发者工具项目。源码默认使用 @main，直接上传源码会指向不同资源。
 
 ```powershell
-node scripts/build-wechat-release.mjs 29214a096dceee4d5d4eaee31d13d8eb024c497b
+node scripts/build-wechat-release.mjs 46687c3919c3ab6fd1d02e2d8229ddb57450f62e
 ```
 
 后续更换资源时，先核对镜像提交包含配套音频、图片和详情 JSON，再将命令参数换成该提交的完整 SHA。脚本只生成本地副本。
@@ -36,9 +36,9 @@ node scripts/build-wechat-release.mjs 29214a096dceee4d5d4eaee31d13d8eb024c497b
 本地调试可使用以下配置。真机与体验版应使用上文固定的资源版本。
 
 1. 项目根目录运行 `node scripts/dev-local-server.mjs`（127.0.0.1:8777，仅环回，支持 Range）。
-2. 开发者工具（develop 环境）打开本项目：`miniprogram/app.js` 通过 `wx.getAccountInfoSync().miniProgram.envVersion === "develop"` 自动把 `devBaseUrl` 切到 `http://127.0.0.1:8777/`，`cdnUrl()` 全部走本地——云冈加载 `audio-assets/yungang/20260910-full-v01/` 的 MP3 与匹配的详情 JSON，不会出现新元数据配旧远程音频。release/trial 构建不受影响，始终走 CDN。
-3. 开发者工具勾选「不校验合法域名」。
-4. 注意：127.0.0.1 只对桌面模拟器有效，**手机真机预览不可达**；真机验收需等远程发布。
+2. 仅当环境为 develop 且平台为 devtools 时，桌面模拟器会从本机 127.0.0.1:8777 加载资源。
+3. 本地调试时可在开发者工具勾选「不校验合法域名」。
+4. 手机预览、体验版和正式版均使用远程资源。真机测试使用上文生成的项目，并核实各镜像已添加到 request 和 downloadFile 合法域名。
 
 ## 已知限制
 
