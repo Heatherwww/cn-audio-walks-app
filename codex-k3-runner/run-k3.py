@@ -55,12 +55,13 @@ def resolve_key():
         if key_blocked_until(name)>time.time(): continue
         key=key_for(entry)
         if key: return {'name':name,'key':key,'base_url':entry.get('base_url') or 'https://api.kimi.com/coding/v1'}
-    # All keys blocked: fall back to the soonest-unblocking one so the run at
-    # least reports the current quota state instead of dying silently.
-    for entry in pool:
-        if entry.get('enabled') is False: continue
-        key=key_for(entry)
-        if key: return {'name':entry.get('name','unnamed'),'key':key,'base_url':entry.get('base_url') or 'https://api.kimi.com/coding/v1'}
+    # Do not make a model request with a profile already known to be exhausted.
+    blocked=[key_blocked_until(e.get('name','unnamed')) for e in pool
+             if e.get('enabled') is not False and key_for(e)]
+    if blocked and min(blocked)>time.time():
+        state.update(status='cooldown',next_attempt_at=min(blocked))
+        save_state()
+        raise SystemExit('All configured profiles cooling down; waiting for reset.')
     raise SystemExit('No kimi api_key: set KIMI_MODEL_API_KEY, configure [providers.kimi-backup] in ~/.kimi-code/config.toml, or fill codex-k3-runner/api-keys.json.')
 
 shared=args.phase.startswith('collab-')
@@ -108,27 +109,57 @@ if shared:
     feedback=handoff/'KIMI-FEEDBACK.md'
     prompt_path.stat()
 state_path=root/(args.phase+'-retry-state.json')
+def save_json(path, value):
+    tmp=path.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(value),encoding='utf-8')
+    # The workbench may briefly hold an open handle during a Windows rename.
+    for attempt in range(6):
+        try:
+            os.replace(tmp,path)
+            return
+        except PermissionError:
+            if attempt==5: raise
+            time.sleep(0.05*(attempt+1))
+
 def save_state():
-    tmp=state_path.with_suffix('.json.tmp')
-    tmp.write_text(json.dumps(state),encoding='utf-8')
-    os.replace(tmp,state_path)
+    save_json(state_path,state)
 lock=(root/('collab-feedback.lock' if shared and not args.trial_dir else args.phase+'.lock')).open('a+b'); lock.seek(0); lock.write(b'0'); lock.flush(); lock.seek(0)
 try: msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
 except OSError: raise SystemExit('This phase is already running; no duplicate started.')
-from lane_inputs import load_state, fingerprint, idle_checkpoint
+from lane_inputs import (load_state, input_snapshot, snapshot_hash, changed_inputs,
+                         output_hashes, record_progress, compact_prompt)
 state=load_state(state_path)
 migrate_session(state,model,args.session)
 if state.get('status')=='cooldown' and time.time()<state.get('next_attempt_at',0):
-    raise SystemExit('429 cooldown still active; heartbeat will retry when due.')
+    raise SystemExit('Cooldown still active; retry when due.')
 if parallel:
-    baseline=fingerprint(root,lane)
-    checkpoint_before=checkpoint.read_bytes() if checkpoint.exists() else None
-    if state.get('status')=='waiting_inputs' and state.get('input_hash',baseline)==baseline:
-        if 'input_hash' not in state:
+    snapshot=input_snapshot(root,lane)
+    baseline=snapshot_hash(snapshot)
+    # Store paths separately: the workbench polls the small retry file every 3 s.
+    snapshot_file=root/('runtime-'+args.phase)/'dispatch-inputs.json'
+    previous_inputs=load_state(snapshot_file)
+    changes=changed_inputs(previous_inputs,snapshot) if previous_inputs else []
+    if state.get('status')=='waiting_inputs' and not state.get('pending_inputs') and (
+            state.get('input_hash')==baseline or
+            (previous_inputs and not changes) or
+            (not previous_inputs and 'input_hash' not in state)):
+        if state.get('input_hash')!=baseline:
             state.update(input_hash=baseline)
             save_state()
         print('Waiting for changed inputs:',lane)
         sys.exit(0)
+    if changes:
+        state.pop('idle_reason',None)
+        state['idle_rounds']=0
+        state['failures']=0
+    changes=sorted(set(changes).union(state.get('pending_inputs',[])))
+    state['pending_inputs']=changes
+    # Persist pending work before updating the snapshot, even if credentials are unavailable.
+    save_state()
+    snapshot_file.parent.mkdir(exist_ok=True)
+    save_json(snapshot_file,snapshot)
+    checkpoint_before=checkpoint.read_bytes() if checkpoint.exists() else None
+    before_outputs=output_hashes(checkpoint.parent.parent,lane)
 if shared: previous=feedback.read_text(encoding='utf-8-sig')
 else:
     chosen=resolve_key()
@@ -141,6 +172,8 @@ state.pop('child_pid',None)
 save_state()
 if not args.session and not args.trial_dir and state.get('session_id'): args.session=state['session_id']
 prompt=prompt_path.read_text(encoding='utf-8-sig')
+if parallel:
+    prompt=compact_prompt(prompt,changes)
 guidance=root/'k3-execution-guidance-20260914.txt'
 if guidance.exists() and not shared and not args.phase.startswith('parallel-'): prompt=guidance.read_text(encoding='utf-8')+'\n\n'+prompt
 live_guidance=root/(args.phase+'-live-guidance.txt')
@@ -158,11 +191,14 @@ if args.session: cmd+=['--session',args.session]
 # read from their files inside the session instead of passed on the command
 # line (WinError 206 otherwise).
 if len(prompt) > 20000:
+    if parallel:
+        prompt_path=snapshot_file.with_name('current-task.txt')
+        prompt_path.write_text(prompt,encoding='utf-8')
     live_path=root/(args.phase+'-live-guidance.txt')
     prompt=(
         f'你的完整任务说明写在文件里。第一步：用 Read 工具读完 {prompt_path} 的全部内容（很长，分多次读完），把它当作你的任务逐条执行。'
-        + (f'第二步：再读 {live_path} 并同样遵循。' if live_path.exists() else '')
-        + '读完两个文件后再开始干活，不要凭记忆猜任务内容。'
+        + (f'第二步：再读 {live_path} 并同样遵循。' if live_path.exists() and not parallel else '')
+        + '读完任务说明后再开始干活，不要凭记忆猜任务内容。'
     )
 if shared:
     prompt=('先阅读 codex-k3-runner/collaboration/ 下六份 Markdown 交接文件。只执行本轮任务，遵守写入边界，'
@@ -171,6 +207,9 @@ if shared:
 if args.trial_dir:
     prompt+='\n仅使用当前目录的交接副本和题面，只追加当前副本的反馈。禁止访问上级目录、联网、改业务文件或透露模型。'
 if parallel:
+    prompt+='\n执行最新派工规则。跳过所有回执、读收对账、状态复验及其评估，即使旧 checkpoint 将其列为下一单元。'
+    prompt+=' 有正式稿、资料包、地图或独立待评队列才继续。无可执行任务只写 status=waiting_inputs 并退出。'
+    prompt+=' 有实质改动要求时，评估在首行写 ACTION_REQUIRED: 问题编号与具体修改；否则首行写 NO_ACTION。不可为确认收件而生成新文件。'
     prompt+=f'\n实际模型由派工器指定为 {model}/{EFFORT}，忽略旧任务书中的模型名称。'
     prompt+=' 如需转交下一单元，在 checkpoint 顶层写 next_task_type（research、draft、cleanup、dedup、fact-check、source-review、map、route、safety、editorial）。完成后清除。'
     if model==FLASH:
@@ -184,7 +223,8 @@ with (root/(args.phase+'-output.txt')).open('a',encoding='utf-8') as log:
     for line in proc.stdout:
         safe=re.sub(r'sk-[A-Za-z0-9-]{10,}','[REDACTED]',line)
         if re.search(r'Session\s+"session_[0-9a-f-]+"\s+not found',safe,re.I): saw_session_lost=True
-        if re.search(r'usage limit|quota|额度',safe,re.I) and re.search(r'403|auth_error',safe,re.I): saw_quota=True
+        if (re.search(r'usage limit|quota|额度',safe,re.I) and re.search(r'403|auth_error|APIProviderQuotaExhaustedError',safe,re.I)):
+            saw_quota=True
         if re.search(r'401|invalid|expired',safe,re.I) and re.search(r'auth_error|API Key',safe,re.I): saw_auth_invalid=True
         if re.search(r'(?:HTTP(?:Error)?[^\n]{0,40}|status(?:_code| code)?[^\n]{0,15}|APIError[^\n]{0,40})\b429\b|429 (?:Too Many Requests|rate|too many)',safe,re.I): saw_429=True
         wait=re.search(r'Retry-After[\s:=]+(\d+)',safe,re.I)
@@ -228,13 +268,22 @@ with (root/(args.phase+'-output.txt')).open('a',encoding='utf-8') as log:
         state.update(status='cooldown',retry_count=count,next_attempt_at=time.time()+delay,last_exit=code)
     else:
         state.update(status='needs_review' if code else 'completed',last_exit=code)
-    if parallel and not code and checkpoint.is_file():
-        after=checkpoint.read_bytes()
-        progress=json.loads(after.decode('utf-8-sig'))
-        next_task=progress.get('next_task_type')
-        handover=next_task in ROUTING and next_task!=args.task and lane not in ('text-eval','visual-eval')
-        if not handover and idle_checkpoint(progress, unchanged=after==checkpoint_before):
-            state.update(status='waiting_inputs',input_hash=baseline)
+    if parallel:
+        state['input_hash']=baseline
+        if code:
+            state['failures']=state.get('failures',0)+1
+            if state['failures']>=2 and not saw_429:
+                state.update(status='cooldown',next_attempt_at=time.time()+max(retry_after,1800))
+        else:
+            state['failures']=0
+            state.pop('pending_inputs',None)
+            state.pop('idle_reason',None)
+            after=checkpoint.read_bytes() if checkpoint.exists() else None
+            progress=json.loads(after.decode('utf-8-sig')) if after else {}
+            next_task=progress.get('next_task_type')
+            handover=next_task in ROUTING and next_task!=args.task and lane not in ('text-eval','visual-eval')
+            produced=bool(output_hashes(checkpoint.parent.parent,lane)-before_outputs)
+            record_progress(state,progress,changed=after!=checkpoint_before,produced=produced,handover=handover)
     state.pop('child_pid',None)
     save_state()
     sys.exit(code)
