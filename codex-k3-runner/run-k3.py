@@ -1,6 +1,10 @@
 import argparse, json, os, pathlib, re, subprocess, sys, time, msvcrt
+from model_policy import FLASH, PRO, RESERVE, EFFORT, ROUTING, migrate_session, sampled, select
 p=argparse.ArgumentParser(); p.add_argument('phase'); p.add_argument('--session')
-p.add_argument('--model', choices=['k3','k3.1-pro','k3.2-flash'])
+p.add_argument('--model', choices=[FLASH,PRO,RESERVE])
+p.add_argument('--task', choices=sorted(ROUTING))
+p.add_argument('--plan', action='store_true', help='Show routing without starting Kimi')
+p.add_argument('--blind-ready', action='store_true', help='Allow sampling a self-contained, read-only collab task')
 p.add_argument('--trial-dir', type=pathlib.Path)
 args=p.parse_args()
 root=pathlib.Path(__file__).resolve().parent
@@ -60,8 +64,24 @@ def resolve_key():
     raise SystemExit('No kimi api_key: set KIMI_MODEL_API_KEY, configure [providers.kimi-backup] in ~/.kimi-code/config.toml, or fill codex-k3-runner/api-keys.json.')
 
 shared=args.phase.startswith('collab-')
-if args.model and not shared: p.error('--model requires a collab- phase')
-if args.trial_dir and (not args.model or args.session): p.error('Use a fresh collab- phase with --model')
+parallel=args.phase.startswith('parallel-')
+if not re.fullmatch(r'[\w-]+',args.phase): p.error('Invalid phase name')
+if args.blind_ready and (not shared or args.model or args.session or args.trial_dir):
+    p.error('Sampling requires a fresh collab- phase without a forced model')
+if parallel:
+    lane=args.phase.removeprefix('parallel-')
+    checkpoint=root.parent/'data-expansion'/'parallel-20260917'/lane/'checkpoint.json'
+    if not args.task and checkpoint.is_file():
+        hint=json.loads(checkpoint.read_text(encoding='utf-8-sig')).get('next_task_type')
+        if hint in ROUTING and lane not in ('text-eval','visual-eval'): args.task=hint
+model=select(args.phase,args.task,args.model)
+if args.plan:
+    print(json.dumps(dict(model=model,effort=EFFORT,blind=bool(args.blind_ready and sampled(args.phase)))))
+    sys.exit(0)
+if args.blind_ready and sampled(args.phase):
+    from blind_review import compare
+    sys.exit(compare(root,args.phase))
+if args.trial_dir and (not shared or not args.model or args.session): p.error('Use a fresh collab- phase with --model')
 workspace=args.trial_dir.resolve() if args.trial_dir else root.parent
 if args.trial_dir and not workspace.is_relative_to((root.parent/'temp'/'qa').resolve()):
     p.error('Trial directory must be under temp/qa')
@@ -73,13 +93,15 @@ if shared:
     key_name='local-cli'
     env['PYTHONUTF8']='1'
     sys.stdout.reconfigure(encoding='utf-8')
-    if args.model:
-        import tomllib
-        cfg=tomllib.loads((pathlib.Path.home()/'.kimi-code/config.toml').read_text(encoding='utf-8-sig'))
-        alias='kimi-code/'+args.model
-        if cfg['models'][alias]['model'] != args.model or 'high' not in cfg['models'][alias]['support_efforts'] or cfg['thinking'].get('effort') != 'high' or not cfg['thinking'].get('enabled'):
-            raise SystemExit('Model or high effort unavailable')
-        env['KIMI_MODEL_THINKING_EFFORT']='high'
+    import tomllib
+    cfg=tomllib.loads((pathlib.Path.home()/'.kimi-code/config.toml').read_text(encoding='utf-8-sig'))
+    alias='kimi-code/'+model
+    profile=cfg.get('models',{}).get(alias,{})
+    thinking=cfg.get('thinking',{})
+    if (profile.get('model') != model or EFFORT not in profile.get('support_efforts',[])
+            or thinking.get('effort') != EFFORT or not thinking.get('enabled')):
+        raise SystemExit('Model or high effort unavailable')
+    env['KIMI_MODEL_THINKING_EFFORT']=EFFORT
     handoff=workspace/'codex-k3-runner'/'collaboration'
     for name in ('PROJECT-CONTEXT','CURRENT-STATUS','DECISIONS','TASKS','KIMI-FEEDBACK','REVIEW-LOG'):
         (handoff/(name+'.md')).stat()
@@ -95,14 +117,10 @@ try: msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
 except OSError: raise SystemExit('This phase is already running; no duplicate started.')
 from lane_inputs import load_state, fingerprint, idle_checkpoint
 state=load_state(state_path)
-if args.model and state.get('session_id') and state.get('model') != args.model:
-    raise SystemExit('Choose a fresh phase for a different model')
+migrate_session(state,model,args.session)
 if state.get('status')=='cooldown' and time.time()<state.get('next_attempt_at',0):
     raise SystemExit('429 cooldown still active; heartbeat will retry when due.')
-parallel=args.phase.startswith('parallel-')
 if parallel:
-    lane=args.phase.removeprefix('parallel-')
-    checkpoint=root.parent/'data-expansion'/'parallel-20260917'/lane/'checkpoint.json'
     baseline=fingerprint(root,lane)
     checkpoint_before=checkpoint.read_bytes() if checkpoint.exists() else None
     if state.get('status')=='waiting_inputs' and state.get('input_hash',baseline)==baseline:
@@ -116,9 +134,9 @@ else:
     chosen=resolve_key()
     key=chosen['key']
     key_name=chosen['name']
-    env.update({'KIMI_CODE_HOME':str(root/('runtime-'+args.phase) if args.phase.startswith('parallel-') else root/'runtime'), 'KIMI_MODEL_NAME':'k3', 'KIMI_MODEL_API_KEY':key, 'KIMI_MODEL_BASE_URL':chosen.get('base_url') or 'https://api.kimi.com/coding/v1', 'KIMI_MODEL_PROVIDER_TYPE':'kimi', 'KIMI_MODEL_MAX_CONTEXT_SIZE':'262144', 'KIMI_MODEL_THINKING_EFFORT':'high' if parallel else 'max', 'KIMI_DISABLE_TELEMETRY':'1', 'KIMI_CODE_BACKGROUND_MAX_RUNNING_TASKS':'1'})
+    env.update({'KIMI_CODE_HOME':str(root/('runtime-'+args.phase) if args.phase.startswith('parallel-') else root/'runtime'), 'KIMI_MODEL_NAME':model, 'KIMI_MODEL_API_KEY':key, 'KIMI_MODEL_BASE_URL':chosen.get('base_url') or 'https://api.kimi.com/coding/v1', 'KIMI_MODEL_PROVIDER_TYPE':'kimi', 'KIMI_MODEL_MAX_CONTEXT_SIZE':'262144', 'KIMI_MODEL_THINKING_EFFORT':EFFORT, 'KIMI_DISABLE_TELEMETRY':'1', 'KIMI_CODE_BACKGROUND_MAX_RUNNING_TASKS':'1'})
 
-state.update(status='running',runner_pid=os.getpid(),model=args.model or ('cli-default' if shared else 'k3'),thinking_effort='high' if args.model or parallel else ('cli-default' if shared else 'max'),started_at=time.time())
+state.update(status='running',runner_pid=os.getpid(),model=model,thinking_effort=EFFORT,started_at=time.time())
 state.pop('child_pid',None)
 save_state()
 if not args.session and not args.trial_dir and state.get('session_id'): args.session=state['session_id']
@@ -134,7 +152,7 @@ saw_auth_invalid=False
 retry_after=0
 cmd=[r'C:\Users\heather.wang\.kimi-code\bin\kimi.exe','--output-format','text']
 # Prompt mode manages its own noninteractive permission mode.
-if args.model: cmd+=['--model',alias]
+if shared: cmd+=['--model',alias]
 if args.session: cmd+=['--session',args.session]
 # Windows CreateProcess argv limit is 32767 chars; big phase prompts must be
 # read from their files inside the session instead of passed on the command
@@ -150,6 +168,13 @@ if shared:
     prompt=('先阅读 codex-k3-runner/collaboration/ 下六份 Markdown 交接文件。只执行本轮任务，遵守写入边界，'
             '将结论按任务编号追加到 KIMI-FEEDBACK.md，禁止发布、提交、修改凭据或启动其他任务。\n'
             +args.phase+'\n'+prompt)
+if args.trial_dir:
+    prompt+='\n仅使用当前目录的交接副本和题面，只追加当前副本的反馈。禁止访问上级目录、联网、改业务文件或透露模型。'
+if parallel:
+    prompt+=f'\n实际模型由派工器指定为 {model}/{EFFORT}，忽略旧任务书中的模型名称。'
+    prompt+=' 如需转交下一单元，在 checkpoint 顶层写 next_task_type（research、draft、cleanup、dedup、fact-check、source-review、map、route、safety、editorial）。完成后清除。'
+    if model==FLASH:
+        prompt+=' 遇到史实争议、可信度裁定、地图坐标、动线、安全或精品精修，先整理证据，写明下一单元类型并交给 Pro，勿自行定稿。'
 cmd+=['--prompt',prompt]
 with (root/(args.phase+'-output.txt')).open('a',encoding='utf-8') as log:
     proc=subprocess.Popen(cmd,cwd=workspace,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',creationflags=subprocess.CREATE_NO_WINDOW)
@@ -205,7 +230,10 @@ with (root/(args.phase+'-output.txt')).open('a',encoding='utf-8') as log:
         state.update(status='needs_review' if code else 'completed',last_exit=code)
     if parallel and not code and checkpoint.is_file():
         after=checkpoint.read_bytes()
-        if idle_checkpoint(json.loads(after.decode('utf-8-sig')), unchanged=after==checkpoint_before):
+        progress=json.loads(after.decode('utf-8-sig'))
+        next_task=progress.get('next_task_type')
+        handover=next_task in ROUTING and next_task!=args.task and lane not in ('text-eval','visual-eval')
+        if not handover and idle_checkpoint(progress, unchanged=after==checkpoint_before):
             state.update(status='waiting_inputs',input_hash=baseline)
     state.pop('child_pid',None)
     save_state()

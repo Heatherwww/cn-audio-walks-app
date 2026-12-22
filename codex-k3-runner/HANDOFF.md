@@ -1,7 +1,23 @@
-# K3 派工机制 Handoff（给 Codex）
+# 山河听路 · Kimi 派工指南（给 Codex）
 
-> 维护时间：2026-09-14，由 Kimi Code 整理。
-> 本文件是 Codex 向 Kimi K3 下发后台任务的唯一权威说明，取代此前散落在会话里的做法。
+## 当前规则 · 2026-12-22
+
+本项目以 `model_policy.py` 和本节为准。历史文件名中的 K3 保留兼容。Codex 拆分任务、独立验收、集成和发布。Flash 与 Pro 都用 high，原版 K3 只在 Heather 明确点名时用 `--model k3`。遇到限额或模型不可用，记录失败，不自动换回 K3。
+
+| 类型 | 模型 | --task |
+| --- | --- | --- |
+| 资料搜集、来源整理、初稿、一般润色、数据清洗、查重 | K3.2 Flash | research、sources、draft、polish、cleanup、dedup |
+| 争议史实、来源可信度、坐标与动线、安全、精品精修、独立审核 | K3.1 Pro | fact-check、source-review、map、route、safety、editorial、text-eval、visual-eval |
+
+先按任务类型分配，常规工作量目标 Flash 70%、Pro 30%。无明确类别的独立任务按阶段名稳定分桶。实际比例随风险和任务量浮动。六条制作专线默认 Flash，两条独立审核专线默认 Pro。制作遇到专业复核时，在 checkpoint 顶层写 `next_task_type`，列明待查问题、文件、证据，完成后清除。换模型从文件接续，不沿用另一模型的会话。已运行的任务自然结束。
+
+在 runner 目录先用 `python run-k3.py collab-主题-日期-vNN --task map --plan` 预览。正式运行去掉 `--plan`。新任务一律用新编号。批量初稿替换成 `--task draft`。
+
+### 持续盲评
+
+Codex 对每个题面自足、可独立回答且只写反馈的全新 collab 任务加 `--blind-ready`。约 10% 按阶段名抽中，抽样与主模型分桶独立。涉及修改生产文件、依赖实地操作、需要访问项目其他文件或续接会话的任务不加此参数。不得为了凑比例重复生产工作。
+
+抽中时，runner 以同一题面和六份交接快照在不同目录派给 Flash 与 Pro。只读 `temp/qa/blind/<phase>/A.md` 和 `B.md`，先在 REVIEW-LOG 固定评分，再看 key.json。事实与安全 40 分、可执行性 25 分、自然口语 20 分、约束 15 分。记录耗时、事实错误、返工和采纳情况。Codex 将回件摘要及证据追加到 KIMI-FEEDBACK，更新 TASKS。未抽中走单模型常规反馈流程。未成功的样本单列，不当胜负。
 
 ## 为什么之前会失败："blocked by policy"
 
@@ -63,7 +79,7 @@ runner 目录下，每个 phase 一组文件：
 其他行为：
 
 - `k3-execution-guidance-20260914.txt` 若存在，会自动拼接到 prompt 前面。
-- K3 以 `kimi -p`（print 模式）运行，模型 `k3`、thinking effort `max`、上下文 262144，使用独立的 `KIMI_CODE_HOME`（runner 目录下 `runtime/`），不影响用户交互式 Kimi 会话。
+- K3 以 `kimi -p`（print 模式）运行，模型按任务选用 Flash 或 Pro、thinking effort `high`、上下文 262144，使用独立的 `KIMI_CODE_HOME`（runner 目录下 `runtime/`），不影响用户交互式 Kimi 会话。
 - 遇到 HTTP 429 自动进入 `cooldown`，退避时间写入 retry-state（最长 30 分钟，指数退避）； cooldown 到期后脚本不会自动重启，需要你（或心跳机制）重新发起同一 phase，脚本会通过 `session_id` 续跑原会话。
 - 退出码非 0 且非 429 → 状态 `needs_review`，需要你查看 output 日志后决定重试或改 prompt。
 
@@ -100,9 +116,9 @@ kimi 从 0.43.1 升到 2.0.2 后，retry-state 里的旧 session_id 全部失效
 
 ## 2026-12-19 Codex 与 Kimi 独立派工
 
-使用本地 Kimi CLI 默认配置，不读写生产队列的密钥池和会话。该模式与旧 parallel-* 队列各自运行，暂停生产队列不会暂停单独派出的任务。保持已有工作台运行，新界面在控制器下次启动后显示。
+使用本地 Kimi CLI 已配置的模型别名，派工时显式选模型，不读写生产队列的密钥池和会话。该模式与旧 parallel-* 队列各自运行，暂停生产队列不会暂停单独派出的任务。保持已有工作台运行，新界面在控制器下次启动后显示。
 
 1. Codex 更新 collaboration 下的 CURRENT-STATUS、TASKS 和 DECISIONS，明确唯一编号、允许写入的文件与验收方式。查看 REVIEW-LOG 里的待复核意见。
 2. 在本目录创建 collab-主题-日期-vNN-prompt.txt。每轮新任务用新名称。前台运行 python run-k3.py collab-主题-日期-vNN，由发起者跟进到返回。只有继续原任务才复用 phase。
-3. Runner 先核对六个文件存在，要求 Kimi 阅读再执行。所有 collab- 共用反馈锁。检查对应 -retry-state.json、最近输出与真实文件，不单看进程。无追加、覆盖历史或异常结束按待复核处理。
+3. Runner 先核对六个文件存在，要求 Kimi 阅读再执行。普通 collab- 共用反馈锁，盲评副本各自加锁。检查对应 -retry-state.json、最近输出与真实文件，不单看进程。无追加、覆盖历史或异常结束按待复核处理。
 4. Kimi 在 collaboration/KIMI-FEEDBACK.md 追加编号、证据和未决项。Codex 核对编号，检查差异、运行测试、在 REVIEW-LOG.md 写处置依据并更新 TASKS.md。若需复议，将证据和新编号发回。禁止自动发布、合并或恢复旧队列。
