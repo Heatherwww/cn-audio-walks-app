@@ -60,7 +60,7 @@ def packet(role):
         paths = sorted((PROJECT / 'data-expansion/editorial').glob('narration-' + kind + '-*.md'))
         if paths: rules.append(paths[-1])
     reviews = sorted((PROJECT / 'data-expansion/longrun-20260915').glob('*/parent-review-*.md'))
-    prompt = f'''用户授权2026-09-17：至少5路K3并发，多地点同时推进；不等待父代理审核才工作。你是独立通道 {role}（{ROLES[role][0]}），模型k3/max。
+    prompt = f'''用户授权2026-09-17：至少5路K3并发，多地点同时推进；不等待父代理审核才工作。你是独立通道 {role}（{ROLES[role][0]}），模型k3/high。
 任务：{ROLES[role][1]}
 阅读最新 codex-k3-runner/parallel-dispatch-policy-20260917.md。每轮只读本地点适用反馈；不要重读所有其他地点完整历史。新反馈只抢占其负责地点，不把全部通道赶回同一地点。制作通道按景点独占，独立完成资料/文稿/地图；text-eval与visual-eval跨地点取最新未评hash，只评不改。旧visual通道本轮结束后退休，其成果由古城专线承接。
 唯一允许写入成果的目录：{dest}，按 route-id 子目录组织。其他通道、旧longrun、共享小程序源码和全局progress只读，避免并发覆盖。另允许更新自己的 {ROOT / (phase(role)+'-activity.json')} 与 {dest / 'checkpoint.json'}。不得更改调度器、凭证、控制文件或其他运行进程。
@@ -87,6 +87,8 @@ def snapshot(api):
         busy = api.held(ROOT / (name+'.lock')) or api.alive(s.get('child_pid'))
         age = int(time.time()-a.get('updated_at', 0)) if a else None
         fresh = busy and a.get('stage') == 'working' and age is not None and age < 300 and a.get('updated_at', 0) >= s.get('started_at', 0)
+        if not busy and s.get('status') == 'waiting_inputs' and rt.get('status') == '自动重试等待':
+            rt = {'status': '等待新输入'}
         rows.append({'role': title, 'id': role, 'busy': busy, 'status': rt.get('status', '准备启动'),
                      'route': a.get('route', ''), 'action': a.get('action', ''), 'fresh': fresh,
                      'age': age, 'retry_at': rt.get('retry_at'),

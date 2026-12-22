@@ -14,6 +14,8 @@
 | PY22 | 平遥专线 | [复核六站时长和现用地图](../../data-expansion/longrun-20260915/pingyao/parent-review-20261222-v01.md) | 时长通过，地图依据退回 |
 | SL22 | 双林寺专线 | [核对五站开放条件](../../data-expansion/longrun-20260915/shuanglin-temple/parent-review-20261222-v01.md) | 条件核查通过，现场待核 |
 | XK22 | 悬空寺专线 | [校正 S5 与 S7 证据映射](../../data-expansion/longrun-20260915/xuankong-temple/parent-review-20261222-v01.md) | 纠错通过，动线待核 |
-| QA22 | Codex | 复测开发版 120 条路线音频总长 | 119 条标注偏高，待修正 |
+| QA22 | Codex | 复测开发版 120 条路线音频总长 | 已修复，92 个音频重录并校验 |
+| AB22 | 三模型 | 口播、时长与来源核查 | 已盲评 |
+| AB23 | 三模型 | 口播、地图、计时代码与调度决策 | 已盲评 |
 
 [反馈](KIMI-FEEDBACK.md) · [验收记录](REVIEW-LOG.md)

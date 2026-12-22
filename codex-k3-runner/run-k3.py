@@ -1,5 +1,8 @@
 import argparse, json, os, pathlib, re, subprocess, sys, time, msvcrt
-p=argparse.ArgumentParser(); p.add_argument('phase'); p.add_argument('--session'); args=p.parse_args()
+p=argparse.ArgumentParser(); p.add_argument('phase'); p.add_argument('--session')
+p.add_argument('--model', choices=['k3','k3.1-pro','k3.2-flash'])
+p.add_argument('--trial-dir', type=pathlib.Path)
+args=p.parse_args()
 root=pathlib.Path(__file__).resolve().parent
 
 # API key pool with automatic failover. api-keys.json holds named profiles;
@@ -57,37 +60,69 @@ def resolve_key():
     raise SystemExit('No kimi api_key: set KIMI_MODEL_API_KEY, configure [providers.kimi-backup] in ~/.kimi-code/config.toml, or fill codex-k3-runner/api-keys.json.')
 
 shared=args.phase.startswith('collab-')
+if args.model and not shared: p.error('--model requires a collab- phase')
+if args.trial_dir and (not args.model or args.session): p.error('Use a fresh collab- phase with --model')
+workspace=args.trial_dir.resolve() if args.trial_dir else root.parent
+if args.trial_dir and not workspace.is_relative_to((root.parent/'temp'/'qa').resolve()):
+    p.error('Trial directory must be under temp/qa')
+prompt_path=root/(args.phase+'-prompt.txt')
+if args.trial_dir:
+    prompt_path=root/(args.phase.rsplit('-',1)[0]+'-prompt.txt')
 env=os.environ.copy()
 if shared:
     key_name='local-cli'
     env['PYTHONUTF8']='1'
     sys.stdout.reconfigure(encoding='utf-8')
+    if args.model:
+        import tomllib
+        cfg=tomllib.loads((pathlib.Path.home()/'.kimi-code/config.toml').read_text(encoding='utf-8-sig'))
+        alias='kimi-code/'+args.model
+        if cfg['models'][alias]['model'] != args.model or 'high' not in cfg['models'][alias]['support_efforts'] or cfg['thinking'].get('effort') != 'high' or not cfg['thinking'].get('enabled'):
+            raise SystemExit('Model or high effort unavailable')
+        env['KIMI_MODEL_THINKING_EFFORT']='high'
+    handoff=workspace/'codex-k3-runner'/'collaboration'
     for name in ('PROJECT-CONTEXT','CURRENT-STATUS','DECISIONS','TASKS','KIMI-FEEDBACK','REVIEW-LOG'):
-        (root/'collaboration'/(name+'.md')).stat()
-    feedback=root/'collaboration'/'KIMI-FEEDBACK.md'
-    (root/(args.phase+'-prompt.txt')).stat()
-else:
-    chosen=resolve_key()
-    key=chosen['key']
-    key_name=chosen['name']
-    env.update({'KIMI_CODE_HOME':str(root/('runtime-'+args.phase) if args.phase.startswith('parallel-') else root/'runtime'), 'KIMI_MODEL_NAME':'k3', 'KIMI_MODEL_API_KEY':key, 'KIMI_MODEL_BASE_URL':chosen.get('base_url') or 'https://api.kimi.com/coding/v1', 'KIMI_MODEL_PROVIDER_TYPE':'kimi', 'KIMI_MODEL_MAX_CONTEXT_SIZE':'262144', 'KIMI_MODEL_THINKING_EFFORT':'max', 'KIMI_DISABLE_TELEMETRY':'1', 'KIMI_CODE_BACKGROUND_MAX_RUNNING_TASKS':'1'})
+        (handoff/(name+'.md')).stat()
+    feedback=handoff/'KIMI-FEEDBACK.md'
+    prompt_path.stat()
 state_path=root/(args.phase+'-retry-state.json')
 def save_state():
     tmp=state_path.with_suffix('.json.tmp')
     tmp.write_text(json.dumps(state),encoding='utf-8')
     os.replace(tmp,state_path)
-state=json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else {}
-lock=(root/('collab-feedback.lock' if shared else args.phase+'.lock')).open('a+b'); lock.seek(0); lock.write(b'0'); lock.flush(); lock.seek(0)
+lock=(root/('collab-feedback.lock' if shared and not args.trial_dir else args.phase+'.lock')).open('a+b'); lock.seek(0); lock.write(b'0'); lock.flush(); lock.seek(0)
 try: msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
 except OSError: raise SystemExit('This phase is already running; no duplicate started.')
+from lane_inputs import load_state, fingerprint, idle_checkpoint
+state=load_state(state_path)
+if args.model and state.get('session_id') and state.get('model') != args.model:
+    raise SystemExit('Choose a fresh phase for a different model')
 if state.get('status')=='cooldown' and time.time()<state.get('next_attempt_at',0):
     raise SystemExit('429 cooldown still active; heartbeat will retry when due.')
+parallel=args.phase.startswith('parallel-')
+if parallel:
+    lane=args.phase.removeprefix('parallel-')
+    checkpoint=root.parent/'data-expansion'/'parallel-20260917'/lane/'checkpoint.json'
+    baseline=fingerprint(root,lane)
+    checkpoint_before=checkpoint.read_bytes() if checkpoint.exists() else None
+    if state.get('status')=='waiting_inputs' and state.get('input_hash',baseline)==baseline:
+        if 'input_hash' not in state:
+            state.update(input_hash=baseline)
+            save_state()
+        print('Waiting for changed inputs:',lane)
+        sys.exit(0)
 if shared: previous=feedback.read_text(encoding='utf-8-sig')
-state.update(status='running',runner_pid=os.getpid(),model='cli-default' if shared else 'k3',thinking_effort='cli-default' if shared else 'max',started_at=time.time())
+else:
+    chosen=resolve_key()
+    key=chosen['key']
+    key_name=chosen['name']
+    env.update({'KIMI_CODE_HOME':str(root/('runtime-'+args.phase) if args.phase.startswith('parallel-') else root/'runtime'), 'KIMI_MODEL_NAME':'k3', 'KIMI_MODEL_API_KEY':key, 'KIMI_MODEL_BASE_URL':chosen.get('base_url') or 'https://api.kimi.com/coding/v1', 'KIMI_MODEL_PROVIDER_TYPE':'kimi', 'KIMI_MODEL_MAX_CONTEXT_SIZE':'262144', 'KIMI_MODEL_THINKING_EFFORT':'high' if parallel else 'max', 'KIMI_DISABLE_TELEMETRY':'1', 'KIMI_CODE_BACKGROUND_MAX_RUNNING_TASKS':'1'})
+
+state.update(status='running',runner_pid=os.getpid(),model=args.model or ('cli-default' if shared else 'k3'),thinking_effort='high' if args.model or parallel else ('cli-default' if shared else 'max'),started_at=time.time())
 state.pop('child_pid',None)
 save_state()
-if not args.session and state.get('session_id'): args.session=state['session_id']
-prompt=(root/(args.phase+'-prompt.txt')).read_text(encoding='utf-8-sig')
+if not args.session and not args.trial_dir and state.get('session_id'): args.session=state['session_id']
+prompt=prompt_path.read_text(encoding='utf-8-sig')
 guidance=root/'k3-execution-guidance-20260914.txt'
 if guidance.exists() and not shared and not args.phase.startswith('parallel-'): prompt=guidance.read_text(encoding='utf-8')+'\n\n'+prompt
 live_guidance=root/(args.phase+'-live-guidance.txt')
@@ -99,12 +134,12 @@ saw_auth_invalid=False
 retry_after=0
 cmd=[r'C:\Users\heather.wang\.kimi-code\bin\kimi.exe','--output-format','text']
 # Prompt mode manages its own noninteractive permission mode.
+if args.model: cmd+=['--model',alias]
 if args.session: cmd+=['--session',args.session]
 # Windows CreateProcess argv limit is 32767 chars; big phase prompts must be
 # read from their files inside the session instead of passed on the command
 # line (WinError 206 otherwise).
 if len(prompt) > 20000:
-    prompt_path=root/(args.phase+'-prompt.txt')
     live_path=root/(args.phase+'-live-guidance.txt')
     prompt=(
         f'你的完整任务说明写在文件里。第一步：用 Read 工具读完 {prompt_path} 的全部内容（很长，分多次读完），把它当作你的任务逐条执行。'
@@ -117,10 +152,10 @@ if shared:
             +args.phase+'\n'+prompt)
 cmd+=['--prompt',prompt]
 with (root/(args.phase+'-output.txt')).open('a',encoding='utf-8') as log:
-    proc=subprocess.Popen(cmd,cwd=root.parent,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',creationflags=subprocess.CREATE_NO_WINDOW)
+    proc=subprocess.Popen(cmd,cwd=workspace,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',creationflags=subprocess.CREATE_NO_WINDOW)
     state['child_pid']=proc.pid
     save_state()
-    print('Kimi K3 phase started:',args.phase,'pid:',proc.pid,'key:',key_name,flush=True)
+    print('Kimi phase started:',state['model'],args.phase,'pid:',proc.pid,'key:',key_name,flush=True)
     for line in proc.stdout:
         safe=re.sub(r'sk-[A-Za-z0-9-]{10,}','[REDACTED]',line)
         if re.search(r'Session\s+"session_[0-9a-f-]+"\s+not found',safe,re.I): saw_session_lost=True
@@ -168,6 +203,10 @@ with (root/(args.phase+'-output.txt')).open('a',encoding='utf-8') as log:
         state.update(status='cooldown',retry_count=count,next_attempt_at=time.time()+delay,last_exit=code)
     else:
         state.update(status='needs_review' if code else 'completed',last_exit=code)
+    if parallel and not code and checkpoint.is_file():
+        after=checkpoint.read_bytes()
+        if idle_checkpoint(json.loads(after.decode('utf-8-sig')), unchanged=after==checkpoint_before):
+            state.update(status='waiting_inputs',input_hash=baseline)
     state.pop('child_pid',None)
     save_state()
     sys.exit(code)
