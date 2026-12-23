@@ -646,36 +646,25 @@ const routePage = {
 
     this.drawGeoScene(ctx, f);
 
-    // measured walking legs (ledger §5, all surveyed); a leg is dashed only
-    // when the layout flags it as a connector via joinLegIndex (none today).
-    // A light casing pass first lifts the cinnabar line out of the footway
-    // network without moving any geometry.
-    (f.routeLegs || []).forEach((leg) => {
-      ctx.beginPath();
-      leg.forEach((p, k) => {
-        const [x, y] = this.toCanvas(p[0], p[1]);
-        if (k === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    // An endpoint pair gives a listening sequence, not a surveyed footpath.
+    // Break the casing too, so water and building outlines remain visible.
+    for (const casing of [true, false]) {
+      (f.routeLegs || []).forEach((leg, i) => {
+        const connector = leg.length === 2 || i === f.joinLegIndex;
+        ctx.beginPath();
+        leg.forEach((p, k) => {
+          const [x, y] = this.toCanvas(p[0], p[1]);
+          if (k === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        });
+        ctx.strokeStyle = casing ? "rgba(255,252,244,0.85)" : "#a83d31";
+        ctx.lineWidth = connector ? (casing ? 3.2 : 1.6) / mv.scale : (casing ? 4.8 : 2.6);
+        ctx.setLineDash(connector ? [4 / mv.scale, 5 / mv.scale] : []);
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.stroke();
       });
-      ctx.strokeStyle = "rgba(255,252,244,0.85)";
-      ctx.lineWidth = 4.8;
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
-      ctx.stroke();
-    });
-    (f.routeLegs || []).forEach((leg, i) => {
-      ctx.beginPath();
-      leg.forEach((p, k) => {
-        const [x, y] = this.toCanvas(p[0], p[1]);
-        if (k === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-      });
-      ctx.strokeStyle = "#a83d31";
-      ctx.lineWidth = i === f.joinLegIndex ? 1.6 : 2.6;
-      ctx.setLineDash(i === f.joinLegIndex ? [4, 4] : []);
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
-      ctx.stroke();
-      ctx.setLineDash([]);
-    });
+    }
+    ctx.setLineDash([]);
 
     if (layout.navigationVerified === false && !f.routeLegs?.length) {
       ctx.beginPath();
@@ -1466,7 +1455,7 @@ const routePage = {
       this.syncMusic();
       return;
     }
-    this.setData({ tourMode: true, tourCompleted: false });
+    this.setData({ tourMode: true, tourCompleted: false, stopIndex: 0 });
     this.playIntro();
   },
 

@@ -182,3 +182,42 @@ test("disabled music stays disabled after leaving the page and advancing the tou
   assert.equal(audio.currentTime, 31);
   assert.equal(restored.data.tourMode, true);
 });
+
+test("starting or replaying a full tour after a later stop always visits stop one", () => {
+  const { open, events } = setup();
+  const page = open("yongle-murals");
+  page.selectStopAndPlay(3);
+  page.toggleTour();
+  events.Ended();
+  assert.equal(page.data.stopIndex, 0);
+  for (const stop of page.data.route.stops) events.Ended();
+  assert.ok(page.data.tourCompleted);
+  page.toggleTour();
+  page.onUnload();
+  events.Ended();
+  assert.equal(open("yongle-murals").data.stopIndex, 0);
+});
+
+test("two-point map connectors are dashed even when zoomed, traced legs stay solid", () => {
+  const page = setup().open("yongle-murals");
+  const detail = { ...require("../../../../miniprogram-data/yongle-murals.json") };
+  page.data.detail = detail;
+  const [a,b] = detail.layout.features.routeLegs[0];
+  detail.layout = { ...detail.layout, features: { routeLegs: [[a,b],[a,[a[0]+1,b[1]],b]] } };
+  const lines = [];
+  let dash = [];
+  const ctx = new Proxy({
+    setLineDash(d) { dash = [...d]; },
+    stroke() { if (this.strokeStyle === "#a83d31") lines.push(dash); },
+    measureText: t => ({ width: t.length * 11 }),
+    createLinearGradient: () => ({ addColorStop() {} })
+  }, { get: (obj, key) => obj[key] ?? (() => {}) });
+  Object.assign(page, { canvasCtx: ctx, canvasCssWidth: 375, canvasCssHeight: 230 });
+  for (const scale of [1,2]) {
+    page.mapView.scale = scale;
+    lines.length = 0;
+    page.renderMapCanvas();
+    assert.ok(lines[0].length);
+    assert.deepEqual(lines[1], []);
+  }
+});
