@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T12:17:21.598Z",
+  "generatedAt": "2026-12-23T03:45:38.216Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chongqing",
   "cityName": "重庆",
@@ -14,9 +14,26 @@
       "file": "chongqing-huguang/intro.mp3",
       "src": "audio-assets/chongqing-huguang/intro.mp3",
       "transcript": "chongqing-huguang/intro.txt",
-      "plannedSeconds": 83.9,
-      "durationSeconds": 84,
-      "sizeBytes": 1007848
+      "plannedSeconds": 76.9,
+      "durationSeconds": 76.9,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "4ddd203663cc7299d4bdaf5d31bdf8ca40addd2f065637f22f9fd71b50651230",
+          "durationSec": 29.7
+        },
+        {
+          "startSec": 29.7,
+          "textSha256": "5fc34dbfa4b037b791a4c7b725b7388986c58c5279b99b26b7ffc959523d726f",
+          "durationSec": 23.95
+        },
+        {
+          "startSec": 53.65,
+          "textSha256": "1331133dbff95eaad92df00bf66e76f7aeb8c163467460debad9e8570d248f6d",
+          "durationSec": 23.250000000000007
+        }
+      ],
+      "sizeBytes": 923838
     },
     {
       "kind": "stop",
@@ -25,9 +42,51 @@
       "file": "chongqing-huguang/stop-01.mp3",
       "src": "audio-assets/chongqing-huguang/stop-01.mp3",
       "transcript": "chongqing-huguang/stop-01.txt",
-      "plannedSeconds": 236.55,
-      "durationSeconds": 237,
-      "sizeBytes": 2839763
+      "plannedSeconds": 221.79999999999998,
+      "durationSeconds": 221.8,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "24b670c21a234a0a4afec8269f0a7cc56c11c002d74283568cda77dd8e22e6cc",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 8.8,
+          "textSha256": "3a34e38c012e1e7487029e3679e96aae78381596726abdcb3f43c9cfc0045e02",
+          "durationSec": 25.8
+        },
+        {
+          "startSec": 34.6,
+          "textSha256": "820ca258d910b6e706a88285f797b51d3da7b81eef496c2fd927c38e8b24399d",
+          "durationSec": 5.050000000000004
+        },
+        {
+          "startSec": 39.650000000000006,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 129.99999999999997
+        },
+        {
+          "startSec": 169.64999999999998,
+          "textSha256": "41a522c4da6ff6490b7a0256884c23b6c11bd7dd492d578bd4804912f8dcb915",
+          "durationSec": 15.050000000000011
+        },
+        {
+          "startSec": 184.7,
+          "textSha256": "d5631f0012ab1f4a8956122f657efa0fb7160a47693bd59551457abe7684cfd1",
+          "durationSec": 17.05000000000001
+        },
+        {
+          "startSec": 201.75,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.799999999999983
+        },
+        {
+          "startSec": 209.54999999999998,
+          "textSha256": "304880200b61debe40fb2171dfd047ed914dfe14b526485898f3d16ce9fa8de5",
+          "durationSec": 12.250000000000028
+        }
+      ],
+      "sizeBytes": 2662653
     },
     {
       "kind": "stop",
@@ -36,9 +95,56 @@
       "file": "chongqing-huguang/stop-02.mp3",
       "src": "audio-assets/chongqing-huguang/stop-02.mp3",
       "transcript": "chongqing-huguang/stop-02.txt",
-      "plannedSeconds": 385.04999999999995,
-      "durationSeconds": 385,
-      "sizeBytes": 4621836
+      "plannedSeconds": 354.04999999999995,
+      "durationSeconds": 354.050023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "0b247403b533019f15bad1ae91b6f7302704566215cb42d45097890c14e140f1",
+          "durationSec": 7.550000000000001
+        },
+        {
+          "startSec": 7.550000000000001,
+          "textSha256": "cad923652c3fd11ff5d453c80837757051d30313d44f451d27e8c86e7a148526",
+          "durationSec": 31.55
+        },
+        {
+          "startSec": 39.1,
+          "textSha256": "89d02fbb21c6635452321092843bd70c1e6ef9b89a8737df8181c7ee652860e6",
+          "durationSec": 5.049999999999997
+        },
+        {
+          "startSec": 44.15,
+          "textSha256": "918dcfb0a90eec64286653734a58ff6104849958bfda7fe8995130dd1f278ac5",
+          "durationSec": 15.550000000000004
+        },
+        {
+          "startSec": 59.7,
+          "textSha256": "a28d115b098d2a166c844d9fd1ee50934adbcf8bd88a399dd696bf3863d45fc7",
+          "durationSec": 126.50000000000001
+        },
+        {
+          "startSec": 186.20000000000002,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 129.99999999999997
+        },
+        {
+          "startSec": 316.2,
+          "textSha256": "b8ed0bf2f7567d95e11ff0cdc82ce9e1fb8c327e64090c6d53211c94b8d9aefe",
+          "durationSec": 14.050000000000011
+        },
+        {
+          "startSec": 330.25,
+          "textSha256": "1b2b64d74d7c1cfea7713fd78bb96afbf2c97908e77d04394fdba4319b2b7454",
+          "durationSec": 10.300000000000011
+        },
+        {
+          "startSec": 340.55,
+          "textSha256": "9caeac3632ff5b3b6a4456a3017cd801350e05ce9a4581a8d1711cab27c59544",
+          "durationSec": 13.500022999999999
+        }
+      ],
+      "sizeBytes": 4249748
     },
     {
       "kind": "stop",
@@ -47,9 +153,51 @@
       "file": "chongqing-huguang/stop-03.mp3",
       "src": "audio-assets/chongqing-huguang/stop-03.mp3",
       "transcript": "chongqing-huguang/stop-03.txt",
-      "plannedSeconds": 211.54999999999998,
-      "durationSeconds": 212,
-      "sizeBytes": 2539773
+      "plannedSeconds": 212.05,
+      "durationSeconds": 212.050023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "91cfd369ff1280caa379a82cbdb7b0faa83b88979ad26acb4d605ede50308525",
+          "durationSec": 8.55
+        },
+        {
+          "startSec": 8.55,
+          "textSha256": "7e205d91f52dfcd3039c0d93e0f067905f3bc4d508f0b4d6a4de0b856ac84626",
+          "durationSec": 25.05
+        },
+        {
+          "startSec": 33.6,
+          "textSha256": "b1a9366e221c68429eeafb17f244e23e844ca73f118e3e0066ce92431e711f98",
+          "durationSec": 5.300000000000004
+        },
+        {
+          "startSec": 38.900000000000006,
+          "textSha256": "3b4ee148438ed7afe45d84fefb963e2802997756f7c3b73f53e4579d48bf5912",
+          "durationSec": 13.299999999999997
+        },
+        {
+          "startSec": 52.2,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 182.2,
+          "textSha256": "2da774217a78ab5d038f1d852e28147761a6a8e0d977674fb37b81b17faf86e6",
+          "durationSec": 12.050000000000011
+        },
+        {
+          "startSec": 194.25,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.799999999999983
+        },
+        {
+          "startSec": 202.04999999999998,
+          "textSha256": "e3a240f26de8c4f311bd70b8b2865f589f386b67c5a3d54158a1719a718b72d5",
+          "durationSec": 10.000023000000027
+        }
+      ],
+      "sizeBytes": 2545728
     },
     {
       "kind": "stop",
@@ -58,9 +206,51 @@
       "file": "chongqing-huguang/stop-04.mp3",
       "src": "audio-assets/chongqing-huguang/stop-04.mp3",
       "transcript": "chongqing-huguang/stop-04.txt",
-      "plannedSeconds": 221.29999999999998,
-      "durationSeconds": 221,
-      "sizeBytes": 2656697
+      "plannedSeconds": 217.29999999999998,
+      "durationSeconds": 217.3,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "6ae16b4626017980fc661cfe736410e84962cba4f196440ede2ded459c514075",
+          "durationSec": 6.8
+        },
+        {
+          "startSec": 6.8,
+          "textSha256": "d64e933aedfe8370cea60ef9acf56e0a0278ad33e12611c70cd325252da63fbe",
+          "durationSec": 23.799999999999994
+        },
+        {
+          "startSec": 30.599999999999994,
+          "textSha256": "e169e727743096390f82e5c99e976961b58166a872e9bd5e2f70464a490a87e1",
+          "durationSec": 4.049999999999997
+        },
+        {
+          "startSec": 34.64999999999999,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 164.65,
+          "textSha256": "f83311e78d54d0c15764b1ffec9faa00f0ec4a794218af46fbaeeba4d12379eb",
+          "durationSec": 14.550000000000011
+        },
+        {
+          "startSec": 179.20000000000002,
+          "textSha256": "f9be5a6dd3aa07eecb05ec3a4f5dd79dcb1a0fd9479666c32685a744a42abbe9",
+          "durationSec": 17.549999999999983
+        },
+        {
+          "startSec": 196.75,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.800000000000011
+        },
+        {
+          "startSec": 204.55,
+          "textSha256": "90dee941ab95bc12e7ead957d7eec453657a409c4a1eee77767cc9b8dfdf947c",
+          "durationSec": 12.75
+        }
+      ],
+      "sizeBytes": 2608736
     },
     {
       "kind": "stop",
@@ -69,9 +259,51 @@
       "file": "chongqing-huguang/stop-05.mp3",
       "src": "audio-assets/chongqing-huguang/stop-05.mp3",
       "transcript": "chongqing-huguang/stop-05.txt",
-      "plannedSeconds": 224.8,
-      "durationSeconds": 225,
-      "sizeBytes": 2698702
+      "plannedSeconds": 223.29999999999998,
+      "durationSeconds": 223.3,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "999c0df28cbb53de79498bd57a3f1b2c5bd1b9ab4868883612e9aa483de90787",
+          "durationSec": 10.799999999999999
+        },
+        {
+          "startSec": 10.799999999999999,
+          "textSha256": "2578ca6476be8ff2bb14b8297c9ee46ef294b321d555b869fc1c2812193b7fb9",
+          "durationSec": 32.55
+        },
+        {
+          "startSec": 43.349999999999994,
+          "textSha256": "445d2f4310db6ad95d1ae315dac8c0093f0916d9a751048bab57d30464d9136c",
+          "durationSec": 6.299999999999997
+        },
+        {
+          "startSec": 49.64999999999999,
+          "textSha256": "246c4977711336ea00f1b5e8d2c87cc7e929237d48e7b54fb4dd2ffaf5c2f49a",
+          "durationSec": 13.800000000000004
+        },
+        {
+          "startSec": 63.449999999999996,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 129.99999999999997
+        },
+        {
+          "startSec": 193.44999999999996,
+          "textSha256": "d915fdf2cbdeade65bbd6d78ab2815380b3c4790fb1197e6902539801e90285f",
+          "durationSec": 13.300000000000011
+        },
+        {
+          "startSec": 206.74999999999997,
+          "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+          "durationSec": 6.300000000000011
+        },
+        {
+          "startSec": 213.04999999999998,
+          "textSha256": "30b7dd1d02a5755163da013fc4c7f22862775d9ad5fd6f0968b0d0ca36c9d972",
+          "durationSec": 10.250000000000028
+        }
+      ],
+      "sizeBytes": 2680834
     }
   ]
 }

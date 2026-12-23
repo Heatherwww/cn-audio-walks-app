@@ -697,6 +697,16 @@ function checkPlaybackAndMaps() {
       `Invalid stop coordinates: ${route.id}`);
     const miniPoints = layout.schematic ? detail.layout?.schematicPoints : detail.layout?.stopsXy;
     assert(JSON.stringify(points) === JSON.stringify(miniPoints), `Stale mini map: ${route.id}`);
+    if (layout.features?.routeLegs?.some(leg => leg.length === 2)) {
+      const markup = api.renderMap(route);
+      const legs = detail.layout.features.routeLegs;
+      const connectors = legs.filter((leg, i) => leg.length === 2 || i === layout.features.joinLegIndex);
+      assert(markup.includes("虚线仅示听点顺序"), route.id);
+      assert((markup.match(/stroke-width="5" stroke-dasharray="7 7"/g) || []).length === connectors.length,
+        `Wrong connector count: ${route.id}`);
+      assert((markup.match(/class="route-line-shadow"/g) || []).length === legs.length - connectors.length,
+        `Wrong walking leg count: ${route.id}`);
+    }
     if (layout.schematic) {
       assert(!layout.geoFit && !layout.stopsXy && !layout.features?.routeLegs && layout.navigationVerified === false,
         `Schematic marked as geographic: ${route.id}`);

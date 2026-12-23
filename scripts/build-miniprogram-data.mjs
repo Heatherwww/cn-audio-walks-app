@@ -31,7 +31,7 @@ const context = {
 vm.createContext(context);
 vm.runInContext(`${readFileSync(join(root, "app.js"), "utf8")}
 globalThis.__api = {
-  data, recordedMinutes, contentAnchors, routeSourceNotes, cityIntros, editorialSources,
+  data, visitorLayout, recordedMinutes, contentAnchors, routeSourceNotes, cityIntros, editorialSources,
   buildRouteIntroSegments, routeIntroDurationMinutes, buildStopAudioSegments, stopAudioMinutes
 };`, context);
 const api = context.__api;
@@ -149,7 +149,7 @@ try {
 
 for (const city of api.data.cities) {
   for (const route of city.routes) {
-    const layout = routeLayouts[route.id];
+    const layout = api.visitorLayout(route, routeLayouts[route.id]);
     const fullLayout = layout && layout.stopsXy?.length === route.stops.length && (layout.confident ?? 0) >= 0.6 ? layout : null;
     const anchorLayout = !fullLayout && layout?.anchorOnly && layout.features ? { stopsXy: null, features: layout.features } : null;
     const usableLayout = fullLayout || anchorLayout;

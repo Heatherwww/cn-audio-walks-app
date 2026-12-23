@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-14T13:05:38.970Z",
+  "generatedAt": "2026-12-23T03:45:35.228Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -14,9 +14,26 @@
       "file": "pujiu-temple/intro.mp3",
       "src": "audio-assets/pujiu-temple/intro.mp3",
       "transcript": "pujiu-temple/intro.txt",
-      "plannedSeconds": 80.15,
-      "durationSeconds": 80,
-      "sizeBytes": 963022
+      "plannedSeconds": 73.15,
+      "durationSeconds": 73.150023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "16fd95b1c4930897a1347174fb3ff3a5a84d9a83ee222f11b555dc8d2b8d5d95",
+          "durationSec": 28.7
+        },
+        {
+          "startSec": 28.7,
+          "textSha256": "8699d125eb3b72df23951d9000ab9d5e1d7e1540ffa45d63f64335ef6cb8e4ba",
+          "durationSec": 20.2
+        },
+        {
+          "startSec": 48.9,
+          "textSha256": "5b60340c5e519f3372b65928801039195ba7033539170dc805785fded34bcfca",
+          "durationSec": 24.250023000000006
+        }
+      ],
+      "sizeBytes": 879012
     },
     {
       "kind": "stop",
@@ -25,9 +42,51 @@
       "file": "pujiu-temple/stop-01.mp3",
       "src": "audio-assets/pujiu-temple/stop-01.mp3",
       "transcript": "pujiu-temple/stop-01.txt",
-      "plannedSeconds": 232.8,
-      "durationSeconds": 233,
-      "sizeBytes": 2794623
+      "plannedSeconds": 231.04999999999998,
+      "durationSeconds": 231.050023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "595f1c0c3c693218ea0be1896db2d0d865c34193158a13f9e3024886987837ea",
+          "durationSec": 9.8
+        },
+        {
+          "startSec": 9.8,
+          "textSha256": "70c02cdac6a58d04f98599837ecaf652788be74113dedb8c000ac16a22ad6c27",
+          "durationSec": 30.3
+        },
+        {
+          "startSec": 40.1,
+          "textSha256": "f155ee5da5c9ae991bd383e013dc6e944424f3d992a98df2409dca31bba54d17",
+          "durationSec": 4.549999999999997
+        },
+        {
+          "startSec": 44.65,
+          "textSha256": "ad21e1266544f297b1077b458ade781782324ee39b186c8b4b9a7da966a9b41f",
+          "durationSec": 18.800000000000004
+        },
+        {
+          "startSec": 63.45,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 193.45,
+          "textSha256": "e2f2a61a44683eba863d5ae3e9dae2e1167071002a1e276996d10afa7e42c6b0",
+          "durationSec": 16.55000000000001
+        },
+        {
+          "startSec": 210,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.799999999999983
+        },
+        {
+          "startSec": 217.79999999999998,
+          "textSha256": "55f1b17fd47b3c7ed4f83b38871263401b45137203d2904d7516d917221bf2eb",
+          "durationSec": 13.250023000000027
+        }
+      ],
+      "sizeBytes": 2773621
     },
     {
       "kind": "stop",
@@ -36,9 +95,51 @@
       "file": "pujiu-temple/stop-02.mp3",
       "src": "audio-assets/pujiu-temple/stop-02.mp3",
       "transcript": "pujiu-temple/stop-02.txt",
-      "plannedSeconds": 231.3,
-      "durationSeconds": 231,
-      "sizeBytes": 2776755
+      "plannedSeconds": 222.04999999999998,
+      "durationSeconds": 222.050023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "829be0a048e4130dfd956e1e2708bb10b703d3f31857b394711039324e460401",
+          "durationSec": 8.55
+        },
+        {
+          "startSec": 8.55,
+          "textSha256": "60e57c22441b890945147f52449660cf195b93ab850715d04494f7e6743912d6",
+          "durationSec": 31.049999999999994
+        },
+        {
+          "startSec": 39.599999999999994,
+          "textSha256": "25e044b7adc25aff5790304897778eaed8b0b953be57670045c57e4368d87bc1",
+          "durationSec": 5.550000000000004
+        },
+        {
+          "startSec": 45.15,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 129.99999999999997
+        },
+        {
+          "startSec": 175.14999999999998,
+          "textSha256": "2d3c5cd5bf528c360e73aa1e7ebedaace6fbb632862e6a4b9424869f92677a43",
+          "durationSec": 15.050000000000011
+        },
+        {
+          "startSec": 190.2,
+          "textSha256": "8529142c870f04d48d6b068f8a859d15357b93de1ec0664556e5b89b2d6a337d",
+          "durationSec": 13.049999999999983
+        },
+        {
+          "startSec": 203.24999999999997,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.800000000000011
+        },
+        {
+          "startSec": 211.04999999999998,
+          "textSha256": "94d09413768decca7a0fb66e3258bbe8909acdf6ea9732b1decce616cf33271c",
+          "durationSec": 11.000023000000027
+        }
+      ],
+      "sizeBytes": 2665787
     },
     {
       "kind": "stop",
@@ -47,9 +148,51 @@
       "file": "pujiu-temple/stop-03.mp3",
       "src": "audio-assets/pujiu-temple/stop-03.mp3",
       "transcript": "pujiu-temple/stop-03.txt",
-      "plannedSeconds": 236.55000000000004,
-      "durationSeconds": 237,
-      "sizeBytes": 2839763
+      "plannedSeconds": 217.55,
+      "durationSeconds": 217.550023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "63e4b27ced51166be1154e3ceb7b71f1a9cf7927a17111c02c027aa9ba048a54",
+          "durationSec": 9.55
+        },
+        {
+          "startSec": 9.55,
+          "textSha256": "cb629c744edd33e7201e37dc5f0e5865ebddbc858643a89eea34a57395f4ac89",
+          "durationSec": 29.8
+        },
+        {
+          "startSec": 39.35,
+          "textSha256": "627e35394023352764ab2a87eee52f9bcc5114c478efb66102bc9a41be7df28a",
+          "durationSec": 5.800000000000004
+        },
+        {
+          "startSec": 45.150000000000006,
+          "textSha256": "99218fdf148c3a08e3e7970a3e71182eaf2b61cc544595bf305f3ab293b0c480",
+          "durationSec": 13.549999999999997
+        },
+        {
+          "startSec": 58.7,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 188.7,
+          "textSha256": "80ed0b2f24d2f9ab64f15806b5a229621cbbe54b3e7214948878db01eb0a949b",
+          "durationSec": 8.050000000000011
+        },
+        {
+          "startSec": 196.75,
+          "textSha256": "31eeebf9f89a9eeefb98e2f0553083661bed5409884a77777c489836ff826467",
+          "durationSec": 7.800000000000011
+        },
+        {
+          "startSec": 204.55,
+          "textSha256": "7f25f1dbe3a7005233410ea7b0d2dd27bef0398c52e7115596f6e1a22845b3e9",
+          "durationSec": 13.000022999999999
+        }
+      ],
+      "sizeBytes": 2611870
     },
     {
       "kind": "stop",
@@ -58,9 +201,56 @@
       "file": "pujiu-temple/stop-04.mp3",
       "src": "audio-assets/pujiu-temple/stop-04.mp3",
       "transcript": "pujiu-temple/stop-04.txt",
-      "plannedSeconds": 348.3,
-      "durationSeconds": 348,
-      "sizeBytes": 4180785
+      "plannedSeconds": 350.2999999999999,
+      "durationSeconds": 350.3,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "cc203f3347cd7d48f15ac507b1d6e24b7fc815703c7cefd811e543d6f074318c",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 8.8,
+          "textSha256": "e40e2cebde7af324467d0555a2f50531d6f52d92766f2840ad8b621ba2837f34",
+          "durationSec": 27.049999999999994
+        },
+        {
+          "startSec": 35.849999999999994,
+          "textSha256": "62cc82ccac588215fd1bb73cd1ed23294e5b75ca4288701a9b702e371b9ab73d",
+          "durationSec": 6.299999999999997
+        },
+        {
+          "startSec": 42.14999999999999,
+          "textSha256": "676ed863b602b1924ce7b4ad3746d6ba01a036aae810dab9403cf9f00e592403",
+          "durationSec": 12.550000000000004
+        },
+        {
+          "startSec": 54.699999999999996,
+          "textSha256": "a28d115b098d2a166c844d9fd1ee50934adbcf8bd88a399dd696bf3863d45fc7",
+          "durationSec": 126.5
+        },
+        {
+          "startSec": 181.2,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 311.2,
+          "textSha256": "38cb36ff636e27059c4509b0870f33e4683237f5e9068627bafddfb01f0bb45a",
+          "durationSec": 17.549999999999955
+        },
+        {
+          "startSec": 328.74999999999994,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.800000000000011
+        },
+        {
+          "startSec": 336.54999999999995,
+          "textSha256": "24e3108042702005586e0e1459bce68b267a027711eb7d1748ded70b4891d475",
+          "durationSec": 13.750000000000057
+        }
+      ],
+      "sizeBytes": 4204608
     },
     {
       "kind": "stop",
@@ -69,9 +259,51 @@
       "file": "pujiu-temple/stop-05.mp3",
       "src": "audio-assets/pujiu-temple/stop-05.mp3",
       "transcript": "pujiu-temple/stop-05.txt",
-      "plannedSeconds": 210.8,
-      "durationSeconds": 211,
-      "sizeBytes": 2530682
+      "plannedSeconds": 209.05,
+      "durationSeconds": 209.050023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "53f552834e784fd8db47e8ba335de54ab97a6fa78eaed078cccdab50ee345436",
+          "durationSec": 12.55
+        },
+        {
+          "startSec": 12.55,
+          "textSha256": "2d24ce2690b8cf0439fbc1ff0539fc5992df96c20b8cbef0f2ca0daf80a1aab1",
+          "durationSec": 24.8
+        },
+        {
+          "startSec": 37.35,
+          "textSha256": "2c44466f9a5d2a9fb6263d680f567c42edcd4771927c7c5216c1d9a8fb71f377",
+          "durationSec": 4.799999999999997
+        },
+        {
+          "startSec": 42.15,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 172.15,
+          "textSha256": "d7a3fad9b31a3387312f4d573d58ecda18b8c9ef8deb805890154fd2b9a35db2",
+          "durationSec": 11.300000000000011
+        },
+        {
+          "startSec": 183.45000000000002,
+          "textSha256": "b552fab52d849e5cf1bc47e28c3ca05b66c480ee51adb9f3bcbdbf4d79cc9378",
+          "durationSec": 6.299999999999983
+        },
+        {
+          "startSec": 189.75,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.800000000000011
+        },
+        {
+          "startSec": 197.55,
+          "textSha256": "9106a5923dee68fe78dd6a66277dc2dc8b41c07f98db0ada5b3cfbc5376e7f17",
+          "durationSec": 11.500022999999999
+        }
+      ],
+      "sizeBytes": 2509679
     }
   ]
 }

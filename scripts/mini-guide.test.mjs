@@ -42,3 +42,27 @@ test("visitor copy, chapter offsets and recorded tracks agree", () => {
     }
   }
 });
+
+test("visitor maps omit unverified crossings and standalone narration keeps access conditions", () => {
+  for (const [id, omitted, hint] of [
+    ["yongle-murals", [0], /水面/],
+    ["pujiu-temple", [1, 2], /塔外/],
+    ["chongqing-huguang", [1, 2, 3], /开放区域/]
+  ]) {
+    const route = store.routes.find(r => r.id === id);
+    const { layout, intro, stops } = read("miniprogram-data/" + id + ".json");
+    assert.equal(layout.navigationVerified, false);
+    assert.match(layout.note, hint);
+    assert.equal(layout.stopsXy.length, route.stops.length);
+    const expected = layout.stopsXy.slice(1).map((p, i) => [layout.stopsXy[i], p])
+      .filter((_, i) => !omitted.includes(i));
+    assert.deepEqual(layout.features.routeLegs, expected, id);
+    assert.match(intro.map(s => s.text).join(""), /连线只表示讲解顺序/);
+    assert.doesNotMatch(JSON.stringify([route, intro, stops]),
+      /候选未重测|再找击石|上到塔后高台|沿中轴走到|走近两步|往侧面挪|坐下来看|穿过广东公所|退到广场东侧|到边上抬头/, id);
+    stops.forEach(({ segments }, i) => {
+      assert.ok(segments[0].text.includes(route.stops[i].location));
+      assert.equal(segments.at(-1).text, route.stops[i].next);
+    });
+  }
+});

@@ -429,43 +429,48 @@ const data = {
           distance: "约 1.0 公里",
           bestTime: "上午",
           start: "永乐宫山门",
-          end: "重阳殿；时长与距离为源稿估计，候选未重测，不作为实时导航或开放保证。",
-          mapNote: "沿中轴由南向北，从山门、无极门进入，重点看三清殿、纯阳殿和重阳殿壁画。",
+          end: "重阳殿",
+          visitorGuide: {
+            opening: "从山门望过去，先找一找前后几层屋檐。到了三清殿，我们再把目光从屋顶移到壁画上。这里的殿宇和壁画曾经一起搬过家。想一想，一面画满人物的墙，怎么才能分开运走，再把衣纹一笔一笔接起来？",
+            note: "山门到无极门请沿开放步道绕行，勿沿中轴穿越水面。",
+            hiddenLegs: [0]
+          },
+          mapNote: "山门、无极门和三清殿沿中轴排列。中轴只用来辨认建筑，遇到水面请按现场指示沿开放步道绕行。",
           stops: [
             {
               title: "永乐宫山门",
-              cue: "先看宫观中轴和背后山势",
+              cue: "先看山门和后方屋檐的层次",
               location: "在山门外允许停留的公共宽处看入口，避开中轴通行带",
               duration: "2:10",
               xy: [130, 510],
-              next: "进山门后沿中轴走到无极门前停。",
+              next: "下一站讲无极门。请看导览牌，沿开放步道前往，不要沿图上的连线穿越水面。",
               script: "永乐宫第一眼要看秩序。它是一条很清楚的南北中轴。请先把视线放远，看门、殿和背后的山势如何排在一起。这里要进入的，是一座把道教宇宙放进建筑序列里的宫观。"
             },
             {
               title: "无极门与龙虎殿",
               cue: "看门殿如何把世俗入口转成神圣空间",
-              location: "站在无极门前，先看门殿立面和两侧空间",
+              location: "在无极门外允许停留处看门殿立面和两侧空间",
               duration: "2:20",
               xy: [280, 420],
-              next: "继续向北，到三清殿前先停在台基下方。",
+              next: "下一站讲三清殿。沿开放步道参观，避开台基和出入口。",
               script: "无极门也常被称作龙虎殿，它像一道转换门槛。你从外部世界进入宫观，中轴开始变得更安静、更集中。这里不要只把门当作通道，请看它如何挡住一部分视线，又把你引向后面更重要的三清殿。"
             },
             {
               title: "三清殿外",
-              cue: "看主殿体量，再准备进入《朝元图》",
+              cue: "先看主殿的体量，再听《朝元图》的故事",
               location: "在开放步道可停留处看殿宇立面，与台基和通道保持距离",
               duration: "2:50",
               xy: [445, 330],
-              next: "入殿后靠边慢看，不要急着横扫整面壁画。",
+              next: "下一段讲《朝元图》。获准入殿时按现场引导参观，未开放时在殿外听就好。",
               script: "三清殿是永乐宫的核心。进殿之前，先在外面看屋顶、台基和殿身比例。它的力量来自稳定的中轴和厚重的元代木构。等会儿进入殿内，你看到的《朝元图》会非常密集，先在外面建立方向感，进去以后才不容易被信息淹没。"
             },
             {
               title: "三清殿壁画",
               cue: "看人物队列、衣纹和朝拜秩序",
-              location: "已获准入殿时在指定可停留处看壁画；未入内时听背景，不为听讲补进入",
+              location: "获准入殿时在指定位置看壁画，未入内时可以在外面听",
               duration: "2:40",
               xy: [570, 300],
-              next: "出三清殿后继续向北，到纯阳殿前停。",
+              next: "接下来讲纯阳殿和重阳殿。请按当天开放范围参观，也可以留在原处听。",
               script: "《朝元图》不是一张可以快速看完的画。它把众神朝拜的秩序铺在墙面上，人物很多，但每个人的姿态、衣纹和神情都不一样。请先找队列方向，再看某一个人物的袖口、冠饰或面部。看永乐宫壁画，最重要的是从宏大秩序走到细节。"
             },
             {
@@ -474,7 +479,7 @@ const data = {
               location: "分别在两殿允许参观且可停留处看叙事壁画，未入内时听背景",
               duration: "2:00",
               xy: [750, 420],
-              next: "路线结束，可按兴趣回到三清殿二刷壁画细节。",
+              next: "讲解到这里结束，请按现场出口指示离开。",
               script: "纯阳殿和重阳殿把路线从神祇秩序转到人物故事。前面的三清殿像宇宙朝会，这里更像叙事长卷。走到最后，你可以发现永乐宫的厉害不只在壁画面积大，而在它用建筑顺序安排观看方式：先进入秩序，再进入故事。"
             }
           ]
@@ -3083,44 +3088,49 @@ const routeSourceNotes = {
       distance: "约 1.2 公里",
       bestTime: "上午",
       start: "东水门城门",
-      end: "湖广会馆移民博物馆；时长与距离为源稿估计，候选未重测，不作为实时导航或开放保证。",
-      mapNote: "从东水门城门和城墙出发，沿芭蕉园坡地进入会馆建筑群，由禹王宫、齐安公所到广东公所，最后在移民博物馆收尾。",
+      end: "湖广会馆移民博物馆",
+      visitorGuide: {
+        opening: "先看看城门洞与两旁的石墙，再留意坡地上的黄色封火墙。从城门到会馆，我们来听沿江迁徙的人怎样在重庆安家。留意一下会馆里的戏台。离开家乡的人在这里听见一段熟悉的乡音，台下坐着的，也许就是初次谋面的同乡。",
+        note: "3、5 号标记为讲解对象，请在开放区域听，勿穿楼或寻找出口站位。",
+        hiddenLegs: [1, 2, 3]
+      },
+      mapNote: "从东水门讲到禹王宫、齐安公所和广东公所，最后听移民博物馆的故事。图上的编号标示建筑和展区，院落之间请按现场指示通行。",
       stops: [
         {
           title: "东水门城门与城墙",
-          cue: "先看城门洞朝哪个方向，再看它和江的关系",
-          location: "站在东水门城门洞外侧，面朝城门",
+          cue: "看城门洞和两侧墙体怎样相接",
+          location: "在城门外允许停留的宽处观察，避开门洞和车道",
           duration: "2:20",
           xy: [110, 470],
-          next: "穿过城门，顺坡道走向黄色封火墙围合的会馆山门。",
+          next: "下一站讲会馆山门。请按现场步行指示前往，坡道上留意脚下。",
           script: "在东水门门洞外公共停留区看城门与山势，不占门洞。重庆城门的旧制、现存遗迹与历次修缮须分别认识，不能用仅存两门概括所有遗存，也不说下半城所有进出都经过同一门洞。先看门洞与墙体的关系，城名不独自证明门洞精确朝向。",
           notes: [
             "九开八闭取九宫八卦之意：朝天、东水、太平、储奇、金紫、南纪、通远、临江、千厮九门常开，洪崖等八门常闭；闭门多数依崖而建、并没有通行的门洞，洪崖门即其一。",
             "重庆筑城史可上溯到南宋彭大雅，明洪武四年（1371年）戴鼎扩建为石城，现存段落依山就势，和平原城市的方城筑法完全不同。",
-            "城门正上方就是东水门长江大桥，桥头有电梯连通桥面与滨江路，古今两种过江方式在这里垂直叠在一起。留在原有允许停留处，看不清的部分另查图像，不为细节侧移。"
+            "如果能看到东水门长江大桥，试着把桥面和城门洞放在一起看。过去人们从城门走向江岸，今天车流从高处过江。站在原处就好，不必为看全桥身挪动。"
           ]
         },
         {
           title: "会馆山门与禹王宫",
           cue: "看黄墙、戏楼和山门的组合方式",
-          location: "站在湖广会馆山门前小广场，面向禹王宫入口",
+          location: "在山门外允许停留处看黄墙和入口",
           duration: "2:30",
           xy: [265, 390],
-          next: "进山门后先看主轴院落，再转向保存最完整的齐安公所。",
-          script: "进山门先抬头看颜色：整片封火墙刷成明黄，在灰瓦老街里非常扎眼——会馆要的就是这份扎眼。这组建筑始建于清乾隆二十四年（1759年），道光年间扩建，是湖广填四川最直接的实物证据。明末清初战乱让四川人口锐减，湖北、湖南人沿长江上来，落脚后修会馆：拜同乡的神、办同乡的事、做同乡的生意。禹王宫祭的是大禹。沿水路讨生活的人，最懂治水的分量。会馆占地约1.84万平方米，是我国城市中心现存规模最大的清代会馆建筑群。先看院子怎么顺着坡地排，别急着进殿。",
+          next: "下一站讲齐安公所。院落开放时按导览牌前往，不便进入时可以在这里听。",
+          script: "灰瓦衬着明黄的封火墙，远远就能认出会馆。清代，许多湖北、湖南人沿长江来到四川。同乡们在这里聚会、商议事情，也一起祭祀。禹王宫供奉的是大禹。对一路坐船来到这里的人来说，大禹治水的故事，和他们一路上见过的江水连在一起。若院落开放，可以再看看几重屋顶怎样顺着坡地错落排开。",
           notes: [
             "清代重庆曾有八省会馆之说，财力最雄厚的是湖广会馆与江西会馆，都集中在商业繁盛的下半城东水门一带，离码头越近生意越好做。",
             "禹王宫院落沿中轴布置门楼戏台与前中后殿，悬山、卷棚、歇山等屋顶形式混用，是湖广、江南做法与重庆山地地形的折中。",
-            "山门口的石榴树秋天结红果，配黄墙很上镜；想拍完整山门立面，退到广场东侧能把戏楼屋顶一起收进来。在原有允许停留处观察，不为侧面细节绕入其他区域。"
+            "在原处看看黄墙、灰瓦和屋檐的层次。屋顶被遮住也没关系，不必为了拍全门楼后退。"
           ]
         },
         {
           title: "齐安公所",
-          cue: "找戏台，坐下来看木雕细节",
-          location: "站在齐安公所戏楼前的院坝，面向戏台",
+          cue: "看戏台轮廓和原处能辨认的木雕",
+          location: "在齐安公所开放参观区看戏台，院坝未开放时在外面听",
           duration: "2:30",
           xy: [430, 335],
-          next: "出院子继续向里走，到广东公所的牌楼式大门前停下。",
+          next: "下一站讲广东公所。请沿开放通道参观。",
           script: "在齐安公所开放参观区看戏台、院落和可见的木雕。建筑与黄州同乡会馆历史相连，具体题材和修缮需要说明，不能把戏出当作移民原样搬来的家乡排场。演出、座位和茶饮须另查当天安排，不凑近雕刻，也不默认院坝可随地坐下。",
           notes: [
             "戏台是否演出、时段与入场办法按当天公布信息安排。没有演出也可看建筑，不把节假日喝茶听戏当作保证服务。",
@@ -3130,11 +3140,11 @@ const routeSourceNotes = {
         },
         {
           title: "广东公所",
-          cue: "抬头看大门石匾的镂空雕法",
-          location: "站在广东公所牌楼式大门前，仰头看门楣石匾",
+          cue: "看看门额周围的纹样",
+          location: "在开放步道可停留处看广东公所门额",
           duration: "2:20",
           xy: [595, 390],
-          next: "穿过广东公所，沿指示牌前往移民博物馆。",
+          next: "下一站讲移民博物馆。请按现场导览牌前往，未开放时可以原地听。",
           script: "在开放区域看广东公所的门额、纹样与牌楼式入口。会馆联系着同乡组织与滨江商业，具体材料、工艺和营建沿革须按对象说明，不能从云龙纹直接推定广东商人的统一炫耀意图。留在原处看轮廓，不为收全门楼后退。",
           notes: [
             "广东公所大门石匾以整石镂空雕成，云龙纹环绕，是会馆群里石雕工艺最集中的展示点；馆内戏楼空间高敞，能容三百余人看戏。",
@@ -3144,11 +3154,11 @@ const routeSourceNotes = {
         },
         {
           title: "移民博物馆与望江台",
-          cue: "先看展览，再到边上抬头找东水门大桥",
-          location: "站在移民博物馆出口附近的开阔处，面向长江方向",
+          cue: "从移民路线想一想长江怎样连接沿岸城镇",
+          location: "在开放展区看陈列，未入馆时可在外面安全处听，不必前往观景台",
           duration: "2:40",
           xy: [760, 455],
-          next: "路线结束，可乘东水门桥头电梯上桥步行过江，或沿长滨路继续走。",
+          next: "讲解到这里结束，请按现场出口指示离开。",
           script: "已按开放安排进馆时，可以先看当日陈列中的移民路线资料，再联系会馆院落；若图版调整或未入馆，就把这段作背景阅读。入川移民来自不同地区，不能由街头方言、口味判断个人家谱。观景台参观另按开放条件，能见桥梁时可比较交通空间，不必等列车，也不把古代码头与今天轨道说成完全同一功能。",
           notes: [
             "馆内当前是否有固定路线图、位于何处，按当天导览确认。快线可以少选展项，不把某张图保证成唯一入口或全部主线。",
@@ -11302,16 +11312,21 @@ const routeSourceNotes = {
       distance: "约 1.3 公里",
       bestTime: "上午",
       start: "山门前塬头",
-      end: "莺莺塔后高台；时长与距离为源稿估计，候选未重测，不作为实时导航或开放保证。",
-      mapNote: "从塬头山门进寺，沿三层台地向上，经大钟楼到莺莺塔，再转入梨花深院，最后绕到塔后高台。",
+      end: "莺莺塔后高台",
+      visitorGuide: {
+        opening: "从山门望向寺院，看看屋顶怎样随着地势升高。接下来，我们会听到一座方塔和一出《西厢记》的故事。寺里有些名字来自戏文，有些和建筑本身有关。听到莺莺塔的时候，可以猜一猜，在人们熟悉崔莺莺以前，这座塔叫什么？",
+        note: "3 号标记为莺莺塔，请在塔外观赏。高台未开放时可原地听。",
+        hiddenLegs: [1, 2]
+      },
+      mapNote: "从山门、大钟楼讲到莺莺塔，再听梨花深院和塔后高台的故事。塔的编号标的是建筑，观塔请留在塔外。",
       stops: [
         {
           title: "山门前塬头远望",
-          cue: "先看塬头地势，黄河湾和中条山",
+          cue: "看寺院和塬头地势的关系",
           location: "在山门外开放公共宽处看寺院与实际可见的地形，远离塬缘",
           duration: "2:20",
           xy: [110, 540],
-          next: "进山门，沿台阶上到大钟楼前停。",
+          next: "下一站讲大钟楼。台阶上请专心走路，不方便上行时可以在这里接着听。",
           script: "普救寺位于塬地，入口附近可以先看实际可见的高差，不保证黄河与群山同框。它因《莺莺传》与《西厢记》的传播而形成鲜明的文学记忆；小说与杂剧的情节、结局要分别阅读。作品把故事放在寺院，不能据此认证眼前某个院落就是历史人物活动的现场，更不由戏文测定原有建筑位置。",
           notes: [
             "元稹《莺莺传》原名《传奇》，研究者多认为张生有元稹自己的影子，鲁迅在《中国小说史略》里也持这种看法；'始乱终弃'的原文结局比杂剧冷酷得多，是读这出戏绕不开的底色。",
@@ -11322,10 +11337,10 @@ const routeSourceNotes = {
         {
           title: "大钟楼与台阶",
           cue: "看寺院怎么顺着坡地一层层叠上去",
-          location: "站在大钟楼前的台阶平台上，回身看进寺的路",
+          location: "在开放步道的宽处看大钟楼，避开上下台阶的人流",
           duration: "2:10",
           xy: [270, 480],
-          next: "继续向上，走到西轴的莺莺塔前停。",
+          next: "下一站讲莺莺塔。请按现场指示前往塔外参观区。",
           script: "到已确认开放且允许停留的平台后，看寺院如何顺应地形分层。殿宇、台阶与后来的修复需各读记录，不能把坡地当作从未改变的原景。戏文里的白马解围与登楼观阵是文学场面，今天的钟楼和道路不能直接认证为剧情的准确发生点。未能上到平台时可听背景，不为完成讲述补爬台阶。",
           notes: [
             "修复后的寺院分东中西三条轴线：西轴存唐代遗风，中轴为宋金格局，东轴是明清形制，走一圈等于把三个朝代的建筑样式各看一遍，留意各轴殿顶做法的变化最直观。",
@@ -11335,22 +11350,22 @@ const routeSourceNotes = {
         },
         {
           title: "莺莺塔",
-          cue: "先看方形密檐轮廓，再找击石听蛙的位置",
+          cue: "从原处看方形塔身上层层叠起的密檐",
           location: "在塔外开放参观区可停留处看塔身；不自行寻找击石处或敲击构件",
           duration: "2:50",
           xy: [430, 410],
-          next: "绕到塔的东侧，进梨花深院看《西厢记》场景。",
-          script: "站在塔前先看轮廓：这是一座方形密檐砖塔，十三层，将近四十米高，明嘉靖年间关中大地震把它震毁，后来照原样重建。它本名叫舍利塔，是供佛舍利的——可老百姓不管这个，一出《西厢记》唱下来，塔干脆随了女主角叫莺莺塔，佛的本业反而没人提了。这座塔还与普救蟾声的景观叙述相连。若现场设有明确开放的体验设施，可以按管理说明体验；没有设施或许可时，不自行寻找石块敲击塔身、地面或其他构件。",
+          next: "下一站讲梨花深院。请按开放路线参观，院门未开时可以留在这里听。",
+          script: "从塔外望过去，最显眼的是一层层短而密的塔檐。方形的砖塔有十三层，高近四十米。它本名舍利塔，《西厢记》的故事传开后，人们又用崔莺莺的名字叫它莺莺塔。还有个名字说的是声音，叫普救蟾声。听过这种回声的人，把它比作一声蛙鸣。今天听故事就好，请不要敲击塔身或地面。",
           notes: [
             "方形平面与密檐轮廓可以观察，始建、毁损与重建年代要查记录，不能仅由形状把塔判成唐代原构或通用断代教材。"]
         },
         {
           title: "梨花深院与西轩",
-          cue: "看戏里场景的真实尺度",
-          location: "站在梨花深院月洞门前，先看院子，再望向西轩方向",
+          cue: "看看院落与戏文中的场景有哪些相似之处",
+          location: "在开放参观区看院落和西轩，未入院时听故事即可",
           duration: "2:20",
           xy: [590, 345],
-          next: "出院后绕到莺莺塔后，上到塔后高台停。",
+          next: "最后一段讲塔后高台。只有确认步道和高台开放才前往，也可以在这里听完。",
           script: "梨花深院与西轩让游客联想到《西厢记》的借居、请宴与红娘传书。今天的院落展示与文学中的空间不是同一份证据，不能把每场戏逐处钉在眼前的房间或院墙。若获准参观，可看院落如何组织展示；未入内就听故事背景，不以走几步串齐场景为任务。",
           notes: [
             "今日场景展示与后来的修复需要分别认识，不称院墙为张生实际翻越的位置，也不靠近、攀扶或试量墙高。",
@@ -11359,14 +11374,14 @@ const routeSourceNotes = {
         },
         {
           title: "塔后高台回望",
-          cue: "把塬头、殿宇和方塔收进一个画面",
+          cue: "回想塬头、殿宇和方塔的位置",
           location: "仅在已确认开放的步道宽处看寺院；未到达时在上一处安全位置听背景，远离护栏和塬缘",
           duration: "2:00",
           xy: [750, 300],
-          next: "路线结束，可沿中轴下山回到山门。",
+          next: "讲解到这里结束，请按出口指示离开，留意脚下的台阶。",
           script: "从允许停留处看实际可见的寺院与塔影，不能保证看全寺或看见黄河。建筑沿革、修复展示与文学记忆可以相互参照，不能由实物真实反推戏文真实。节庆与活动须查当天信息，不预设每年固定举办；不为拍收束照走到高台边。",
           notes: [
-            "塔后高台是全寺视野最好的位置：天气通透时西望能及黄河滩涂与鹳雀楼方向；蒲州古城、蒲津渡、鹳雀楼、普救寺相距不过几公里，唐代时它们同属河中府的文化走廊。",
+            "把视线从塔檐放远一点，想想普救寺在黄河边的位置。蒲州古城、蒲津渡和鹳雀楼也在这一带。即使看不见黄河，也可以从地图上辨认它们和河道的关系。",
             "光线、节庆与客流随日期而变，先查当天安排，不保证早到安静，也不为逆光轮廓寻找临边机位。"
           ]
         }
@@ -11637,7 +11652,7 @@ const routeSourceNotes = {
     "寺院依塬而建分上中下三层台地，台阶把登寺变成一段向上的仪式，大钟楼是进入中轴前的节奏点。",
     "莺莺塔为十三层方形密檐砖塔、高约39.5米，明嘉靖地震后重建，2019年列为第八批全国重点文物保护单位。",
     "因元稹《莺莺传》和王实甫《西厢记》，寺内梨花深院与西轩被认作戏中场景，寺院被称为可以谈情的寺庙。",
-    "莺莺塔以'普救蟾声'回音效应与北京天坛回音壁等并称中国四大回音建筑，塔前特定位置击石可闻蛙鸣回声。"
+    "莺莺塔的回声被形容为蛙鸣，因而有了“普救蟾声”的说法。请勿自行敲击。"
   ];
   routeSourceNotes["pujiu-temple"] = "资料来源：中工网'黄河岸边一日游'报道、普救寺莺莺塔百科条目（第八批全国重点文保、明嘉靖重建）、《中国名胜词典》普救寺条。";
 
@@ -12661,8 +12676,18 @@ function stopImageFor(route, index) {
 // when per-stop coverage is good enough; layouts that only carry a site-level
 // anchor (anchorOnly) still replace the decorative backdrop with real
 // features while keeping the authored stop positions.
+// Keep landmarks and listening points, but omit unverified crossings.
+function visitorLayout(route, layout) {
+  const guide = route.visitorGuide;
+  if (!guide || !layout?.features?.routeLegs) return layout;
+  const routeLegs = layout.features.routeLegs.filter((leg, i) =>
+    leg.length !== 2 || !guide.hiddenLegs.includes(i));
+  return { ...layout, navigationVerified: false, note: guide.note,
+    features: { ...layout.features, routeLegs } };
+}
+
 function layoutFor(route) {
-  const layout = state.routeLayouts?.[route.id];
+  const layout = visitorLayout(route, state.routeLayouts?.[route.id]);
   if (!layout) return null;
   if (layout.schematic && layout.schematicPoints?.length === route.stops.length) return layout;
   if (layout.stopsXy && layout.stopsXy.length === route.stops.length && (layout.confident ?? 0) >= 0.6) return layout;
@@ -12802,7 +12827,11 @@ function buildRouteIntroSegments(route, startIndex = 0) {
     `这条线讲的是${route.theme}。第一站是${firstStop.title}，${firstStop.location}。每一站听完我会告诉你怎么走，到${finalStop.title}结束。如果已经在第一站旁边，可以直接点地图上的 1 号点开始。`,
     `${route.theme}——这条线的主题。先走到${firstStop.title}：${firstStop.location}。后面每一站听完都有下一步的走法，最后收在${finalStop.title}。不想听开场的话，点「直接进入第 1 站」就行。`
   ];
-  if (route.id === "shuanglin-temple" || route.id === "xuankong-temple") {
+  if (route.visitorGuide) {
+    firstLines.fill(`欢迎收听${route.title}。我们从${startLabel}开始。${safeStartIndex === 0 ? route.visitorGuide.opening : "可以直接选择当前这一站，接着听后面的故事。"}`);
+    secondLines.fill(`${route.mapNote}讲解到${route.end}这一段结束。全程${route.distance}，参观时间可以按自己的节奏安排。`);
+    thirdLines.fill(`先听${firstStop.title}。${firstStop.location}。图上连线只表示讲解顺序。请按现场指示通行，未开放的站点可以在安全处听，也可以直接跳过。`);
+  } else if (route.id === "shuanglin-temple" || route.id === "xuankong-temple") {
     firstLines.fill(`欢迎收听${route.title}。我们从${startLabel}这一段开始。请在允许停留的地方打开讲解，行走时先留意脚下，音量调到能听见身边的声音。`);
     const observation = route.id === "xuankong-temple"
       ? "先从远处找崖壁上的屋檐，再看屋檐下的木柱。想一想，从这个角度，哪些连接处看得见，哪些藏在山岩里？"
@@ -13697,7 +13726,7 @@ function buildStopAudioSegments(route, stop, index) {
   };
 
   // 单独点播时也保留通行条件，避免通用拍照、退步和停留指令覆盖现场要求。
-  if (route.id === "shuanglin-temple" || route.id === "xuankong-temple") {
+  if (route.visitorGuide || route.id === "shuanglin-temple" || route.id === "xuankong-temple") {
     const safeText = {
       到站: `${stop.title}。${stop.location}。`,
       讲给你听: stop.script,
@@ -15007,13 +15036,15 @@ function renderMap(route) {
   const shuttle = layout?.legModes?.every(mode => mode === "shuttle");
   const isMobileMap = mapAspect() < 1;
   const points = mapPoints(route);
-  // DW routemap v05 entries carry the real walking-network path per leg;
-  // fall back to straight stop-to-stop connections when absent.
   const routeLegs = layout?.features?.routeLegs;
-  const path =
-    Array.isArray(routeLegs) && routeLegs.length
-      ? routeLegs.map((pts) => layoutPath(pts, false)).join(" ")
-      : routePath(points);
+  const isConnector = (leg, i) => leg.length === 2 || i === layout.features.joinLegIndex;
+  const schematicLegs = routeLegs?.some(isConnector);
+  const drawLeg = (path, dashed) => dashed ? `<path d="${path}" fill="none" stroke="${shuttle ? "#206a78" : "#a83d31"}" stroke-width="5" stroke-dasharray="${shuttle ? "18 9" : "7 7"}"></path>` : `<path class="route-line-shadow" d="${path}"></path>
+          <path class="route-line${isAnchorOnly ? " schematic-line" : ""}" d="${path}"></path>
+          <path class="route-line-dash" d="${path}"></path>`;
+  const routeMarkup = routeLegs?.length
+    ? routeLegs.map((leg, i) => drawLeg(layoutPath(leg, false), isConnector(leg, i))).join("")
+    : drawLeg(routePath(points), layout?.note);
   const view = state.mapView || { dx: 0, dy: 0, scale: 1 };
   const { baseViewBox, dispPoints, stackPieces, floorTags } = mapGeometry(route, points);
   const vbW = (baseViewBox.maxX - baseViewBox.minX) / view.scale;
@@ -15149,9 +15180,7 @@ function renderMap(route) {
           ${layout ? renderLayoutBackdrop(route, layout) : mapBackdrop(route.id)}
         </g>
         <g filter="url(#mapWobble)">
-          ${layout?.note && !routeLegs?.length ? `<path d="${path}" fill="none" stroke="${shuttle ? "#206a78" : "#a83d31"}" stroke-width="5" stroke-dasharray="${shuttle ? "18 9" : "7 7"}"></path>` : `<path class="route-line-shadow" d="${path}"></path>
-          <path class="route-line${isAnchorOnly ? " schematic-line" : ""}" d="${path}"></path>
-          <path class="route-line-dash" d="${path}"></path>`}
+          ${routeMarkup}
         </g>
         ${leaders}${stackPieces.join("")}${floorTags.join("")}${labels}
         <g class="poi-button intro-point${state.introSelected ? " active" : ""}" role="button" tabindex="0" data-intro onclick="selectIntroAndPlay()" aria-label="路线开场">
@@ -15165,7 +15194,7 @@ function renderMap(route) {
         </g>` : ""}
       </g>
       <text class="map-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 22)}">${route.start} → ${route.end}</text>
-      ${isAnchorOnly ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">站点与连线为参观顺序示意 · 不能据此步行或量距 · 以现场标识为准</text>` : Array.isArray(layout?.features?.routeLegs) && layout.features.routeLegs.length ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">红线按 OpenStreetMap 步行路网绘制 · 站点为候选位置待现场核验 · 开放与收费以现场为准</text>` : layout ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">连线为参观顺序示意 · 路径与开放以现场为准</text>` : ""}
+      ${isAnchorOnly ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">站点与连线为参观顺序示意 · 不能据此步行或量距 · 以现场标识为准</text>` : Array.isArray(layout?.features?.routeLegs) && layout.features.routeLegs.length ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">${schematicLegs ? "虚线仅示听点顺序 · 站位为示意 · 请按现场标识通行" : "地理数据 © OpenStreetMap contributors · 开放与通行以现场为准"}</text>` : layout ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">连线为参观顺序示意 · 路径与开放以现场为准</text>` : ""}
       ${view.scale > 1 ? `<g class="map-reset" role="button" tabindex="0" onclick="resetMapView()" aria-label="复位地图"><circle cx="${vbCX - vbW / 2 + 46}" cy="${vbCY - vbH / 2 + 46}" r="26"></circle><text x="${vbCX - vbW / 2 + 46}" y="${vbCY - vbH / 2 + 52}">复位</text></g>` : ""}
     </svg>
   `;

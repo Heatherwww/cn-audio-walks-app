@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-12-22T04:02:23.229Z",
+  "generatedAt": "2026-12-23T03:45:33.139Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -14,9 +14,26 @@
       "file": "yongle-murals/intro.mp3",
       "src": "audio-assets/yongle-murals/intro.mp3",
       "transcript": "yongle-murals/intro.txt",
-      "plannedSeconds": 77.9,
-      "durationSeconds": 78,
-      "sizeBytes": 936063
+      "plannedSeconds": 69.15,
+      "durationSeconds": 69.150023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "3ec9349ace87de1d4c59635dd43055cccb69d22fd21ef9174e1e5aef54489beb",
+          "durationSec": 26.7
+        },
+        {
+          "startSec": 26.7,
+          "textSha256": "9c76ac93c517f0a23c8e3c645b55b9c17f74210c85b31a31123c4677c7e602ae",
+          "durationSec": 19.2
+        },
+        {
+          "startSec": 45.9,
+          "textSha256": "b44c0150202b2e9f2f049c05bf9102e76a57a51749eb8ac32e22ba1406cdb6c3",
+          "durationSec": 23.250023000000006
+        }
+      ],
+      "sizeBytes": 831051
     },
     {
       "kind": "stop",
@@ -25,9 +42,51 @@
       "file": "yongle-murals/stop-01.mp3",
       "src": "audio-assets/yongle-murals/stop-01.mp3",
       "transcript": "yongle-murals/stop-01.txt",
-      "plannedSeconds": 235.05,
-      "durationSeconds": 235,
-      "sizeBytes": 2821895
+      "plannedSeconds": 231.8,
+      "durationSeconds": 231.8,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "61315da42eeeb61e8f0c10726ba67f4ac3ba0a493419465873e455d20ba3d9a3",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 8.8,
+          "textSha256": "9e2b0520981029a94c1c666301657ecafb667d89b434c389bf1b9861df9f0d1b",
+          "durationSec": 30.049999999999994
+        },
+        {
+          "startSec": 38.849999999999994,
+          "textSha256": "5c5a53adcf43e634f2c4691cb6403a4ccef4cffe9d41487d366d0d23d2696c80",
+          "durationSec": 4.800000000000004
+        },
+        {
+          "startSec": 43.65,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 173.65,
+          "textSha256": "e7f021206fd7c90b109db25ad77c55cdd5e14cef56ee10ecb4d4f723c0e47abf",
+          "durationSec": 22.549999999999983
+        },
+        {
+          "startSec": 196.2,
+          "textSha256": "faa89a273de7d033fe3b9439d451df9b3fb8e56832fd722f756b2ee80afb628f",
+          "durationSec": 14.050000000000011
+        },
+        {
+          "startSec": 210.25,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.800000000000011
+        },
+        {
+          "startSec": 218.05,
+          "textSha256": "15186c070eb9799f00786c770344fa8fe0aca036c53d4d8dca0bf3b303df3b54",
+          "durationSec": 13.75
+        }
+      ],
+      "sizeBytes": 2782711
     },
     {
       "kind": "stop",
@@ -36,9 +95,51 @@
       "file": "yongle-murals/stop-02.mp3",
       "src": "audio-assets/yongle-murals/stop-02.mp3",
       "transcript": "yongle-murals/stop-02.txt",
-      "plannedSeconds": 239.3,
-      "durationSeconds": 239,
-      "sizeBytes": 2872677
+      "plannedSeconds": 233.3,
+      "durationSeconds": 233.301723,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "e0e3c0874f79fe49cd8ab07e87a0bee609a325289faacafece0ddae47b15bca7",
+          "durationSec": 8.55
+        },
+        {
+          "startSec": 8.55,
+          "textSha256": "d4c5cefd7de6ebbeb3292857243dd99ba9c46cafb4ca13c8707724af64c8e9d0",
+          "durationSec": 32.8
+        },
+        {
+          "startSec": 41.35,
+          "textSha256": "e8569e9fd06e4d8dd55fcfe605525ee4b2b1a6993143ed2f10f2dee2272eb1e4",
+          "durationSec": 5.800000000000004
+        },
+        {
+          "startSec": 47.150000000000006,
+          "textSha256": "3e630224d5c455c725cd2466996227ab8d6484d02df04305213ffe1fd6adf132",
+          "durationSec": 17.299999999999997
+        },
+        {
+          "startSec": 64.45,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
+        },
+        {
+          "startSec": 194.45,
+          "textSha256": "42ddda5c05bf3beed3b41f3fa33c7640a883e618dc7fc5d16a5e6705c62ee53f",
+          "durationSec": 12.800000000000011
+        },
+        {
+          "startSec": 207.25,
+          "textSha256": "f61dc93d703c84612c021310bd1198790635d6656705d541a2cbab18d73b6241",
+          "durationSec": 14.550000000000011
+        },
+        {
+          "startSec": 221.8,
+          "textSha256": "29c854a1148d5c891ec9099fb58bb1c20a33b293785d07c57abbdd39c3807f9c",
+          "durationSec": 11.501722999999998
+        }
+      ],
+      "sizeBytes": 2800893
     },
     {
       "kind": "stop",
@@ -47,9 +148,56 @@
       "file": "yongle-murals/stop-03.mp3",
       "src": "audio-assets/yongle-murals/stop-03.mp3",
       "transcript": "yongle-murals/stop-03.txt",
-      "plannedSeconds": 351.05,
-      "durationSeconds": 351,
-      "sizeBytes": 4213699
+      "plannedSeconds": 346.54999999999995,
+      "durationSeconds": 346.550023,
+      "segments": [
+        {
+          "startSec": 0,
+          "textSha256": "cd6d4481fdb274343b100e0920deb9ae90b5510b48f811e7d5fb567f68f49be4",
+          "durationSec": 8.8
+        },
+        {
+          "startSec": 8.8,
+          "textSha256": "004796236818200a298030687388327d882cdb1fd0cf41876a6ea2722b3b79e4",
+          "durationSec": 26.05
+        },
+        {
+          "startSec": 34.85,
+          "textSha256": "75858791ec390fb59e67c46f1fe148a4d47a8900a6b1e1ee92b870dab0a5f49a",
+          "durationSec": 5.549999999999997
+        },
+        {
+          "startSec": 40.4,
+          "textSha256": "0c17e40167c3afee0ade1d6733daaf3dec6a727b178cea62259ad58a62a53eae",
+          "durationSec": 11.800000000000004
+        },
+        {
+          "startSec": 52.2,
+          "textSha256": "a28d115b098d2a166c844d9fd1ee50934adbcf8bd88a399dd696bf3863d45fc7",
+          "durationSec": 126.50000000000001
+        },
+        {
+          "startSec": 178.70000000000002,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 129.99999999999997
+        },
+        {
+          "startSec": 308.7,
+          "textSha256": "69b011d9c8b7d5b4339732f7575ee3ad79f77d086307ae832bb0efbd152360a9",
+          "durationSec": 16.80000000000001
+        },
+        {
+          "startSec": 325.5,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.7999999999999545
+        },
+        {
+          "startSec": 333.29999999999995,
+          "textSha256": "9962064d7449eef1efb99e068ab227f007d6476ee921147dad16962011498016",
+          "durationSec": 13.250023000000056
+        }
+      ],
+      "sizeBytes": 4159782
     },
     {
       "kind": "stop",
@@ -58,51 +206,51 @@
       "file": "yongle-murals/stop-04.mp3",
       "src": "audio-assets/yongle-murals/stop-04.mp3",
       "transcript": "yongle-murals/stop-04.txt",
-      "plannedSeconds": 238.05000000000004,
-      "durationSeconds": 238.05,
-      "sizeBytes": 2857630,
+      "plannedSeconds": 228.54999999999995,
+      "durationSeconds": 228.550023,
       "segments": [
         {
-          "startSec": 0.0,
-          "textSha256": "f66a741c7a8747b85e00f2e591ea3a595ced2f2bef74b8f2f1458d1d4301f6c5",
-          "durationSec": 16.05
+          "startSec": 0,
+          "textSha256": "8a33a5553edf27621445352fade9ef5ac19b29f380b5ec83d0ca81417f85ecba",
+          "durationSec": 8.8
         },
         {
-          "startSec": 16.05,
-          "textSha256": "4ea79f8f5bd42a3dbec997bd2d7001e1e165a0d59de9e1d777abb38438e64902",
-          "durationSec": 32.448
+          "startSec": 8.8,
+          "textSha256": "4224b9381fb0b97cbe25b21bdb0823eacd4f3f70dd0e9ef19dbeed094bbece24",
+          "durationSec": 31.299999999999994
         },
         {
-          "startSec": 48.498,
-          "textSha256": "cba392512055bf7254825864a9080e800c735d4e1759b906bbea9a523f78f6a5",
-          "durationSec": 5.736
+          "startSec": 40.099999999999994,
+          "textSha256": "0721e2b0912c9eab7faaa69d46047d00b36a1efb4b077b18b7b730cb63602bfd",
+          "durationSec": 4.799999999999997
         },
         {
-          "startSec": 54.234,
-          "textSha256": "739e1280236cb7c8722f5e306d461e149f8b44b4124e86b614a09cb77866febe",
-          "durationSec": 127.416
+          "startSec": 44.89999999999999,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
         },
         {
-          "startSec": 181.65,
+          "startSec": 174.89999999999998,
           "textSha256": "079e7e1d9d8598afe6071295590dbe100b6cf020704900b7c73cf3cb34f67b61",
-          "durationSec": 20.3
+          "durationSec": 20.30000000000001
         },
         {
-          "startSec": 201.95,
-          "textSha256": "af19fcdd4914e50d003cd5339db842cfefbbedf7679e81882392179d12bde090",
-          "durationSec": 19.55
+          "startSec": 195.2,
+          "textSha256": "e203442ee97205f2200a7149975f48a69fc393e0dd1e6de74c6b555bb73cdb65",
+          "durationSec": 12.575999999999993
         },
         {
-          "startSec": 221.5,
-          "textSha256": "504d41599bc1ffaeee42bd002063dc97e76d027529bb937701ea3b5ebd421f14",
-          "durationSec": 6.55
+          "startSec": 207.77599999999998,
+          "textSha256": "e41792b4016fd5c0b2739dd3fbb8c3f362583dccf2fc74cb892e243173c07c0b",
+          "durationSec": 7.524000000000001
         },
         {
-          "startSec": 228.05,
-          "textSha256": "3f115afba8c4d191e76c95d013506391a887ada419241a191068be368bc23441",
-          "durationSec": 10.0
+          "startSec": 215.29999999999998,
+          "textSha256": "3ebbdb46f71be0fa483e2aa94d7d82aef6a8939f2460be26e69199e85b8e61ba",
+          "durationSec": 13.250023000000027
         }
-      ]
+      ],
+      "sizeBytes": 2743841
     },
     {
       "kind": "stop",
@@ -111,51 +259,51 @@
       "file": "yongle-murals/stop-05.mp3",
       "src": "audio-assets/yongle-murals/stop-05.mp3",
       "transcript": "yongle-murals/stop-05.txt",
-      "plannedSeconds": 253.3,
-      "durationSeconds": 253.3,
-      "sizeBytes": 3040697,
+      "plannedSeconds": 243.05,
+      "durationSeconds": 243.050023,
       "segments": [
         {
-          "startSec": 0.0,
-          "textSha256": "42e13d2f6b384f3f2dc33bf33b72c2893404208b96f73577fd975c0c6be765c0",
-          "durationSec": 13.55
+          "startSec": 0,
+          "textSha256": "76cfbae8f1816da608af7f2d883ba47aa0f1d787d9414cf3af13b29e061329f3",
+          "durationSec": 10.05
         },
         {
-          "startSec": 13.55,
-          "textSha256": "e086db5274d49ac678400a033460280e1964bad6bcec7498f914553a880ee15d",
-          "durationSec": 31.05
+          "startSec": 10.05,
+          "textSha256": "5a3dadcf6a4d8e2d8636a2ef74527a720022a672aef2f7d64bb3bf5cd3570ae1",
+          "durationSec": 29.299999999999994
         },
         {
-          "startSec": 44.6,
-          "textSha256": "80a604e7043ecdd4c885a0e3f9deba72fb444a815fac636ce41ff9f49795aca2",
-          "durationSec": 7.55
+          "startSec": 39.349999999999994,
+          "textSha256": "3d1cec7d7597520ffdc3425f261ae05e5425204d0cd8721a9d3a134a340f7e4f",
+          "durationSec": 4.549999999999997
         },
         {
-          "startSec": 52.15,
+          "startSec": 43.89999999999999,
           "textSha256": "9ff83adcc3cf15195021c826ed9b86ababa35f9d8f56e46434aaff088e6b117e",
-          "durationSec": 16.3
+          "durationSec": 16.299999999999997
         },
         {
-          "startSec": 68.45,
-          "textSha256": "8c3eca59512798671047e5f7597bf0e0ce42baaa2c7ea531763e22ab5d836a32",
-          "durationSec": 124.0
+          "startSec": 60.19999999999999,
+          "textSha256": "510e773d477f1af009987a61d1309953431b8c50296ffc4e05b1e4eb72aac014",
+          "durationSec": 130
         },
         {
-          "startSec": 192.45,
+          "startSec": 190.2,
           "textSha256": "cf7bdc4d422709d246f40cd5f8c84511810e33259cc14b7ff8cd7dce62706819",
-          "durationSec": 16.05
+          "durationSec": 16.05000000000001
         },
         {
-          "startSec": 208.5,
-          "textSha256": "48c3b4841db78ad333666575da0fa71f228627d549fe5bb6c639be58c1747668",
-          "durationSec": 32.55
+          "startSec": 206.25,
+          "textSha256": "2b8d2f59d9f0c3471d22d6292103af78f3e4c83b6bd50552e65d99be4edb7392",
+          "durationSec": 26.549999999999983
         },
         {
-          "startSec": 241.05,
-          "textSha256": "430ce55025c4269005aaf01b00703e81a3037133ce5c9e1fdcaf02965fe9c27b",
-          "durationSec": 12.25
+          "startSec": 232.79999999999998,
+          "textSha256": "30b7dd1d02a5755163da013fc4c7f22862775d9ad5fd6f0968b0d0ca36c9d972",
+          "durationSec": 10.250023000000027
         }
-      ]
+      ],
+      "sizeBytes": 2917817
     }
   ]
 }
